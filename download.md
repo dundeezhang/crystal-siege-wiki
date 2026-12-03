@@ -4,12 +4,12 @@ nav_order: 1.5
 ---
 
 # Download the modpack
-{{: .no_toc }}
+{: .no_toc }
 
 **Version 0.2.0** · Minecraft 1.21.1 · NeoForge 21.1.265 · Java 21 · give the game **4 GB** of RAM · server `mc.dhz.app:28173` (whitelisted)
 
-[Download Crystal-Siege-Playtest-0.2.0.mrpack](https://github.com/dundeezhang/crystal-siege-wiki/releases/download/v0.2.0/Crystal-Siege-Playtest-0.2.0.mrpack){{: .btn .btn-primary }}
-[All releases](https://github.com/dundeezhang/crystal-siege-wiki/releases){{: .btn }}
+[Download Crystal-Siege-Playtest-0.2.0.mrpack](https://github.com/dundeezhang/crystal-siege-wiki/releases/download/v0.2.0/Crystal-Siege-Playtest-0.2.0.mrpack){: .btn .btn-primary }
+[All releases](https://github.com/dundeezhang/crystal-siege-wiki/releases){: .btn }
 
 The `.mrpack` is a 9 KB Modrinth modpack file. It contains no mods itself: your launcher downloads all 51 client mods from Modrinth and checks every file's hash, so you always get exactly the versions the server runs.
 
