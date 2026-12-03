@@ -1,0 +1,12 @@
+title: Crystal Siege wiki
+description: Co-op Minecraft wave defense — waves, mobs, defenses, weapons and loot.
+remote_theme: just-the-docs/just-the-docs@v0.12.0
+plugins:
+  - jekyll-remote-theme
+color_scheme: dark
+search_enabled: true
+heading_anchors: true
+aux_links:
+  "Playtest server: mc.dhz.app:28173":
+    - "#"
+footer_content: "Unofficial fan project. Values are a first pass and change between builds."

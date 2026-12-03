@@ -1,0 +1,98 @@
+---
+title: Waves
+nav_order: 4
+---
+
+# Waves
+{: .no_toc }
+
+**Wave rules:**
+
+- The first group arrives 5 s after `/wave N`. The **t** column below is seconds after that.
+- **5 s before each group** you see portal particles and hear a raid horn at its lane. Key groups also get a gold **[Commander]** callout in chat.
+- **Lanes:** N, E, S, W. With several lanes, the group's mobs are spread across them in turn.
+- **At most 100 wave mobs are alive at once.** The rest queue, and the boss bar shows "(N incoming)".
+- **Stragglers glow** once 2 minutes have passed since the last group's spawn time.
+- **Wave mobs never hurt each other** (arrows, creeper blasts, pyromancer fire).
+- **Win:** every wave mob is dead. Each player within 200 blocks of the crystal gets the reward bags, and chat shows the time and the top crystal-damage sources.
+- **Fail:** the crystal reaches 0. Wave mobs are removed, the crystal is restored to full, and you retry with `/wave N`.
+
+**1 · First Contact** (38 enemies) · Reward: 2 Goon Bags
+
+| t | Role | Mob | Count | Lanes |
+|---|---|---|---|---|
+| 0 | Goon | zombie | 8 | N |
+| 10 | Goon | zombie | 8 | E |
+| 20 | Goon | skeleton (shoots the crystal from 15 blocks) | 4 | S |
+| 30 | Goon | zombie | 10 | SW |
+| 45 | Goon | husk | 6 | N |
+| 60 | Sniper | skeleton | 2 | E W |
+
+**2 · Diggers** (69) · Reward: 3 Goon + 1 Wave Bag
+
+| t | Role | Mob | Count | Lanes |
+|---|---|---|---|---|
+| 0 | Goon | zombie | 12 | N |
+| 0 | Sapper | zombie | 6 | E |
+| 15 | Bomber | creeper | 4 | S |
+| 25 | Goon | husk | 15 | W |
+| 35 | Sapper | zombie | 6 | S |
+| 35 | Sniper | stray | 3 | N E W |
+| 50 | Brute | vindicator | 4 | N |
+| 60 | Goon | zombie | 15 | E W |
+| 75 | Bomber | creeper | 4 | E |
+
+**3 · Wings and Rams** (91) · Reward: 2 Wave + 1 Elite Bag
+
+| t | Role | Mob | Count | Lanes |
+|---|---|---|---|---|
+| 0 | Goon | zombie | 20 | N E |
+| 10 | Hunter flyer | phantom | 6 | N |
+| 20 | Sapper | zombie | 6 | W |
+| 25 | Siege flyer | blaze | 4 | S |
+| 35 | Goon | husk | 20 | S W |
+| 45 | Sniper | pillager | 4 | N E S W |
+| 55 | Caster | pyromancer | 2 | E |
+| 70 | **Boss** | **Siege Ram** | 1 | N |
+| 70 | Brute | vindicator | 2 | N |
+| 80 | Goon | zombie | 20 | E S W |
+| 90 | Bomber | creeper | 6 | N S |
+
+**4 · Iron Tide** (135) · Reward: 2 Wave + 1 Elite Bag
+
+| t | Role | Mob | Count | Lanes |
+|---|---|---|---|---|
+| 0 | Goon | zombie | 30 | N E S W |
+| 10 | Sapper | zombie | 8 | N E |
+| 15 | Sniper | skeleton | 3 | N S |
+| 15 | Sniper | pillager | 3 | E W |
+| 25 | Hunter flyer | phantom | 6 | N |
+| 25 | Hunter flyer | vex | 4 | S |
+| 35 | Caster | pyromancer | 2 | W |
+| 35 | Caster | cryomancer | 2 | E |
+| 45 | Goon | husk | 30 | N E S W |
+| 55 | Brute | ravager | 2 | S |
+| 60 | **Boss** | **Invoker** | 1 | N |
+| 75 | Goon | zombie | 30 | N E S W |
+| 90 | Bomber | creeper | 8 | N E S W |
+| 100 | Siege flyer | blaze | 6 | E W |
+
+**5 · The Monstrosity** (215) · Reward: 1 Elite + 1 Boss Bag
+
+| t | Role | Mob | Count | Lanes |
+|---|---|---|---|---|
+| 0 | Goon | zombie | 40 | N E S W |
+| 10 | Sapper | zombie | 10 | N E S W |
+| 15 | Sniper | skeleton | 4 | N S |
+| 15 | Sniper | pillager | 4 | E W |
+| 20 | Hunter flyer | phantom | 8 | N S |
+| 30 | Siege flyer | ghast | 2 | E W |
+| 40 | Goon | husk | 40 | N E S W |
+| 50 | Caster | pyromancer | 3 | N |
+| 50 | Caster | cryomancer | 3 | S |
+| 60 | Brute | ravager | 4 | E W |
+| 70 | **Boss** | **Netherite Monstrosity** | 1 | N |
+| 80 | Goon | zombie | 40 | N E S W |
+| 90 | Bomber | creeper | 10 | N E S W |
+| 100 | Siege flyer | blaze | 6 | N S |
+| 110 | Goon | husk | 40 | N E S W |
