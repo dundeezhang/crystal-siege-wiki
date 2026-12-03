@@ -14,8 +14,9 @@ nav_order: 4
 - **At most 100 wave mobs are alive at once.** The rest queue, and the boss bar shows "(N incoming)".
 - **Stragglers glow** once 2 minutes have passed since the last group's spawn time.
 - **Wave mobs never hurt each other** (arrows, creeper blasts, pyromancer fire).
-- **Win:** every wave mob is dead. Each player within 200 blocks of the crystal gets the reward bags, and chat shows the time and the top crystal-damage sources.
-- **Fail:** the crystal reaches 0. Wave mobs are removed, the crystal is restored to full, and you retry with `/wave N`.
+- **Win:** every wave mob is dead. Every **participant** gets their own reward bags plus their personal kill loot (section 7), and chat shows the time and the top crystal-damage sources.
+- **Participant:** within 100 blocks of the crystal and not spectating for at least half of the wave (creative counts in this sandbox).
+- **Fail:** the crystal reaches 0. Wave mobs are removed, the crystal is restored to full, and you retry with `/wave N`. Kill-loot progress from that attempt is still paid out; the clear rewards are not.
 
 **1 · First Contact** (38 enemies) · Reward: 2 Goon Bags
 

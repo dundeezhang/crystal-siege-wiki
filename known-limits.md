@@ -12,6 +12,7 @@ nav_order: 9
 
   `/crystal here` and `/bag open` were tested.
 - **Sniper arrows:** some fail to save when their chunk unloads (harmless).
+- **Personal loot** was simulated and the server runs it without errors, but a full wave payout with real players has not been watched yet.
 - **Improved Mobs skips Cataclysm and Traveler's Backpack mobs.** They get no Improved Mobs scaling or digging.
 - **Ferrous Wroughtnaut was removed from the waves.** Only hits from an attacker behind it hurt it, so automation is useless against it.
 - **Untuned numbers:** wave sizes, HP, rewards and odds are a first pass.

@@ -47,14 +47,22 @@ nav_order: 8
 - `/bag odds <tier>`
 - `/bag pity [reset]`
 
-**Kill drops during a wave:**
+**Kill loot during a wave is personal:**
 
-| Role killed | Drop |
-|---|---|
-| Goon | 3% Goon Bag |
-| Sapper, Bomber | 8% Goon Bag |
-| Sniper, Caster | **30% Wave Bag** |
-| Brute, Siege flyer, Hunter flyer | 12% Wave Bag |
-| Boss | **Always**: Elite Bag (Siege Ram, Invoker) or **Boss Bag** (Netherite Monstrosity) |
+Nothing drops on the ground, so there is no racing for pickups and lava, saws or hoppers can't destroy bags. Kills by traps and turrets count the same as player kills.
 
-These are on top of the wave-clear rewards in section 3.
+1. Every wave-mob death adds its drop chance to the wave's loot pot:
+
+   | Role killed | Adds to the pot |
+   |---|---|
+   | Goon | 3% of a Goon Bag |
+   | Sapper, Bomber | 8% of a Goon Bag |
+   | Sniper, Caster | 30% of a Wave Bag |
+   | Brute, Siege flyer, Hunter flyer | 12% of a Wave Bag |
+
+2. At the end of the wave each participant's personal **loot meter** fills by *pot ÷ number of participants*. A full meter pays a bag. The fill line is random between 50% and 150%, so a bag can come early or late, but never more than 1.5 bags' worth late, and leftover progress carries to the next wave (it is never lost).
+3. **Bosses:** every participant gets **one bag per boss kill**. The top bag (Elite for the Siege Ram and Invoker, Boss for the Netherite Monstrosity) comes up for exactly **one kill in N** per player (N = participants), in a random order; the other kills give a bag two tiers lower (Goon, or Wave for the Monstrosity). Solo, the top bag is guaranteed every time.
+4. To pay for those extra boss bags, that wave's kill loot is trimmed so each player's total stays the same as their fair share of the old shared drops (e.g. wave 5 with 4 players: kill loot ×0.60).
+5. `/bag meters` shows your meters. Luck (potions, Apotheosis world tiers) does **not** change how many bags you get, only what's inside them.
+
+**Why:** with 4 players, the old shared drops gave each player the same average loot but a ±25-point spread, and 5% of players saw no boss bag in 10 runs. The personal meters keep the same average (within 1% at 1–4 players in a 10-run simulation) with a ±3–7 spread and every player getting their boss bags.
