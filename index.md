@@ -15,6 +15,7 @@ Minecraft 1.21.1 NeoForge · server **mc.dhz.app:28173** · everyone starts in c
 
 | Page | What's there |
 |---|---|
+| [Download](download.md) | Get the modpack for Prism, the Modrinth App or CurseForge |
 | [Quick start](quick-start.md) | Joining, game modes, kits, the first wave |
 | [The Siege Crystal](crystal.md) | HP, what damages it, placing and picking it up |
 | [Waves](waves.md) | The five handcrafted waves, group by group, and their rewards |
