@@ -52,6 +52,18 @@ button { font: inherit; color: inherit; }
 .skip-link:focus { left: .5rem; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
+/* ---------- scrollbars: thin rounded thumb on a transparent track ---------- */
+:root { --thumb: color-mix(in srgb, var(--text) 22%, transparent); --thumb-hover: color-mix(in srgb, var(--text) 38%, transparent); }
+::-webkit-scrollbar { width: 12px; height: 12px; }
+::-webkit-scrollbar-track, ::-webkit-scrollbar-corner { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--thumb); border: 3.5px solid transparent; border-radius: 999px; background-clip: padding-box; min-height: 40px; }
+::-webkit-scrollbar-thumb:hover { background-color: var(--thumb-hover); }
+/* keep the panel's track below the header and clear of its rounded bottom corner */
+.shell::-webkit-scrollbar-track { margin-top: var(--topbar); margin-bottom: var(--r-lg); }
+@supports not selector(::-webkit-scrollbar) {
+  * { scrollbar-width: thin; scrollbar-color: var(--thumb) transparent; }
+}
+
 /* ---------- buttons ---------- */
 .button {
   display: inline-flex; align-items: center; justify-content: center; gap: .4rem; min-height: 2.5rem; padding: 0 1.1rem;
@@ -68,7 +80,7 @@ button { font: inherit; color: inherit; }
 /* ---------- sidebar (on the frame) ---------- */
 .sidebar {
   position: fixed; top: 0; bottom: 0; left: 0; width: var(--sidebar); z-index: 30;
-  overflow-y: auto; padding: 0 .75rem 1.5rem; background: var(--frame); scrollbar-width: thin;
+  overflow-y: auto; padding: 0 .75rem 1.5rem; background: var(--frame);
 }
 .sidebar-head { display: flex; align-items: center; justify-content: space-between; gap: .5rem; height: calc(var(--topbar) + var(--frame-gap)); padding: var(--frame-gap) .25rem 0 .5rem; }
 .brand { display: flex; align-items: center; gap: .5rem; white-space: nowrap; color: var(--text); font-weight: 650; font-size: .975rem; letter-spacing: -.01em; }
@@ -90,7 +102,7 @@ button { font: inherit; color: inherit; }
 .shell {
   position: fixed; top: var(--frame-gap); right: var(--frame-gap); bottom: var(--frame-gap); left: var(--sidebar);
   overflow-y: auto; overflow-x: hidden; background: var(--surface); border: 1px solid var(--frame-border); border-radius: var(--r-lg);
-  container: shell / inline-size; scroll-padding-top: calc(var(--topbar) + 1rem); scrollbar-width: thin;
+  container: shell / inline-size; scroll-padding-top: calc(var(--topbar) + 1rem);
 }
 @media (prefers-reduced-motion: no-preference) { .shell { scroll-behavior: smooth; } }
 .topbar {
@@ -180,7 +192,7 @@ button { font: inherit; color: inherit; }
 .site-footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--border); font-size: .8125rem; color: var(--muted); }
 
 /* ---------- "On this page" ---------- */
-.rail { display: none; grid-column: 3; align-self: start; position: sticky; top: calc(var(--topbar) + 2.75rem); width: var(--rail); margin-left: var(--gap); max-height: calc(100vh - var(--topbar) - 5rem); overflow-y: auto; scrollbar-width: thin; }
+.rail { display: none; grid-column: 3; align-self: start; position: sticky; top: calc(var(--topbar) + 2.75rem); width: var(--rail); margin-left: var(--gap); max-height: calc(100vh - var(--topbar) - 5rem); overflow-y: auto; }
 .rail-title { display: flex; align-items: center; gap: .4rem; margin: 0 0 .6rem; font-size: .8125rem; font-weight: 600; color: var(--text); }
 .rail-title svg { width: .95rem; height: .95rem; }
 .rail-section + .rail-section { margin-top: 1.75rem; }
