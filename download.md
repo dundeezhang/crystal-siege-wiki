@@ -6,7 +6,7 @@ nav_order: 1.5
 # Download the modpack
 {: .no_toc }
 
-**Client pack 0.3.0** for server build 0.4.0 (Create and Create Big Cannons removed) · Minecraft 1.21.1 · NeoForge 21.1.265 · Java 21 · give the game **4 GB** of RAM · server `mc.dhz.app:28173` (whitelisted)
+**Client pack 0.3.0**, required since server build 0.4.0 (Create and Create Big Cannons removed; the 0.2.0 pack can't join any more) · Minecraft 1.21.1 · NeoForge 21.1.265 · Java 21 · give the game **4 GB** of RAM · server `mc.dhz.app:28173` (whitelisted)
 
 [Download Crystal-Siege-Playtest-0.3.0.mrpack](https://github.com/dundeezhang/crystal-siege-wiki/releases/download/v0.3.0/Crystal-Siege-Playtest-0.3.0.mrpack){: .btn .btn-primary }
 [All releases](https://github.com/dundeezhang/crystal-siege-wiki/releases){: .btn }
@@ -14,8 +14,6 @@ nav_order: 1.5
 The `.mrpack` is a 9 KB Modrinth modpack file. It contains no mods itself: your launcher downloads all 48 client mods from Modrinth and checks every file's hash, so you always get exactly the versions the server runs.
 
 **When you join, accept the server resource pack.** It only adds the name of the new Legendary gear rarity.
-
-Until the server switches to build 0.4.0, it still needs the previous pack: [Crystal-Siege-Playtest-0.2.0.mrpack](https://github.com/dundeezhang/crystal-siege-wiki/releases/download/v0.2.0/Crystal-Siege-Playtest-0.2.0.mrpack).
 
 ## Prism Launcher (recommended)
 

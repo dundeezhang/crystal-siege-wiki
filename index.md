@@ -9,7 +9,7 @@ nav_order: 1
 A co-op Minecraft base-defense modpack in development: build a real base around the **Siege Crystal** at 0,0, hold it through **Chud Nights**, and beat ten boss **campaign waves**. After the very start, everything you use comes from loot bags, and the team shares one emerald balance for traders.
 {: .fs-5 .fw-300 }
 
-**Playtest server:** `mc.dhz.app:28173` (type the port) · Minecraft 1.21.1 · NeoForge 21.1.265 · whitelisted, survival · server build **0.4.0** with **client pack 0.3.0** (Create removed). This wiki already describes 0.4.0, which goes live at the next server restart; until then the server runs 0.3.6 with client pack 0.2.0.
+**Playtest server:** `mc.dhz.app:28173` (type the port) · Minecraft 1.21.1 · NeoForge 21.1.265 · whitelisted, survival · server build **0.4.0** (live since December 4, 2026) with **client pack 0.3.0** (Create removed: older packs can't join)
 
 **Search:** use the search box at the top of every page, or the floating search button, to find any mob, item, command or rule.
 
