@@ -50,11 +50,8 @@
     if (pager) {
       var pages = el('nav', 'rail-section rail-pages');
       pages.setAttribute('aria-label', 'Changelog pages');
-      pages.appendChild(el('p', 'rail-title', 'Changelog pages'));
+      pages.appendChild(el('p', 'rail-title', 'Pages'));
       pages.appendChild(pager.querySelector('.cl-pages').cloneNode(true));
-      var keys = el('p', 'cl-keys');
-      keys.innerHTML = '<kbd>←</kbd> newer · <kbd>→</kbd> older';
-      pages.appendChild(keys);
       rail.appendChild(pages);
       // Keep the left sidebar's "Changelog" entry highlighted on pages 2+.
       var navLink = document.querySelector('.site-nav a.nav-list-link[href$="/changelog.html"]');
