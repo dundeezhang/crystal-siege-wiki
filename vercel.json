@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nextjs",
+  "installCommand": "npm ci --ignore-scripts",
+  "buildCommand": "npm test && npm run build && node scripts/privacy-check.mjs content data out",
+  "redirects": [
+    { "source": "/index.html", "destination": "/", "permanent": true },
+    { "source": "/:page((?!404)[a-z0-9-]+).html", "destination": "/:page", "permanent": true }
+  ]
+}

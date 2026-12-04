@@ -1,0 +1,18 @@
+{
+  "name": "Crystal Siege",
+  "home": {
+    "title": "Crystal Siege",
+    "description": "A co-op Minecraft base-defense modpack: build around the Siege Crystal, hold it through Chud Nights, and beat ten boss campaign waves. Everything after the start comes from loot bags."
+  },
+  "server": "mc.dhz.app:28173",
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.265",
+  "java": "21",
+  "serverBuild": "0.4.1",
+  "clientPack": "0.3.0",
+  "liveSince": "December 4, 2026",
+  "repo": "https://github.com/dundeezhang/crystal-siege-wiki",
+  "mrpack": "{{repo}}/releases/download/v{{clientPack}}/Crystal-Siege-Playtest-{{clientPack}}.mrpack",
+  "footer": "Unofficial fan project. Values are a first pass and change between builds.",
+  "changelogPerPage": 2
+}

@@ -1,0 +1,87 @@
+[
+  {
+    "slug": "download",
+    "title": "Download the modpack",
+    "navLabel": "Download",
+    "group": "Get started",
+    "description": "Install client pack {{clientPack}} with Prism, the Modrinth App or CurseForge, and keep it updated."
+  },
+  {
+    "slug": "quick-start",
+    "title": "Quick start",
+    "group": "Get started",
+    "description": "How a game starts, the day and night loop, and what the sidebar shows."
+  },
+  {
+    "slug": "changelog",
+    "title": "Changelog",
+    "group": "Get started",
+    "description": "Every client pack and server build change, newest first."
+  },
+  {
+    "slug": "crystal",
+    "title": "The Siege Crystal",
+    "group": "Playing",
+    "description": "Health, regeneration, the crystal menu, the build zone and what happens when it breaks."
+  },
+  {
+    "slug": "chud-nights",
+    "title": "Chud Nights",
+    "group": "Playing",
+    "description": "The nightly hordes: difficulty, the spawn ring, the pot, Team Emeralds and blood moons."
+  },
+  {
+    "slug": "waves",
+    "title": "Campaign waves",
+    "group": "Playing",
+    "description": "Starting a campaign wave, its rewards, and the ten waves with their bosses."
+  },
+  {
+    "slug": "mobs",
+    "title": "Mob roster",
+    "group": "Playing",
+    "description": "The nine classes, aggro rules, Elites, and every mob and boss."
+  },
+  {
+    "slug": "defenses",
+    "title": "Defenses",
+    "group": "Building and loot",
+    "description": "Turrets, traps, barbed wire and jammers: how to set them up and what to watch for."
+  },
+  {
+    "slug": "weapons",
+    "title": "Weapons",
+    "group": "Building and loot",
+    "description": "Gear rarities, tier scaling and every modded weapon."
+  },
+  {
+    "slug": "loot-bags",
+    "title": "Loot bags",
+    "group": "Building and loot",
+    "description": "Bag kinds and tiers, what's inside, defense kits, Team Emeralds and Traders."
+  },
+  {
+    "slug": "commands",
+    "title": "Commands",
+    "group": "Reference",
+    "description": "Player and operator commands, the debug book and spawning test mobs."
+  },
+  {
+    "slug": "planned",
+    "title": "Planned, not built yet",
+    "group": "Reference",
+    "description": "What's live and what's still a proposal."
+  },
+  {
+    "slug": "known-limits",
+    "title": "Known limits",
+    "group": "Reference",
+    "description": "What this build doesn't do yet, and what hasn't been tested."
+  },
+  {
+    "slug": "design-notes",
+    "title": "Design notes",
+    "group": "Reference",
+    "description": "How these mechanics compare with similar games."
+  }
+]
