@@ -33,8 +33,8 @@
     if (media.addEventListener) media.addEventListener('change', onScheme); else if (media.addListener) media.addListener(onScheme);
     applyTheme(root.dataset.themePref || 'system');
 
-    // The content panel is the scroll container (the window itself doesn't scroll).
-    var shell = $('#shell') || document.scrollingElement;
+    // The content panel's scroll area is the scroll container (the window itself doesn't scroll).
+    var shell = $('#scroller') || document.scrollingElement;
 
     // ---- mobile drawer
     var menuBtn = $('.menu-button'), scrim = $('.scrim');
@@ -49,6 +49,38 @@
     var activeNav = $('.sidebar .nav-link.active');
     if (activeNav) activeNav.scrollIntoView({ block: 'nearest' });
 
+    // ---- sidebar: one shared hover pill. It fades/scales in on the first hovered item, slides between items,
+    // fades out when the pointer leaves the nav, presses in on click, and steps aside for the current page.
+    var nav = $('.sidebar .nav');
+    if (nav) {
+      var pill = document.createElement('div');
+      pill.className = 'nav-pill';
+      pill.setAttribute('aria-hidden', 'true');
+      nav.insertBefore(pill, nav.firstChild);
+      nav.classList.add('has-pill');
+      var shown = false;
+      var place = function (el) {
+        pill.style.width = el.offsetWidth + 'px';
+        pill.style.height = el.offsetHeight + 'px';
+        pill.style.translate = el.offsetLeft + 'px ' + el.offsetTop + 'px';
+      };
+      var hide = function () { shown = false; pill.classList.toggle('show', false); pill.classList.toggle('slide', false); };
+      $$('.nav-link', nav).forEach(function (a) {
+        a.addEventListener('pointerenter', function () {
+          if (a.classList.contains('active')) { hide(); return; }
+          pill.classList.toggle('slide', shown);   // first item: appear in place; afterwards: slide
+          place(a);
+          pill.classList.toggle('show', true);
+          shown = true;
+        });
+      });
+      nav.addEventListener('pointerleave', hide);
+      nav.addEventListener('pointerdown', function () { nav.classList.toggle('pressing', true); });
+      ['pointerup', 'pointercancel', 'pointerleave'].forEach(function (t) {
+        nav.addEventListener(t, function () { nav.classList.toggle('pressing', false); });
+      });
+    }
+
     // ---- copy: server chip and code blocks
     function copy(text, el, label) {
       var done = function () {
@@ -62,7 +94,7 @@
     $$('[data-copy]').forEach(function (b) { b.addEventListener('click', function () { copy(b.getAttribute('data-copy'), b, 'Copied'); }); });
     $$('.prose pre').forEach(function (pre) {
       var b = document.createElement('button');
-      b.type = 'button'; b.className = 'copy-button'; b.textContent = 'Copy';
+      b.type = 'button'; b.className = 'button small copy-button'; b.textContent = 'Copy';
       b.addEventListener('click', function () { copy(pre.querySelector('code').innerText, b, 'Copied'); });
       pre.appendChild(b);
     });
@@ -75,8 +107,7 @@
     var last = null;
     function spy() {
       if (!heads.length || !tocLinks.length) return;
-      var bar = $('.topbar');
-      var line = shell.getBoundingClientRect().top + (bar ? bar.offsetHeight : 56) + (mobileToc && mobileToc.offsetParent ? 60 : 24);
+      var line = shell.getBoundingClientRect().top + (mobileToc && mobileToc.offsetParent ? 60 : 24);
       var cur = heads[0];
       // "Scrolled to the very end" picks the last section, but only when the panel really scrolls and has been
       // scrolled: a short page, or a panel measured before the stylesheet applied, would otherwise count as
@@ -120,21 +151,25 @@
       if (index) return Promise.resolve(index);
       return fetch('search.json').then(function (r) { return r.json(); }).then(function (d) { index = d; return d; });
     }
+    var closeTimer = null;
     function openSearch() {
       if (!modal) return;
+      clearTimeout(closeTimer);
       lastFocus = document.activeElement;
       setNav(false);
+      modal.classList.toggle('closing', false);
       modal.hidden = false;
-      document.body.style.overflow = 'hidden';
       input.value = '';
       render('');
+      requestAnimationFrame(function () { modal.classList.toggle('open', true); });   // fade + scale in
       setTimeout(function () { input.focus(); }, 0);
       load().then(function () { render(input.value); });
     }
     function closeSearch() {
-      if (!modal || modal.hidden) return;
-      modal.hidden = true;
-      document.body.style.overflow = '';
+      if (!modal || modal.hidden || modal.classList.contains('closing')) return;
+      modal.classList.toggle('open', false);
+      modal.classList.toggle('closing', true);                                         // fade + slight scale out
+      closeTimer = setTimeout(function () { modal.hidden = true; modal.classList.toggle('closing', false); }, 160);
       if (lastFocus && lastFocus.focus) lastFocus.focus();
     }
     function search(q) {
@@ -211,7 +246,7 @@
 
     // ---- keyboard: ⌘K / Ctrl K / "/" search, Esc, ← / → changelog pages
     document.addEventListener('keydown', function (e) {
-      if ((e.metaKey || e.ctrlKey) && (e.key === 'k' || e.key === 'K')) { e.preventDefault(); if (modal && !modal.hidden) closeSearch(); else openSearch(); return; }
+      if ((e.metaKey || e.ctrlKey) && (e.key === 'k' || e.key === 'K')) { e.preventDefault(); if (modal && modal.classList.contains('open')) closeSearch(); else openSearch(); return; }
       if (e.key === 'Escape') { closeSearch(); setNav(false); if (mobileToc) mobileToc.open = false; return; }
       if (typing(e.target) || e.altKey || e.ctrlKey || e.metaKey) return;
       if (e.key === '/') { e.preventDefault(); openSearch(); return; }

@@ -8,8 +8,8 @@
 <meta name="color-scheme" content="dark light">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <script>(function(){var p='system';try{p=localStorage.getItem('cs-theme')||'system'}catch(e){}if(['system','light','dark'].indexOf(p)<0)p='system';var d=document.documentElement;d.dataset.themePref=p;d.dataset.theme=p==='system'?(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'):p})();</script>
-<link rel="stylesheet" href="assets/site.css?v=817c4dd3c0">
-<script src="assets/site.js?v=fd3e3c1d63" defer></script>
+<link rel="stylesheet" href="assets/site.css?v=c4483a4276">
+<script src="assets/site.js?v=9ab67f1779" defer></script>
 </head>
 <body data-page="changelog">
 <a class="skip-link" href="#content">Skip to content</a>
@@ -78,6 +78,7 @@
     <div class="topbar-right"><a class="button small" href="https://github.com/dundeezhang/crystal-siege-wiki/releases">Releases</a><a class="button small primary" href="download.html">Download</a></div>
   </header>
 
+  <div class="scroller" id="scroller">
   <div class="layout">
     <main class="article" id="content">
       <header class="article-header">
@@ -86,7 +87,7 @@
       </header>
       <details class="toc-mobile"><summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg><span>On this page</span><span class="toc-current"></span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><ul class="toc-list"><li class="toc-h2"><a href="#server-build-041-december-4-2026" data-target="server-build-041-december-4-2026">Server build 0.4.1 (December 4, 2026)</a></li><li class="toc-h2"><a href="#server-build-040-client-pack-030-december-4-2026" data-target="server-build-040-client-pack-030-december-4-2026">Server build 0.4.0 + client pack 0.3.0 (December 4, 2026)</a></li><li class="toc-h3"><a href="#client-pack-030" data-target="client-pack-030">Client pack 0.3.0</a></li><li class="toc-h3"><a href="#game-start-and-arena" data-target="game-start-and-arena">Game start and arena</a></li><li class="toc-h3"><a href="#siege-crystal" data-target="siege-crystal">Siege Crystal</a></li><li class="toc-h3"><a href="#chud-nights" data-target="chud-nights">Chud Nights</a></li><li class="toc-h3"><a href="#campaign-waves" data-target="campaign-waves">Campaign waves</a></li><li class="toc-h3"><a href="#mobs" data-target="mobs">Mobs</a></li><li class="toc-h3"><a href="#team-emeralds-and-traders" data-target="team-emeralds-and-traders">Team Emeralds and Traders</a></li><li class="toc-h3"><a href="#loot-bags-and-gear" data-target="loot-bags-and-gear">Loot bags and gear</a></li><li class="toc-h3"><a href="#commands" data-target="commands">Commands</a></li></ul></details>
       <div class="prose">
-<nav class="cl-pager" aria-label="Changelog pages"><span class="cl-off">←<span class="cl-word"> Newer</span></span><span class="cl-where">Page 1 of 5 · 0.4.1 · 0.4.0</span><a class="cl-next" href="changelog-2.html" rel="next"><span class="cl-word">Older </span>→</a></nav>
+<nav class="cl-pager" aria-label="Changelog pages"><span class="cl-off button small disabled" aria-hidden="true">←<span class="cl-word"> Newer</span></span><span class="cl-where">Page 1 of 5 · 0.4.1 · 0.4.0</span><a class="cl-next button small" href="changelog-2.html" rel="next"><span class="cl-word">Older </span>→</a></nav>
 <p>Every change to the playtest, newest first. There are two version numbers:</p>
 <ul><li><strong>Client pack</strong>: the modpack you install. When it changes, you must update before you can join.</li><li><strong>Server build</strong>: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.</li></ul>
 <p>Pack downloads are on the <a href="https://github.com/dundeezhang/crystal-siege-wiki/releases">releases page</a>. See <a href="download.html">Download</a> for how to update.</p>
@@ -117,16 +118,19 @@
     </main>
     <aside class="rail" aria-label="Page navigation"><nav class="rail-section" aria-label="Changelog pages"><p class="rail-title">Pages</p><ul class="toc-list"><li><a href="changelog.html" aria-current="page">1. 0.4.1 · 0.4.0</a></li><li><a href="changelog-2.html">2. 0.3.6 · 0.3.5</a></li><li><a href="changelog-3.html">3. 0.3.4 · 0.3.1–0.3.3</a></li><li><a href="changelog-4.html">4. 0.3.0 · 0.2.1</a></li><li><a href="changelog-5.html">5. 0.2.0 · 0.1.0</a></li></ul></nav><nav class="rail-section" aria-label="On this page"><p class="rail-title"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>On this page</p><ul class="toc-list"><li class="toc-h2"><a href="#server-build-041-december-4-2026" data-target="server-build-041-december-4-2026">Server build 0.4.1 (December 4, 2026)</a></li><li class="toc-h2"><a href="#server-build-040-client-pack-030-december-4-2026" data-target="server-build-040-client-pack-030-december-4-2026">Server build 0.4.0 + client pack 0.3.0 (December 4, 2026)</a></li><li class="toc-h3"><a href="#client-pack-030" data-target="client-pack-030">Client pack 0.3.0</a></li><li class="toc-h3"><a href="#game-start-and-arena" data-target="game-start-and-arena">Game start and arena</a></li><li class="toc-h3"><a href="#siege-crystal" data-target="siege-crystal">Siege Crystal</a></li><li class="toc-h3"><a href="#chud-nights" data-target="chud-nights">Chud Nights</a></li><li class="toc-h3"><a href="#campaign-waves" data-target="campaign-waves">Campaign waves</a></li><li class="toc-h3"><a href="#mobs" data-target="mobs">Mobs</a></li><li class="toc-h3"><a href="#team-emeralds-and-traders" data-target="team-emeralds-and-traders">Team Emeralds and Traders</a></li><li class="toc-h3"><a href="#loot-bags-and-gear" data-target="loot-bags-and-gear">Loot bags and gear</a></li><li class="toc-h3"><a href="#commands" data-target="commands">Commands</a></li></ul></nav></aside>
   </div>
+  </div>
 </div>
 
 <div class="search-modal" hidden>
   <div class="search-dialog" role="dialog" aria-modal="true" aria-label="Search the wiki">
-    <div class="search-field">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-      <input type="search" placeholder="Search the wiki…" autocomplete="off" spellcheck="false" aria-label="Search">
-      <kbd>Esc</kbd>
+    <div class="search-panel">
+      <div class="search-field">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" placeholder="Search the wiki…" autocomplete="off" spellcheck="false" aria-label="Search">
+        <kbd>Esc</kbd>
+      </div>
+      <ul class="search-results" role="listbox"></ul>
     </div>
-    <ul class="search-results" role="listbox"></ul>
     <p class="search-hint"><kbd>↑</kbd><kbd>↓</kbd> to move · <kbd>↵</kbd> to open · <kbd>Esc</kbd> to close</p>
   </div>
 </div>

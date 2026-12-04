@@ -8,8 +8,8 @@
 <meta name="color-scheme" content="dark light">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <script>(function(){var p='system';try{p=localStorage.getItem('cs-theme')||'system'}catch(e){}if(['system','light','dark'].indexOf(p)<0)p='system';var d=document.documentElement;d.dataset.themePref=p;d.dataset.theme=p==='system'?(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'):p})();</script>
-<link rel="stylesheet" href="assets/site.css?v=817c4dd3c0">
-<script src="assets/site.js?v=fd3e3c1d63" defer></script>
+<link rel="stylesheet" href="assets/site.css?v=c4483a4276">
+<script src="assets/site.js?v=9ab67f1779" defer></script>
 </head>
 <body data-page="changelog-3">
 <a class="skip-link" href="#content">Skip to content</a>
@@ -78,6 +78,7 @@
     <div class="topbar-right"><a class="button small" href="https://github.com/dundeezhang/crystal-siege-wiki/releases">Releases</a><a class="button small primary" href="download.html">Download</a></div>
   </header>
 
+  <div class="scroller" id="scroller">
   <div class="layout">
     <main class="article" id="content">
       <header class="article-header">
@@ -86,7 +87,7 @@
       </header>
       <details class="toc-mobile"><summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg><span>On this page</span><span class="toc-current"></span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><ul class="toc-list"><li class="toc-h2"><a href="#server-build-034-december-4-2026" data-target="server-build-034-december-4-2026">Server build 0.3.4 (December 4, 2026)</a></li><li class="toc-h2"><a href="#server-builds-031033-december-3-2026" data-target="server-builds-031033-december-3-2026">Server builds 0.3.1–0.3.3 (December 3, 2026)</a></li></ul></details>
       <div class="prose">
-<nav class="cl-pager" aria-label="Changelog pages"><a class="cl-prev" href="changelog-2.html" rel="prev">←<span class="cl-word"> Newer</span></a><span class="cl-where">Page 3 of 5 · 0.3.4 · 0.3.1–0.3.3</span><a class="cl-next" href="changelog-4.html" rel="next"><span class="cl-word">Older </span>→</a></nav>
+<nav class="cl-pager" aria-label="Changelog pages"><a class="cl-prev button small" href="changelog-2.html" rel="prev">←<span class="cl-word"> Newer</span></a><span class="cl-where">Page 3 of 5 · 0.3.4 · 0.3.1–0.3.3</span><a class="cl-next button small" href="changelog-4.html" rel="next"><span class="cl-word">Older </span>→</a></nav>
 <h2 id="server-build-034-december-4-2026"><a class="anchor" href="#server-build-034-december-4-2026" aria-hidden="true" tabindex="-1">#</a>Server build 0.3.4 (December 4, 2026)</h2>
 <ul><li>Passive crystal regeneration (2 HP/s after 10 seconds without damage) removed, so the failed-night penalty sticks. Starting a wave still refilled the crystal. (0.4.0 brought back a much slower regeneration and removed the refill.)</li></ul>
 <h2 id="server-builds-031033-december-3-2026"><a class="anchor" href="#server-builds-031033-december-3-2026" aria-hidden="true" tabindex="-1">#</a>Server builds 0.3.1–0.3.3 (December 3, 2026)</h2>
@@ -96,16 +97,19 @@
     </main>
     <aside class="rail" aria-label="Page navigation"><nav class="rail-section" aria-label="Changelog pages"><p class="rail-title">Pages</p><ul class="toc-list"><li><a href="changelog.html">1. 0.4.1 · 0.4.0</a></li><li><a href="changelog-2.html">2. 0.3.6 · 0.3.5</a></li><li><a href="changelog-3.html" aria-current="page">3. 0.3.4 · 0.3.1–0.3.3</a></li><li><a href="changelog-4.html">4. 0.3.0 · 0.2.1</a></li><li><a href="changelog-5.html">5. 0.2.0 · 0.1.0</a></li></ul></nav><nav class="rail-section" aria-label="On this page"><p class="rail-title"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>On this page</p><ul class="toc-list"><li class="toc-h2"><a href="#server-build-034-december-4-2026" data-target="server-build-034-december-4-2026">Server build 0.3.4 (December 4, 2026)</a></li><li class="toc-h2"><a href="#server-builds-031033-december-3-2026" data-target="server-builds-031033-december-3-2026">Server builds 0.3.1–0.3.3 (December 3, 2026)</a></li></ul></nav></aside>
   </div>
+  </div>
 </div>
 
 <div class="search-modal" hidden>
   <div class="search-dialog" role="dialog" aria-modal="true" aria-label="Search the wiki">
-    <div class="search-field">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-      <input type="search" placeholder="Search the wiki…" autocomplete="off" spellcheck="false" aria-label="Search">
-      <kbd>Esc</kbd>
+    <div class="search-panel">
+      <div class="search-field">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" placeholder="Search the wiki…" autocomplete="off" spellcheck="false" aria-label="Search">
+        <kbd>Esc</kbd>
+      </div>
+      <ul class="search-results" role="listbox"></ul>
     </div>
-    <ul class="search-results" role="listbox"></ul>
     <p class="search-hint"><kbd>↑</kbd><kbd>↓</kbd> to move · <kbd>↵</kbd> to open · <kbd>Esc</kbd> to close</p>
   </div>
 </div>
