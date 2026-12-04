@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Siege Crystal · Crystal Siege</title>
+<meta name="description" content="Health, regeneration, the crystal menu, the build zone and what happens when it breaks.">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<script>try{var t=localStorage.getItem('cs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="assets/site.css?v=7e899c3a53">
+<script src="assets/site.js?v=806311698c" defer></script>
+</head>
+<body data-page="crystal">
+<a class="skip-link" href="#content">Skip to content</a>
+
+<header class="topbar">
+  <button class="icon-button menu-button" type="button" aria-label="Open navigation" aria-controls="sidebar" aria-expanded="false">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+  </button>
+  <a class="brand" href="./">
+    <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4.5 9 12 22l7.5-13Z"/><path d="M4.5 9h15M12 2l-3 7 3 13 3-13Z"/></svg>
+    <span>Crystal Siege</span>
+  </a>
+  <div class="topbar-actions">
+    <button class="icon-button search-icon-button" type="button" data-open-search aria-label="Search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    </button>
+    <button class="chip" type="button" data-copy="mc.dhz.app:28173" title="Copy the server address">mc.dhz.app:28173</button>
+    <a class="topbar-link" href="https://github.com/dundeezhang/crystal-siege-wiki/releases">Releases</a>
+    <button class="icon-button theme-button" type="button" aria-label="Switch light or dark mode">
+      <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
+      <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+    <a class="cta" href="download.html">Download</a>
+  </div>
+</header>
+
+<aside class="sidebar" id="sidebar" aria-label="Site">
+  <button class="search-box" type="button" data-open-search>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <span>Search</span>
+    <kbd class="shortcut">⌘K</kbd>
+  </button>
+  <nav class="nav" aria-label="Pages">
+    <p class="nav-group">Get started</p>
+    <a class="nav-link" href="./">Home</a>
+    <a class="nav-link" href="download.html">Download</a>
+    <a class="nav-link" href="quick-start.html">Quick start</a>
+    <a class="nav-link" href="changelog.html">Changelog</a>
+    <p class="nav-group">Playing</p>
+    <a class="nav-link active" href="crystal.html" aria-current="page">The Siege Crystal</a>
+    <a class="nav-link" href="chud-nights.html">Chud Nights</a>
+    <a class="nav-link" href="waves.html">Campaign waves</a>
+    <a class="nav-link" href="mobs.html">Mob roster</a>
+    <p class="nav-group">Building and loot</p>
+    <a class="nav-link" href="defenses.html">Defenses</a>
+    <a class="nav-link" href="weapons.html">Weapons</a>
+    <a class="nav-link" href="loot-bags.html">Loot bags</a>
+    <p class="nav-group">Reference</p>
+    <a class="nav-link" href="commands.html">Commands</a>
+    <a class="nav-link" href="planned.html">Planned, not built yet</a>
+    <a class="nav-link" href="known-limits.html">Known limits</a>
+    <a class="nav-link" href="design-notes.html">Design notes</a>
+  </nav>
+</aside>
+<div class="scrim" hidden></div>
+
+<div class="page">
+  <main class="article" id="content">
+    <header class="article-header">
+      <p class="eyebrow">Playing</p>
+      <h1>The Siege Crystal</h1>
+      <p class="lede">Health, regeneration, the crystal menu, the build zone and what happens when it breaks.</p>
+    </header>
+    
+    <div class="prose">
+
+<div class="table-wrap"><table><tbody><tr><td>Health</td><td><strong>500</strong></td></tr><tr><td>Under attack</td><td>From its first hit until 10 seconds pass without a hit. An orange chat message announces each new attack.</td></tr><tr><td>Regeneration</td><td>While <strong>not</strong> under attack: 0.1% of max HP (0.5) every 3 seconds, so a full 10-minute day restores 20% (100 HP). It runs on real time: skipping the day doesn't regenerate the skipped time. It also regenerates during Chud Nights and campaign waves whenever it isn't being hit, and pauses while nobody is online.</td></tr><tr><td>Health bar</td><td>Green when full or regenerating, yellow under attack, red under attack below 30%. Boss bars appear under it.</td></tr><tr><td>Hits</td><td>Every hit shows damage hearts, a red burst and sparks on the crystal, and plays a crystal-crack sound. The sound is lower, with breaking glass, below 30% HP. The health bar updates on each hit.</td></tr><tr><td>What damages it</td><td>Hits from mobs (melee, arrows, spells) and explosions. Players can't damage it.</td></tr><tr><td>Spawn point</td><td>Everyone respawns at the crystal; beds, anchors and <code>/spawnpoint</code> are blocked.</td></tr><tr><td>No-build zone</td><td>5×5 wide, 3 high, from the crystal's level up. No blocks or fluids. The level below is free. Trees and plants there are removed at the start.</td></tr><tr><td>Bedrock pyramid</td><td>The crystal sits on a 3×3 bedrock pad, with 5×5 under it, then 7×7, and so on to the bottom of the world (269 wide at the bottom). Explosions can never leave a pit the melee mobs can't reach. You can't dig below your base's centre.</td></tr><tr><td>Chud Night failure</td><td>The crystal reforms at <strong>90% of its HP at nightfall</strong>; the night's pot is lost.</td></tr><tr><td>Campaign wave failure</td><td>It reforms at <strong>90% of its HP when the wave began</strong>; the pot is lost and difficulty drops to the stage's baseline.</td></tr></tbody></table></div>
+<p><strong>The crystal menu</strong> (right-click the crystal, or <code>/campaign</code>) is a chest screen with two buttons. It's closed to everyone while a campaign wave runs.</p>
+<ul><li><strong>Skip day:</strong> daytime only. Jumps the clock so the chuds start spawning <strong>5 seconds</strong> later. Everyone sees who skipped. <code>/skipday</code> does the same.</li><li><strong>Start campaign wave N:</strong> only while the crystal is <strong>not under attack</strong> (full, or regenerating). It works in the middle of a Chud Night too: that night's chuds are removed (no rewards for the night). A <strong>10-second countdown</strong> with titles follows, and everyone sees who started it.</li></ul>
+    </div>
+    <nav class="pager" aria-label="Previous and next pages"><a class="pager-link pager-prev" href="changelog.html"><small>Previous</small><span>Changelog</span></a><a class="pager-link pager-next" href="chud-nights.html"><small>Next</small><span>Chud Nights</span></a></nav>
+    <footer class="site-footer">Unofficial fan project. Values are a first pass and change between builds.</footer>
+  </main>
+  
+</div>
+
+<div class="search-modal" hidden>
+  <div class="search-dialog" role="dialog" aria-modal="true" aria-label="Search the wiki">
+    <div class="search-field">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="search" placeholder="Search the wiki…" autocomplete="off" spellcheck="false" aria-label="Search">
+      <kbd>Esc</kbd>
+    </div>
+    <ul class="search-results" role="listbox"></ul>
+    <p class="search-hint"><kbd>↑</kbd><kbd>↓</kbd> to move · <kbd>↵</kbd> to open · <kbd>Esc</kbd> to close</p>
+  </div>
+</div>
+</body>
+</html>

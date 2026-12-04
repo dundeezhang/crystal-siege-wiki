@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Defenses · Crystal Siege</title>
+<meta name="description" content="Turrets, traps, barbed wire and jammers: how to set them up and what to watch for.">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<script>try{var t=localStorage.getItem('cs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="assets/site.css?v=7e899c3a53">
+<script src="assets/site.js?v=806311698c" defer></script>
+</head>
+<body data-page="defenses">
+<a class="skip-link" href="#content">Skip to content</a>
+
+<header class="topbar">
+  <button class="icon-button menu-button" type="button" aria-label="Open navigation" aria-controls="sidebar" aria-expanded="false">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+  </button>
+  <a class="brand" href="./">
+    <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4.5 9 12 22l7.5-13Z"/><path d="M4.5 9h15M12 2l-3 7 3 13 3-13Z"/></svg>
+    <span>Crystal Siege</span>
+  </a>
+  <div class="topbar-actions">
+    <button class="icon-button search-icon-button" type="button" data-open-search aria-label="Search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    </button>
+    <button class="chip" type="button" data-copy="mc.dhz.app:28173" title="Copy the server address">mc.dhz.app:28173</button>
+    <a class="topbar-link" href="https://github.com/dundeezhang/crystal-siege-wiki/releases">Releases</a>
+    <button class="icon-button theme-button" type="button" aria-label="Switch light or dark mode">
+      <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
+      <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+    <a class="cta" href="download.html">Download</a>
+  </div>
+</header>
+
+<aside class="sidebar" id="sidebar" aria-label="Site">
+  <button class="search-box" type="button" data-open-search>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <span>Search</span>
+    <kbd class="shortcut">⌘K</kbd>
+  </button>
+  <nav class="nav" aria-label="Pages">
+    <p class="nav-group">Get started</p>
+    <a class="nav-link" href="./">Home</a>
+    <a class="nav-link" href="download.html">Download</a>
+    <a class="nav-link" href="quick-start.html">Quick start</a>
+    <a class="nav-link" href="changelog.html">Changelog</a>
+    <p class="nav-group">Playing</p>
+    <a class="nav-link" href="crystal.html">The Siege Crystal</a>
+    <a class="nav-link" href="chud-nights.html">Chud Nights</a>
+    <a class="nav-link" href="waves.html">Campaign waves</a>
+    <a class="nav-link" href="mobs.html">Mob roster</a>
+    <p class="nav-group">Building and loot</p>
+    <a class="nav-link active" href="defenses.html" aria-current="page">Defenses</a>
+    <a class="nav-link" href="weapons.html">Weapons</a>
+    <a class="nav-link" href="loot-bags.html">Loot bags</a>
+    <p class="nav-group">Reference</p>
+    <a class="nav-link" href="commands.html">Commands</a>
+    <a class="nav-link" href="planned.html">Planned, not built yet</a>
+    <a class="nav-link" href="known-limits.html">Known limits</a>
+    <a class="nav-link" href="design-notes.html">Design notes</a>
+  </nav>
+</aside>
+<div class="scrim" hidden></div>
+
+<div class="page">
+  <main class="article" id="content">
+    <header class="article-header">
+      <p class="eyebrow">Building and loot</p>
+      <h1>Defenses</h1>
+      <p class="lede">Turrets, traps, barbed wire and jammers: how to set them up and what to watch for.</p>
+    </header>
+    <details class="toc-mobile"><summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg><span>On this page</span><span class="toc-current"></span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><ul class="toc-list"><li class="toc-h2"><a href="#immersive-engineering" data-target="immersive-engineering">Immersive Engineering</a></li><li class="toc-h2"><a href="#securitycraft" data-target="securitycraft">SecurityCraft</a></li><li class="toc-h2"><a href="#simply-traps" data-target="simply-traps">Simply Traps</a></li><li class="toc-h2"><a href="#supplementaries" data-target="supplementaries">Supplementaries</a></li><li class="toc-h2"><a href="#cross-mod-gotchas" data-target="cross-mod-gotchas">Cross-mod gotchas</a></li></ul></details>
+    <div class="prose">
+
+<p><strong>Barbed wire wears out:</strong> every half second a siege mob spends touching wire wears it by 1, shown as breaking cracks. At full wear the wire is destroyed with <strong>no drop</strong> and can't be repaired. Ivy wire lasts 40, iron 60, Immersive Engineering razor wire 100 (≈20 / 30 / 50 mob-seconds). Since wire also hurts the mobs, a block usually takes several mobs to wear out.</p>
+<p>In the real game these come from loot bags (section 8). <strong>Defense kits</strong> in bags contain everything needed to use the defense at once: a gun turret comes with a Creative Accumulator, an Engineer's Hammer, a screwdriver, a lever and 48 bullets; a cannon with cannonballs and gunpowder. Operators can still use <code>/kit defenses</code> to test. Creative players are immune to damage, so test in survival.</p>
+<p><strong>Watch for Jammers</strong> (section 5): while one is alive, IE turrets and tesla coils, SecurityCraft sentries, pistons, dispensers and droppers stop working. <strong>Defusers</strong> remove traps, mines, wire, spikes, cobwebs, cactus, magma and TNT near them, and <strong>Aquifers</strong> put out fire and turn lava into cobblestone.</p>
+<h2 id="immersive-engineering"><a class="anchor" href="#immersive-engineering" aria-hidden="true" tabindex="-1">#</a>Immersive Engineering</h2>
+<p><strong>Power basics:</strong></p>
+<ul><li>Free power: Creative Accumulator (<code>capacitor_creative</code>).</li><li>Wiring: right-click one connector with a coil, then the other. LV copper and MV electrum reach 16 blocks, HV steel reaches 32. Each LV connector passes 256 IF/t, MV 1,024, HV 4,096. Any block in a wire's path breaks it.</li><li>Accumulators: hit a side with the Engineer's Hammer (blue = in, orange = out).</li><li>Survival generators: Thermoelectric (hot and cold on opposite faces), Kinetic Dynamo (IE windmill or water wheel), Diesel Generator (4,096 IF/t). Turret and tesla kits from bags already include a Creative Accumulator.</li></ul>
+<div class="table-wrap"><table class="wide"><thead><tr><th>Item (id)</th><th>What it does</th><th>Needs</th><th>Setup steps</th><th>Gotchas</th><th>Vanilla combo idea</th></tr></thead><tbody><tr><td>Gun Turret (<code>immersiveengineering:turret_gun</code>)</td><td>Fires any IE cartridge at hostile mobs it can see within 16 blocks</td><td>64 IF/t idle, +32 firing; redstone; cartridges</td><td>Place (2 tall, you own it) → power → lever, or screwdriver to invert → load ammo → targets in GUI</td><td>Animals, Players and Neutrals off: turn on <strong>Neutrals</strong> if a modded mob is ignored. HE ammo breaks terrain. Hits players in the line of fire (unverified). Fire rate (unverified).</td><td>Soul sand or cobwebs 8–16 blocks out</td></tr><tr><td>Chemthrower Turret (<code>turret_chem</code>)</td><td>Sprays its fluid within 8 blocks; Ignite button lights flammables</td><td>As gun turret; 4,000 mB tank</td><td>As gun turret, fill with creosote, biodiesel or ethanol, toggle Ignite</td><td>Short range; fire spreads to wood; blazes, ghasts and bosses are fire-immune; fluid per shot (unverified)</td><td>Magma floor; water moat for cleanup</td></tr><tr><td>Tesla Coil (<code>tesla_coil</code>)</td><td>Every ~1.6 s shocks one random living thing within 6 blocks (3 low power): 6 damage + Stunned (no teleporting)</td><td>256 IF/t idle + 512 per shock: <strong>MV or better</strong>; redstone</td><td>Place → wire MV or Creative Accumulator → redstone on (sneak-screwdriver while off for low power)</td><td><strong>Hits you, friends and pets</strong>; no owner check. Faraday suit only stops low power.</td><td>Cobweb ring or 1-wide corridor inside its radius</td></tr><tr><td>Razor Wire (<code>razor_wire</code>)</td><td>Slows to 1/5 speed, cuts for 1.5 (less vs boots/leggings); +2 per shock when electrified</td><td>Optional LV wire</td><td>Place like a fence (stacks); optionally wire from a powered LV connector</td><td>Hurts players; remove only with the Wirecutter</td><td>In front of a ditch so mobs queue for turrets</td></tr></tbody></table></div>
+<h2 id="securitycraft"><a class="anchor" href="#securitycraft" aria-hidden="true" tabindex="-1">#</a>SecurityCraft</h2>
+<ul><li><strong>Ownership:</strong> you own what you place. Most devices ignore their owner but <strong>target other players</strong>: set Targeting Mode to mobs only, or add an Allowlist Module, using the Universal Block Modifier.</li><li><strong>Reinforced blocks</strong> (<code>reinforced_*</code>) have effectively infinite blast resistance. Whether Improved Mobs diggers can break them is unverified. <strong>This server sets <code>allow_breaking_non_owned_blocks = true</code></strong>, so any player can break them. Team ownership is off by default.</li><li><strong>Mines</strong> crater and start fires by default. Creative players don't trigger them. Wire Cutters defuse, flint and steel re-arms, the Mine Remote detonates.</li></ul>
+<div class="table-wrap"><table class="wide"><thead><tr><th>Item (id)</th><th>What it does</th><th>Needs</th><th>Setup steps</th><th>Gotchas</th><th>Vanilla combo idea</th></tr></thead><tbody><tr><td>Sentry (<code>securitycraft:sentry</code>)</td><td>Unlimited 2-damage bullets, ~20 blocks, line of sight; targets Monsters, flyers, slimes</td><td>Top of a block</td><td>Right-click to cycle to <strong>Aggressive – hostile mobs only</strong>; Speed Module optional</td><td>Low damage; non-Monster modded mobs ignored; fire interval (unverified)</td><td>On a pillar; tipped arrows in a passcode chest below</td></tr><tr><td>I.M.S. (<code>ims</code>)</td><td>Fires up to 4 homing Bouncing Betties (power 7) within 15 blocks</td><td>Bouncing Betties</td><td>Place, right-click with betties, set range with the Modifier</td><td>Uses up betties (regeneration unverified); craters</td><td>Behind a reinforced wall</td></tr><tr><td>Mine / Claymore / Bouncing Betty (<code>mine</code>, <code>claymore</code>, <code>bouncing_betty</code>)</td><td>Power 3 on step / 3.5, 1 s after something enters 5 blocks in front / 6, jumps then blasts</td><td>—</td><td>Place; face claymores outward</td><td>Craters, fire, hit non-owner players</td><td>Trapdoor funnel into a minefield</td></tr><tr><td>Track Mine (<code>track_mine</code>)</td><td>Power 6, <strong>only when a minecart rolls over it</strong></td><td>Rails, cart</td><td>Rail loop with a detector or powered rail</td><td>Mobs walking on it do nothing</td><td>Manual "nuke" button</td></tr><tr><td>Block mines (<code>stone_mine</code>, <code>cobblestone_mine</code>, …)</td><td>Power 5 when a non-owner walks into or mines it</td><td>—</td><td>Hide them in the outer wall</td><td>Blows up that wall section</td><td><strong>Anti-miner</strong></td></tr><tr><td>Cage Trap (<code>cage_trap</code>)</td><td>Cages whoever touches it in reinforced bars</td><td>Modifier</td><td>Set <strong>Capture mobs: true</strong> (default traps players only)</td><td>Creative excluded; re-arming (unverified)</td><td>Cage a brute, drop lava or anvils</td></tr><tr><td>Laser Block (<code>laser_block</code>)</td><td>Two blocks ≤5 apart form a beam; Harming Module 10 damage, Redstone Module emits a signal</td><td>Matching modules on both</td><td>Place facing each other, add modules</td><td>Hits non-owner players</td><td>Signal fires dispensers and trapdoors</td></tr><tr><td>Protecto (<code>protecto</code>)</td><td>Lightning on living things within 10 blocks every 10 s</td><td>Rain or snow, open sky</td><td>Place outdoors, <code>/weather rain</code></td><td>Hits non-owner survival players; may charge creepers (unverified)</td><td>Stone ground, water nearby</td></tr><tr><td>Electrified Iron Fence (<code>electrified_iron_fence</code>)</td><td>Unbreakable fence that hurts everyone but its owner</td><td>—</td><td>Place</td><td>Damage (unverified)</td><td>Behind razor wire</td></tr><tr><td>Trophy System (<code>trophy_system</code>)</td><td>Shoots down arrows and fireballs after 0.5 s</td><td>—</td><td>Near the crystal</td><td>Range (unverified); not in the kit</td><td><strong>Counter to snipers, blazes, ghasts</strong></td></tr></tbody></table></div>
+<h2 id="simply-traps"><a class="anchor" href="#simply-traps" aria-hidden="true" tabindex="-1">#</a>Simply Traps</h2>
+<p>All hit every 2 ticks (~2 hits/s after hurt-immunity), are reduced by armor, <strong>hurt players</strong>, and can be waterlogged.</p>
+<div class="table-wrap"><table class="wide"><thead><tr><th>Item (id)</th><th>What it does</th><th>Needs</th><th>Setup steps</th><th>Gotchas</th><th>Vanilla combo idea</th></tr></thead><tbody><tr><td>Spike Trap (<code>simply_traps:spike_trap</code>)</td><td>2 damage</td><td>—</td><td>Floor, wall or ceiling</td><td>Hurts players</td><td>Under pointed dripstone</td></tr><tr><td>Barbed Wire, iron / ivy (<code>circular_barbed_wire_iron</code>, <code>_ivy</code>)</td><td>2 / 1 damage</td><td>—</td><td>Place</td><td><strong>Wears out</strong> (60 / 40) and breaks with no drop; slows mobs? (unverified)</td><td>Behind a magma strip</td></tr><tr><td>Stake / Stake Wall (<code>stake</code>, <code>stake_wall</code>)</td><td>1 damage</td><td>—</td><td>Place</td><td>Slows mobs? (unverified)</td><td>Line a ditch</td></tr><tr><td>Slime Trap (<code>slime_trap</code>)</td><td>Holds like a cobweb, no damage</td><td>—</td><td>In front of turrets or saws</td><td>—</td><td>Pair with saws</td></tr><tr><td>Grass Trap (<code>grass_trap</code>)</td><td>Fake grass; vanishes 5 ticks after something steps on it</td><td>—</td><td>Over a 2+ deep pit</td><td>Single use</td><td>Pit of spikes, lava or crushers</td></tr></tbody></table></div>
+<h2 id="supplementaries"><a class="anchor" href="#supplementaries" aria-hidden="true" tabindex="-1">#</a>Supplementaries</h2>
+<div class="table-wrap"><table class="wide"><thead><tr><th>Item (id)</th><th>What it does</th><th>Needs</th><th>Setup steps</th><th>Gotchas</th><th>Vanilla combo idea</th></tr></thead><tbody><tr><td>Cannon (<code>supplementaries:cannon</code>)</td><td>Shoots anything: cannonballs, TNT, fire charges, bombs, potions</td><td>Gunpowder (1 per power level per shot)</td><td>Shift-click or Maneuver to aim with a trajectory preview; fire with flint and steel, a gunpowder trail or redstone (2 s fuse, 3 s cooldown)</td><td>Cannonballs and TNT damage your base</td><td>Turn Table to sweep; clock for fixed fire</td></tr><tr><td>Bomb / Blue Bomb (<code>bomb</code>, <code>bomb_blue</code>)</td><td>Contact blast, radius 2 / radius 3 + 5 fiery baby bombs</td><td>—</td><td>Throw, or fire from cannon or slingshot</td><td>Breaks only fragile blocks; blue bomb timing and dispenser use (unverified)</td><td>Into mobs held by soul sand</td></tr><tr><td>Spring Launcher (<code>spring_launcher</code>)</td><td>Powered: flings entities on it; also relaunches anything falling 5+ blocks onto it</td><td>Redstone</td><td>On a choke point, triggered by plate, tripwire or SC laser</td><td>Moves entities only</td><td>Launch into lava or dripstone</td></tr></tbody></table></div>
+<h2 id="cross-mod-gotchas"><a class="anchor" href="#cross-mod-gotchas" aria-hidden="true" tabindex="-1">#</a>Cross-mod gotchas</h2>
+<ol><li><strong>Friendly fire:</strong> Tesla Coil, Simply Traps, razor wire, cannonballs, IE HE and Dragon's Breath ammo and bare IE wire all hurt players. Mines, lasers and Protecto hurt non-owners.</li><li><strong>Owner and team settings:</strong> SC devices target other players unless set to mobs only or given an Allowlist. IE turrets answer only to their owner. Reinforced blocks are breakable by anyone here (<code>allow_breaking_non_owned_blocks = true</code>).</li><li><strong>Self-griefing:</strong> SC mines crater and burn; IE HE ammo breaks terrain; Supplementaries cannonballs break blocks.</li><li><strong>Modded mob classes:</strong> Sentry and IMS target only Monster-type mobs (plus flyers for the Sentry); IE turrets need <strong>Neutrals</strong> on for non-Enemy mobs. Check each wave mob before trusting automation.</li></ol>
+    </div>
+    <nav class="pager" aria-label="Previous and next pages"><a class="pager-link pager-prev" href="mobs.html"><small>Previous</small><span>Mob roster</span></a><a class="pager-link pager-next" href="weapons.html"><small>Next</small><span>Weapons</span></a></nav>
+    <footer class="site-footer">Unofficial fan project. Values are a first pass and change between builds.</footer>
+  </main>
+  <aside class="rail" aria-label="Page navigation"><nav class="rail-section" aria-label="On this page"><p class="rail-title"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>On this page</p><ul class="toc-list"><li class="toc-h2"><a href="#immersive-engineering" data-target="immersive-engineering">Immersive Engineering</a></li><li class="toc-h2"><a href="#securitycraft" data-target="securitycraft">SecurityCraft</a></li><li class="toc-h2"><a href="#simply-traps" data-target="simply-traps">Simply Traps</a></li><li class="toc-h2"><a href="#supplementaries" data-target="supplementaries">Supplementaries</a></li><li class="toc-h2"><a href="#cross-mod-gotchas" data-target="cross-mod-gotchas">Cross-mod gotchas</a></li></ul></nav></aside>
+</div>
+
+<div class="search-modal" hidden>
+  <div class="search-dialog" role="dialog" aria-modal="true" aria-label="Search the wiki">
+    <div class="search-field">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="search" placeholder="Search the wiki…" autocomplete="off" spellcheck="false" aria-label="Search">
+      <kbd>Esc</kbd>
+    </div>
+    <ul class="search-results" role="listbox"></ul>
+    <p class="search-hint"><kbd>↑</kbd><kbd>↓</kbd> to move · <kbd>↵</kbd> to open · <kbd>Esc</kbd> to close</p>
+  </div>
+</div>
+</body>
+</html>

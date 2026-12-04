@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Changelog · Crystal Siege</title>
+<meta name="description" content="Older versions, newest first.">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<script>try{var t=localStorage.getItem('cs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="assets/site.css?v=7e899c3a53">
+<script src="assets/site.js?v=806311698c" defer></script>
+</head>
+<body data-page="changelog-5">
+<a class="skip-link" href="#content">Skip to content</a>
+
+<header class="topbar">
+  <button class="icon-button menu-button" type="button" aria-label="Open navigation" aria-controls="sidebar" aria-expanded="false">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+  </button>
+  <a class="brand" href="./">
+    <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4.5 9 12 22l7.5-13Z"/><path d="M4.5 9h15M12 2l-3 7 3 13 3-13Z"/></svg>
+    <span>Crystal Siege</span>
+  </a>
+  <div class="topbar-actions">
+    <button class="icon-button search-icon-button" type="button" data-open-search aria-label="Search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    </button>
+    <button class="chip" type="button" data-copy="mc.dhz.app:28173" title="Copy the server address">mc.dhz.app:28173</button>
+    <a class="topbar-link" href="https://github.com/dundeezhang/crystal-siege-wiki/releases">Releases</a>
+    <button class="icon-button theme-button" type="button" aria-label="Switch light or dark mode">
+      <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
+      <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+    <a class="cta" href="download.html">Download</a>
+  </div>
+</header>
+
+<aside class="sidebar" id="sidebar" aria-label="Site">
+  <button class="search-box" type="button" data-open-search>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <span>Search</span>
+    <kbd class="shortcut">⌘K</kbd>
+  </button>
+  <nav class="nav" aria-label="Pages">
+    <p class="nav-group">Get started</p>
+    <a class="nav-link" href="./">Home</a>
+    <a class="nav-link" href="download.html">Download</a>
+    <a class="nav-link" href="quick-start.html">Quick start</a>
+    <a class="nav-link active" href="changelog.html" aria-current="page">Changelog</a>
+    <p class="nav-group">Playing</p>
+    <a class="nav-link" href="crystal.html">The Siege Crystal</a>
+    <a class="nav-link" href="chud-nights.html">Chud Nights</a>
+    <a class="nav-link" href="waves.html">Campaign waves</a>
+    <a class="nav-link" href="mobs.html">Mob roster</a>
+    <p class="nav-group">Building and loot</p>
+    <a class="nav-link" href="defenses.html">Defenses</a>
+    <a class="nav-link" href="weapons.html">Weapons</a>
+    <a class="nav-link" href="loot-bags.html">Loot bags</a>
+    <p class="nav-group">Reference</p>
+    <a class="nav-link" href="commands.html">Commands</a>
+    <a class="nav-link" href="planned.html">Planned, not built yet</a>
+    <a class="nav-link" href="known-limits.html">Known limits</a>
+    <a class="nav-link" href="design-notes.html">Design notes</a>
+  </nav>
+</aside>
+<div class="scrim" hidden></div>
+
+<div class="page">
+  <main class="article" id="content">
+    <header class="article-header">
+      <p class="eyebrow">Get started</p>
+      <h1>Changelog</h1>
+      <p class="lede">Older versions, newest first.</p>
+    </header>
+    <details class="toc-mobile"><summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg><span>On this page</span><span class="toc-current"></span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><ul class="toc-list"><li class="toc-h2"><a href="#client-pack-020-sandbox-server-build-020-december-3-2026" data-target="client-pack-020-sandbox-server-build-020-december-3-2026">Client pack 0.2.0 + sandbox server build 0.2.0 (December 3, 2026)</a></li><li class="toc-h3"><a href="#client-pack-020" data-target="client-pack-020">Client pack 0.2.0</a></li><li class="toc-h3"><a href="#sandbox-build-020" data-target="sandbox-build-020">Sandbox build 0.2.0</a></li><li class="toc-h2"><a href="#client-pack-010-server-build-010-december-3-2026" data-target="client-pack-010-server-build-010-december-3-2026">Client pack 0.1.0 + server build 0.1.0 (December 3, 2026)</a></li></ul></details>
+    <div class="prose">
+<nav class="cl-pager" aria-label="Changelog pages"><a class="cl-prev" href="changelog-4.html" rel="prev">←<span class="cl-word"> Newer</span></a><span class="cl-where">Page 5 of 5 · 0.2.0 · 0.1.0</span><span class="cl-off"><span class="cl-word">Older </span>→</span></nav>
+<h2 id="client-pack-020-sandbox-server-build-020-december-3-2026"><a class="anchor" href="#client-pack-020-sandbox-server-build-020-december-3-2026" aria-hidden="true" tabindex="-1">#</a>Client pack 0.2.0 + sandbox server build 0.2.0 (December 3, 2026)</h2>
+<h3 id="client-pack-020"><a class="anchor" href="#client-pack-020" aria-hidden="true" tabindex="-1">#</a>Client pack 0.2.0</h3>
+<ul><li>Added <strong>Immersive Engineering</strong>, <strong>Simply Traps</strong>, <strong>Supplementaries</strong> (with Moonlight Lib).</li><li>Removed <strong>Simply Swords</strong>, <strong>GachaAddiction</strong>, <strong>Simply Tooltips</strong>, <strong>Kotlin for Forge</strong> and <strong>Fzzy Config</strong>.</li><li>The pack went from 55 to 54 locked files (51 client mods). This was the first public <code>.mrpack</code> download.</li></ul>
+<h3 id="sandbox-build-020"><a class="anchor" href="#sandbox-build-020" aria-hidden="true" tabindex="-1">#</a>Sandbox build 0.2.0</h3>
+<ul><li>A creative sandbox world for trying out defenses.</li><li><strong>Waves 1–5</strong> (<code>/wave</code>) against the <strong>Siege Crystal</strong> (first 1,000 HP, then 2,000). Wave mobs ignore each other.</li><li><strong>Loot bags</strong> (Goon, Wave, Elite, Boss) with an opening reel and pity, plus <code>/bag sim</code> and <code>/bag odds</code>.</li><li><strong>Kits</strong> for defenses, weapons, accessories, bags and gear.</li><li>Sandbox commands open to everyone: <code>/crystal</code>, <code>/kit</code>, <code>/survival</code>, <code>/creative</code>, <code>/spectate</code>, <code>/heal</code>.</li><li><strong>Personal loot</strong> (later the same day): no more ground drops to race for. Each player's share of a wave's bags is personal and doesn't depend on who got the kills, and every participant gets a bag from each boss. (0.4.0 replaced this with the kill-weighted pot.)</li></ul>
+<h2 id="client-pack-010-server-build-010-december-3-2026"><a class="anchor" href="#client-pack-010-server-build-010-december-3-2026" aria-hidden="true" tabindex="-1">#</a>Client pack 0.1.0 + server build 0.1.0 (December 3, 2026)</h2>
+<ul><li>First playtest server: Minecraft 1.21.1, NeoForge 21.1.265, 55 pinned mods (Apotheosis, Iron's Spells, Cataclysm, Born in Chaos, Create, Create Big Cannons, SecurityCraft, Improved Mobs, Traveler's Backpack, Waystones and more).</li><li>Test-only tools: spawn eggs for every mob, a mob showcase, a siege lab with wall-digging attackers, and a fair-AI Netherite Monstrosity.</li><li>Fix for a server crash in Improved Mobs when the game asked for a path with no mob attached (for example around Drowned).</li></ul>
+    </div>
+    <nav class="pager" aria-label="Previous and next pages"><a class="pager-link pager-prev" href="changelog-4.html"><small>Previous</small><span>Changelog, page 4</span></a><a class="pager-link pager-next" href="crystal.html"><small>Next</small><span>The Siege Crystal</span></a></nav>
+    <footer class="site-footer">Unofficial fan project. Values are a first pass and change between builds.</footer>
+  </main>
+  <aside class="rail" aria-label="Page navigation"><nav class="rail-section" aria-label="Changelog pages"><p class="rail-title">Pages</p><ul class="toc-list"><li><a href="changelog.html">1. 0.4.1 · 0.4.0</a></li><li><a href="changelog-2.html">2. 0.3.6 · 0.3.5</a></li><li><a href="changelog-3.html">3. 0.3.4 · 0.3.1–0.3.3</a></li><li><a href="changelog-4.html">4. 0.3.0 · 0.2.1</a></li><li><a href="changelog-5.html" aria-current="page">5. 0.2.0 · 0.1.0</a></li></ul></nav><nav class="rail-section" aria-label="On this page"><p class="rail-title"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>On this page</p><ul class="toc-list"><li class="toc-h2"><a href="#client-pack-020-sandbox-server-build-020-december-3-2026" data-target="client-pack-020-sandbox-server-build-020-december-3-2026">Client pack 0.2.0 + sandbox server build 0.2.0 (December 3, 2026)</a></li><li class="toc-h3"><a href="#client-pack-020" data-target="client-pack-020">Client pack 0.2.0</a></li><li class="toc-h3"><a href="#sandbox-build-020" data-target="sandbox-build-020">Sandbox build 0.2.0</a></li><li class="toc-h2"><a href="#client-pack-010-server-build-010-december-3-2026" data-target="client-pack-010-server-build-010-december-3-2026">Client pack 0.1.0 + server build 0.1.0 (December 3, 2026)</a></li></ul></nav></aside>
+</div>
+
+<div class="search-modal" hidden>
+  <div class="search-dialog" role="dialog" aria-modal="true" aria-label="Search the wiki">
+    <div class="search-field">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="search" placeholder="Search the wiki…" autocomplete="off" spellcheck="false" aria-label="Search">
+      <kbd>Esc</kbd>
+    </div>
+    <ul class="search-results" role="listbox"></ul>
+    <p class="search-hint"><kbd>↑</kbd><kbd>↓</kbd> to move · <kbd>↵</kbd> to open · <kbd>Esc</kbd> to close</p>
+  </div>
+</div>
+</body>
+</html>

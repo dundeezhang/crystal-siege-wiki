@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mob roster · Crystal Siege</title>
+<meta name="description" content="The nine classes, aggro rules, Elites, and every mob and boss.">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<script>try{var t=localStorage.getItem('cs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="assets/site.css?v=7e899c3a53">
+<script src="assets/site.js?v=806311698c" defer></script>
+</head>
+<body data-page="mobs">
+<a class="skip-link" href="#content">Skip to content</a>
+
+<header class="topbar">
+  <button class="icon-button menu-button" type="button" aria-label="Open navigation" aria-controls="sidebar" aria-expanded="false">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+  </button>
+  <a class="brand" href="./">
+    <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4.5 9 12 22l7.5-13Z"/><path d="M4.5 9h15M12 2l-3 7 3 13 3-13Z"/></svg>
+    <span>Crystal Siege</span>
+  </a>
+  <div class="topbar-actions">
+    <button class="icon-button search-icon-button" type="button" data-open-search aria-label="Search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    </button>
+    <button class="chip" type="button" data-copy="mc.dhz.app:28173" title="Copy the server address">mc.dhz.app:28173</button>
+    <a class="topbar-link" href="https://github.com/dundeezhang/crystal-siege-wiki/releases">Releases</a>
+    <button class="icon-button theme-button" type="button" aria-label="Switch light or dark mode">
+      <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
+      <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+    <a class="cta" href="download.html">Download</a>
+  </div>
+</header>
+
+<aside class="sidebar" id="sidebar" aria-label="Site">
+  <button class="search-box" type="button" data-open-search>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <span>Search</span>
+    <kbd class="shortcut">⌘K</kbd>
+  </button>
+  <nav class="nav" aria-label="Pages">
+    <p class="nav-group">Get started</p>
+    <a class="nav-link" href="./">Home</a>
+    <a class="nav-link" href="download.html">Download</a>
+    <a class="nav-link" href="quick-start.html">Quick start</a>
+    <a class="nav-link" href="changelog.html">Changelog</a>
+    <p class="nav-group">Playing</p>
+    <a class="nav-link" href="crystal.html">The Siege Crystal</a>
+    <a class="nav-link" href="chud-nights.html">Chud Nights</a>
+    <a class="nav-link" href="waves.html">Campaign waves</a>
+    <a class="nav-link active" href="mobs.html" aria-current="page">Mob roster</a>
+    <p class="nav-group">Building and loot</p>
+    <a class="nav-link" href="defenses.html">Defenses</a>
+    <a class="nav-link" href="weapons.html">Weapons</a>
+    <a class="nav-link" href="loot-bags.html">Loot bags</a>
+    <p class="nav-group">Reference</p>
+    <a class="nav-link" href="commands.html">Commands</a>
+    <a class="nav-link" href="planned.html">Planned, not built yet</a>
+    <a class="nav-link" href="known-limits.html">Known limits</a>
+    <a class="nav-link" href="design-notes.html">Design notes</a>
+  </nav>
+</aside>
+<div class="scrim" hidden></div>
+
+<div class="page">
+  <main class="article" id="content">
+    <header class="article-header">
+      <p class="eyebrow">Playing</p>
+      <h1>Mob roster</h1>
+      <p class="lede">The nine classes, aggro rules, Elites, and every mob and boss.</p>
+    </header>
+    <details class="toc-mobile"><summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg><span>On this page</span><span class="toc-current"></span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><ul class="toc-list"><li class="toc-h2"><a href="#classes" data-target="classes">Classes</a></li><li class="toc-h2"><a href="#every-mob" data-target="every-mob">Every mob</a></li><li class="toc-h2"><a href="#bosses" data-target="bosses">Bosses</a></li></ul></details>
+    <div class="prose">
+
+<h2 id="classes"><a class="anchor" href="#classes" aria-hidden="true" tabindex="-1">#</a>Classes</h2>
+<div class="table-wrap"><table class="wide"><thead><tr><th>Class</th><th>Goes for</th><th>Role</th><th>Elite ability</th></tr></thead><tbody><tr><td><strong>Goon</strong></td><td>Crystal</td><td>Standard grunt</td><td>Every 10 s summons four normal copies around it (they earn nothing)</td></tr><tr><td><strong>Miner</strong></td><td>Crystal</td><td>Digs through walls toward the crystal, about 1.5 s per point of hardness (stone ≈ 2 s, cobblestone 3 s); never obsidian</td><td>Digs twice as fast and <strong>can dig obsidian</strong></td></tr><tr><td><strong>Bomber</strong></td><td>Crystal</td><td>Explosions that break blocks: creepers blow up on walls that block them and on players beside them</td><td>Bigger blasts (creeper radius 5, ghast power 3) that <strong>break obsidian</strong></td></tr><tr><td><strong>Builder</strong></td><td>Crystal</td><td>Bridges gaps and pillars up walls (32 cobblestone each); a stuck builder throws a <strong>bridge egg</strong> every 15 s: a red wool ramp up and over the wall, gone after 30 s</td><td>Also digs through any non-obsidian block</td></tr><tr><td><strong>Brute</strong></td><td>Crystal</td><td>Stronger, faster, tougher goons: the stat check</td><td>No knockback, immune to Slowness, walks through wood and softer blocks</td></tr><tr><td><strong>Support</strong></td><td>Crystal</td><td>Buffs, heals, taunts, water, trap clearing (by mob, below)</td><td>Strong thorns: hitting it in melee hurts you for 2 + 40% of your hit</td></tr><tr><td><strong>Hunter</strong></td><td>Players and Traders within 32 blocks, else the crystal</td><td>Fast or flying attackers that pick off players</td><td>Hunts the nearest player at any distance, 60% faster, hits slow (II) and weaken you</td></tr><tr><td><strong>Lurker</strong></td><td>Never the crystal</td><td>Backline: snipers, casters, disablers and Merchants hold the ring</td><td>Cloaked: invisible 3 s, visible 2 s (particles stay visible; straggler glow shows them)</td></tr><tr><td><strong>Boss</strong></td><td>Crystal</td><td>One per campaign wave, health bar under the crystal's</td><td>—</td></tr></tbody></table></div>
+<p>Every siege mob shows its class as its name when you look at it ("Goon", "Elite Miner", "Wall Wrecker", "Merchant"). Elites are 25% bigger, have <strong>4× health and 2× damage</strong>, and a gold name.</p>
+<p><strong>Aggro rules</strong> (melee / ranged mobs): a mob turns on you if you hit it from within <strong>5 / 16</strong> blocks, or walk within <strong>2 / 6</strong> blocks. It stays on you until <strong>5 seconds</strong> pass without either of you hitting the other, or you get <strong>8 / 24</strong> blocks away. Hitting it again, or it hitting you, refreshes the 5 seconds. A mob that has hit the crystal in the last 3 seconds is <strong>locked on</strong>: every one of those numbers is halved (2.5 / 8 hit range, 1 / 3 proximity, 2.5 s, 4 / 12 leash). Wall Wreckers, Merchants, Jammers and Hexers ignore players entirely. Siege mobs never hurt each other.</p>
+<p><strong>Drops:</strong> none. Each kill has a 2.5% chance of a Goon Bag, and each Elite a 20% chance of an Elite Bag, straight into the killer's inventory (on the ground if a turret or trap got it). Experience still drops.</p>
+<h2 id="every-mob"><a class="anchor" href="#every-mob" aria-hidden="true" tabindex="-1">#</a>Every mob</h2>
+<p>"Stage" is where it joins the Chud Night roster (stage 1 entries show the night). Cost is the spawn budget it uses. HP is the mod's default before difficulty and elite scaling.</p>
+<div class="table-wrap"><table class="wide"><thead><tr><th>Mob (<code>/cs spawn</code> name)</th><th>Entity</th><th>Class</th><th>Stage</th><th>Cost</th><th>Notes</th></tr></thead><tbody><tr><td>zombie</td><td>minecraft:zombie</td><td>Goon</td><td>1 (night 1)</td><td>1</td><td>15% babies</td></tr><tr><td>skeleton</td><td>minecraft:skeleton</td><td>Goon (ranged)</td><td>1 (1)</td><td>1.5</td><td>Shoots the crystal</td></tr><tr><td>spider</td><td>minecraft:spider</td><td>Goon</td><td>1 (1)</td><td>1.5</td><td>Climbs walls</td></tr><tr><td>maggot</td><td>born_in_chaos_v1:maggot</td><td>Goon</td><td>1 (3)</td><td>0.5</td><td>Tiny swarm filler</td></tr><tr><td>husk</td><td>minecraft:husk</td><td>Goon</td><td>1 (3)</td><td>1</td><td>Hunger on hit</td></tr><tr><td>stray</td><td>minecraft:stray</td><td>Goon (ranged)</td><td>1 (3)</td><td>1.5</td><td>Slowing arrows</td></tr><tr><td>decaying_zombie</td><td>born_in_chaos_v1:decaying_zombie</td><td>Goon</td><td>2</td><td>1.5</td><td></td></tr><tr><td>decrepit_skeleton</td><td>born_in_chaos_v1:decrepit_skeleton</td><td>Goon</td><td>2</td><td>1.5</td><td></td></tr><tr><td>zombie_clown</td><td>born_in_chaos_v1:zombie_clown</td><td>Goon</td><td>3</td><td>2</td><td></td></tr><tr><td>pumpkin_dunce</td><td>born_in_chaos_v1:pumpkin_dunce</td><td>Goon</td><td>3</td><td>2</td><td></td></tr><tr><td>catacombs_zombie</td><td>irons_spellbooks:catacombs_zombie</td><td>Goon</td><td>4</td><td>2</td><td>Armoured</td></tr><tr><td>draugr</td><td>cataclysm:draugr</td><td>Goon</td><td>4</td><td>2.5</td><td></td></tr><tr><td>siamese</td><td>born_in_chaos_v1:siamese_skeletons</td><td>Goon</td><td>5</td><td>3</td><td>Splits in two when killed</td></tr><tr><td>koboleton</td><td>cataclysm:koboleton</td><td>Goon</td><td>5</td><td>2.5</td><td>Fast</td></tr><tr><td>deepling</td><td>cataclysm:deepling</td><td>Goon</td><td>6</td><td>3</td><td>Trident</td></tr><tr><td>undead_pillager</td><td>immersive_pillagers:undead_pillager</td><td>Goon (ranged)</td><td>6</td><td>3</td><td>Crossbow</td></tr><tr><td>miner</td><td>minecraft:zombie + pickaxe</td><td>Miner</td><td>1 (2)</td><td>2</td><td></td></tr><tr><td>lumberjack</td><td>born_in_chaos_v1:zombie_lumberjack</td><td>Miner</td><td>2</td><td>2.5</td><td></td></tr><tr><td>termite</td><td>born_in_chaos_v1:diamond_termite</td><td>Miner</td><td>3</td><td>3</td><td>Armoured borer</td></tr><tr><td>inquisitor</td><td>illagerinvasion:inquisitor</td><td>Miner</td><td>5</td><td>6</td><td>Shield</td></tr><tr><td>wall_wrecker</td><td>minecraft:ravager (150 HP)</td><td>Miner</td><td>4</td><td>12</td><td><strong>Wall Wrecker</strong>: a stuck wrecker smashes a 3-wide, 3-high hole every 1.5 s; ignores players</td></tr><tr><td>kobolediator</td><td>cataclysm:kobolediator</td><td>Miner</td><td>7</td><td>18</td><td>Wall wrecker too</td></tr><tr><td>creeper</td><td>minecraft:creeper</td><td>Bomber</td><td>1 (2)</td><td>3</td><td></td></tr><tr><td>phantom_creeper</td><td>born_in_chaos_v1:phantom_creeper</td><td>Bomber</td><td>3</td><td>4</td><td></td></tr><tr><td>demoman</td><td>born_in_chaos_v1:skeleton_demoman</td><td>Bomber (ranged)</td><td>4</td><td>4</td><td>Throws bombs at players; blasts walls that block it every 6 s</td></tr><tr><td>ghast</td><td>minecraft:ghast</td><td>Bomber (flying, ranged)</td><td>5</td><td>8</td><td>Fireballs break walls</td></tr><tr><td>builder</td><td>minecraft:zombie + cobblestone</td><td>Builder</td><td>1 (4)</td><td>2</td><td></td></tr><tr><td>plunderer</td><td>supplementaries:plunderer</td><td>Builder</td><td>3</td><td>3</td><td></td></tr><tr><td>engineer</td><td>immersiveengineering:commando</td><td>Builder (ranged)</td><td>5</td><td>5</td><td>Revolver</td></tr><tr><td>vindicator</td><td>minecraft:vindicator</td><td>Brute</td><td>2</td><td>4</td><td></td></tr><tr><td>bruiser</td><td>born_in_chaos_v1:zombie_bruiser</td><td>Brute</td><td>2</td><td>4</td><td></td></tr><tr><td>barrel_zombie</td><td>born_in_chaos_v1:barrel_zombie</td><td>Brute</td><td>3</td><td>4</td><td></td></tr><tr><td>thrasher</td><td>born_in_chaos_v1:skeleton_thrasher</td><td>Brute</td><td>3</td><td>5</td><td></td></tr><tr><td>piglin_brute</td><td>minecraft:piglin_brute</td><td>Brute</td><td>4</td><td>6</td><td>Doesn't zombify</td></tr><tr><td>ravager</td><td>minecraft:ravager</td><td>Brute</td><td>5</td><td>10</td><td>100 HP</td></tr><tr><td>wither_skeleton</td><td>minecraft:wither_skeleton</td><td>Brute</td><td>6</td><td>6</td><td>Wither</td></tr><tr><td>deepling_brute</td><td>cataclysm:deepling_brute</td><td>Brute</td><td>6</td><td>10</td><td></td></tr><tr><td>chaos_knight</td><td>born_in_chaos_v1:fallen_chaos_knight</td><td>Brute</td><td>7</td><td>12</td><td>Armour 20</td></tr><tr><td>berserker</td><td>cataclysm:ignited_berserker</td><td>Brute</td><td>7</td><td>14</td><td></td></tr><tr><td>aptrgangr</td><td>cataclysm:aptrgangr</td><td>Brute</td><td>8</td><td>18</td><td>Giant axe draugr</td></tr><tr><td>witch</td><td>minecraft:witch</td><td>Support (ranged)</td><td>1 (5)</td><td>4</td><td>Every 8 s gives mobs within 8 blocks Strength and Speed for 10 s</td></tr><tr><td>aquifer</td><td>minecraft:drowned</td><td>Support</td><td>2</td><td>3</td><td>Puts out fire within 8, turns lava within 5 into cobblestone, unlits campfires; when stuck at a wall, a 10 s water column to swim up</td></tr><tr><td>door_knight</td><td>born_in_chaos_v1:door_knight (2× HP)</td><td>Support</td><td>3</td><td>5</td><td><strong>Taunt</strong>: takes half the damage aimed at any mob within 6 blocks</td></tr><tr><td>defuser</td><td>born_in_chaos_v1:zombie_fisherman</td><td>Support</td><td>3</td><td>4</td><td>Removes a trap, mine, wire, spike, cobweb, cactus, magma or TNT within 5 blocks every 2 s</td></tr><tr><td>provoker</td><td>illagerinvasion:provoker</td><td>Support (ranged)</td><td>4</td><td>5</td><td>Buffs like the witch</td></tr><tr><td>medic</td><td>raided:necromancer</td><td>Support (ranged)</td><td>4</td><td>5</td><td>Every 5 s heals mobs within 8 for 4 + 5%</td></tr><tr><td>bulwark</td><td>immersiveengineering:bulwark (2× HP)</td><td>Support</td><td>6</td><td>7</td><td>Taunt</td></tr><tr><td>archivist</td><td>illagerinvasion:archivist</td><td>Support (ranged)</td><td>6</td><td>6</td><td>Its own enchant and levitation magic</td></tr><tr><td>enderman</td><td>minecraft:enderman</td><td>Hunter</td><td>2</td><td>4</td><td>Hostile, doesn't steal blocks</td></tr><tr><td>dread_hound</td><td>born_in_chaos_v1:dread_hound</td><td>Hunter</td><td>2</td><td>3</td><td>Fast</td></tr><tr><td>phantom</td><td>minecraft:phantom</td><td>Hunter (flying)</td><td>3</td><td>3</td><td></td></tr><tr><td>savager</td><td>raided:savager</td><td>Hunter</td><td>4</td><td>4</td><td>Leaps</td></tr><tr><td>illusioner</td><td>minecraft:illusioner</td><td>Hunter (ranged)</td><td>4</td><td>6</td><td>Blinds, decoys</td></tr><tr><td>vex</td><td>minecraft:vex</td><td>Hunter (flying)</td><td>5</td><td>4</td><td>Through walls</td></tr><tr><td>persecutor</td><td>born_in_chaos_v1:scarlet_persecutor</td><td>Hunter (flying)</td><td>6</td><td>6</td><td></td></tr><tr><td>endermaptera</td><td>cataclysm:endermaptera</td><td>Hunter</td><td>7</td><td>5</td><td></td></tr><tr><td>sniper</td><td>minecraft:skeleton</td><td>Lurker</td><td>1 (6)</td><td>4</td><td>On an 8-high pillar in the ring, 96-block range, 1 s audible draw; waits when nobody is in sight</td></tr><tr><td>merchant</td><td>minecraft:wandering_trader</td><td>Lurker</td><td>1 (8)</td><td>4</td><td><strong>Drains 1 Team Emerald every 2 s</strong>; killing it returns them plus 5 × stage</td></tr><tr><td>crossbow_sniper</td><td>minecraft:pillager</td><td>Lurker</td><td>2</td><td>4</td><td>Pillar sniper</td></tr><tr><td>blaze</td><td>minecraft:blaze</td><td>Lurker (flying)</td><td>4</td><td>5</td><td>Fires at players within 32</td></tr><tr><td>jammer</td><td>raided:electromancer</td><td>Lurker</td><td>4</td><td>8</td><td><strong>Jams machines</strong> (below)</td></tr><tr><td>hexer</td><td>illagerinvasion:sorcerer</td><td>Lurker</td><td>5</td><td>8</td><td><strong>Silences magic</strong> (below)</td></tr><tr><td>firecaller</td><td>illagerinvasion:firecaller</td><td>Lurker</td><td>6</td><td>7</td><td>Fire on players</td></tr><tr><td>railgunner</td><td>immersiveengineering:fusilier</td><td>Lurker</td><td>7</td><td>7</td><td>Pillar railgun sniper</td></tr></tbody></table></div>
+<p><strong>Jammer:</strong> while any Jammer is alive, IE gun and chemical turrets and tesla coils, SecurityCraft sentries, pistons, dispensers and droppers stop working, anywhere in the world. Electric sparks mark it. <strong>Hexer:</strong> while any Hexer is alive, no player can cast Iron's Spells. Enchantment particles mark it.</p>
+<h2 id="bosses"><a class="anchor" href="#bosses" aria-hidden="true" tabindex="-1">#</a>Bosses</h2>
+<div class="table-wrap"><table class="wide"><thead><tr><th>Boss (<code>/cs spawn</code> name)</th><th>Entity</th><th>Wave</th><th>HP</th></tr></thead><tbody><tr><td>sir_pumpkinhead</td><td>born_in_chaos_v1:sir_pumpkinhead</td><td>1</td><td>160</td></tr><tr><td>siege_ram</td><td>minecraft:ravager ×3 HP, wall wrecker</td><td>2</td><td>300</td></tr><tr><td>krampus</td><td>born_in_chaos_v1:krampus</td><td>3</td><td>250</td></tr><tr><td>invoker</td><td>illagerinvasion:invoker</td><td>4</td><td>250</td></tr><tr><td>monstrosity</td><td>cataclysm:netherite_monstrosity (our fair AI)</td><td>5</td><td>600</td></tr><tr><td>lord_pumpkinhead</td><td>born_in_chaos_v1:lord_pumpkinhead</td><td>6</td><td>666</td></tr><tr><td>ignis</td><td>cataclysm:ignis</td><td>7</td><td>450</td></tr><tr><td>harbinger</td><td>cataclysm:the_harbinger (flies)</td><td>8</td><td>390</td></tr><tr><td>maledictus</td><td>cataclysm:maledictus</td><td>9</td><td>420</td></tr><tr><td>dead_king</td><td>irons_spellbooks:dead_king</td><td>10</td><td>1000</td></tr></tbody></table></div>
+<p>Boss HP also scales with the wave's difficulty (+15% per 1.0 above 1: wave 1 ×1.08, wave 10 ×1.75).</p>
+<p><strong>Testing mobs:</strong> spawn eggs make ordinary mobs that ignore the crystal. Use the debug book or <code>/cs spawn</code> (section 9).</p>
+    </div>
+    <nav class="pager" aria-label="Previous and next pages"><a class="pager-link pager-prev" href="waves.html"><small>Previous</small><span>Campaign waves</span></a><a class="pager-link pager-next" href="defenses.html"><small>Next</small><span>Defenses</span></a></nav>
+    <footer class="site-footer">Unofficial fan project. Values are a first pass and change between builds.</footer>
+  </main>
+  <aside class="rail" aria-label="Page navigation"><nav class="rail-section" aria-label="On this page"><p class="rail-title"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>On this page</p><ul class="toc-list"><li class="toc-h2"><a href="#classes" data-target="classes">Classes</a></li><li class="toc-h2"><a href="#every-mob" data-target="every-mob">Every mob</a></li><li class="toc-h2"><a href="#bosses" data-target="bosses">Bosses</a></li></ul></nav></aside>
+</div>
+
+<div class="search-modal" hidden>
+  <div class="search-dialog" role="dialog" aria-modal="true" aria-label="Search the wiki">
+    <div class="search-field">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="search" placeholder="Search the wiki…" autocomplete="off" spellcheck="false" aria-label="Search">
+      <kbd>Esc</kbd>
+    </div>
+    <ul class="search-results" role="listbox"></ul>
+    <p class="search-hint"><kbd>↑</kbd><kbd>↓</kbd> to move · <kbd>↵</kbd> to open · <kbd>Esc</kbd> to close</p>
+  </div>
+</div>
+</body>
+</html>
