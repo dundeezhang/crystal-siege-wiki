@@ -1,14 +1,14 @@
-One handcrafted wave per stage, each ending with a boss. A wave starts from the crystal menu (any time the crystal isn't under attack) or by itself on the night after the 15th Chud Night of the stage. It stays night until the wave is won or lost; the crystal menu is closed meanwhile.
+One handcrafted wave per stage, each ending with a boss. A wave starts from the crystal menu after **every** player online votes yes (any time the crystal isn't under attack), or by itself, with no vote, on the night after the 15th Chud Night of the stage. It stays night until the wave is won or lost; the crystal menu is closed meanwhile.
 
 - **Groups** arrive on a schedule. Five seconds before each, a raid horn and a portal cloud mark where in the ring it will appear, and the Commander names notable groups and their compass direction.
-- **Difficulty:** wave mobs use the wave's own difficulty, **1.5 for wave 1, +0.5 per wave** (wave 10 = 6.0). 5% are elites.
+- **Difficulty:** wave mobs use the wave's own difficulty, **1.5 for wave 1, +0.5 per wave** (wave 10 = 6.0). Elite and jockey chances follow the wave's stage: 5% + 1% per stage after the first.
 - **Cap:** at most 100 wave mobs alive; the rest queue.
 - **Stragglers** glow two minutes after the last group spawns.
 - **Bosses** show a health bar under the crystal's.
 
-**Win:** every player online gets **one Boss Bag**; participants also get a Wave Bag each and more by kills (players × ⌈wave ÷ 3⌉ extra Wave Bags, one Goon Bag per 10 kill points), and the team gets **40 + 40 × wave** Team Emeralds. Bags are the wave's tier (wave 1 = Tier 1). The stage advances: bag tier +1, spawn ring 8 blocks further out, Chud difficulty to the new baseline. Beating wave 10 wins the game; Chud Nights carry on at Tier 10.
+**Win:** every player online gets **one Boss Bag**; participants also get a Wave Bag each and more by kills (players × ⌈wave ÷ 3⌉ extra Wave Bags, one Goon Bag per 10 kill points), the team gets **40 + 40 × wave** Team Emeralds, and the player with the most kills gets a **Keeper Egg**. Bags are the wave's tier (wave 1 = Tier 1). The stage advances: bag tier +1, spawn ring 8 blocks further out, Chud difficulty to the new baseline. Beating wave 10 wins the game; Chud Nights carry on at Tier 10.
 
-**Loss:** the pot is lost, the crystal reforms at 90% of its HP at the start of the wave, and Chud difficulty drops to the stage's baseline.
+**Loss:** it becomes the next morning and the pot is lost. The crystal keeps its max HP and reforms at **30% of max**. Chud difficulty resets to the **stage's starting difficulty** (1.0 at stage 1, 1.0 + 0.5 × (stage − 1) later) and the night count goes back to **1/15**.
 
 | # | Wave | Boss | Enemies | What's new |
 |---|---|---|---|---|
@@ -24,3 +24,13 @@ One handcrafted wave per stage, each ending with a boss. A wave starts from the 
 | 10 | The Dead King | The Dead King (1000 HP, flies in phase two) | 163 | Everything: jammers and hexers together, wreckers, the biggest horde |
 
 `/wave list` prints the same list in game. Operators can run any wave as a **test wave** (`/wave <n>`): no rewards, no stage change.
+
+## Votes
+
+**Skip day** and **Start campaign wave** (the crystal menu buttons, `/skipday`, `/ready`, `/campaign start`) start a vote instead of acting at once.
+
+- Chat names who started it, with clickable **[Accept]** and **[Decline]** (or type `/vote yes` / `/vote no`). The starter's vote counts as accept.
+- **Voters** are the players online and not spectating when the vote starts.
+- **Skip day** passes with at least half the voters accepting **and** at least 2 accepts. Alone on the server, your own vote is enough.
+- **Campaign wave** needs **every** voter to accept.
+- The vote ends as soon as the result is certain, or fails after **30 seconds**. One vote at a time. The campaign wave forced after 15 Chud Nights needs no vote.

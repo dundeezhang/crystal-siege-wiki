@@ -1,8 +1,28 @@
-**Barbed wire wears out:** every half second a siege mob spends touching wire wears it by 1, shown as breaking cracks. At full wear the wire is destroyed with **no drop** and can't be repaired. Ivy wire lasts 40, iron 60, Immersive Engineering razor wire 100 (≈20 / 30 / 50 mob-seconds). Since wire also hurts the mobs, a block usually takes several mobs to wear out.
+**Defenses last until something breaks them.** Barbed wire and traps no longer wear out, and turrets have no upkeep: only a mob or an explosion destroys them. **Defusers** (section 5) are stronger to make up for it.
 
 In the real game these come from loot bags (section 8). **Defense kits** in bags contain everything needed to use the defense at once: a gun turret comes with a Creative Accumulator, an Engineer's Hammer, a screwdriver, a lever and 48 bullets; a cannon with cannonballs and gunpowder. Operators can still use `/kit defenses` to test. Creative players are immune to damage, so test in survival.
 
-**Watch for Jammers** (section 5): while one is alive, IE turrets and tesla coils, SecurityCraft sentries, pistons, dispensers and droppers stop working. **Defusers** remove traps, mines, wire, spikes, cobwebs, cactus, magma and TNT near them, and **Aquifers** put out fire and turn lava into cobblestone.
+**Watch for Jammers** (section 5): while one is alive, IE turrets and tesla coils, SecurityCraft sentries, pistons, dispensers and droppers cut out at random (25% of the time with one, more with several). **Defusers** remove traps, mines, wire, spikes, cobwebs, cactus, magma and TNT near them, and **Aquifers** put out fire and turn lava into cobblestone.
+
+## Siege hardness
+
+Each wall material has a **siege hardness**: how long miners take to dig it and how well it stands up to explosions. Siege mobs (miners, wreckers, builders) and explosions use these numbers; your own mining speed is unchanged. There is one block per tier, so a wall is easy to read at a glance:
+
+| Tier | Block | Siege hardness | Miner dig time | Survives an explosion |
+|---|---|---|---|---|
+| 1 | Dirt | 0.5 | under 1 s | never |
+| 2 | Oak (planks and logs) | 2 | ≈ 3 s | never |
+| 3 | Cobblestone | 3 | ≈ 4.5 s | never |
+| 4 | Stone bricks | 4.5 | ≈ 7 s | 20% |
+| 5 | **Deepslate bricks** (new) | 7 | ≈ 10.5 s | 50% |
+| 6 | **IE concrete** (new) | 11 | ≈ 16.5 s | 75% |
+| 7 | Obsidian | 50 | Elite miners only | always, except the 2-block core of an elite bomber's blast |
+
+Stairs, slabs and walls of the same material count as that material in prebuilt designs (blueprints).
+
+**Explosions** work like vanilla TNT: most blocks in the blast are deleted and some drop as items, turrets and sentries included. Items on the ground are destroyed by later explosions, fire and lava. **Loot bags on the ground can't be destroyed and never despawn.**
+
+**Repairs:** Fill Balls patch craters and tunnels during the day, and Blueprints drop a finished wall or tower in one click (see [Loot bags](loot-bags.md#building-items)).
 
 ## Immersive Engineering
 
@@ -46,7 +66,7 @@ All hit every 2 ticks (~2 hits/s after hurt-immunity), are reduced by armor, **h
 | Item (id) | What it does | Needs | Setup steps | Gotchas | Vanilla combo idea |
 |---|---|---|---|---|---|
 | Spike Trap (`simply_traps:spike_trap`) | 2 damage | — | Floor, wall or ceiling | Hurts players | Under pointed dripstone |
-| Barbed Wire, iron / ivy (`circular_barbed_wire_iron`, `_ivy`) | 2 / 1 damage | — | Place | **Wears out** (60 / 40) and breaks with no drop; slows mobs? (unverified) | Behind a magma strip |
+| Barbed Wire, iron / ivy (`circular_barbed_wire_iron`, `_ivy`) | 2 / 1 damage | — | Place | Slows mobs? (unverified) | Behind a magma strip |
 | Stake / Stake Wall (`stake`, `stake_wall`) | 1 damage | — | Place | Slows mobs? (unverified) | Line a ditch |
 | Slime Trap (`slime_trap`) | Holds like a cobweb, no damage | — | In front of turrets or saws | — | Pair with saws |
 | Grass Trap (`grass_trap`) | Fake grass; vanishes 5 ticks after something steps on it | — | Over a 2+ deep pit | Single use | Pit of spikes, lava or crushers |

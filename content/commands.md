@@ -2,9 +2,10 @@
 
 | Command | What it does |
 |---|---|
-| Right-click the crystal, or `/campaign` | The crystal menu: Skip day, Start campaign wave |
-| `/skipday` (or `/ready`) | Same as the Skip day button (daytime only; chuds arrive 5 s later; announced) |
-| `/campaign start` | Same as the Start campaign wave button |
+| Right-click the crystal, or `/campaign` | The crystal menu: vote to Skip day or Start campaign wave |
+| `/skipday` (or `/ready`) | Same as the Skip day button: starts a vote (daytime only; if it passes, chuds arrive 5 s later) |
+| `/campaign start` | Same as the Start campaign wave button: starts a vote that needs everyone |
+| `/vote yes`, `/vote no` | Accept or decline the running vote (same as clicking **[Accept]** / **[Decline]** in chat) |
 | `/crystal` | Crystal position, HP, under attack or regenerating |
 | `/emeralds` | Team Emerald balance |
 | `/bag odds <kind> [tier]` | What a bag can give |
@@ -26,6 +27,9 @@
 | `/crystal heal`, `sethp <n>`, `invulnerable <true/false>`, `give`, `here`, `remove`, `tp` | Crystal tools |
 | `/emeralds set <n>` | Set the Team Emerald balance |
 | `/bag give <kind> [tier] [count] [players]`, `/bag sim <kind> <tier> <bags>` | Bag items; simulate openings |
+| `/fillball <material> [count]` | Fill Balls (dirt, oak, cobblestone, stone_bricks, deepslate_bricks, concrete, obsidian) |
+| `/blueprint <design> <material> [count]` | Blueprints (wall, thick_wall, tower, pillbox, gate_wall; cobblestone to obsidian) |
+| `/gate give <minor/major/grand> …`, `/gate open <kind> <tier>`, `/gate close`, `/gate status` | Gate Pearls and test gates |
 | `/kit …`, `/survival`, `/creative`, `/spectate`, `/heal` | Testing kits and game modes |
 
 **Spawning every mob type at a chosen difficulty**, elites included (run where you stand, near the crystal):
