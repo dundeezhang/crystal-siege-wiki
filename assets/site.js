@@ -78,7 +78,11 @@
       var bar = $('.topbar');
       var line = shell.getBoundingClientRect().top + (bar ? bar.offsetHeight : 56) + (mobileToc && mobileToc.offsetParent ? 60 : 24);
       var cur = heads[0];
-      if (shell.scrollTop + shell.clientHeight >= shell.scrollHeight - 4) cur = heads[heads.length - 1];
+      // "Scrolled to the very end" picks the last section, but only when the panel really scrolls and has been
+      // scrolled: a short page, or a panel measured before the stylesheet applied, would otherwise count as
+      // "at the bottom" while it is at the top.
+      var scrollable = shell.scrollHeight > shell.clientHeight + 4;
+      if (scrollable && shell.scrollTop > 0 && shell.scrollTop + shell.clientHeight >= shell.scrollHeight - 4) cur = heads[heads.length - 1];
       else for (var i = 0; i < heads.length; i++) { if (heads[i].getBoundingClientRect().top <= line) cur = heads[i]; else break; }
       if (cur === last) return;
       last = cur;
@@ -91,7 +95,19 @@
       queued = true;
       requestAnimationFrame(function () { queued = false; spy(); });
     }, { passive: true });
+    // Re-check whenever layout may have changed without a scroll: after load (late stylesheet), when the panel or
+    // article resizes, and when the page comes back from the back/forward cache.
+    function respy() { last = null; spy(); }
     spy();
+    window.addEventListener('load', respy);
+    window.addEventListener('pageshow', respy);
+    window.addEventListener('resize', respy);
+    if (window.ResizeObserver) {
+      var ro = new ResizeObserver(respy);
+      ro.observe(shell);
+      var article = $('.article');
+      if (article) ro.observe(article);
+    }
     if (mobileToc) {
       mobileToc.addEventListener('click', function (e) { if (e.target.closest('a')) mobileToc.open = false; });
       document.addEventListener('click', function (e) { if (mobileToc.open && !mobileToc.contains(e.target)) mobileToc.open = false; });
