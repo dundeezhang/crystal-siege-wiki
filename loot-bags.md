@@ -6,76 +6,73 @@ nav_order: 9
 # Loot bags
 {: .no_toc }
 
-**Bags are the only source of materials after the start.** Chud Nights pay Goon and Wave Bags by kills (section 3); waves pay their reward bags plus personal kill loot (below).
+**Bags are the only source of materials after the start.** Right-click a bag to open it (a short reel, then the items go to your inventory; anything that doesn't fit drops at your feet).
 
-| Bag | Gear chance | Rarity odds C / U / R / E / M | Supply stacks | Amounts | Waystone | Gem | Spell item | Accessory | Defense part | Pity |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Goon | 15% | 60 / 35 / 5 / 0 / 0 | food + 3 | ×1 | 2% | 3% | 5% | 2% | 15% | none |
-| Wave | 65% | 25 / 45 / 25 / 5 / 0 | food + 5 | ×1.5 | 6% | 12% | 15% | 8% | 35% | **Rare+** on the 6th bag without one |
-| Elite | 100% (+30% chance of a 2nd piece) | 0 / 15 / 55 / 27 / 3 | food + 7 | ×2 | 12% | 35% | 30% | 25% | 60% | **Epic+** on the 5th |
-| Boss | 100% + a guaranteed 2nd piece | 0 / 0 / 40 / 52 / 8 | food + 9 | ×3 | 15% | 70% | 50% | 50% | 100% | **Mythic** on the 6th |
+## Kinds and where they come from
 
-**Supply stacks** pick a category by these weights, then an item from it (higher bags unlock more):
+| Bag | How you get it |
+|---|---|
+| **Goon Bag** | 2.5% chance from any kill during the fight (straight to the killer), and from the pot at dawn and after a campaign win (one per 12 or 10 kill points) |
+| **Wave Bag** | Only from completing a Chud Night or campaign wave: one each, plus more by difficulty and kills |
+| **Elite Bag** | **Only from killing Elites** (20% each). Never from completion rewards. |
+| **Boss Bag** | Only from winning a campaign wave: one per participant |
+| Any (rare) | Traders sometimes sell Goon, Wave or Elite Bags |
 
-| Category | Goon / Wave / Elite / Boss | Items |
-|---|---|---|
-| Food (always 1) | — | Bread, baked potatoes, apples, cooked meat; golden carrots from Elite, golden apples in Boss |
-| Building | 30 / 22 / 15 / 10 | Cobblestone, stone, stone bricks, logs, planks, glass, wool, torches, ladders, chests, sand, gravel, dirt, clay; end stone, deepslate bricks and iron bars from Wave; obsidian from Elite |
-| Metals | 20 / 22 / 22 / 25 | Iron, copper, gold, coal, redstone, lapis, quartz, amethyst; diamonds from Wave; netherite scrap from Elite |
-| Mod parts | 10 / 16 / 20 / 20 | Andesite alloy, zinc, dried kelp, flax, rope, lead, aluminum, silver, nickel, coal coke, hemp, treated wood, copper wire; brass, steel, constantan, electrum, cast iron and bronze from Wave; more steel from Elite and Boss |
-| Mob drops | 15 / 12 / 10 / 10 | String, bones, gunpowder, leather, feathers, slime, ender pearls, spider eyes, ink, glowstone, nether wart; blaze rods and phantom membrane from Wave; ghast tears from Elite |
-| Farming | 12 / 8 / 5 / 5 | Seeds, carrots, potatoes, saplings, sugar cane, bone meal, pumpkin and melon seeds, bamboo, kelp, buckets, cow / sheep / chicken spawn eggs |
-| Ammo | 8 / 12 / 15 / 15 | Arrows, Casull bullets, powder charges, solid shot, cannonballs, fireworks, fire charges; buckshot, TNT and HE shells from Wave; HE bullets from Elite |
-| Enchanting | 5 / 8 / 13 / 15 | XP bottles, books, lapis, gem dust, scrap metal, arcane essence, blaze powder; timeworn fabric and socketing sigils from Wave; crystal shards and enhancement sigils from Elite; godforged pearls in Boss |
+Failing a night or wave voids its pot (Wave Bags and the pot's Goon Bags), but bags that dropped from kills during the fight are yours.
 
-**What else is inside:**
+## Tiers
 
-- **Gear:** an Apotheosis affix item at the rolled rarity, on a base that matches the rarity (see Weapons).
-- **Gem:** a random Apotheosis gem.
-- **Spell item:** an Iron's ink, upgrade orb or spellbook.
-- **Accessory:** a random Artifacts or Relics item.
-- **Defense part:** traps, mines and bombs at Goon; claymores, cannons, shells at Wave; Sentry, IMS, Protecto at Elite; IE turrets, Tesla Coil or a cannon mount at Boss.
-- **Emeralds:** none (they're kept for the planned team currency).
+Every bag has a **tier**, the number of the next campaign wave: stage 1 gives Tier 1 bags; after the first campaign wave, Chud Nights give Tier 2. A campaign wave's Boss Bags are that wave's tier (wave 1 = Tier 1). **All bags of a tier share one loot pool**; a better kind or a higher tier only shifts the odds toward stronger entries. Each entry has a first tier (obsidian from Tier 5, netherite ingots from 8) and a power; entries above the bag's luck (tier + 0 Goon, +1 Wave, +3 Elite or Boss) get 55% rarer per step.
 
-**Testing drop rates:** `/bag give <goon|wave|elite|boss> [count] [players]`, `/bag open <tier> [count]`, `/bag sim <tier> <bags>` (up to 100,000, no items), `/bag odds <tier>`, `/bag pity [reset]`, `/bag meters`.
+## What's inside
 
-**Pity:**
+| | Goon | Wave | Elite | Boss |
+|---|---|---|---|---|
+| Food | 1 roll | 1 | 1 | 1 |
+| Supply rolls | 3 | 5 | 7 | 9 |
+| Amounts | ×1 | ×1.5 | ×2 | ×3 (all +6% per tier above 1) |
+| Gear | 15%: 1 piece | 60%: 1 piece | 1 piece: **5% Mythic, 50% Legendary**, else up to Epic; 30% a 2nd piece | **1 Legendary**, **20% a Mythic**, + 1 piece up to Epic |
+| Defense kit | 10% | 25% | 50% | 80% |
+| Apotheosis gem | 3% | 12% | 35% | 70% |
+| Spell item (ink, orb, spellbook) | 5% | 15% | 30% | 50% |
+| Accessory (Artifacts, Relics) | 2% | 8% | 25% | 50% |
+| **Trader Egg** | 1.5% | 4% | 8% | 15% |
+| Waystone | 2% | 6% | 12% | 15% |
 
-- It counts bags of that tier opened since your last pull at or above the pity rarity.
-- When it triggers, the main gear piece is forced up to that rarity.
-- Pity is per player and survives death.
+**Supply categories** (each roll picks one): building 26%, metals 18%, mod parts 10%, mob drops 9%, ammo 10%, enchanting 10%, **traps** 11% (dispensers, pistons, sticky pistons, observers, redstone, repeaters, tripwire hooks, pointed dripstone, cactus, campfires, cobwebs, magma, soul sand, lava and water buckets, hoppers, TNT), **workstations** 2% (crafting table, furnace, stonecutter, grindstone, smithing table, anvil, enchanting table, bookshelves, Apotheosis gem cutting, salvaging, reforging and augmenting tables, library, netherite upgrade template), **backpacks** 2% (the leather Traveler's Backpack, and its upgrades, the better ones rarer: crafting, furnace, smoker, stonecutter, tanks, anvil, pickup, refill, void, feeding, magnet, then iron, gold, diamond and netherite tier upgrades). No farming: seeds and animals are gone.
 
-**Opening a bag:**
+**Defense kits** contain everything to use them at once (the first tier each can appear at is in brackets): spike traps, barbed wire, land mines, stakes, bombs (1); razor wire, claymores, a cannon with 16 cannonballs and 16 gunpowder (2); bouncing betties (3); a SecurityCraft sentry (4); an **IE gun turret** with a Creative Accumulator, Engineer's Hammer, screwdriver, lever and 48 bullets, an IMS (5); a chemical turret with power kit and 3 buckets of biodiesel (7); a tesla coil with power kit (8). The chat explains the setup when you get one.
 
-1. **Right-click** a bag. It is used up and plays a ~1 s reel of flashing rarities on the action bar.
-2. The items go to your inventory; anything that doesn't fit drops at your feet.
-3. Chat lists everything, with your pity counter, and the action bar shows the best rarity.
-4. Epic pulls get a level-up sound. A **Mythic** pull plays a toast sound and totem particles and **announces it to the whole server**.
+## Gear rarity in Goon and Wave Bags
 
-**Test commands:**
+Wave Bags (gear 60% of the time) by tier; Goon Bags roll like a Wave Bag one tier lower, with half the Mythic chance:
 
-- `/bag give <tier> [count] [players]`
-- `/bag open <tier> [count]`: instant, needs no item, and uses your real pity. With a count of 1 it plays the reel.
-- `/bag sim <tier> <bags>`: simulates up to 100,000 bags. Gives no items and doesn't touch your pity.
-- `/bag odds <tier>`
-- `/bag pity [reset]`
+| Bag tier | Common | Uncommon | Rare | Epic | Legendary | Mythic |
+|---|---|---|---|---|---|---|
+| 1 | 35.9% | 50.1% | 13.2% | 0.7% | 0.0% | 0.1% |
+| 2 | 20.9% | 52.1% | 24.6% | 2.2% | 0.0% | 0.2% |
+| 3 | 10.1% | 45.2% | 38.3% | 6.1% | 0.1% | 0.2% |
+| 4 | 4.0% | 32.3% | 49.1% | 14.1% | 0.3% | 0.3% |
+| 5 | 1.3% | 19.1% | 51.8% | 26.6% | 0.9% | 0.3% |
+| 6 | 0.4% | 9.3% | 45.5% | 41.9% | 2.5% | 0.4% |
+| 7 | 0.1% | 3.9% | 33.8% | 55.7% | 6.1% | 0.5% |
+| 8 | 0.0% | 1.4% | 21.6% | 63.9% | 12.5% | 0.6% |
+| 9 | 0.0% | 0.4% | 12.1% | 64.2% | 22.5% | 0.8% |
+| 10 | 0.0% | 0.1% | 6.0% | 57.0% | 35.7% | 1.1% |
 
-**Campaign and test waves pay personal kill loot:**
+**Gear strength follows the tier:** base material (chainmail at Tier 1, iron 2–3, diamond 4–6, netherite 7–10; Common one step lower, Mythic one higher) and affix roll strength (Tier 1 rolls low, Tier 10 near the top; Legendary rolls a bit higher and Mythic much higher). A Tier 1 Mythic carries you through the early stages and is outclassed later; a Tier 9 Mythic still holds up in wave 10. Legendary and Mythic pulls are announced to everyone.
 
-Nothing drops on the ground, so there is no racing for pickups and lava, saws or hoppers can't destroy bags. Kills by traps and turrets count the same as player kills.
+`/bag odds <kind> [tier]` shows these numbers in game.
 
-1. Every wave-mob death adds its drop chance to the wave's loot pot:
+## Team Emeralds and Traders
 
-   | Role killed | Adds to the pot |
-   |---|---|
-   | Goon | 3% of a Goon Bag |
-   | Sapper, Bomber | 8% of a Goon Bag |
-   | Sniper, Caster | 30% of a Wave Bag |
-   | Brute, Siege flyer, Hunter flyer | 12% of a Wave Bag |
+- **Team Emeralds** are shared by everyone (sidebar). Earned: surviving a Chud Night (10 + 4 × stage, doubled on a blood moon), winning a campaign wave (40 + 40 × wave), killing a Merchant (what it drained plus 5 × stage). Any emerald that lands in your inventory (an emerald block counts 9) is removed and added to the balance 1:1.
+- **Trader Eggs** all look the same. Right-click a block to place a trader: a villager with **1 to 8 random trades** from the current tier's pool, rarer goods less often, prices ±20%. Trades cost Team Emeralds; every purchase is announced ("X exchanged 12 Team Emeralds for 12× Iron Ingot"). Stock refills at every dawn and after every campaign wave.
+- Traders stay where you put them and can't be picked up (ender leads and cages refuse them) or hurt by players, but **mobs can kill them**, and Hunters go after them.
 
-2. At the end of the wave each participant's personal **loot meter** fills by *pot ÷ number of participants*. A full meter pays a bag. The fill line is random between 50% and 150%, so a bag can come early or late, but never more than 1.5 bags' worth late, and leftover progress carries to the next wave (it is never lost).
-3. **Bosses:** every participant gets **one bag per boss kill**. The top bag (Elite for the Siege Ram and Invoker, Boss for the Netherite Monstrosity) comes up for exactly **one kill in N** per player (N = participants), in a random order; the other kills give a bag two tiers lower (Goon, or Wave for the Monstrosity). Solo, the top bag is guaranteed every time.
-4. To pay for those extra boss bags, that wave's kill loot is trimmed so each player's total stays the same as their fair share of the old shared drops (e.g. wave 5 with 4 players: kill loot ×0.60).
-5. `/bag meters` shows your meters. Luck (potions, Apotheosis world tiers) does **not** change how many bags you get, only what's inside them.
-
-**Why:** with 4 players, the old shared drops gave each player the same average loot but a ±25-point spread, and 5% of players saw no boss bag in 10 runs. The personal meters keep the same average (within 1% at 1–4 players in a 10-run simulation) with a ±3–7 spread and every player getting their boss bags.
+| Typical trades (price in Team Emeralds) | |
+|---|---|
+| Common | 64 cobblestone 3, 32 logs 4, 32 stone bricks 5, 12 iron 8, 32 arrows 3, 16 bread 2, 8 XP bottles 6, 3 dispensers 6, 4 pistons 5 |
+| Uncommon | 2 diamonds 12, 4 ender pearls 10, an anvil 15, an enchanting table 20, 32 IE bullets 10, 8 steel 10, a lava bucket 6, a Goon Bag 15 |
+| Rare | 2 golden apples 20, 8 obsidian 25 (Tier 5+), a backpack 25, a Sigil of Socketing 20, a Wave Bag 40, a sentry 45 (Tier 4+), a totem 60 |
+| Very rare | a netherite ingot 90 (Tier 6+), an enchanted golden apple 100 (Tier 7+), an Elite Bag 120 |

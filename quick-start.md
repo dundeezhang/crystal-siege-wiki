@@ -6,18 +6,21 @@ nav_order: 2
 # Quick start
 {: .no_toc }
 
-- **Join** `mc.dhz.app:28173` (type the port). It's **survival**: no structures, no natural hostile mobs (only Chud Nights and waves spawn them), and you drop your items on death (they wait in a grave).
-- **Start:** a server operator runs `/start game`. The Siege Crystal appears at **0, 0**, becomes **everyone's spawn point** (beds can't change it), and Day 1 begins. Before that, the clock is frozen at morning.
+- **Join** `mc.dhz.app:28173` (type the port) with **client pack 0.3.0**. It's survival: no structures, no natural hostile mobs (only Chud Nights and campaign waves spawn them), and you drop your items on death (they wait in a grave).
+- **Before the start** everyone is in **adventure mode** and the clock is frozen at morning.
+- **Start:** a server operator runs `/start game`. The Siege Crystal appears at **0, 0** on a bedrock pyramid, trees and plants around it are cleared, it becomes **everyone's spawn point** (beds can't change it), everyone switches to survival, and Day 1 begins.
 - **The loop:**
-  1. **Day:** gather what you can at the very start, build your base, and open loot bags. When everyone's ready, vote with `/skipday`.
-  2. **Night:** a **Chud Night**. Mobs stream at the crystal until dawn. Survive it for loot bags; difficulty rises by 0.1.
-  3. **Every 15 nights (or earlier with `/campaign start`):** a **campaign wave** with a boss. It stays night until you win or lose.
-- **Everything after the start comes from loot bags:** blocks, metals, mod parts, mob drops, seeds, ammo and gear (see Loot bags).
-- **Sidebar** (right side): stage and nights, phase and timer, Chud difficulty, crystal HP, team emeralds (not built yet, shows —). It replaces the old Improved Mobs difficulty text that sat on the minimap.
+  1. **Day:** build your base and open loot bags. When you're ready, right-click the crystal and press **Skip day**: chuds arrive 5 seconds later.
+  2. **Night:** a **Chud Night**. Mobs stream from the red spawn ring at the crystal until dawn. Survive it for the pot (bags by kills) and Team Emeralds; difficulty rises by 0.1. One night in twenty is a **blood moon**.
+  3. **Campaign wave:** start it from the crystal menu whenever the crystal isn't under attack, or it's forced after 15 Chud Nights. Ten handcrafted waves, each with a boss. Winning moves you to the next stage: better bags, a wider spawn ring.
+- **Everything after the start comes from loot bags:** blocks, metals, mod parts, mob drops, ammo, traps, workstations, backpacks, defenses and gear (see Loot bags). Mobs drop nothing.
+- **Team Emeralds** are one shared balance for the whole team, spent at Traders.
+- **Sidebar:** stage and nights, phase and timer, campaign countdown, Chud difficulty, blood moon, bag tier, crystal HP (green, yellow under attack, red under attack below 30%), Team Emeralds.
 - **Tab list:** everyone's deaths.
 
 **Tips:**
 
-- You can't build within **3 blocks of the crystal** (sideways or above); building below it is fine. A 5×5 bedrock pad sits under it, so mobs can always reach it.
-- Mobs head for the crystal but **fight back when you hit them**, then return once you're more than 16 blocks away.
-- Creepers blow up on players within 5 blocks, and blow open walls that block them.
+- The 5×5×3 space around the crystal must stay empty; the level just below it (where the 3×3 bedrock pad is) is free, so you can floor the area.
+- Don't build in the **red ring**: mobs spawn there and nobody can place or break blocks inside it. Build inside it (your base) or beyond it.
+- Mobs head for the crystal but turn on you if you hit them close up or walk right next to them (section 5).
+- Kill **Merchants**, **Jammers** and **Hexers** fast: they drain emeralds, shut down your machines and silence your spells.

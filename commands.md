@@ -10,35 +10,44 @@ nav_order: 10
 
 | Command | What it does |
 |---|---|
-| `/skipday` (or `/ready`) | Vote to skip the day to sunset (majority; daytime only). `/skipday cancel` withdraws, `/skipday status` shows votes. |
-| `/campaign start` | Start this stage's campaign wave early (not during an active Chud Night). |
-| `/crystal …` | `status` (position and HP), `give`, `here`, `tp`, `remove`. |
-| `/wave list`, `/wave status` | List the handcrafted waves; progress of a running wave. |
-| `/bag …` | Loot bag tests (section 8). |
-| `/kit …`, `/survival`, `/creative`, `/spectate`, `/heal` | Playtest helpers (open to everyone while we test). |
+| Right-click the crystal, or `/campaign` | The crystal menu: Skip day, Start campaign wave |
+| `/skipday` (or `/ready`) | Same as the Skip day button (daytime only; chuds arrive 5 s later; announced) |
+| `/campaign start` | Same as the Start campaign wave button |
+| `/crystal` | Crystal position, HP, under attack or regenerating |
+| `/emeralds` | Team Emerald balance |
+| `/bag odds <kind> [tier]` | What a bag can give |
+| `/wave list`, `/wave status` | The ten campaign waves; progress of the running one |
 
-**Server operators:**
+**Operators only:**
 
 | Command | What it does |
 |---|---|
-| `/start game` | Start the game: crystal at 0,0, everyone's spawn, Day 1. `/start game again` resets nights, difficulty and the crystal. |
-| `/cs book` | The **debug book**: click any mob to spawn it with its real AI, or ×5; last page has test tools. |
-| `/cs preset <name> [count]` | Spawn a preset at your position (list below). Test mobs stay until `/cs clear`. |
-| `/cs spawn <entity> [count] [role] [tool]` | Spawn any mob as a crystal-hunting test mob. Role: goon, sapper, bomber, brute, builder, caster, hunter_flyer, siege_flyer. Tool: none, pickaxe, axe, sword. |
-| `/cs status` | Night, stage, nights this stage, difficulty, chuds alive, kills. |
-| `/cs difficulty <d>`, `/cs stage <n>`, `/cs nights <n>` | Set Chud difficulty, stage (resets to its baseline) or the night count. |
-| `/cs campaign start`, `/cs clear` | Start the campaign wave; remove all chud and test mobs. |
-| `/skipday force` | Skip to sunset without a vote. |
-| `/crystal heal`, `/crystal sethp <1–2000>`, `/crystal invulnerable true` or `false` | Crystal test tools. |
-| `/wave <1–5>`, `/wave stop` | Run or stop a handcrafted wave as a **test wave**. |
-| `/pt …` | Old sandbox labs, eggs and showcase tools. |
+| `/start game [again]` | Start (or restart) the game: crystal at 0,0 on the bedrock pyramid, clears trees in the zone, survival for everyone, Day 1, emeralds 0 |
+| `/cs spawn <mob> [count] [difficulty] [elite]` | Test mobs with the real AI, aggro rules and abilities. Use the names from section 5; add `elite` for an Elite. Test mobs earn nothing. |
+| `/cs mobs [class]` | Lists every mob name by class |
+| `/cs book [difficulty]` | The debug book: a page per class, each mob with links to spawn one, five, or one Elite at that difficulty; tools on the last page |
+| `/cs clear` | Removes chud and test mobs |
+| `/cs status` | Night, stage, difficulty, tier, ring, pot, emeralds, jammed/silenced |
+| `/cs difficulty <d>`, `/cs stage <n>`, `/cs nights <n>` | Set the Chud difficulty, stage (also tier and ring) or nights this stage |
+| `/cs bloodmoon` | Make the next Chud Night a blood moon |
+| `/wave <n>`, `/wave stop` | Run or stop a test wave (no rewards) |
+| `/crystal heal`, `sethp <n>`, `invulnerable <true/false>`, `give`, `here`, `remove`, `tp` | Crystal tools |
+| `/emeralds set <n>` | Set the Team Emerald balance |
+| `/bag give <kind> [tier] [count] [players]`, `/bag sim <kind> <tier> <bags>` | Bag items; simulate openings |
+| `/kit …`, `/survival`, `/creative`, `/spectate`, `/heal` | Testing kits and game modes |
 
-**Presets** (`/cs preset <name>` or the debug book):
+**Spawning every mob type at a chosen difficulty**, elites included (run where you stand, near the crystal):
 
-| Page | Presets |
-|---|---|
-| Chud Night | zombie, spider, skeleton, creeper, sapper, husk, stray, builder, witch, sniper |
-| Wave mobs | vindicator, ravager, blaze, ghast, phantom, vex, pyromancer, cryomancer, pillager |
-| Bosses | siege_ram, invoker, monstrosity (with the fair, telegraphed AI) |
+```
+/cs spawn zombie 1 2.0            /cs spawn zombie 1 2.0 elite
+/cs spawn skeleton 1 2.0          /cs spawn skeleton 1 2.0 elite
+/cs spawn miner 1 2.0             /cs spawn wall_wrecker 1 2.0 elite
+/cs spawn creeper 1 2.0           /cs spawn ghast 1 2.0 elite
+/cs spawn builder 1 2.0           /cs spawn vindicator 1 2.0 elite
+/cs spawn witch 1 2.0             /cs spawn door_knight 1 2.0 elite
+/cs spawn enderman 1 2.0          /cs spawn phantom 1 2.0 elite
+/cs spawn sniper 1 2.0            /cs spawn jammer 1 2.0 elite
+/cs spawn dead_king 1 6.0
+```
 
-Snipers spawn 10 blocks further from the crystal than you, on their pillar. Flyers spawn in the air.
+Replace the name with any mob from the section 5 tables, the 2.0 with any difficulty from 0.1 to 50, and the count with up to 30. The debug book (`/cs book 3.5`) gives clickable links for every mob at once. Bosses have no Elite form.
