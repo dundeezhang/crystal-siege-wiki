@@ -44,7 +44,7 @@
             "**Failed night:** difficulty now **drops 0.1** (it used to rise), but never below the stage's starting difficulty. The night still counts toward the 15.",
             "**Failed campaign wave:** Chud difficulty resets to the **stage's starting difficulty** (1.0 at stage 1, 1.0 + 0.5 × (stage − 1) later) and the night count goes back to **1/15**.",
             "**Gentler warm-up:** spawn rate ×0.5 on the first night of a stage, ×0.65 on the second and ×0.8 on the third (it was ×0.8 and ×0.9). Easy, but someone still has to defend.",
-            "**Elite chance grows with the stage:** 5% + 1% per stage after the first (14% at stage 10). **Blood moons** multiply it by 4 (56% at stage 10).",
+            "**Elite chance grows with the stage:** 5% + 1% per stage after the first (14% at stage 10). **Blood moons** multiply **both** the elite and the jockey chance by 4 (56% each at stage 10).",
             "**Jockeys:** with the same chance, rolled separately, a second mob from the roster rides the spawned one. Each rolls its own elite chance, and killing one leaves the other. Riders are free (no spawn budget) but count toward the alive cap. Snipers and lurkers never pair. Campaign waves use their own stage."
           ]
         },
@@ -99,7 +99,7 @@
               ]
             },
             {
-              "text": "**Gate Pearls** (Goon 3%, Wave 8%, Elite 15%, Boss 20%): use one to open a gate 6 blocks ahead, day or night. Mobs from the pearl's tier come out and hunt players only, never the crystal. Clear them before the timer ends and everyone within 48 blocks gets the reward bag at the pearl's tier; if time runs out the rest vanish. Kills can drop Goon and Elite Bags but don't feed the night's pot. One gate at a time.",
+              "text": "**Gate Pearls** (Goon 3%, Wave 8%, Elite 15%, Boss 20%): use one to open a gate 6 blocks ahead, day or night. Mobs from the pearl's tier come out and hunt players only, never the crystal. Clear them before the timer ends and everyone within 48 blocks gets the reward bag at the pearl's tier; if time runs out the rest vanish. Elite and jockey chances follow the pearl's tier. Kills can drop Goon and Elite Bags but don't feed the night's pot. One gate at a time.",
               "items": [
                 "**Minor:** 12 mobs, 90 s, Wave Bag.",
                 "**Major:** 25 mobs (3 Elites), 150 s, Elite Bag.",

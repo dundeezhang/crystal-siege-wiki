@@ -21,7 +21,7 @@ Every night (13000 to 23000, about 8 minutes) is a Chud Night once the game has 
 2. **Team Emeralds:** 10 + 4 × stage (doubled on a blood moon).
 3. Traders restock.
 
-Bags from the pot are the current **tier** (stage 1 = Tier 1, after the first campaign wave Tier 2, …). Turret and trap kills count for the team but not for anyone's share.
+Bags from the pot are the current **tier** (stage 1 = Tier 1, after the first campaign wave Tier 2, …). Kill credit goes to whoever lands the **finishing blow**. Turret, trap and lava kills still add to the pot (more Goon Bags), but not to anyone's share.
 
 **If the crystal breaks,** the night fails at once and it becomes the next morning: the chuds retreat, the pot is lost (Goon and Elite Bags that dropped during the fight are yours to keep), the crystal loses 20% of its max HP and reforms at 30% of the new max (see [Crystal](crystal.md)), and difficulty drops 0.1.
 
