@@ -14,7 +14,7 @@ One handcrafted wave per stage, each ending with a boss. A wave starts from the 
 - **Stragglers** glow two minutes after the last group spawns.
 - **Bosses** show a health bar under the crystal's.
 
-**Win:** every participant gets **one Boss Bag**, plus a Wave Bag each and more by kills (players × ⌈wave ÷ 3⌉ extra Wave Bags, one Goon Bag per 10 kill points), and the team gets **40 + 40 × wave** Team Emeralds. Bags are the wave's tier (wave 1 = Tier 1). The stage advances: bag tier +1, spawn ring 8 blocks further out, Chud difficulty to the new baseline. Beating wave 10 wins the game; Chud Nights carry on at Tier 10.
+**Win:** every player online gets **one Boss Bag**; participants also get a Wave Bag each and more by kills (players × ⌈wave ÷ 3⌉ extra Wave Bags, one Goon Bag per 10 kill points), and the team gets **40 + 40 × wave** Team Emeralds. Bags are the wave's tier (wave 1 = Tier 1). The stage advances: bag tier +1, spawn ring 8 blocks further out, Chud difficulty to the new baseline. Beating wave 10 wins the game; Chud Nights carry on at Tier 10.
 
 **Loss:** the pot is lost, the crystal reforms at 90% of its HP at the start of the wave, and Chud difficulty drops to the stage's baseline.
 

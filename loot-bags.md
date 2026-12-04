@@ -15,8 +15,8 @@ nav_order: 9
 | **Goon Bag** | 2.5% chance from any kill during the fight (straight to the killer), and from the pot at dawn and after a campaign win (one per 12 or 10 kill points) |
 | **Wave Bag** | Only from completing a Chud Night or campaign wave: one each, plus more by difficulty and kills |
 | **Elite Bag** | **Only from killing Elites** (20% each). Never from completion rewards. |
-| **Boss Bag** | Only from winning a campaign wave: one per participant |
-| Any (rare) | Traders sometimes sell Goon, Wave or Elite Bags |
+| **Boss Bag** | Only from winning a campaign wave: one for every player online |
+| Goon Bags only | Traders sometimes sell Goon Bags (never Wave, Elite or Boss Bags) |
 
 Failing a night or wave voids its pot (Wave Bags and the pot's Goon Bags), but bags that dropped from kills during the fight are yours.
 
@@ -41,7 +41,7 @@ Every bag has a **tier**, the number of the next campaign wave: stage 1 gives Ti
 
 **Supply categories** (each roll picks one): building 26%, metals 18%, mod parts 10%, mob drops 9%, ammo 10%, enchanting 10%, **traps** 11% (dispensers, pistons, sticky pistons, observers, redstone, repeaters, tripwire hooks, pointed dripstone, cactus, campfires, cobwebs, magma, soul sand, lava and water buckets, hoppers, TNT), **workstations** 2% (crafting table, furnace, stonecutter, grindstone, smithing table, anvil, enchanting table, bookshelves, Apotheosis gem cutting, salvaging, reforging and augmenting tables, library, netherite upgrade template), **backpacks** 2% (the leather Traveler's Backpack, and its upgrades, the better ones rarer: crafting, furnace, smoker, stonecutter, tanks, anvil, pickup, refill, void, feeding, magnet, then iron, gold, diamond and netherite tier upgrades). No farming: seeds and animals are gone.
 
-**Defense kits** contain everything to use them at once (the first tier each can appear at is in brackets): spike traps, barbed wire, land mines, stakes, bombs (1); razor wire, claymores, a cannon with 16 cannonballs and 16 gunpowder (2); bouncing betties (3); a SecurityCraft sentry (4); an **IE gun turret** with a Creative Accumulator, Engineer's Hammer, screwdriver, lever and 48 bullets, an IMS (5); a chemical turret with power kit and 3 buckets of biodiesel (7); a tesla coil with power kit (8). The chat explains the setup when you get one.
+**Defense kits** contain everything to use them at once (the first tier each can appear at is in brackets): spike traps, a dispenser trap (2 dispensers, 48 arrows, tripwire hooks, string, redstone, a lever), barbed wire, land mines, stakes, bombs (1); razor wire, claymores, a cannon with 16 cannonballs and 16 gunpowder (2); bouncing betties (3); a SecurityCraft sentry (4); an **IE gun turret** with a Creative Accumulator, Engineer's Hammer, screwdriver, lever and 48 bullets, an IMS with 8 Bouncing Betties (5); a chemical turret with power kit and 3 buckets of biodiesel (7); a tesla coil with power kit (8). The chat explains the setup when you get one.
 
 ## Gear rarity in Goon and Wave Bags
 
@@ -74,5 +74,5 @@ Wave Bags (gear 60% of the time) by tier; Goon Bags roll like a Wave Bag one tie
 |---|---|
 | Common | 64 cobblestone 3, 32 logs 4, 32 stone bricks 5, 12 iron 8, 32 arrows 3, 16 bread 2, 8 XP bottles 6, 3 dispensers 6, 4 pistons 5 |
 | Uncommon | 2 diamonds 12, 4 ender pearls 10, an anvil 15, an enchanting table 20, 32 IE bullets 10, 8 steel 10, a lava bucket 6, a Goon Bag 15 |
-| Rare | 2 golden apples 20, 8 obsidian 25 (Tier 5+), a backpack 25, a Sigil of Socketing 20, a Wave Bag 40, a sentry 45 (Tier 4+), a totem 60 |
-| Very rare | a netherite ingot 90 (Tier 6+), an enchanted golden apple 100 (Tier 7+), an Elite Bag 120 |
+| Rare | 2 golden apples 20, 8 obsidian 25 (Tier 5+), a backpack 25, a Sigil of Socketing 20, a sentry 45 (Tier 4+), a totem 60 |
+| Very rare | a netherite ingot 90 (Tier 6+), an enchanted golden apple 100 (Tier 7+) |
