@@ -96,9 +96,7 @@ button { font: inherit; color: inherit; }
 .theme-switch button[aria-checked="true"] { background: var(--frame-active); color: var(--text); }
 .nav { margin-top: .75rem; flex: 1 0 auto; padding-bottom: 1.5rem; }
 /* theme switch pinned to the bottom of the sidebar */
-.sidebar-foot { position: sticky; bottom: 0; display: flex; align-items: center; justify-content: space-between; gap: .5rem;
-  margin: 0 -.75rem; padding: .75rem 1rem calc(.75rem + var(--frame-gap)); background: var(--frame); border-top: 1px solid var(--frame-border); }
-.sidebar-foot-label { font-size: .8125rem; color: var(--muted); }
+.sidebar-foot { position: sticky; bottom: 0; display: flex; align-items: center; margin: 0 -.75rem; padding: .75rem 1.25rem calc(.75rem + var(--frame-gap)); background: var(--frame); }
 .nav-group { margin: 1.5rem 0 .35rem; padding: 0 .65rem; font-size: .75rem; font-weight: 600; color: var(--muted); }
 .nav-group:first-child { margin-top: .25rem; }
 .nav-link { display: block; padding: .38rem .65rem; margin: 1px 0; border-radius: var(--r); color: var(--text-2); font-size: .875rem; line-height: 1.45; }
@@ -195,6 +193,7 @@ button { font: inherit; color: inherit; }
 .pager-link small { display: block; font-size: .8125rem; color: var(--muted); }
 .pager-link span { font-weight: 600; }
 .pager-next { text-align: right; grid-column: 2; }
+.pager-link:only-child { grid-column: 1 / -1; }  /* a lone Previous or Next card spans the row */
 .site-footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--border); font-size: .8125rem; color: var(--muted); }
 
 /* ---------- "On this page" ---------- */
