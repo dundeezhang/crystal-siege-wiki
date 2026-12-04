@@ -10,7 +10,7 @@
   "neoforge": "21.1.265",
   "java": "21",
   "serverBuild": "0.5.0",
-  "clientPack": "0.3.0",
+  "clientPack": "0.3.1",
   "liveSince": "December 4, 2026",
   "repo": "https://github.com/dundeezhang/crystal-siege-wiki",
   "mrpack": "{{repo}}/releases/download/v{{clientPack}}/Crystal-Siege-Playtest-{{clientPack}}.mrpack",

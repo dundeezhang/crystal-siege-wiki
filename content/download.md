@@ -1,6 +1,6 @@
 [Download pack {{clientPack}}]({{mrpack}}){button primary} [All releases]({{repo}}/releases){button}
 
-**Client pack 0.3.0**, required since server build 0.4.0 (Create and Create Big Cannons removed; the 0.2.0 pack can't join any more) · Minecraft 1.21.1 · NeoForge 21.1.265 · Java 21 · give the game **4 GB** of RAM · server `{{server}}` (whitelisted)
+**Client pack 0.3.1**: the same mods as 0.3.0, and it hides the Improved Mobs "Difficulty" number in the top-left corner. Updating from 0.3.0 is optional; 0.3.0 still joins. (0.3.0 has been required since server build 0.4.0, when Create and Create Big Cannons were removed; the 0.2.0 pack can't join.) · Minecraft 1.21.1 · NeoForge 21.1.265 · Java 21 · give the game **4 GB** of RAM · server `{{server}}` (whitelisted)
 
 The `.mrpack` is a 9 KB Modrinth modpack file. It contains no mods itself: your launcher downloads all 48 client mods from Modrinth and checks every file's hash, so you always get exactly the versions the server runs.
 
@@ -40,3 +40,5 @@ Each pack version gets a new release. Import the new file as a new instance (or 
 - `create-1.21.1-6.0.10.jar` (Create)
 
 Each release's notes list the mods it removes.
+
+**From 0.3.0 to 0.3.1** no mods change, so you don't need to update. To hide the difficulty number in your 0.3.0 instance instead: in game, **Mods → Improved Mobs → Config**, turn **Show Difficulty** off. Or open the instance's `config/improvedmobs/client.toml` and change `"Show Difficulty" = true` to `"Show Difficulty" = false`.

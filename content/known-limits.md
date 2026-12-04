@@ -24,4 +24,4 @@
 - **Siege hardness is for mobs and explosions only.** Your own mining speed is vanilla, so deepslate bricks and IE concrete don't take longer for you to break.
 - **Jammers and Hexers have no markers.** Their effect flickers on and off at random; find them in the spawn ring.
 - **Mob names** show when you look at a mob (and in Jade), not above every mob all the time.
-- **Client pack 0.3.0 is required** from this build on (Create and Create Big Cannons are gone); older clients can't join.
+- **Client pack 0.3.0 or 0.3.1 is required** (Create and Create Big Cannons are gone); older clients can't join. 0.3.1 only hides the Improved Mobs difficulty number.

@@ -2,6 +2,24 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "client-0.3.1",
+      "title": "Client pack 0.3.1",
+      "date": "2026-12-04",
+      "summary": [
+        "**Optional update:** client pack 0.3.0 still joins. Same mods; the only change is that the difficulty number in the top-left corner is hidden."
+      ],
+      "sections": [
+        {
+          "title": "Client pack 0.3.1",
+          "items": [
+            "Hides the Improved Mobs **difficulty display** (the \"Difficulty 2.1\" text in the top-left corner). The pack now includes `config/improvedmobs/client.toml` with `\"Show Difficulty\" = false`.",
+            "Every mod is the same file as in 0.3.0 (51 locked files, 48 client mods).",
+            "**Staying on 0.3.0?** Turn it off yourself: in game, **Mods → Improved Mobs → Config → Show Difficulty** off, or set `\"Show Difficulty\" = false` in `config/improvedmobs/client.toml`."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.5.0",
       "title": "Server build 0.5.0",
       "date": "2026-12-04",
