@@ -12,8 +12,8 @@ nav_order: 10
 |---|---|
 | `/skipday` (or `/ready`) | Vote to skip the day to sunset (majority; daytime only). `/skipday cancel` withdraws, `/skipday status` shows votes. |
 | `/campaign start` | Start this stage's campaign wave early (not during an active Chud Night). |
-| `/crystal …` | `status` (position and HP), `give`, `here`, `tp`, `remove`, `heal`, `sethp`, `invulnerable`. **All open to everyone while we test**, so please don't heal the crystal mid-fight. |
-| `/wave <1–5>`, `/wave stop`, `/wave status`, `/wave list` | Run a handcrafted wave as a **test wave** (open to everyone while we test). |
+| `/crystal …` | `status` (position and HP), `give`, `here`, `tp`, `remove`. |
+| `/wave list`, `/wave status` | List the handcrafted waves; progress of a running wave. |
 | `/bag …` | Loot bag tests (section 8). |
 | `/kit …`, `/survival`, `/creative`, `/spectate`, `/heal` | Playtest helpers (open to everyone while we test). |
 
@@ -29,6 +29,8 @@ nav_order: 10
 | `/cs difficulty <d>`, `/cs stage <n>`, `/cs nights <n>` | Set Chud difficulty, stage (resets to its baseline) or the night count. |
 | `/cs campaign start`, `/cs clear` | Start the campaign wave; remove all chud and test mobs. |
 | `/skipday force` | Skip to sunset without a vote. |
+| `/crystal heal`, `/crystal sethp <1–2000>`, `/crystal invulnerable true` or `false` | Crystal test tools. |
+| `/wave <1–5>`, `/wave stop` | Run or stop a handcrafted wave as a **test wave**. |
 | `/pt …` | Old sandbox labs, eggs and showcase tools. |
 
 **Presets** (`/cs preset <name>` or the debug book):

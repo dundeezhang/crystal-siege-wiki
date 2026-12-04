@@ -18,4 +18,4 @@ nav_order: 3
 | If it breaks on a Chud Night | The night fails: chuds retreat, no bags, and the crystal reforms at **90%** of the HP it had at nightfall. |
 | If it breaks on a campaign wave | The wave is lost; the crystal is restored and Chud difficulty resets to this stage's start. |
 
-**`/crystal` commands:** `status` (shows the block it's on), `give`, `here`, `tp`, `remove`, `heal`, `sethp <1–2000>`, `invulnerable <true|false>`.
+**`/crystal` commands:** `status` (shows the block it's on), `give`, `here`, `tp`, `remove`; operators also have `heal`, `sethp <1–2000>` and `invulnerable <true|false>`.

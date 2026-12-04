@@ -6,7 +6,7 @@ nav_order: 11
 # Planned, not built yet
 {: .no_toc }
 
-So you don't plan something that's already in, here's what's **live (0.3.5)** and what's still **planned**.
+So you don't plan something that's already in, here's what's **live (0.3.6)** and what's still **planned**.
 
 **Live:**
 
