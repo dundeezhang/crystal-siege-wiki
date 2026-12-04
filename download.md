@@ -41,3 +41,11 @@ Prefer not to wait? Install Prism Launcher and use the `.mrpack` above: it works
 ## Updating
 
 Each pack version gets a new release. Import the new file as a new instance (or profile) and copy over your own settings; the server needs the matching version.
+
+**Updated an existing instance instead?** Old mod files can stay behind, and the server then refuses you with *"Channel of mod … failed to connect: This channel is missing on the server side, but required on the client!"*. Click **Open Mods Folder** on that screen (or open the instance's `mods` folder) and delete every mod the current pack removed, then restart the game. From 0.2.0 to 0.3.0, delete these if present:
+
+- `ritchiesprojectilelib-2.1.2+mc.1.21.1-neoforge.jar` (Ritchie's Projectile Library)
+- `createbigcannons-5.11.7+mc.1.21.1.jar` (Create Big Cannons)
+- `create-1.21.1-6.0.10.jar` (Create)
+
+Each release's notes list the mods it removes.
