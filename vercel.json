@@ -4,6 +4,18 @@
   "installCommand": "npm ci --ignore-scripts",
   "buildCommand": "npm test && npm run build && node scripts/privacy-check.mjs content data out",
   "redirects": [
+    {
+      "source": "/:path(.*)",
+      "has": [{ "type": "host", "value": "crystal-siege-wiki.vercel.app" }],
+      "destination": "https://wiki.mc.dhz.app/:path",
+      "permanent": true
+    },
+    {
+      "source": "/:path(.*)",
+      "has": [{ "type": "host", "value": "crystal-siege-wiki-dundeezhangs-projects.vercel.app" }],
+      "destination": "https://wiki.mc.dhz.app/:path",
+      "permanent": true
+    },
     { "source": "/index.html", "destination": "/", "permanent": true },
     { "source": "/:page((?!404)[a-z0-9-]+).html", "destination": "/:page", "permanent": true }
   ]
