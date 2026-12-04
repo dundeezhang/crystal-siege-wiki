@@ -1,7 +1,7 @@
 # Crystal Siege wiki
 
 Player wiki for the Crystal Siege playtest pack. A static Next.js site hosted on Vercel; every push to `main`
-deploys. The old address (`dhz.app/crystal-siege-wiki`, GitHub Pages) now only redirects here and keeps serving the
+deploys to https://wiki.mc.dhz.app. The old address (`dhz.app/crystal-siege-wiki`, GitHub Pages) now only redirects here and keeps serving the
 server resource pack.
 
 ## Editing content
