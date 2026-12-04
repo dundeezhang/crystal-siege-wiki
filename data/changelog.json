@@ -20,10 +20,10 @@
             {
               "text": "**Crystal Keeper** (new villager, placed from a **Keeper Egg**): sells crystal max HP for Team Emeralds. Its shop uses End Crystal icons; hover for details.",
               "items": [
-                "**Reinforce:** +45 max HP at Tier 1 (×1.19 per tier, +216 at Tier 10) for 30 Team Emeralds; 3 per restock.",
+                "**Reinforce:** +45 max HP at Tier 1 (×1.19 per tier, +215 at Tier 10) for 30 Team Emeralds; 3 per restock.",
                 "**Amplify:** +5% of the current max HP, at the same HP-per-emerald rate; 2 per restock.",
                 "Buying max HP heals the crystal by the same amount. Stock refills at dawn and after a campaign wave.",
-                "The target is about **10,000 max HP by campaign wave 10** if the team spends roughly half its emeralds on the crystal. See [Crystal](crystal.md#crystal-keeper) for the recommended HP per wave."
+                "The target is about **10,000 max HP by campaign wave 10** if the team spends about a third of its emeralds on the crystal (half reaches about 15,000). See [Crystal](crystal.md#crystal-keeper) for the recommended HP per wave."
               ]
             },
             "**Keeper Eggs:** any egg from a bag is a Keeper Egg 35% of the time (otherwise a Trader Egg), and every campaign-wave win gives one to the player with the most kills."

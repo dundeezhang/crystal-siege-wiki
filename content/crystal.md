@@ -25,9 +25,9 @@ Its shop shows End Crystal icons; hover over one to see what it gives and costs.
 
 | Offer | What it gives | Price | Stock |
 |---|---|---|---|
-| **Reinforce** | +45 max HP at Tier 1, growing ×1.19 per tier (+216 at Tier 10) | 30 Team Emeralds | 3 |
+| **Reinforce** | +45 max HP at Tier 1, growing ×1.19 per tier (+215 at Tier 10) | 30 Team Emeralds | 3 |
 | **Amplify** | +5% of the current max HP | Same HP per emerald as Reinforce (1.5 HP per emerald at Tier 1, 7.2 at Tier 10), at least 10 | 2 |
 
-Buying max HP also heals the crystal by the same amount. **Recommended max HP** for each campaign wave, if the team puts about half its emeralds into the crystal: 500, 700, 975, 1,360, 1,900, 2,650, 3,700, 5,150, 7,200 and **10,000** for wave 10.
+Buying max HP also heals the crystal by the same amount. **Recommended max HP** for each campaign wave, if the team puts about a third of its emeralds into the crystal (half gets you to about 15,000 by wave 10): 500, 700, 975, 1,360, 1,900, 2,650, 3,700, 5,150, 7,200 and **10,000** for wave 10.
 
 Like Traders, a Keeper has a random name, wanders near where you placed it, can't be hurt by players and **can be killed by mobs**: Vexes hunt it through walls.
