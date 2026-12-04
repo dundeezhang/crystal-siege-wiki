@@ -80,7 +80,9 @@
           "items": [
             "**Siege hardness:** one wall block per tier, so a wall is easy to read: dirt 0.5 → oak 2 → cobblestone 3 → stone bricks 4.5 → **deepslate bricks 7** (new) → **IE concrete 11** (new) → obsidian 50 (elite miners only). Miners, wreckers, builders and explosions use these numbers; your own mining speed doesn't change.",
             "**Explosions** leave the stronger tiers standing at random: stone bricks 20%, deepslate bricks 50%, concrete 75%, obsidian always (except the core of an elite bomber's blast).",
-            "**Explosions work like vanilla TNT:** most blocks are deleted and some drop as items, turrets and sentries included. Items on the ground are destroyed by later explosions, fire and lava. **Loot bags on the ground can't be destroyed** and never despawn.",
+            "**Explosions work like vanilla mob explosions:** most ordinary blocks are deleted and some drop as items. Loot bags on the ground can't be destroyed and never despawn.",
+            "**Defense blocks always drop when a blast destroys them:** IE gun and chemical turrets, tesla coils, SecurityCraft mines, claymores, Bouncing Betties and IMS, dispensers, Supplementaries cannons, barbed and razor wire, spike traps and stakes. Pick them up before the next explosion, fire or lava destroys the item.",
+            "**IE turrets** only break in blasts of power 6 or more (elite creepers, elite demomen, ghasts); normal creepers can't break them.",
             "**Barbed wire and traps no longer wear out**, and turrets last until a mob or explosion breaks them.",
             "**Traders and Keepers** now get a random name and wander like villagers near where you placed them (they walk back if they stray more than 16 blocks)."
           ]

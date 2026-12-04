@@ -20,7 +20,9 @@ Each wall material has a **siege hardness**: how long miners take to dig it and 
 
 Stairs, slabs and walls of the same material count as that material in prebuilt designs (blueprints).
 
-**Explosions** work like vanilla TNT: most blocks in the blast are deleted and some drop as items, turrets and sentries included. Items on the ground are destroyed by later explosions, fire and lava. **Loot bags on the ground can't be destroyed and never despawn.**
+**Explosions** work like vanilla mob explosions for ordinary blocks: most are deleted and some drop as items. **Defense blocks from bag kits always drop** when a blast destroys them: IE gun and chemical turrets, tesla coils, SecurityCraft mines, claymores, Bouncing Betties and IMS, dispensers, Supplementaries cannons, barbed and razor wire, spike traps and stakes. Pick them up quickly: items on the ground are destroyed by the next explosion, fire or lava. **Loot bags on the ground can't be destroyed and never despawn.**
+
+**IE turrets are tough:** only blasts of power 6 or more break them (elite creepers, elite demomen, ghasts). A normal creeper can't.
 
 **Repairs:** Fill Balls patch craters and tunnels during the day, and Blueprints drop a finished wall or tower in one click (see [Loot bags](loot-bags.md#building-items)).
 
