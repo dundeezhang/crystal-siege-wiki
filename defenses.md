@@ -1,10 +1,12 @@
 ---
 title: Defenses
-nav_order: 6
+nav_order: 7
 ---
 
 # Defenses
 {: .no_toc }
+
+**Barbed wire wears out:** every half second a siege mob spends touching wire wears it by 1, shown as breaking cracks. At full wear the wire is destroyed with **no drop** and can't be repaired. Ivy wire lasts 40, iron 60, Immersive Engineering razor wire 100 (≈20 / 30 / 50 mob-seconds). Since wire also hurts the mobs, a block usually takes several mobs to wear out.
 
 `/kit defenses` holds almost everything here. **Not in the kit** (take from the creative tabs or EMI): SecurityCraft's Universal Block Modifier, Trophy System and Wire Cutters, and IE's Engineer's Screwdriver. **Test damage in survival against real wave mobs**; creative players are immune.
 
@@ -79,7 +81,7 @@ All hit every 2 ticks (~2 hits/s after hurt-immunity), are reduced by armor, **h
 | Item (id) | What it does | Needs | Setup steps | Gotchas | Vanilla combo idea |
 |---|---|---|---|---|---|
 | Spike Trap (`simply_traps:spike_trap`) | 2 damage | — | Floor, wall or ceiling | Hurts players | Under pointed dripstone |
-| Barbed Wire, iron / ivy (`circular_barbed_wire_iron`, `_ivy`) | 2 / 1 damage | — | Place | Slows mobs? (unverified) | Behind a magma strip |
+| Barbed Wire, iron / ivy (`circular_barbed_wire_iron`, `_ivy`) | 2 / 1 damage | — | Place | **Wears out** (60 / 40) and breaks with no drop; slows mobs? (unverified) | Behind a magma strip |
 | Stake / Stake Wall (`stake`, `stake_wall`) | 1 damage | — | Place | Slows mobs? (unverified) | Line a ditch |
 | Slime Trap (`slime_trap`) | Holds like a cobweb, no damage | — | In front of turrets or saws | — | Pair with saws |
 | Grass Trap (`grass_trap`) | Fake grass; vanishes 5 ticks after something steps on it | — | Over a 2+ deep pit | Single use | Pit of spikes, lava or crushers |

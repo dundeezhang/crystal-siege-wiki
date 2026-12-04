@@ -1,6 +1,6 @@
 ---
 title: Mob roster
-nav_order: 5
+nav_order: 6
 ---
 
 # Mob roster
@@ -8,12 +8,14 @@ nav_order: 5
 
 **Roles** (our code decides what each mob targets):
 
+- **Everyone fights back:** Chud Night, wave and test mobs that are hit by a player chase that player for 5 s while within 16 blocks, then return to the crystal.
 - **Goon:** walks at the crystal; can't dig. 15% of goon zombies are babies (fit through half-block gaps).
 - **Sapper:** zombie named "Sapper" with an iron pickaxe: an Improved Mobs digger, the **only role that breaks blocks**. Which blocks depends on the server's Improved Mobs whitelist (unverified).
-- **Bomber:** creeper walking at the crystal; the blast hurts the crystal and your walls.
+- **Bomber:** creeper walking at the crystal. It goes for any player within 5 blocks it can see, and when a wall has stopped it for 2 s it ignites against the wall (**wall breaker**).
+- **Builder:** zombie named "Builder" with cobblestone. When stuck it bridges a gap or trench ahead, or pillars up a wall in front of it (up to 32 blocks each).
 - **Brute:** vindicator or ravager walking at the crystal.
 - **Siege flyer:** blaze or ghast spawned 14 blocks up (ghasts 22), attacking the crystal over your walls.
-- **Sniper:** spawns ~52 blocks out on a **6-high mossy cobblestone pillar** (removed after the wave) and never moves. **1 s audible draw, then a shot every 4 s** at the nearest survival or adventure player it can see within 72 blocks, else the crystal. It needs line of sight, so a roof or wall hiding the crystal from the pillars stops crystal shots.
+- **Sniper:** in waves it spawns ~52 blocks out on a **6-high mossy cobblestone pillar**; on Chud Nights 56–68 blocks out on an **8-high** pillar. It never moves. **1 s audible draw, then a shot every 4 s** at the nearest survival or adventure player it can see within **96 blocks**, else the crystal. It needs line of sight, so a roof or wall hiding the crystal from the pillars stops crystal shots.
 - **Hunter flyer / Caster:** hunt the nearest survival or adventure player within 64 blocks, else the crystal.
 - **Boss:** walks at the crystal but keeps a player target once it has one. Always drops a bag.
 
@@ -39,4 +41,4 @@ nav_order: 5
 | `illagerinvasion:invoker` | Boss (W4) | **250** | **Immune to magic.** **Projectiles can't hurt it while its shield is up**, and they may break the shield. Fangs, 6-block knockback, teleports, summons 4 Surrendered. Its melee blinds. | Explosions, cannons, Tesla for the Surrendered / **melee** |
 | `cataclysm:netherite_monstrosity` | Boss (W5) | **600** | **Our fair AI:** a flame ring telegraph for **1.5 s** (it turns to soul fire just before impact), then a slam for **8 damage** to everything inside, then a **1.5 s punish window**. Targets the nearest survival player within 48 blocks, else the crystal. Armor 12. Cataclysm caps damage at 25 per hit. | Many small hits beat one big hit / leave the ring, punish the recovery |
 
-**Every other modded mob** (266 in total) can be spawned with `/pt eggs <mod>` or viewed with `/pt showcase <mod>`, and `/pt mobs <mod>` lists the ids. Mobs with no egg of their own get a gold-named allay egg that carries the id.
+**Testing mobs:** spawn eggs make ordinary mobs that ignore the crystal (its target is hidden). Use the **debug book** (`/cs book`) or `/cs preset <name>` instead: they spawn every mob above with its real Chud Night or wave AI (see Commands). Every other modded mob (266 in total) can still be spawned with `/pt eggs <mod>` or viewed with `/pt showcase <mod>`.

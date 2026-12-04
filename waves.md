@@ -1,10 +1,20 @@
 ---
-title: Waves
-nav_order: 4
+title: Campaign waves
+nav_order: 5
 ---
 
-# Waves
+# Campaign waves
 {: .no_toc }
+
+Campaign waves are the boss fights between stages. The five handcrafted waves below stand in for campaign waves 1–5 until the 10-wave campaign is built.
+
+- **Forced** after **15 Chud Nights** in a stage, at the next nightfall.
+- **Early:** anyone can start it with `/campaign start` (not during an active Chud Night).
+- **Night lock:** when it starts it becomes night and **stays night until the wave is won or lost**; then it jumps to the next morning.
+- **Win:** the next stage begins, and Chud difficulty jumps to that stage's baseline.
+- **Loss:** difficulty resets to this stage's baseline and the night count starts over. You keep everything that survived.
+- **Test waves:** operators can still run any wave with `/wave N`. The sidebar shows those as "Test wave", not "Campaign".
+
 
 **Wave rules:**
 
@@ -15,8 +25,9 @@ nav_order: 4
 - **Stragglers glow** once 2 minutes have passed since the last group's spawn time.
 - **Wave mobs never hurt each other** (arrows, creeper blasts, pyromancer fire).
 - **Win:** every wave mob is dead. Every **participant** gets their own reward bags plus their personal kill loot (section 7), and chat shows the time and the top crystal-damage sources.
-- **Participant:** within 100 blocks of the crystal and not spectating for at least half of the wave (creative counts in this sandbox).
-- **Fail:** the crystal reaches 0. Wave mobs are removed, the crystal is restored to full, and you retry with `/wave N`. Kill-loot progress from that attempt is still paid out; the clear rewards are not.
+- **Participant:** within 100 blocks of the crystal and not spectating for at least half of the wave.
+- **Fail:** the crystal reaches 0. Wave mobs are removed and the crystal is restored. Kill-loot progress from that attempt is still paid out; the clear rewards are not.
+- **Leftovers:** a won wave removes every mob it spawned, including snipers in unloaded chunks.
 
 **1 · First Contact** (38 enemies) · Reward: 2 Goon Bags
 

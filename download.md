@@ -6,7 +6,7 @@ nav_order: 1.5
 # Download the modpack
 {: .no_toc }
 
-**Version 0.2.0** · Minecraft 1.21.1 · NeoForge 21.1.265 · Java 21 · give the game **4 GB** of RAM · server `mc.dhz.app:28173` (whitelisted)
+**Client pack 0.2.0** (still current: the 0.3.x server changes need no client update) · Minecraft 1.21.1 · NeoForge 21.1.265 · Java 21 · give the game **4 GB** of RAM · server `mc.dhz.app:28173` (whitelisted)
 
 [Download Crystal-Siege-Playtest-0.2.0.mrpack](https://github.com/dundeezhang/crystal-siege-wiki/releases/download/v0.2.0/Crystal-Siege-Playtest-0.2.0.mrpack){: .btn .btn-primary }
 [All releases](https://github.com/dundeezhang/crystal-siege-wiki/releases){: .btn }

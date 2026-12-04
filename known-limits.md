@@ -1,19 +1,22 @@
 ---
 title: Known limits
-nav_order: 9
+nav_order: 12
 ---
 
 # Known limits
 {: .no_toc }
 
-- **Untested crystal and bag paths:** the builder never clicked these in game:
-  - right-click placing of the crystal item
-  - the right-click bag reel
-
-  `/crystal here` and `/bag open` were tested.
-- **Sniper arrows:** some fail to save when their chunk unloads (harmless).
-- **Personal loot** was simulated and the server runs it without errors, but a full wave payout with real players has not been watched yet.
-- **Improved Mobs skips Cataclysm and Traveler's Backpack mobs.** They get no Improved Mobs scaling or digging.
-- **Ferrous Wroughtnaut was removed from the waves.** Only hits from an attacker behind it hurt it, so automation is useless against it.
-- **Untuned numbers:** wave sizes, HP, rewards and odds are a first pass.
-- **The mod research was never playtested.** It covers the defense, weapon and mob details in sections 4–6, read from jar code, manuals and wikis.
+- **Untested with a real client:**
+  - Sidebar layout next to the minimap
+  - The build zone and bed-spawn lock
+  - Mobs fighting back against players
+  - Loot gear bases
+  - Right-click crystal placement
+  - The right-click bag reel
+- **Builders** were seen bridging a trench on the test server, but not yet climbing a wall.
+- **Barbed wire wear** is kept in memory; a server restart resets it.
+- **Seed:** the world is open plains for 192 blocks around 0,0, but the nearest forest is about 384 blocks away; bags supply wood after the start.
+- **Improved Mobs skips Cataclysm and Traveler's Backpack mobs.** They get no Improved Mobs digging.
+- **Ferrous Wroughtnaut is not used.** Only hits from behind hurt it, so automation can't.
+- **Untuned numbers:** night pressure, bag payouts, rewards and odds are first passes.
+- **The mod research was never playtested.** The defense, weapon and mob details in sections 5–7 come from jar code, manuals and wikis.

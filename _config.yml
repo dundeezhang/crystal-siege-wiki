@@ -1,10 +1,18 @@
 title: Crystal Siege wiki
-description: Co-op Minecraft wave defense — waves, mobs, defenses, weapons and loot.
+description: Co-op Minecraft base defense — Chud Nights, campaign waves, mobs, defenses, weapons and loot.
 remote_theme: just-the-docs/just-the-docs@v0.12.0
 plugins:
   - jekyll-remote-theme
 color_scheme: dark
 search_enabled: true
+search:
+  heading_level: 3
+  previews: 3
+  preview_words_before: 5
+  preview_words_after: 10
+  tokenizer_separator: /[\s/]+/
+  rel_url: true
+  button: true
 heading_anchors: true
 aux_links:
   "Playtest server: mc.dhz.app:28173":

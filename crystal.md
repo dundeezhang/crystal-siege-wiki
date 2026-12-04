@@ -8,15 +8,14 @@ nav_order: 3
 
 | | |
 |---|---|
-| HP | **2000** (`MAX_HP`). Starting a wave resets it to full. |
-| What hurts it | Only hits that have an attacker, or that are explosions. **Player damage never counts**, even a player's own arrows or explosions. Your own mines, cannon shells or turret bullets that are not credited to a player probably do count (unverified per device). |
-| Regen | After 10 s without damage it regains 2 HP/s. |
-| Boss bar | Pink "Siege Crystal x / 2000" for anyone within 96 blocks. It turns yellow at 50% and red at 20%. |
-| Pickup | Sneak and punch it (creative or survival) to get the item back. Not possible during a wave. One crystal per world. |
-| Saving | HP is saved to the world, so it survives restarts. |
+| Where | Placed at **0, 0** by `/start game`, on a **5×5 bedrock pad** (the rest of the ground stays breakable). |
+| HP | **2000**, saved with the world. |
+| Spawn point | Everyone respawns at the crystal; beds, respawn anchors and `/spawnpoint` can't set another spawn. Sleeping never skips a night. |
+| Build zone | No blocks or fluids within **3 blocks** of the crystal, sideways or above. Below is allowed. |
+| What hurts it | Hits that have an attacker, or explosions. **Player damage never counts**, even a player's own arrows or explosions. |
+| Regen | After 10 s without damage it regains 2 HP/s (under review, see Planned). |
+| Boss bar | Pink "Siege Crystal x / 2000" within 96 blocks; yellow at 50%, red at 20%. |
+| If it breaks on a Chud Night | The night fails: chuds retreat, no bags, and the crystal reforms at **90%** of the HP it had at nightfall. |
+| If it breaks on a campaign wave | The wave is lost; the crystal is restored and Chud difficulty resets to this stage's start. |
 
-**`/crystal` commands (everyone):**
-
-- `give`, `status`, `here`, `tp`
-- `remove`: returns the item; refused during a wave.
-- `heal`, `sethp <1–2000>`, `invulnerable <true|false>`
+**`/crystal` commands:** `status` (shows the block it's on), `give`, `here`, `tp`, `remove`, `heal`, `sethp <1–2000>`, `invulnerable <true|false>`.

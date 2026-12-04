@@ -1,12 +1,14 @@
 ---
 title: Weapons
-nav_order: 7
+nav_order: 8
 ---
 
 # Weapons
 {: .no_toc }
 
 ## Apotheosis (main late-game power)
+
+**Bag gear always gets a better base material at a higher rarity:** Common stone tools and leather armor, Uncommon iron weapons and chainmail, Rare iron, Epic diamond, Mythic netherite (bows, crossbows and shields from Uncommon up). Affixes come on top.
 
 Gear drops as **affix items** with a rarity, rolling random stats, effects, abilities and sockets. Loot bags are the main source (section 7), and 12% of naturally spawned monsters carry one.
 

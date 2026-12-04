@@ -1,30 +1,43 @@
 ---
 title: Loot bags
-nav_order: 8
+nav_order: 9
 ---
 
 # Loot bags
 {: .no_toc }
 
-| Bag | Gear chance | Rarity odds C / U / R / E / M | Material rolls | Gem | Spell item | Accessory | Defense part | Pity |
-|---|---|---|---|---|---|---|---|---|
-| Goon | 15% | 60 / 35 / 5 / 0 / 0 | 2 | 3% | 5% | 2% | 15% | none |
-| Wave | 65% | 25 / 45 / 25 / 5 / 0 | 3 | 12% | 15% | 8% | 35% | **Rare+** on the 6th bag without one |
-| Elite | 100% (+30% chance of a 2nd piece) | 0 / 15 / 55 / 27 / 3 | 4 | 35% | 30% | 25% | 60% | **Epic+** on the 5th |
-| Boss | 100% + a guaranteed 2nd piece | 0 / 0 / 40 / 52 / 8 | 5 | 70% | 50% | 50% | 100% | **Mythic** on the 6th |
+**Bags are the only source of materials after the start.** Chud Nights pay Goon and Wave Bags by kills (section 3); waves pay their reward bags plus personal kill loot (below).
 
-**What's inside:**
+| Bag | Gear chance | Rarity odds C / U / R / E / M | Supply stacks | Amounts | Waystone | Gem | Spell item | Accessory | Defense part | Pity |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Goon | 15% | 60 / 35 / 5 / 0 / 0 | food + 3 | ×1 | 2% | 3% | 5% | 2% | 15% | none |
+| Wave | 65% | 25 / 45 / 25 / 5 / 0 | food + 5 | ×1.5 | 6% | 12% | 15% | 8% | 35% | **Rare+** on the 6th bag without one |
+| Elite | 100% (+30% chance of a 2nd piece) | 0 / 15 / 55 / 27 / 3 | food + 7 | ×2 | 12% | 35% | 30% | 25% | 60% | **Epic+** on the 5th |
+| Boss | 100% + a guaranteed 2nd piece | 0 / 0 / 40 / 52 / 8 | food + 9 | ×3 | 15% | 70% | 50% | 50% | 100% | **Mythic** on the 6th |
 
-- **Gear** is a random Apotheosis affix item at the rolled rarity, built for your world tier.
+**Supply stacks** pick a category by these weights, then an item from it (higher bags unlock more):
+
+| Category | Goon / Wave / Elite / Boss | Items |
+|---|---|---|
+| Food (always 1) | — | Bread, baked potatoes, apples, cooked meat; golden carrots from Elite, golden apples in Boss |
+| Building | 30 / 22 / 15 / 10 | Cobblestone, stone, stone bricks, logs, planks, glass, wool, torches, ladders, chests, sand, gravel, dirt, clay; end stone, deepslate bricks and iron bars from Wave; obsidian from Elite |
+| Metals | 20 / 22 / 22 / 25 | Iron, copper, gold, coal, redstone, lapis, quartz, amethyst; diamonds from Wave; netherite scrap from Elite |
+| Mod parts | 10 / 16 / 20 / 20 | Andesite alloy, zinc, dried kelp, flax, rope, lead, aluminum, silver, nickel, coal coke, hemp, treated wood, copper wire; brass, steel, constantan, electrum, cast iron and bronze from Wave; more steel from Elite and Boss |
+| Mob drops | 15 / 12 / 10 / 10 | String, bones, gunpowder, leather, feathers, slime, ender pearls, spider eyes, ink, glowstone, nether wart; blaze rods and phantom membrane from Wave; ghast tears from Elite |
+| Farming | 12 / 8 / 5 / 5 | Seeds, carrots, potatoes, saplings, sugar cane, bone meal, pumpkin and melon seeds, bamboo, kelp, buckets, cow / sheep / chicken spawn eggs |
+| Ammo | 8 / 12 / 15 / 15 | Arrows, Casull bullets, powder charges, solid shot, cannonballs, fireworks, fire charges; buckshot, TNT and HE shells from Wave; HE bullets from Elite |
+| Enchanting | 5 / 8 / 13 / 15 | XP bottles, books, lapis, gem dust, scrap metal, arcane essence, blaze powder; timeworn fabric and socketing sigils from Wave; crystal shards and enhancement sigils from Elite; godforged pearls in Boss |
+
+**What else is inside:**
+
+- **Gear:** an Apotheosis affix item at the rolled rarity, on a base that matches the rarity (see Weapons).
 - **Gem:** a random Apotheosis gem.
-- **Spell item:** an Iron's ink (common to legendary), an upgrade orb, or a copper/iron/gold/diamond spellbook.
+- **Spell item:** an Iron's ink, upgrade orb or spellbook.
 - **Accessory:** a random Artifacts or Relics item.
-- **Defense part:** from the tier's pool:
-  - Goon: Simply Traps parts, mines, bombs, razor wire, solid shot.
-  - Wave (e.g.): claymores, bouncing betties, cage trap, Supplementaries cannon, HE and shrapnel shells, powder charges, Casull ammo.
-  - Elite (e.g.): Sentry, IMS, Protecto, Supplementaries cannon, HE shells, grapeshot, IE HE and buckshot ammo.
-  - Boss: IE gun turret, chemthrower turret, Tesla Coil, 2 Sentries, or a cannon mount.
-- **Materials** scale by tier: iron and Create alloys at Goon, up to netherite, totems and nether stars at Boss.
+- **Defense part:** traps, mines and bombs at Goon; claymores, cannons, shells at Wave; Sentry, IMS, Protecto at Elite; IE turrets, Tesla Coil or a cannon mount at Boss.
+- **Emeralds:** none (they're kept for the planned team currency).
+
+**Testing drop rates:** `/bag give <goon|wave|elite|boss> [count] [players]`, `/bag open <tier> [count]`, `/bag sim <tier> <bags>` (up to 100,000, no items), `/bag odds <tier>`, `/bag pity [reset]`, `/bag meters`.
 
 **Pity:**
 
@@ -47,7 +60,7 @@ nav_order: 8
 - `/bag odds <tier>`
 - `/bag pity [reset]`
 
-**Kill loot during a wave is personal:**
+**Campaign and test waves pay personal kill loot:**
 
 Nothing drops on the ground, so there is no racing for pickups and lava, saws or hoppers can't destroy bags. Kills by traps and turrets count the same as player kills.
 
