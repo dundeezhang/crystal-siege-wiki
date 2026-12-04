@@ -100,7 +100,7 @@
       if (cur === last) return;
       last = cur;
       links.forEach(function (a) { a.classList.toggle('active', a.getAttribute('data-target') === cur.id); });
-      if (current) current.textContent = '· ' + headingText(cur);
+      if (current) current.textContent = ' · ' + headingText(cur);
       var active = railLinks.filter(function (a) { return a.classList.contains('active'); })[0];
       if (active && rail.scrollHeight > rail.clientHeight) { // keep the highlighted entry visible inside the rail only
         var top = active.offsetTop - rail.offsetTop;
