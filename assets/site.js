@@ -13,13 +13,28 @@
   document.addEventListener('DOMContentLoaded', function () {
     $$('.shortcut').forEach(function (k) { k.textContent = isMac ? '⌘K' : 'Ctrl K'; });
 
-    // ---- theme
-    var themeBtn = $('.theme-button');
-    if (themeBtn) themeBtn.addEventListener('click', function () {
-      var next = root.dataset.theme === 'light' ? 'dark' : 'light';
-      root.dataset.theme = next;
-      try { localStorage.setItem('cs-theme', next); } catch (e) { /* private mode */ }
+    // ---- theme: System / Light / Dark (System follows the OS, live)
+    var media = window.matchMedia('(prefers-color-scheme: light)');
+    function applyTheme(pref) {
+      root.dataset.themePref = pref;
+      root.dataset.theme = pref === 'system' ? (media.matches ? 'light' : 'dark') : pref;
+      $$('[data-theme-choice]').forEach(function (b) {
+        b.setAttribute('aria-checked', b.getAttribute('data-theme-choice') === pref ? 'true' : 'false');
+      });
+    }
+    $$('[data-theme-choice]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var pref = b.getAttribute('data-theme-choice');
+        try { localStorage.setItem('cs-theme', pref); } catch (e) { /* private mode */ }
+        applyTheme(pref);
+      });
     });
+    var onScheme = function () { if (root.dataset.themePref === 'system') applyTheme('system'); };
+    if (media.addEventListener) media.addEventListener('change', onScheme); else if (media.addListener) media.addListener(onScheme);
+    applyTheme(root.dataset.themePref || 'system');
+
+    // The content panel is the scroll container (the window itself doesn't scroll).
+    var shell = $('#shell') || document.scrollingElement;
 
     // ---- mobile drawer
     var menuBtn = $('.menu-button'), scrim = $('.scrim');
@@ -60,10 +75,10 @@
     var last = null;
     function spy() {
       if (!heads.length || !tocLinks.length) return;
-      var topbar = parseFloat(getComputedStyle(root).fontSize) * 4;
-      var line = topbar + (mobileToc && mobileToc.offsetParent ? 70 : 30);
+      var bar = $('.topbar');
+      var line = shell.getBoundingClientRect().top + (bar ? bar.offsetHeight : 56) + (mobileToc && mobileToc.offsetParent ? 60 : 24);
       var cur = heads[0];
-      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) cur = heads[heads.length - 1];
+      if (shell.scrollTop + shell.clientHeight >= shell.scrollHeight - 4) cur = heads[heads.length - 1];
       else for (var i = 0; i < heads.length; i++) { if (heads[i].getBoundingClientRect().top <= line) cur = heads[i]; else break; }
       if (cur === last) return;
       last = cur;
@@ -71,7 +86,7 @@
       if (current) current.textContent = cur.textContent.replace(/^#/, '').trim();
     }
     var queued = false;
-    window.addEventListener('scroll', function () {
+    shell.addEventListener('scroll', function () {
       if (queued) return;
       queued = true;
       requestAnimationFrame(function () { queued = false; spy(); });

@@ -7,41 +7,31 @@
 <meta name="description" content="How a game starts, the day and night loop, and what the sidebar shows.">
 <meta name="color-scheme" content="dark light">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<script>try{var t=localStorage.getItem('cs-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
-<link rel="stylesheet" href="assets/site.css?v=7e899c3a53">
-<script src="assets/site.js?v=806311698c" defer></script>
+<script>(function(){var p='system';try{p=localStorage.getItem('cs-theme')||'system'}catch(e){}if(['system','light','dark'].indexOf(p)<0)p='system';var d=document.documentElement;d.dataset.themePref=p;d.dataset.theme=p==='system'?(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'):p})();</script>
+<link rel="stylesheet" href="assets/site.css?v=b02ad88607">
+<script src="assets/site.js?v=ffc5a7d8a6" defer></script>
 </head>
 <body data-page="quick-start">
 <a class="skip-link" href="#content">Skip to content</a>
 
-<header class="topbar">
-  <button class="icon-button menu-button" type="button" aria-label="Open navigation" aria-controls="sidebar" aria-expanded="false">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
-  </button>
-  <a class="brand" href="./">
-    <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4.5 9 12 22l7.5-13Z"/><path d="M4.5 9h15M12 2l-3 7 3 13 3-13Z"/></svg>
-    <span>Crystal Siege</span>
-  </a>
-  <div class="topbar-actions">
-    <button class="icon-button search-icon-button" type="button" data-open-search aria-label="Search">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-    </button>
-    <button class="chip" type="button" data-copy="mc.dhz.app:28173" title="Copy the server address">mc.dhz.app:28173</button>
-    <a class="topbar-link" href="https://github.com/dundeezhang/crystal-siege-wiki/releases">Releases</a>
-    <button class="icon-button theme-button" type="button" aria-label="Switch light or dark mode">
-      <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
-      <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
-    </button>
-    <a class="cta" href="download.html">Download</a>
-  </div>
-</header>
-
 <aside class="sidebar" id="sidebar" aria-label="Site">
-  <button class="search-box" type="button" data-open-search>
-    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-    <span>Search</span>
-    <kbd class="shortcut">⌘K</kbd>
-  </button>
+  <div class="sidebar-head">
+    <a class="brand" href="./">
+      <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4.5 9 12 22l7.5-13Z"/><path d="M4.5 9h15M12 2l-3 7 3 13 3-13Z"/></svg>
+      <span>Crystal Siege</span>
+    </a>
+    <div class="theme-switch" role="radiogroup" aria-label="Colour theme">
+      <button type="button" role="radio" data-theme-choice="system" aria-label="System theme" title="System">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
+      </button>
+      <button type="button" role="radio" data-theme-choice="light" aria-label="Light theme" title="Light">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+      <button type="button" role="radio" data-theme-choice="dark" aria-label="Dark theme" title="Dark">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
+      </button>
+    </div>
+  </div>
   <nav class="nav" aria-label="Pages">
     <p class="nav-group">Get started</p>
     <a class="nav-link" href="./">Home</a>
@@ -66,24 +56,45 @@
 </aside>
 <div class="scrim" hidden></div>
 
-<div class="page">
-  <main class="article" id="content">
-    <header class="article-header">
-      <p class="eyebrow">Get started</p>
-      <h1>Quick start</h1>
-      <p class="lede">How a game starts, the day and night loop, and what the sidebar shows.</p>
-    </header>
-    
-    <div class="prose">
+<div class="shell" id="shell">
+  <header class="topbar">
+    <div class="topbar-left">
+      <button class="icon-button menu-button" type="button" aria-label="Open navigation" aria-controls="sidebar" aria-expanded="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+      <a class="brand topbar-brand" href="./">
+        <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4.5 9 12 22l7.5-13Z"/><path d="M4.5 9h15M12 2l-3 7 3 13 3-13Z"/></svg>
+        <span>Crystal Siege</span>
+      </a>
+      <p class="crumbs">Get started<span class="sep">/</span><b>Quick start</b></p>
+    </div>
+    <button class="search-box" type="button" data-open-search aria-label="Search the wiki">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <span class="search-box-label">Search the wiki</span>
+      <kbd class="shortcut">⌘K</kbd>
+    </button>
+    <div class="topbar-right"><a class="button small primary" href="download.html">Download</a><a class="button small" href="https://github.com/dundeezhang/crystal-siege-wiki/releases">Releases</a></div>
+  </header>
+
+  <div class="layout">
+    <main class="article" id="content">
+      <header class="article-header">
+        <p class="eyebrow">Get started</p>
+        <h1>Quick start</h1>
+        <p class="lede">How a game starts, the day and night loop, and what the sidebar shows.</p>
+      </header>
+      
+      <div class="prose">
 
 <ul><li><strong>Join</strong> <code>mc.dhz.app:28173</code> (type the port) with <strong>client pack 0.3.0</strong>. It's survival: no structures, no natural hostile mobs (only Chud Nights and campaign waves spawn them), and you drop your items on death (they wait in a grave).</li><li><strong>Before the start</strong> everyone is in <strong>adventure mode</strong> and the clock is frozen at morning.</li><li><strong>Start:</strong> a server operator runs <code>/start game</code>. The Siege Crystal appears at <strong>0, 0</strong> on a bedrock pyramid, trees and plants around it are cleared, it becomes <strong>everyone's spawn point</strong> (beds can't change it), everyone switches to survival, and Day 1 begins.</li><li><strong>The loop:</strong><ol><li><strong>Day:</strong> build your base and open loot bags. When you're ready, right-click the crystal and press <strong>Skip day</strong>: chuds arrive 5 seconds later.</li><li><strong>Night:</strong> a <strong>Chud Night</strong>. Mobs stream from the red spawn ring at the crystal until dawn. Survive it for the pot (bags by kills) and Team Emeralds; difficulty rises by 0.1. One night in twenty is a <strong>blood moon</strong>.</li><li><strong>Campaign wave:</strong> start it from the crystal menu whenever the crystal isn't under attack, or it's forced after 15 Chud Nights. Ten handcrafted waves, each with a boss. Winning moves you to the next stage: better bags, a wider spawn ring.</li></ol></li><li><strong>Everything after the start comes from loot bags:</strong> blocks, metals, mod parts, mob drops, ammo, traps, workstations, backpacks, defenses and gear (see Loot bags). Mobs drop nothing.</li><li><strong>Team Emeralds</strong> are one shared balance for the whole team, spent at Traders.</li><li><strong>Sidebar:</strong> stage and nights, phase and timer, campaign countdown, Chud difficulty, blood moon, bag tier, crystal HP (green, yellow under attack, red under attack below 30%), Team Emeralds.</li><li><strong>Tab list:</strong> everyone's deaths.</li></ul>
 <p><strong>Tips:</strong></p>
 <ul><li>The 5×5×3 space around the crystal must stay empty; the level just below it (where the 3×3 bedrock pad is) is free, so you can floor the area.</li><li>Don't build in the <strong>red ring</strong>: mobs spawn there and nobody can place or break blocks inside it. Build inside it (your base) or beyond it.</li><li>Mobs head for the crystal but turn on you if you hit them close up or walk right next to them (section 5).</li><li>Kill <strong>Merchants</strong>, <strong>Jammers</strong> and <strong>Hexers</strong> fast: they drain emeralds, shut down your machines and silence your spells.</li></ul>
-    </div>
-    <nav class="pager" aria-label="Previous and next pages"><a class="pager-link pager-prev" href="download.html"><small>Previous</small><span>Download</span></a><a class="pager-link pager-next" href="changelog.html"><small>Next</small><span>Changelog</span></a></nav>
-    <footer class="site-footer">Unofficial fan project. Values are a first pass and change between builds.</footer>
-  </main>
-  
+      </div>
+      <nav class="pager" aria-label="Previous and next pages"><a class="pager-link pager-prev" href="download.html"><small>Previous</small><span>Download</span></a><a class="pager-link pager-next" href="changelog.html"><small>Next</small><span>Changelog</span></a></nav>
+      <footer class="site-footer">Unofficial fan project. Values are a first pass and change between builds.</footer>
+    </main>
+    
+  </div>
 </div>
 
 <div class="search-modal" hidden>
