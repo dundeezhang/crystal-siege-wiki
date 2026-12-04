@@ -18,6 +18,7 @@ Minecraft 1.21.1 NeoForge · server **mc.dhz.app:28173** · survival with real-g
 | Page | What's there |
 |---|---|
 | [Download](download.md) | Get the modpack for Prism, the Modrinth App or CurseForge |
+| [Changelog](changelog.md) | Every client pack and server build change, newest first |
 | [Quick start](quick-start.md) | How a game starts, the day/night loop, the sidebar |
 | [The Siege Crystal](crystal.md) | HP, regeneration, the crystal menu, build zone, bedrock pyramid, failure |
 | [Chud Nights](chud-nights.md) | Nightly hordes: difficulty, spawn ring, the pot, Team Emeralds, blood moons |
