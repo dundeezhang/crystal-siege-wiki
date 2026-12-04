@@ -37,7 +37,6 @@ A creeper, demoman or ghast blast **wrecks every defense within its reach**, and
 | Ghast fireball | under 1 block (a direct hit) |
 | Elite ghast fireball | about 2 blocks |
 
-
 ## Immersive Engineering
 
 **Power basics:**

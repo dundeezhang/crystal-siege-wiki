@@ -114,7 +114,7 @@
           "title": "Commands",
           "items": [
             "New for everyone: `/vote yes`, `/vote no`.",
-            "New for operators: `/fillball <material> [count]`, `/blueprint <design> <material> [count]`, `/gate give|open|close|status`."
+            "New for operators: `/fillball <material> [count]`, `/blueprint <design> <material> [count]`, `/gate give|open|close|status`, `/crystal setmax <hp>`, `/vote check` (prints the vote decision table), `/cs odds` (elite and jockey chances per tier), `/cs flicker <seconds>` (Jammer/Hexer flicker test) and `/cs explosions` (logs what each blast hits)."
           ]
         }
       ]

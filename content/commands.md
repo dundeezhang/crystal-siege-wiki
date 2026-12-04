@@ -24,7 +24,11 @@
 | `/cs difficulty <d>`, `/cs stage <n>`, `/cs nights <n>` | Set the Chud difficulty, stage (also tier and ring) or nights this stage |
 | `/cs bloodmoon` | Make the next Chud Night a blood moon |
 | `/wave <n>`, `/wave stop` | Run or stop a test wave (no rewards) |
-| `/crystal heal`, `sethp <n>`, `invulnerable <true/false>`, `give`, `here`, `remove`, `tp` | Crystal tools |
+| `/crystal heal`, `sethp <n>`, `setmax <hp>`, `invulnerable <true/false>`, `give`, `here`, `remove`, `tp` | Crystal tools (`setmax` sets the max HP) |
+| `/vote check` | Prints the vote decision table (who passes with how many accepts and declines) |
+| `/cs odds` | Elite and jockey chances per tier, normal and blood moon |
+| `/cs flicker <seconds>` | Samples the Jammer/Hexer flicker for that long; the result goes to the server log |
+| `/cs explosions` | Turns on or off logging of what each blast hits |
 | `/emeralds set <n>` | Set the Team Emerald balance |
 | `/bag give <kind> [tier] [count] [players]`, `/bag sim <kind> <tier> <bags>` | Bag items; simulate openings |
 | `/fillball <material> [count]` | Fill Balls (dirt, oak, cobblestone, stone_bricks, deepslate_bricks, concrete, obsidian) |
