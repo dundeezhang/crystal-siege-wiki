@@ -1,4 +1,4 @@
-**Defenses last until something breaks them.** Barbed wire and traps no longer wear out, and turrets have no upkeep: only a mob or an explosion destroys them. **Defusers** (section 5) are stronger to make up for it.
+**Defenses last until something breaks them.** Barbed wire and traps no longer wear out, and turrets have no upkeep: only a mob or a nearby explosion destroys them (see [Explosions and defenses](#explosions-and-defenses)). **Defusers** (section 5) are stronger to make up for it.
 
 In the real game these come from loot bags (section 8). **Defense kits** in bags contain everything needed to use the defense at once: a gun turret comes with a Creative Accumulator, an Engineer's Hammer, a screwdriver, a lever and 48 bullets; a cannon with cannonballs and gunpowder. Operators can still use `/kit defenses` to test. Creative players are immune to damage, so test in survival.
 
@@ -22,9 +22,21 @@ Stairs, slabs and walls of the same material count as that material in prebuilt 
 
 **Explosions** work like vanilla mob explosions for ordinary blocks: most are deleted and some drop as items. **Defense blocks from bag kits always drop** when a blast destroys them: IE gun and chemical turrets, tesla coils, SecurityCraft mines, claymores, Bouncing Betties and IMS, dispensers, Supplementaries cannons, barbed and razor wire, spike traps and stakes. Pick them up quickly: items on the ground are destroyed by the next explosion, fire or lava. **Loot bags on the ground can't be destroyed and never despawn.**
 
-**IE turrets are tough:** only blasts of power 6 or more break them (elite creepers, elite demomen, ghasts). A normal creeper can't.
-
 **Repairs:** Fill Balls patch craters and tunnels during the day, and Blueprints drop a finished wall or tower in one click (see [Loot bags](loot-bags.md#building-items)).
+
+### Explosions and defenses
+
+A creeper, demoman or ghast blast **wrecks every defense within its reach**, and any defense standing on or attached to a block the blast blows away. Wrecked defenses always drop. Grab them before the next blast or fire gets them.
+
+| Blast | Wrecks defenses within |
+|---|---|
+| Creeper | about 2 blocks |
+| Elite creeper | about 4 blocks |
+| Demoman | about 1.5 blocks |
+| Elite demoman | about 2.5 blocks |
+| Ghast fireball | under 1 block (a direct hit) |
+| Elite ghast fireball | about 2 blocks |
+
 
 ## Immersive Engineering
 

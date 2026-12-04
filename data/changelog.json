@@ -82,8 +82,8 @@
             "**Explosions** leave the stronger tiers standing at random: stone bricks 20%, deepslate bricks 50%, concrete 75%, obsidian always (except the core of an elite bomber's blast).",
             "**Explosions work like vanilla mob explosions:** most ordinary blocks are deleted and some drop as items. Loot bags on the ground can't be destroyed and never despawn.",
             "**Defense blocks always drop when a blast destroys them:** IE gun and chemical turrets, tesla coils, SecurityCraft mines, claymores, Bouncing Betties and IMS, dispensers, Supplementaries cannons, barbed and razor wire, spike traps and stakes. Pick them up before the next explosion, fire or lava destroys the item.",
-            "**IE turrets** only break in blasts of power 6 or more (elite creepers, elite demomen, ghasts); normal creepers can't break them.",
-            "**Barbed wire and traps no longer wear out**, and turrets last until a mob or explosion breaks them.",
+            "**Blasts wreck nearby defenses:** a creeper, demoman or ghast blast wrecks every defense within a couple of blocks (elites reach further: an elite creeper about 4), plus anything standing on or attached to ground it blows away.",
+            "**Barbed wire and traps no longer wear out**, and turrets last until a mob or a nearby blast wrecks them.",
             "**Traders and Keepers** now get a random name and wander like villagers near where you placed them (they walk back if they stray more than 16 blocks)."
           ]
         },
