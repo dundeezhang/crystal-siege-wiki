@@ -5,6 +5,7 @@
 - Bag opening, gear tiers and the Legendary/Mythic announcements (no player could open bags on the test server), Trader Eggs and purchases.
 - Elite visuals (size, gold names), the red ring particles, boss health bars, the crystal bar colours.
 - Bridge-egg ramps and aquifer water columns on real walls; defusers on real traps; jammers against real turrets.
+- The 0.5.0 additions with a real client: votes, the Crystal Keeper shop, Fill Balls, Blueprints and their preview, Gate Pearls, the new builders and the tunneler on real walls, jockeys.
 
 **Known limits of this build:**
 
@@ -14,10 +15,13 @@
 - **Taunting tanks can't force turrets to target them**; they soak half the damage aimed at mobs near them instead.
 - **Jammers** stop IE turrets and tesla coils, SecurityCraft sentries, pistons, dispensers and droppers anywhere in the world; other redstone (lamps, doors, TNT) still works. **Hexers** only block Iron's Spells, not Apotheosis or Relics abilities.
 - **Bosses use their own mod's AI** (only the Netherite Monstrosity has our fair version). Cataclysm bosses keep their built-in damage caps and drift back toward where they spawned.
-- **Elite brutes** ignore the Slowness effect, not cobwebs or soul sand.
-- **Merchants** that survive until dawn or the end of the wave keep what they drained.
-- **Kill credit** goes to the player who landed the killing blow; turret and trap kills count for the team pot but not for anyone's share.
+- **Elite brutes** break soul sand, cobwebs, honey, slime and weak traps in their way and cross water and lava, but sturdier Simply Traps blocks (hardness above 2) and everything else still stop them.
+- **Merchants** that survive until dawn or the end of the wave keep what they drained and vanish. The balance never goes below 0.
+- **Kill credit** goes to the player who landed the killing blow. Turret, trap and lava kills still add to the team pot (more Goon Bags at payout), but not to anyone's share weight.
 - **The bedrock pyramid** fills everything under the crystal down to the bottom of the world, 269 blocks wide at the bottom; ores and caves there are gone.
-- **The crystal's 500 HP** is a quarter of 0.3.x's 2,000. On the test server an undefended crystal lost about 360 HP in the first 70 seconds of a night, so night 1 needs real defending.
+- **The crystal starts at 500 max HP** and later stages hit it up to ×10.6 harder (bosses ×5 more). Without Crystal Keeper upgrades, late waves will break it fast.
+- **Blueprint previews are particle outlines,** not a full hologram of the blocks like Litematica; that needs a client mod.
+- **Siege hardness is for mobs and explosions only.** Your own mining speed is vanilla, so deepslate bricks and IE concrete don't take longer for you to break.
+- **Jammers and Hexers have no markers.** Their effect flickers on and off at random; find them in the spawn ring.
 - **Mob names** show when you look at a mob (and in Jade), not above every mob all the time.
 - **Client pack 0.3.0 is required** from this build on (Create and Create Big Cannons are gone); older clients can't join.

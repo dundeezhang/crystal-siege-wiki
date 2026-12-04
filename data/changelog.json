@@ -2,6 +2,124 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.5.0",
+      "title": "Server build 0.5.0",
+      "date": "2026-12-04",
+      "summary": [
+        "**Live since December 4, 2026 at 6:11 pm (Toronto time).** It's a server-only update: keep client pack 0.3.0, nothing to download."
+      ],
+      "sections": [
+        {
+          "title": "Siege Crystal",
+          "items": [
+            "**Max HP can now change.** It starts at 500. A failed Chud Night lowers it, and the new **Crystal Keeper** sells more.",
+            "**Failed Chud Night:** the night ends at once and it becomes the next morning. Max HP drops by 20% (it was 10% of current HP), never below 100, and the crystal reforms at **30% of the new max**. Example: 500 max becomes 400 max with 120 HP.",
+            "**Failed campaign wave:** it becomes the next morning, max HP stays the same, and the crystal reforms at **30% of max** (it was 90% of its HP when the wave began).",
+            "Regeneration is still 0.1% of **max** HP every 3 seconds while not under attack, so a bigger crystal heals faster. From morning to nightfall it regains 20% of max: 30% after a loss becomes about 50% by the next night if you don't skip the day.",
+            "**Later stages hit harder:** mob damage to the crystal is ×1.3 per stage after the first (×10.6 at stage 10). **Bosses** hit it 5× harder on top of that.",
+            {
+              "text": "**Crystal Keeper** (new villager, placed from a **Keeper Egg**): sells crystal max HP for Team Emeralds. Its shop uses End Crystal icons; hover for details.",
+              "items": [
+                "**Reinforce:** +45 max HP at Tier 1 (×1.19 per tier, +216 at Tier 10) for 30 Team Emeralds; 3 per restock.",
+                "**Amplify:** +5% of the current max HP, at the same HP-per-emerald rate; 2 per restock.",
+                "Buying max HP heals the crystal by the same amount. Stock refills at dawn and after a campaign wave.",
+                "The target is about **10,000 max HP by campaign wave 10** if the team spends roughly half its emeralds on the crystal. See [Crystal](crystal.md#crystal-keeper) for the recommended HP per wave."
+              ]
+            },
+            "**Keeper Eggs:** any egg from a bag is a Keeper Egg 35% of the time (otherwise a Trader Egg), and every campaign-wave win gives one to the player with the most kills."
+          ]
+        },
+        {
+          "title": "Votes",
+          "items": [
+            "**Skip day** and **Start campaign wave** (the crystal menu buttons, `/skipday`, `/ready`, `/campaign start`) now start a **vote**. Chat names who started it and shows clickable **[Accept]** and **[Decline]** (or `/vote yes` / `/vote no`). Your own vote counts as accept.",
+            "**Skip day** passes with at least half of the players online and at least 2 accepts; alone on the server, your vote is enough.",
+            "**Campaign wave** needs **everyone** online to accept.",
+            "A vote ends as soon as the result is certain, or fails after 30 seconds. One vote at a time. The campaign wave forced after 15 Chud Nights needs no vote."
+          ]
+        },
+        {
+          "title": "Chud Nights and campaign waves",
+          "items": [
+            "**Failed night:** difficulty now **drops 0.1** (it used to rise), but never below the stage's starting difficulty. The night still counts toward the 15.",
+            "**Failed campaign wave:** Chud difficulty resets to the **stage's starting difficulty** (1.0 at stage 1, 1.0 + 0.5 × (stage − 1) later) and the night count goes back to **1/15**.",
+            "**Gentler warm-up:** spawn rate ×0.5 on the first night of a stage, ×0.65 on the second and ×0.8 on the third (it was ×0.8 and ×0.9). Easy, but someone still has to defend.",
+            "**Elite chance grows with the stage:** 5% + 1% per stage after the first (14% at stage 10). **Blood moons** multiply **both** the elite and the jockey chance by 4 (56% each at stage 10).",
+            "**Jockeys:** with the same chance, rolled separately, a second mob from the roster rides the spawned one. Each rolls its own elite chance, and killing one leaves the other. Riders are free (no spawn budget) but count toward the alive cap. Snipers and lurkers never pair. Campaign waves use their own stage."
+          ]
+        },
+        {
+          "title": "Mobs",
+          "items": [
+            "**Names show only the class:** \"Miner\", \"Elite Lurker\" and so on. Merchants, Jammers and Hexers are \"Lurker\"; Wall Wreckers are \"Miner\". Bosses keep their names. Names still only show when you look at a mob.",
+            "**Merchant:** drains 1 Team Emerald every **5 s** (was 2 s) and deals no damage. Killing it pays a fixed **10 + 4 × stage**, however much it drained (it used to refund the drain plus 5 × stage). Unkilled Merchants keep what they drained and vanish at dawn or the end of the wave; your balance never goes below 0.",
+            "**Vex is now the trader killer:** it flies through walls to the nearest Trader or Crystal Keeper anywhere, and goes for players only when no villager is left.",
+            "**Mobs turn on Traders and Keepers** that come close, the same way they turn on players.",
+            {
+              "text": "**Builders:** all of them bridge gaps and pillar up walls, and each type has its own trick:",
+              "items": [
+                "**Builder** (zombie): the only one with **bridge eggs**.",
+                "**Plunderer:** builds a cobblestone **staircase** up a wall that other mobs use (60 s).",
+                "**Engineer:** raises a 3-wide, 2-high cobblestone **cover** facing a player within 24 blocks who can see it (20 s, every 15 s).",
+                "**New: Rigger** (zombie villager, from stage 2): hangs **ladders** on the wall that other mobs climb (60 s).",
+                "**Elite builders** build every 0.5 s once stuck (normal ones wait 2 s), up to 64 blocks (normal: 32)."
+              ]
+            },
+            "**New: Tunneler** (Miner, zombie with a shovel, from stage 2): digs down 2 blocks before a wall, tunnels under it and comes up near the crystal. Watch your floor.",
+            "**Elite Goons:** at most 8 summoned goons alive. After 10 s at the cap an elite stores a charge, and when the count drops below 8 it summons 4 more a second later (at most 11).",
+            "**Defusers** are stronger to make up for traps no longer wearing out: every 1 s (was 2 s), 8-block radius (was 5), 2 traps each time (Elites 4).",
+            "**Jammers and Hexers** no longer show particles, and their effect now **flickers** instead of being always on: off 25% of the time with one alive, 40% with two, 49% with three, never more than 62.5%. Both deal no damage.",
+            "**Lurkers stay in the spawn ring:** they walk back if they stray and are moved back if they get more than 8 blocks out. Damage-dealing lurkers (snipers, blazes, firecallers, railgunners) protect Jammers, Hexers and Merchants by first attacking players within 16 blocks of them.",
+            "**Elite Lurkers** dash 4–6 blocks along the ring about every 1.5 s while cloaked.",
+            "**Bosses** stay on you 3× longer, follow you twice as far, and no longer lose interest faster after hitting the crystal.",
+            "**Elite Brutes** break soul sand, soul soil, cobwebs, honey and slime blocks and weak traps, are immune to fire, move at full speed in water and push through water and lava."
+          ]
+        },
+        {
+          "title": "Walls, explosions and defenses",
+          "items": [
+            "**Siege hardness:** one wall block per tier, so a wall is easy to read: dirt 0.5 → oak 2 → cobblestone 3 → stone bricks 4.5 → **deepslate bricks 7** (new) → **IE concrete 11** (new) → obsidian 50 (elite miners only). Miners, wreckers, builders and explosions use these numbers; your own mining speed doesn't change.",
+            "**Explosions** leave the stronger tiers standing at random: stone bricks 20%, deepslate bricks 50%, concrete 75%, obsidian always (except the core of an elite bomber's blast).",
+            "**Explosions work like vanilla mob explosions:** most ordinary blocks are deleted and some drop as items. Loot bags on the ground can't be destroyed and never despawn.",
+            "**Defense blocks always drop when a blast destroys them:** IE gun and chemical turrets, tesla coils, SecurityCraft mines, claymores, Bouncing Betties and IMS, dispensers, Supplementaries cannons, barbed and razor wire, spike traps and stakes. Pick them up before the next explosion, fire or lava destroys the item.",
+            "**Blasts wreck nearby defenses:** a creeper, demoman or ghast blast wrecks every defense within a couple of blocks (elites reach further: an elite creeper about 4), plus anything standing on or attached to ground it blows away.",
+            "**Barbed wire and traps no longer wear out**, and turrets last until a mob or a nearby blast wrecks them.",
+            "**Traders and Keepers** now get a random name and wander like villagers near where you placed them (they walk back if they stray more than 16 blocks)."
+          ]
+        },
+        {
+          "title": "Loot bags and new items",
+          "items": [
+            "Bags are the only **viable** source of materials: you can still gather by hand, but it's slow and weak by comparison.",
+            "Building supplies are now one block per hardness tier (dirt, oak, cobblestone, stone bricks, deepslate bricks, IE concrete, obsidian). Stone, sand, gravel, polished blackstone bricks, crying obsidian and leaded concrete are gone from bags.",
+            "**Fill Balls** (Goon 15%, Wave 30%, Elite 40%, Boss 50% of bags; 4–16 per pack): throw one into a crater, miner hole or tunnel to fill up to 16 blocks with its material (dirt up to obsidian; stronger is rarer). Daytime only: at night the throw is refused and you keep the ball. They never replace your blocks or fill the crystal zone.",
+            {
+              "text": "**Blueprints** (Goon 5%, Wave 15%, Elite 25%, Boss 35%): right-click a block to place a finished build instantly, in front of you and facing the way you look, materials included. Hold one to see a particle outline (white = placed, red = blocked). They work day or night, even on top of mobs, never replace your blocks, bedrock or the crystal zone, and need at least half their blocks to fit.",
+              "items": [
+                "Designs: Wall, Thick Wall, Tower (with ladder and platform), Pillbox, and Gate Wall (iron door with a lever on each side).",
+                "Materials: cobblestone, stone bricks, deepslate bricks, concrete, obsidian (stronger is rarer and needs a higher tier)."
+              ]
+            },
+            {
+              "text": "**Gate Pearls** (Goon 3%, Wave 8%, Elite 15%, Boss 20%): use one to open a gate 6 blocks ahead, day or night. Mobs from the pearl's tier come out and hunt players only, never the crystal. Clear them before the timer ends and everyone within 48 blocks gets the reward bag at the pearl's tier; if time runs out the rest vanish. Elite and jockey chances follow the pearl's tier. Kills can drop Goon and Elite Bags but don't feed the night's pot. One gate at a time.",
+              "items": [
+                "**Minor:** 12 mobs, 90 s, Wave Bag.",
+                "**Major:** 25 mobs (3 Elites), 150 s, Elite Bag.",
+                "**Grand:** 40 mobs (6 Elites and an Elite Brute captain), 240 s, Boss Bag."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Commands",
+          "items": [
+            "New for everyone: `/vote yes`, `/vote no`.",
+            "New for operators: `/fillball <material> [count]`, `/blueprint <design> <material> [count]`, `/gate give|open|close|status`, `/crystal setmax <hp>`, `/vote check` (prints the vote decision table), `/cs odds` (elite and jockey chances per tier), `/cs flicker <seconds>` (Jammer/Hexer flicker test) and `/cs explosions` (logs what each blast hits)."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.4.1",
       "title": "Server build 0.4.1",
       "date": "2026-12-04",

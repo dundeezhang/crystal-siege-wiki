@@ -1,18 +1,33 @@
 | | |
 |---|---|
-| Health | **500** |
+| Health | Starts at **500 max HP**. Max HP changes during the game: a failed Chud Night lowers it, and the **Crystal Keeper** sells more (below). The sidebar and health bar show current / max. |
 | Under attack | From its first hit until 10 seconds pass without a hit. An orange chat message announces each new attack. |
-| Regeneration | While **not** under attack: 0.1% of max HP (0.5) every 3 seconds, so a full 10-minute day restores 20% (100 HP). It runs on real time: skipping the day doesn't regenerate the skipped time. It also regenerates during Chud Nights and campaign waves whenever it isn't being hit, and pauses while nobody is online. |
+| Regeneration | While **not** under attack: 0.1% of max HP every 3 seconds (0.5 HP at 500 max), so morning to nightfall restores **20% of max HP**. After a failure the crystal is back at 30%, so it reaches about **50%** by the next night if nobody skips the day. It runs on real time: skipping the day doesn't regenerate the skipped time. It also regenerates during Chud Nights and campaign waves whenever it isn't being hit, and pauses while nobody is online. |
 | Health bar | Green when full or regenerating, yellow under attack, red under attack below 30%. Boss bars appear under it. |
 | Hits | Every hit shows damage hearts, a red burst and sparks on the crystal, and plays a crystal-crack sound. The sound is lower, with breaking glass, below 30% HP. The health bar updates on each hit. |
-| What damages it | Hits from mobs (melee, arrows, spells) and explosions. Players can't damage it. |
+| What damages it | Hits from mobs (melee, arrows, spells) and explosions. Players can't damage it. Mobs hit it harder at later stages (×1.3 per stage after the first: ×10.6 at stage 10), and **bosses hit it 5× harder** on top. |
 | Spawn point | Everyone respawns at the crystal; beds, anchors and `/spawnpoint` are blocked. |
 | No-build zone | 5×5 wide, 3 high, from the crystal's level up. No blocks or fluids. The level below is free. Trees and plants there are removed at the start. |
 | Bedrock pyramid | The crystal sits on a 3×3 bedrock pad, with 5×5 under it, then 7×7, and so on to the bottom of the world (269 wide at the bottom). Explosions can never leave a pit the melee mobs can't reach. You can't dig below your base's centre. |
-| Chud Night failure | The crystal reforms at **90% of its HP at nightfall**; the night's pot is lost. |
-| Campaign wave failure | It reforms at **90% of its HP when the wave began**; the pot is lost and difficulty drops to the stage's baseline. |
+| Chud Night failure | The night ends at once and it becomes the **next morning**. Max HP drops by **20%** (never below 100), and the crystal reforms at **30% of the new max**: 500 max becomes 400 max with 120 HP. The night's pot is lost. |
+| Campaign wave failure | It becomes the next morning. Max HP **doesn't** change; the crystal reforms at **30% of max**. The pot is lost, Chud difficulty drops to the stage's starting value and the stage's night count restarts at 1/15. |
 
-**The crystal menu** (right-click the crystal, or `/campaign`) is a chest screen with two buttons. It's closed to everyone while a campaign wave runs.
+**The crystal menu** (right-click the crystal, or `/campaign`) is a chest screen with two buttons. It's closed to everyone while a campaign wave runs. Both buttons **start a vote** (see [Votes](waves.md#votes)).
 
-- **Skip day:** daytime only. Jumps the clock so the chuds start spawning **5 seconds** later. Everyone sees who skipped. `/skipday` does the same.
-- **Start campaign wave N:** only while the crystal is **not under attack** (full, or regenerating). It works in the middle of a Chud Night too: that night's chuds are removed (no rewards for the night). A **10-second countdown** with titles follows, and everyone sees who started it.
+- **Skip day:** daytime only. If the vote passes, the clock jumps so the chuds start spawning **5 seconds** later. `/skipday` and `/ready` start the same vote.
+- **Start campaign wave N:** only while the crystal is **not under attack** (full, or regenerating). It works in the middle of a Chud Night too: that night's chuds are removed (no rewards for the night). If the vote passes, a **10-second countdown** with titles follows.
+
+## Crystal Keeper
+
+The Crystal Keeper is a villager who sells the crystal **max HP** for Team Emeralds. Place one with a **Keeper Egg** (right-click a block). Keeper Eggs come from loot bags (an egg in a bag is a Keeper Egg 35% of the time, otherwise a Trader Egg), and every campaign-wave win gives one to the player with the most kills.
+
+Its shop shows End Crystal icons; hover over one to see what it gives and costs. Prices and amounts use the current bag tier, and both offers restock at dawn and after a campaign wave.
+
+| Offer | What it gives | Price | Stock |
+|---|---|---|---|
+| **Reinforce** | +45 max HP at Tier 1, growing ×1.19 per tier (+216 at Tier 10) | 30 Team Emeralds | 3 |
+| **Amplify** | +5% of the current max HP | Same HP per emerald as Reinforce (1.5 HP per emerald at Tier 1, 7.2 at Tier 10), at least 10 | 2 |
+
+Buying max HP also heals the crystal by the same amount. **Recommended max HP** for each campaign wave, if the team puts about half its emeralds into the crystal: 500, 700, 975, 1,360, 1,900, 2,650, 3,700, 5,150, 7,200 and **10,000** for wave 10.
+
+Like Traders, a Keeper has a random name, wanders near where you placed it, can't be hurt by players and **can be killed by mobs**: Vexes hunt it through walls.
