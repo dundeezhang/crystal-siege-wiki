@@ -24,7 +24,7 @@ Campaign waves are the boss fights between stages. The five handcrafted waves be
 - **At most 100 wave mobs are alive at once.** The rest queue, and the boss bar shows "(N incoming)".
 - **Stragglers glow** once 2 minutes have passed since the last group's spawn time.
 - **Wave mobs never hurt each other** (arrows, creeper blasts, pyromancer fire).
-- **Win:** every wave mob is dead. Every **participant** gets their own reward bags plus their personal kill loot (section 7), and chat shows the time and the top crystal-damage sources.
+- **Win:** every wave mob is dead. Every **participant** gets their own reward bags plus their personal kill loot (section 8), and chat shows the time and the top crystal-damage sources.
 - **Participant:** within 100 blocks of the crystal and not spectating for at least half of the wave.
 - **Fail:** the crystal reaches 0. Wave mobs are removed and the crystal is restored. Kill-loot progress from that attempt is still paid out; the clear rewards are not.
 - **Leftovers:** a won wave removes every mob it spawned, including snipers in unloaded chunks.

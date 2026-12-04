@@ -10,16 +10,16 @@ nav_order: 6
 
 - **Everyone fights back:** Chud Night, wave and test mobs that are hit by a player chase that player for 5 s while within 16 blocks, then return to the crystal.
 - **Goon:** walks at the crystal; can't dig. 15% of goon zombies are babies (fit through half-block gaps).
-- **Sapper:** zombie named "Sapper" with an iron pickaxe: an Improved Mobs digger, the **only role that breaks blocks**. Which blocks depends on the server's Improved Mobs whitelist (unverified).
+- **Sapper:** zombie named "Sapper" with an iron pickaxe: an Improved Mobs digger. It can dig only the whitelisted blocks: cobblestone, stone, stone bricks, planks, logs, glass and glass panes, fence gates, wooden doors, wool and end stone. Other blocks (bricks, deepslate, obsidian, concrete…) stop it. Creeper blasts and bosses break blocks too, and builders place them.
 - **Bomber:** creeper walking at the crystal. It goes for any player within 5 blocks it can see, and when a wall has stopped it for 2 s it ignites against the wall (**wall breaker**).
 - **Builder:** zombie named "Builder" with cobblestone. When stuck it bridges a gap or trench ahead, or pillars up a wall in front of it (up to 32 blocks each).
 - **Brute:** vindicator or ravager walking at the crystal.
 - **Siege flyer:** blaze or ghast spawned 14 blocks up (ghasts 22), attacking the crystal over your walls.
 - **Sniper:** in waves it spawns ~52 blocks out on a **6-high mossy cobblestone pillar**; on Chud Nights 56–68 blocks out on an **8-high** pillar. It never moves. **1 s audible draw, then a shot every 4 s** at the nearest survival or adventure player it can see within **96 blocks**, else the crystal. It needs line of sight, so a roof or wall hiding the crystal from the pillars stops crystal shots.
 - **Hunter flyer / Caster:** hunt the nearest survival or adventure player within 64 blocks, else the crystal.
-- **Boss:** walks at the crystal but keeps a player target once it has one. Always drops a bag.
+- **Boss:** walks at the crystal but keeps a player target once it has one. Every participant gets a bag for each boss kill (section 8).
 
-**HP** is the base default. Improved Mobs can scale HP and damage up for everything except Cataclysm mobs (growth rate unverified), and Apotheosis World Tiers add armor (section 6).
+**HP** is the base default. Chud Night mobs get +15% HP and +10% damage per 1.0 difficulty above 1 (section 3). Improved Mobs adds gear with its own slowly rising difficulty (everything except Cataclysm mobs), and Apotheosis World Tiers add armor (section 7).
 
 | Mob (id) | Wave role | HP | Abilities | Best counter: automation / player |
 |---|---|---|---|---|
