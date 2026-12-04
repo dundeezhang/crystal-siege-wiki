@@ -13,6 +13,10 @@ Every change to the playtest, newest first. There are two version numbers:
 
 Pack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.
 
+## Server build 0.4.1 (December 4, 2026)
+- **Hits on the crystal now show.** Each hit gives off damage hearts, a red burst and crit sparks, and plays a crystal-crack sound. The sound is lower and adds breaking glass below 30% HP. The health bar updates on every hit instead of every half second.
+- The world was rolled back to the fresh 0.4.0 start (before the first wave 1 attempt), and the game was started again.
+
 ## Server build 0.4.0 + client pack 0.3.0 (December 4, 2026)
 
 **You must update to client pack 0.3.0.** The 0.2.0 pack can't join any more. If you update an existing instance, delete the leftover mods listed on the [Download](download.md#updating) page. When you join, accept the server resource pack: it only adds the name of the Legendary rarity.

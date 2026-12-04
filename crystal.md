@@ -12,6 +12,7 @@ nav_order: 3
 | Under attack | From its first hit until 10 seconds pass without a hit. An orange chat message announces each new attack. |
 | Regeneration | While **not** under attack: 0.1% of max HP (0.5) every 3 seconds, so a full 10-minute day restores 20% (100 HP). It runs on real time: skipping the day doesn't regenerate the skipped time. It also regenerates during Chud Nights and campaign waves whenever it isn't being hit, and pauses while nobody is online. |
 | Health bar | Green when full or regenerating, yellow under attack, red under attack below 30%. Boss bars appear under it. |
+| Hits | Every hit shows damage hearts, a red burst and sparks on the crystal, and plays a crystal-crack sound. The sound is lower, with breaking glass, below 30% HP. The health bar updates on each hit. |
 | What damages it | Hits from mobs (melee, arrows, spells) and explosions. Players can't damage it. |
 | Spawn point | Everyone respawns at the crystal; beds, anchors and `/spawnpoint` are blocked. |
 | No-build zone | 5×5 wide, 3 high, from the crystal's level up. No blocks or fluids. The level below is free. Trees and plants there are removed at the start. |
