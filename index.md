@@ -9,11 +9,11 @@ nav_order: 1
 A co-op Minecraft base-defense modpack in development: build a real base around the **Siege Crystal** at 0,0, hold it through **Chud Nights**, and beat a boss **campaign wave** every stage. After the very start, everything you use comes from loot bags.
 {: .fs-5 .fw-300 }
 
-**Playtest server:** `mc.dhz.app:28173` (type the port) · Minecraft 1.21.1 · NeoForge 21.1.265 · whitelisted, survival · server build 0.3.4 (client pack 0.2.0 still matches)
+**Playtest server:** `mc.dhz.app:28173` (type the port) · Minecraft 1.21.1 · NeoForge 21.1.265 · whitelisted, survival · server build 0.3.5 (client pack 0.2.0 still matches)
 
 **Search:** use the search box at the top of every page, or the floating search button, to find any mob, item, command or rule.
 
-Minecraft 1.21.1 NeoForge · server **mc.dhz.app:28173** · survival with real-game rules · updated 2026-12-04 for playtest **0.3.4**. Crystal, Chud Nights, waves, bags and commands come from the playtest mod's source and were checked on a test server; mod details come from unplaytested jar research. "(unverified)" marks guesses.
+Minecraft 1.21.1 NeoForge · server **mc.dhz.app:28173** · survival with real-game rules · updated 2026-12-04 for playtest **0.3.5**. Crystal, Chud Nights, waves, bags and commands come from the playtest mod's source and were checked on a test server; mod details come from unplaytested jar research. "(unverified)" marks guesses.
 
 | Page | What's there |
 |---|---|

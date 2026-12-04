@@ -17,6 +17,7 @@ Every night after `/start game` is a **Chud Night**. A big title shows **Chud Ni
   - **1 + ⌊(difficulty − 1) ÷ 0.5⌋ Wave Bags.**
 - **Difficulty** starts at **1.0** and rises **0.1 after every Chud Night**. It's an indicator, not an exact multiplier. Each campaign stage starts at its own baseline (1.0 for stage 1, +0.5 per stage).
 - **Restarts:** a restart in the middle of a night resumes it ("Chud Night N resumes").
+- **Empty server:** while nobody is online the clock stops (and no chuds spawn), so nights never pass without you. It starts again when someone joins; a night in progress just continues.
 - **Skipping the day:** `/skipday` (or `/ready`) is a majority vote. It works only in the daytime, and jumps to **sunset**, so night still falls normally about 50 seconds later. It can't skip a night.
 
 **How hard it gets:**

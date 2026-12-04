@@ -6,11 +6,11 @@ nav_order: 11
 # Planned, not built yet
 {: .no_toc }
 
-So you don't plan something that's already in, here's what's **live (0.3.4)** and what's still **planned**.
+So you don't plan something that's already in, here's what's **live (0.3.5)** and what's still **planned**.
 
 **Live:**
 
-- **Game flow:** `/start game`, Chud Nights with warm-up, difficulty, dawn bags and failure, resume after restart, `/skipday`.
+- **Game flow:** `/start game`, Chud Nights with warm-up, difficulty, dawn bags and failure, resume after restart, clock paused while the server is empty, `/skipday`.
 - **Campaign:** forced after 15 nights, `/campaign start`, night lock.
 - **Crystal:** spawn point, build zone, bedrock pad, no passive regen.
 - **Mob behaviour:** retaliation, wall-breaking creepers, builders, snipers from night 6, harder night scaling, barbed wire durability.
