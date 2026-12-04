@@ -14,6 +14,8 @@ search:
   rel_url: true
   button: true
 heading_anchors: true
+back_to_top: true
+back_to_top_text: "Back to top"
 aux_links:
   "Playtest server: mc.dhz.app:28173":
     - "#"
