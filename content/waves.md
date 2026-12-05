@@ -1,7 +1,7 @@
 One handcrafted wave per stage, each ending with a boss. A wave starts from the crystal menu after **every** player online votes yes (any time the crystal isn't under attack), or by itself, with no vote, on the night after the 15th Chud Night of the stage. It stays night until the wave is won or lost; the crystal menu is closed meanwhile.
 
 - **Groups** arrive on a schedule. Five seconds before each, a raid horn and a portal cloud mark where in the ring it will appear, and the Commander names notable groups and their compass direction.
-- **Difficulty:** wave mobs use the wave's own difficulty, **1.5 for wave 1, +0.5 per wave** (wave 10 = 6.0). Elite and jockey chances follow the wave's tier: 1% per tier (10% at wave 10).
+- **Difficulty:** campaign wave n plays at **n.05** (wave 1 at 1.05, wave 10 at 10.05) on the same curve as Chud Nights (see [Chud Nights](chud-nights.md)). Elite and jockey chances follow the wave's tier: 1% per tier (10% at wave 10).
 - **Cap:** at most 100 wave mobs alive; the rest queue.
 - **Stragglers** glow two minutes after the last group spawns.
 - **Bosses** show a health bar under the crystal's.
@@ -10,7 +10,7 @@ One handcrafted wave per stage, each ending with a boss. A wave starts from the 
 
 **Win:** every player online gets **one Boss Bag**; participants also get a Wave Bag each and more by kills (players × ⌈wave ÷ 3⌉ extra Wave Bags, one Goon Bag per 10 kill points), the team gets **40 + 40 × wave** Team Emeralds, and the player with the most kills gets a **Keeper Egg**. Bags are the wave's tier (wave 1 = Tier 1). The stage advances: bag tier +1, spawn ring 8 blocks further out, Chud difficulty to the new baseline. Beating wave 10 wins the game; Chud Nights carry on at Tier 10.
 
-**Loss:** it becomes the next morning and the pot is lost. The crystal keeps its max HP and reforms at **30% of max**. Chud difficulty resets to the **stage's starting difficulty** (1.0 at stage 1, 1.0 + 0.5 × (stage − 1) later) and the night count goes back to **1/15**.
+**Loss:** it becomes the next morning and the pot is lost. The crystal keeps its max HP and reforms at **30% of max**. Chud difficulty goes back to **X.00** of your tier (for example 3.07 → 3.00) and the night count goes back to **1/15**.
 
 | # | Wave | Boss | Enemies | What's new |
 |---|---|---|---|---|

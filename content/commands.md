@@ -21,7 +21,7 @@
 | `/cs book [difficulty]` | The debug book: a page per class, each mob with links to spawn one, five, or one Elite at that difficulty; tools on the last page |
 | `/cs clear` | Removes chud and test mobs |
 | `/cs status` | Night, stage, difficulty, tier, ring, pot, emeralds, jammed/silenced |
-| `/cs difficulty <d>`, `/cs stage <n>`, `/cs nights <n>` | Set the Chud difficulty, stage (also tier and ring) or nights this stage |
+| `/cs difficulty <1.00–10.15>`, `/cs stage <n>`, `/cs nights <n>` | Set the Chud difficulty (tier and night steps), stage (also tier and ring) or nights this stage |
 | `/cs bloodmoon` | Make the next Chud Night a blood moon |
 | `/wave <n>`, `/wave stop` | Run or stop a test wave (no rewards) |
 | `/crystal heal`, `sethp <n>`, `setmax <hp>`, `invulnerable <true/false>`, `give`, `here`, `remove`, `tp` | Crystal tools (`setmax` sets the max HP) |
@@ -51,4 +51,4 @@
 /cs spawn dead_king 1 6.0
 ```
 
-Replace the name with any mob from the section 5 tables, the 2.0 with any difficulty from 0.1 to 50, and the count with up to 30. The debug book (`/cs book 3.5`) gives clickable links for every mob at once. Bosses have no Elite form.
+Replace the name with any mob from the section 5 tables, the 2.0 with any difficulty from 1.00 to 10.15, and the count with up to 30. The debug book (`/cs book 3.05`) gives clickable links for every mob at once. Bosses have no Elite form.

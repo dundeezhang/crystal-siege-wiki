@@ -11,7 +11,7 @@
 | No-build zone | 5×5 wide, 3 high, from the crystal's level up. No blocks or fluids: placing one there (or in the red spawn ring) is refused and you keep the block. The level below is free. Trees and plants there are removed at the start. |
 | Bedrock pyramid | The crystal sits on a 3×3 bedrock pad, with 5×5 under it, then 7×7, and so on to the bottom of the world (269 wide at the bottom). Explosions can never leave a pit the melee mobs can't reach. You can't dig below your base's centre. |
 | Chud Night failure | The night ends at once and it becomes the **next morning**. Max HP drops by **20%** (never below 100), and the crystal reforms at **30% of the new max**: 500 max becomes 400 max with 120 HP. The night's pot is lost. |
-| Campaign wave failure | It becomes the next morning. Max HP **doesn't** change; the crystal reforms at **30% of max**. The pot is lost, Chud difficulty drops to the stage's starting value and the stage's night count restarts at 1/15. |
+| Campaign wave failure | It becomes the next morning. Max HP **doesn't** change; the crystal reforms at **30% of max**. The pot is lost, Chud difficulty goes back to X.00 of the tier and the stage's night count restarts at 1/15. |
 
 **The crystal menu** (right-click the crystal, or `/campaign`) is a chest screen with two buttons. It's closed to everyone while a campaign wave runs. Both buttons **start a vote** (see [Votes](waves.md#votes)).
 
