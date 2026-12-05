@@ -7,6 +7,7 @@
 - Bridge-egg ramps and aquifer water columns on real walls; defusers on real traps; jammers against real turrets.
 - The 0.5.0 additions with a real client: votes, the Crystal Keeper shop, Fill Balls, Blueprints and their preview, Gate Pearls, the new builders and the tunneler on real walls, jockeys.
 - The grave accessory re-equip (0.6.2, refined in 0.6.3) hasn't been tested with a real client.
+- Arrow Towers and Frost Golems haven't been tested in a real night with players.
 
 **Known limits of this build:**
 
