@@ -2,6 +2,46 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.5.2",
+      "title": "Server build 0.5.2",
+      "date": "2026-12-04",
+      "summary": [
+        "**Live since December 4, 2026 at 8:23 pm (Toronto time).** Server-only update: client pack 0.3.0 or 0.3.1 both work. The 5-minute first night applies from the next game start."
+      ],
+      "sections": [
+        {
+          "title": "Mobs",
+          "items": [
+            "**Elite and jockey chance is now 1% per tier** in Chud Nights, campaign waves and gates: 1% at tier 1 up to 10% at tier 10 (it was 5% + 1% per tier). A blood moon still multiplies it by 4: 40% at tier 10.",
+            "**Elites announce themselves:** an ominous trial-spawner sound plays where an elite appears, audible about 48 blocks away. A group of elites sounds once.",
+            "**Tunnelers:** tall ones no longer get stuck in their own tunnels."
+          ]
+        },
+        {
+          "title": "Chud Nights and campaign waves",
+          "items": [
+            "**The first Chud Night comes 5 minutes after the game starts** (it was about 10).",
+            "**Campaign wave started during a Chud Night:** that night ends right away: its chuds vanish, with no rewards and no penalty. It still counts as a night and doesn't come back. When the wave ends, won or lost, it's the next morning. Losing still reforms the crystal at 30% of max HP (max unchanged)."
+          ]
+        },
+        {
+          "title": "Siege Crystal",
+          "items": [
+            "**The crystal's sheep** is visible with its wool again and can't be sheared. It baas and flashes red when the crystal is hit.",
+            "**Arrows no longer get stuck in the crystal** and keep damaging it: a projectile hits the crystal once and disappears. Leftover arrows, fireballs and other projectiles are cleared at dawn, at the end of every campaign wave and when a gate closes. Your own thrown tridents stay.",
+            "**Restricted areas:** placing a block in the crystal's clear zone or the red spawn ring is refused, and you keep the block (before, it was lost)."
+          ]
+        },
+        {
+          "title": "Loot and gear",
+          "items": [
+            "**Apotheosis gear shows its stats right away** (no more \"Unidentified\").",
+            "**The bag-drop message names the bag** (it said \"Air\")."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.5.1",
       "title": "Server build 0.5.1",
       "date": "2026-12-04",

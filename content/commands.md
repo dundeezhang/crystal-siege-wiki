@@ -15,7 +15,7 @@
 
 | Command | What it does |
 |---|---|
-| `/start game [again]` | Start (or restart) the game: crystal at 0,0 on the bedrock pyramid, clears trees in the zone, survival for everyone, Day 1, emeralds 0 |
+| `/start game [again]` | Start (or restart) the game: crystal at 0,0 on the bedrock pyramid, clears trees in the zone, survival for everyone, Day 1 (first night in 5 minutes), emeralds 0 |
 | `/cs spawn <mob> [count] [difficulty] [elite]` | Test mobs with the real AI, aggro rules and abilities. Use the names from section 5; add `elite` for an Elite. Test mobs earn nothing. |
 | `/cs mobs [class]` | Lists every mob name by class |
 | `/cs book [difficulty]` | The debug book: a page per class, each mob with links to spawn one, five, or one Elite at that difficulty; tools on the last page |
