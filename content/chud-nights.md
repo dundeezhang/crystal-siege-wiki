@@ -1,4 +1,4 @@
-Every night (13000 to 23000, about 8 minutes) is a Chud Night once the game has started. Mobs spawn continuously in the **spawn ring** and walk at the crystal. Spawning stops a little before dawn; at dawn every remaining chud vanishes.
+Every night (13000 to 23000, about 8 minutes) is a Chud Night once the game has started. The first one comes **5 minutes** after `/start game`. Mobs spawn continuously in the **spawn ring** and walk at the crystal. Spawning stops a little before dawn; at dawn every remaining chud vanishes.
 
 **Difficulty** starts at **1.0**. It rises **0.1** after a night you survive and drops **0.1** after a night you fail, but never below the stage's starting difficulty. It resets to the stage's starting difficulty when a stage starts or a campaign wave is lost. Starting difficulty: stage 1 = 1.0, +0.5 per stage (stage 10 = 5.5). The night count (k/15) advances whether you win or lose; a lost campaign wave sets it back to 1/15.
 
@@ -8,7 +8,7 @@ Every night (13000 to 23000, about 8 minutes) is a Chud Night once the game has 
 | Mob costs | 0.5 (maggot) to 18 (giant brutes); see the roster |
 | Alive cap | 30 on the first night of a stage, +10 per night, up to 80 |
 | Stats | +15% health and +10% damage per 1.0 difficulty above 1 |
-| Elites | **5% + 1% per stage** after the first (14% at stage 10); ×4 on a blood moon (56% at stage 10) |
+| Elites | **1% per tier** (1% at tier 1, 10% at tier 10); ×4 on a blood moon (40% at tier 10). You hear an ominous trial-spawner sound where an elite appears, up to about 48 blocks away (once per group). |
 | Jockeys | Same chance, rolled separately: a second mob from the roster rides the spawned one (each rolls its own elite chance). The rider costs no budget but counts toward the alive cap. Killing one leaves the other. Snipers and lurkers never pair. |
 | Roster | Stage 1 opens with zombies, skeletons and spiders; maggots and husks join on night 3, miners and creepers on night 2, builders on 4, witches on 5, snipers on 6, merchants on 8. Every later stage adds its own mobs from the first night (section 5). |
 | Empty server | The clock stops while nobody is online, so nights don't pass unattended. |
@@ -27,4 +27,4 @@ Bags from the pot are the current **tier** (stage 1 = Tier 1, after the first ca
 
 ## Blood moon
 
-Each Chud Night has a **5%** chance to be a blood moon: a large BLOOD MOON title, a chat announcement and a sidebar line. **Elite and jockey chances are ×4** (20% each at stage 1, 56% at stage 10), so expect Elite Bags from kills. Surviving pays the normal pot plus **double Team Emeralds**. The moon itself stays white (see Known limits).
+Each Chud Night has a **5%** chance to be a blood moon: a large BLOOD MOON title, a chat announcement and a sidebar line. **Elite and jockey chances are ×4** (4% each at tier 1, 40% at tier 10), so expect Elite Bags from kills. Surviving pays the normal pot plus **double Team Emeralds**. The moon itself stays white (see Known limits).
