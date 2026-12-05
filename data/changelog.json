@@ -6,7 +6,7 @@
       "title": "Server build 0.6.0",
       "date": "2026-12-04",
       "summary": [
-        "**Not live yet: this goes live at the next server restart.** Server-only update: client pack 0.3.0 or 0.3.1 both work."
+        "**Live since December 4, 2026 at 8:40 pm (Toronto time).** Server-only update: client pack 0.3.0 or 0.3.1 both work."
       ],
       "sections": [
         {
@@ -17,7 +17,7 @@
             "**Mobs use the number for real**, on one curve to 10.15: spawn budget ×(1 + 0.25 × (tier − 1)) × (1 + 0.02 × steps), health ×(1 + 0.10 × (tier − 1) + 0.005 × steps), damage ×(1 + 0.08 × (tier − 1) + 0.004 × steps). Each tier is matched to the gear and defenses its bags give. See [Chud Nights](chud-nights.md) for the table.",
             "**Night 1 (1.00)** is built for four players with stone swords: about 90 mobs over the night, 1–2 alive at a time if you keep up, 0–3 elites, vanilla Hard damage, no mob gear.",
             "**Improved Mobs' own difficulty**, which gave mobs gear as days passed, is held at 0: this curve is the only scaling.",
-            "**Wave Bags at dawn:** each participant gets tier + night steps ÷ 5 (1 at 1.00, 4 at 1.15, 13 at 10.15).",
+            "**Wave Bags at dawn:** the pot holds tier + night steps ÷ 5 Wave Bags per participant (rounded down: 1 at 1.00, 4 at 1.15, 13 at 10.15). Everyone gets one; the rest are dealt by kill points.",
             "**Campaign wave n plays at n.05** (wave 1 at 1.05, wave 10 at 10.05). Bosses scale the same way from their own base HP (wave 10 boss ×1.925 health).",
             "The current game's difficulty converts to the new notation automatically."
           ]

@@ -4,7 +4,7 @@ Every night (13000 to 23000, about 8 minutes) is a Chud Night once the game has 
 
 Difficulty drives the mobs directly, on one curve from 1.00 to 10.15. **Night 1 (1.00)** is built so four players with stone swords can clear it comfortably: about 90 mobs over the night, 1–2 alive at a time if you keep up, 0–3 elites, vanilla Hard damage and no mob gear. Each tier is matched to the gear and defenses that tier's bags give. Improved Mobs' own difficulty (which used to give mobs gear as days passed) is held at 0, so this curve is the only scaling.
 
-| Shown | Spawn budget | Mob health | Mob damage | Wave Bags each | Gear the tier assumes |
+| Shown | Spawn budget | Mob health | Mob damage | Wave Bags per participant | Gear the tier assumes |
 |---|---|---|---|---|---|
 | 1.00 | ×1.00 | ×1.000 | ×1.000 | 1 | stone sword, leather/chain, spikes and wire |
 | 1.15 | ×1.30 | ×1.075 | ×1.060 | 4 | |
@@ -28,7 +28,7 @@ Difficulty drives the mobs directly, on one curve from 1.00 to 10.15. **Night 1 
 
 **Dawn, if the crystal survived:**
 
-1. **The pot pays out.** Each player who was within 100 blocks of the crystal for at least half the night is a participant and gets **tier + night steps ÷ 5** Wave Bags (rounded down): 1 at 1.00, 4 at 1.15, 13 at 10.15. **Goon Bags**, one per 12 kill points (a kill is 1 point, an elite 3; the remainder carries to the next night), are dealt one at a time to a random participant, weighted by their kill points + 2, so whoever kills more tends to get more.
+1. **The pot pays out.** Each player who was within 100 blocks of the crystal for at least half the night is a participant. The pot holds **tier + night steps ÷ 5** Wave Bags per participant (rounded down: 1 at 1.00, 4 at 1.15, 13 at 10.15): everyone gets one, and the rest are dealt by kill points. **Goon Bags**, one per 12 kill points (a kill is 1 point, an elite 3; the remainder carries to the next night), are dealt one at a time to a random participant, weighted by their kill points + 2, so whoever kills more tends to get more.
 2. **Team Emeralds:** 10 + 4 × stage (doubled on a blood moon).
 3. Traders restock.
 
