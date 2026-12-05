@@ -10,7 +10,7 @@
 | `/crystal menu` | Opens the crystal menu |
 | `/crystal tp` | Teleports you to the crystal |
 | `/emeralds` | Team Emerald balance |
-| `/bag odds <kind> [tier]` | What a bag can give |
+| `/bag odds <kind> [tier]` | What a bag can give (Trader Egg and Keeper Egg chances listed separately) |
 | `/wave list`, `/wave status` | The ten campaign waves; progress of the running one |
 
 **Operators only:**

@@ -2,6 +2,32 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.6.3",
+      "title": "Server build 0.6.3",
+      "date": "2026-12-04",
+      "summary": [
+        "**Not live yet: this goes live at the next server restart.** Server-only update: client pack 0.3.0 or 0.3.1 both work."
+      ],
+      "sections": [
+        {
+          "title": "Changes",
+          "items": [
+            "**Blood moon:** the announcement now shows the real Elite chance for your tier (4× the usual: 4% at tier 1, up to 40% at tier 10).",
+            "**Jammers and Hexers:** wave warnings now say they make machines and spells cut out on and off while they live, rather than switching them off.",
+            "**`/bag odds`:** shows Trader Egg and Keeper Egg chances separately.",
+            "**Graves:** if an accessory's slot is already taken, it goes to your inventory, or stays in the grave if your inventory is full; nothing is ever lost."
+          ]
+        },
+        {
+          "title": "Fixes",
+          "items": [
+            "The operator debug book spawned mobs at the wrong difficulty for numbers like 3.05.",
+            "Blueprints and Fill Balls could build inside the red spawn ring. Blueprints now skip ring blocks (and still need half their blocks to fit); Fill Balls never fill it."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.6.2",
       "title": "Server build 0.6.2",
       "date": "2026-12-04",

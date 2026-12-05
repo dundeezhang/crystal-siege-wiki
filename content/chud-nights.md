@@ -39,4 +39,4 @@ Bags from the pot are the current **tier** (stage 1 = Tier 1, after the first ca
 
 ## Blood moon
 
-Each Chud Night has a **5%** chance to be a blood moon: a large BLOOD MOON title, a chat announcement and a sidebar line. **Elite and jockey chances are ×4** (4% each at tier 1, 40% at tier 10), so expect Elite Bags from kills. Surviving pays the normal pot plus **double Team Emeralds**. The moon itself stays white (see Known limits).
+Each Chud Night has a **5%** chance to be a blood moon: a large BLOOD MOON title, a chat announcement (with the Elite chance for your tier) and a sidebar line. **Elite and jockey chances are ×4** (4% each at tier 1, 40% at tier 10), so expect Elite Bags from kills. Surviving pays the normal pot plus **double Team Emeralds**. The moon itself stays white (see Known limits).
