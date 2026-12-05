@@ -19,7 +19,7 @@
         {
           "title": "Fixes",
           "items": [
-            "**Digging mobs plan their routes in small pieces** across several ticks, so they find a route reliably without slowing the server."
+            "Digging mobs now work out their route over several ticks instead of all at once, so they find their route reliably right after a restart and on busy nights, without slowing the server."
           ]
         }
       ]
