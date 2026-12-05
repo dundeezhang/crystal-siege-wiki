@@ -40,12 +40,12 @@ Every bag has a **tier**, the number of the next campaign wave: stage 1 gives Ti
 
 ## Building items
 
-**Fill Balls** are throwable snowballs, each with one material: dirt, oak, cobblestone, stone bricks (Tier 2+), deepslate bricks (3+), concrete (4+) or obsidian (5+); the stronger ones are rarer. Throw one into a crater, miner hole or tunnel and it fills up to **16** open spots where it lands (air, plants, snow, water or lava), lowest first, within 3 blocks sideways and never above the impact. It never replaces your blocks or touches the crystal zone. A ball that finds nothing to fill drops back as an item.
+**Fill Balls** are throwable snowballs, each with one material: dirt, oak, cobblestone, stone bricks (Tier 2+), deepslate bricks (3+), concrete (4+) or obsidian (5+); the stronger ones are rarer. Throw one into a crater, miner hole or tunnel and it fills up to **16** open spots where it lands (air, plants, snow, water or lava), lowest first, within 3 blocks sideways and never above the impact. It never replaces your blocks or touches the crystal zone or the red spawn ring. A ball that finds nothing to fill drops back as an item.
 
 - **Daytime only:** at night the throw is refused and you keep the ball (one that lands after dark drops back).
 - They come 4–16 per pack.
 
-**Blueprints** place a whole prebuilt in one click, with every block included. Hold one to see a particle outline of the build where you're looking (white = placed, red = blocked); right-click a block to build it **in front of you, facing the way you're looking**. It works any time, day or night, even on top of mobs. It only fills air, plants, snow and fluids, never your blocks, bedrock or the crystal zone, and needs **at least half its blocks to fit**, otherwise it refuses and you keep it.
+**Blueprints** place a whole prebuilt in one click, with every block included. Hold one to see a particle outline of the build where you're looking (white = placed, red = blocked); right-click a block to build it **in front of you, facing the way you're looking**. It works any time, day or night, even on top of mobs. It only fills air, plants, snow and fluids, never your blocks, bedrock or the crystal zone, and skips any blocks that fall in the red spawn ring. It needs **at least half its blocks to fit**, otherwise it refuses and you keep it.
 
 | Design | Size |
 |---|---|
