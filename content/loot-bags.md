@@ -67,7 +67,7 @@ A **Gate Pearl** starts a bonus fight whenever you like, day or night. Use it to
 | Major | 25 (3 Elites) | 150 s | Elite Bag |
 | Grand | 40 (6 Elites + an Elite Brute captain) | 240 s | Boss Bag |
 
-Elite and jockey chances follow the pearl's tier (1% per tier), and gate kills can drop Goon and Elite Bags as in Chud Nights, but they don't add to the night's pot. One gate at a time.
+The mob mix follows the pearl's tier like a Chud Night (few bombers in Tier 1 and 2 pearls), elite and jockey chances too (1% per tier), and gate kills can drop Goon and Elite Bags as in Chud Nights, but they don't add to the night's pot. One gate at a time.
 
 ## Gear rarity in Goon and Wave Bags
 
