@@ -2,6 +2,23 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.6.1",
+      "title": "Server build 0.6.1",
+      "date": "2026-12-04",
+      "summary": [
+        "**Live since December 4, 2026 at 9:40 pm (Toronto time).** Server-only update: client pack 0.3.0 or 0.3.1 both work."
+      ],
+      "sections": [
+        {
+          "title": "Fixes",
+          "items": [
+            "**Fixed the server freezing for 20–30 seconds and disconnecting everyone during Chud Nights.** A digging chud far from the base could work out its route back to the crystal through parts of the world that weren't loaded yet, and the server stopped to load them. Diggers now plan only over loaded ground, and quickly fall back to plain digging if a route takes too long to work out.",
+            "If the server ever stalls again, it now writes what it was doing to its log, so the cause can be found quickly."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.6.0",
       "title": "Server build 0.6.0",
       "date": "2026-12-04",
