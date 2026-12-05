@@ -2,6 +2,33 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.8.0",
+      "title": "Server build 0.8.0",
+      "date": "2026-12-05",
+      "summary": [
+        "**Not live yet: this goes live at a later server restart.** Server-only update: it needs the same client pack as 0.7.1 (0.4.0), and nothing new to download."
+      ],
+      "sections": [
+        {
+          "title": "New: fortification blueprints",
+          "items": [
+            "**Outpost blueprint** (from tier-1 bags): a 7-wide, 4-high wall with a fighting step behind it, so you can stand and swing over the top, and crenels on top. At each end there's a block that's a good spot for an Arrow Tower or a turret. Comes in cobblestone, or stone bricks from tier 2. 39 blocks.",
+            "**Bastion blueprint** (from tier-3 bags): an L-shaped corner wall, two arms 9 blocks long, 2 thick and 4 high, with a walkway on top, a ladder inside the corner and a machine spot at each end. Comes in cobblestone, stone bricks or deepslate bricks. 143 blocks.",
+            "Both have an **open roof**: flyers and archers still get in. The machine spots are ordinary blocks, and the limit of 4 machines firing at once still applies.",
+            "Like the other blueprints: hold it to see a preview, then right-click to build it facing away from you. It never builds in the space around the crystal or in the red spawn ring, and it won't build if less than half of it fits.",
+            "**How rare:** an Outpost is in about 1.5% of Wave Bags and 3.5% of Boss Bags. A Bastion is in about 1% of Wave Bags and 2.3% of Boss Bags from tier 3. The older blueprints (Wall, Thick Wall, Tower, Pillbox, Gate Wall) are now a little rarer, so they share the slot."
+          ]
+        },
+        {
+          "title": "Balance",
+          "items": [
+            "Each new blueprint was tested on a test server against the waves it's meant for. A single Outpost or Bastion saves a team anywhere from very little up to about half of the crystal damage a wave would do. Several of them (or of the older walls) closed into a ring around the crystal protect it far more.",
+            "The new blueprints can't come in obsidian, because normal mobs can't break it."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.7.1",
       "title": "Server build 0.7.1 + client pack 0.4.0",
       "date": "2026-12-05",
