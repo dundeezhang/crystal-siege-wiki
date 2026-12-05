@@ -1,8 +1,8 @@
-**Defenses last until something breaks them.** Barbed wire and traps no longer wear out, and turrets have no upkeep: only a mob or a nearby explosion destroys them (see [Explosions and defenses](#explosions-and-defenses)). **Defusers** (section 5) are stronger to make up for it.
+**Defenses last until something breaks them.** Barbed wire and traps no longer wear out, and turrets have no upkeep: only a mob or a nearby explosion destroys them (see [Explosions and defenses](#explosions-and-defenses)). **Defusers** (see [Mobs](mobs.md)) are stronger to make up for it.
 
-In the real game these come from loot bags (section 8). **Defense kits** in bags contain everything needed to use the defense at once: a gun turret comes with a Creative Accumulator, an Engineer's Hammer, a screwdriver, a lever and 48 bullets; a cannon with cannonballs and gunpowder. Operators can still use `/kit defenses` to test. Creative players are immune to damage, so test in survival.
+In the real game these come from loot bags (see [Loot bags](loot-bags.md)). **Defense kits** in bags contain everything needed to use the defense at once: a gun turret comes with a Creative Accumulator, an Engineer's Hammer, a screwdriver, a lever and 48 bullets; a cannon with cannonballs and gunpowder. Operators can still use `/kit defenses` to test. Creative players are immune to damage, so test in survival.
 
-**Watch for Jammers** (section 5): while one is alive, IE turrets and tesla coils, SecurityCraft sentries, pistons, dispensers and droppers cut out at random (25% of the time with one, more with several). **Defusers** remove traps, mines, wire, spikes, cobwebs, cactus, magma and TNT near them, and **Aquifers** put out fire and turn lava into cobblestone.
+**Watch for Jammers** (see [Mobs](mobs.md)): while one is alive, IE turrets and tesla coils, SecurityCraft sentries, pistons, dispensers and droppers cut out at random (25% of the time with one, more with several). **Defusers** remove traps, mines, wire, spikes, cobwebs, cactus, magma and TNT near them, and **Aquifers** put out fire and turn lava into cobblestone.
 
 ## Siege hardness
 
@@ -18,7 +18,12 @@ Each wall material has a **siege hardness**: how long miners take to dig it and 
 | 6 | **IE concrete** (new) | 11 | ≈ 16.5 s | 75% |
 | 7 | Obsidian | 50 | Elite miners only | always, except the 2-block core of an elite bomber's blast |
 
-Stairs, slabs and walls of the same material count as that material in prebuilt designs (blueprints).
+Other blocks:
+
+- Stairs, slabs and walls count as their material wherever they're placed.
+- Oak doors, fences, logs and ladders count as oak.
+- Natural stone counts as stone bricks.
+- Any other block uses its normal hardness.
 
 **Explosions** work like vanilla mob explosions for ordinary blocks: most are deleted and some drop as items. **Defense blocks from bag kits always drop** when a blast destroys them: IE gun and chemical turrets, tesla coils, SecurityCraft mines, claymores, Bouncing Betties and IMS, dispensers, Supplementaries cannons, barbed and razor wire, spike traps and stakes. Pick them up quickly: items on the ground are destroyed by the next explosion, fire or lava. **Loot bags on the ground can't be destroyed and never despawn.**
 

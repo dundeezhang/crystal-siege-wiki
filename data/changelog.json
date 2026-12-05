@@ -13,7 +13,7 @@
           "title": "Changes",
           "items": [
             "**Fewer exploding mobs early:** in campaign tier 1, Chud Nights send far fewer creepers and other bombers (about 3% of mobs instead of about 11% from night 2) and more regular goons. Tier 2 is in between; from tier 3 the mix is as before. Night 1 is unchanged. Gate Pearls follow the same mix by their tier.",
-            "**Accessories go back on:** when you take your items back from your grave, the accessories you were wearing (rings, gloves, necklaces, your worn backpack and so on) go straight back into their accessory slots. Anything you were only carrying goes to your inventory. If a slot is taken or your inventory is full, the item stays in the grave. Cursed (binding) items aren't re-equipped."
+            "**Accessories go back on:** when you take your items back from your grave, the accessories you were wearing (rings, gloves, necklaces, your worn backpack and so on) go straight back into their accessory slots. Anything you were only carrying goes to your inventory. If its slot is already taken, it's handled like any other item in your grave. Cursed (binding) items aren't re-equipped."
           ]
         },
         {

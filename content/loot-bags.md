@@ -67,7 +67,7 @@ A **Gate Pearl** starts a bonus fight whenever you like, day or night. Use it to
 | Major | 25 (3 Elites) | 150 s | Elite Bag |
 | Grand | 40 (6 Elites + an Elite Brute captain) | 240 s | Boss Bag |
 
-The mob mix follows the pearl's tier like a Chud Night (few bombers in Tier 1 and 2 pearls), elite and jockey chances too (1% per tier), and gate kills can drop Goon and Elite Bags as in Chud Nights, but they don't add to the night's pot. One gate at a time.
+The mob mix follows the pearl's tier like a Chud Night (few bombers in Tier 1 and 2 pearls), elite and jockey chances too (1% per tier), and gate kills can drop Goon and Elite Bags as in Chud Nights, but they don't add to the night's pot. Gates never spawn lurkers, snipers, wall wreckers or bosses. A Minor gate plays at X.00 difficulty, a Major at X.05 and a Grand at X.10 (X is the pearl's tier). One gate at a time, and only in the overworld.
 
 ## Gear rarity in Goon and Wave Bags
 
@@ -94,7 +94,7 @@ Wave Bags (gear 60% of the time) by tier; Goon Bags roll like a Wave Bag one tie
 
 - **Team Emeralds** are shared by everyone (sidebar). Earned: surviving a Chud Night (10 + 4 × stage, doubled on a blood moon), winning a campaign wave (40 + 40 × wave), killing a Merchant (a fixed 10 + 4 × stage). Any emerald that lands in your inventory (an emerald block counts 9) is removed and added to the balance 1:1.
 - **Trader Eggs** all look the same. Right-click a block to place a trader: a villager with **1 to 8 random trades** from the current tier's pool, rarer goods less often, prices ±20%. Trades cost Team Emeralds; every purchase is announced ("X exchanged 12 Team Emeralds for 12× Iron Ingot"). Stock refills at every dawn and after every campaign wave.
-- Traders get a **random name** and **wander** like villagers near where you placed them (one that strays more than 16 blocks walks back). They can't be picked up (ender leads and cages refuse them) or hurt by players, but **mobs can kill them**: siege mobs turn on them when close, like they do on players, Hunters go after them within 32 blocks, and **Vexes hunt them through walls**.
+- Traders get a **random name** and **wander** like villagers near where you placed them (one that strays more than 16 blocks walks back). They can't be picked up or hurt by players, but **mobs can kill them**: siege mobs turn on them when close, like they do on players, Hunters go after them within 32 blocks, and **Vexes hunt them through walls**.
 - **Keeper Eggs** place a **Crystal Keeper**, who sells crystal max HP (see [Crystal](crystal.md#crystal-keeper)).
 
 | Typical trades (price in Team Emeralds) | |

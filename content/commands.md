@@ -7,6 +7,8 @@
 | `/campaign start` | Same as the Start campaign wave button: starts a vote that needs everyone |
 | `/vote yes`, `/vote no` | Accept or decline the running vote (same as clicking **[Accept]** / **[Decline]** in chat) |
 | `/crystal` | Crystal position, HP, under attack or regenerating |
+| `/crystal menu` | Opens the crystal menu |
+| `/crystal tp` | Teleports you to the crystal |
 | `/emeralds` | Team Emerald balance |
 | `/bag odds <kind> [tier]` | What a bag can give |
 | `/wave list`, `/wave status` | The ten campaign waves; progress of the running one |
@@ -16,7 +18,7 @@
 | Command | What it does |
 |---|---|
 | `/start game [again]` | Start (or restart) the game: crystal at 0,0 on the bedrock pyramid, clears trees in the zone, survival for everyone, Day 1 (first night in 5 minutes), emeralds 0 |
-| `/cs spawn <mob> [count] [difficulty] [elite]` | Test mobs with the real AI, aggro rules and abilities. Use the names from section 5; add `elite` for an Elite. Test mobs earn nothing. |
+| `/cs spawn <mob> [count] [difficulty] [elite]` | Test mobs with the real AI, aggro rules and abilities. Use the names from the [mob list](mobs.md#every-mob); add `elite` for an Elite. Test mobs earn nothing. |
 | `/cs mobs [class]` | Lists every mob name by class |
 | `/cs book [difficulty]` | The debug book: a page per class, each mob with links to spawn one, five, or one Elite at that difficulty; tools on the last page |
 | `/cs clear` | Removes chud and test mobs |
@@ -24,7 +26,7 @@
 | `/cs difficulty <1.00–10.15>`, `/cs stage <n>`, `/cs nights <n>` | Set the Chud difficulty (tier and night steps), stage (also tier and ring) or nights this stage |
 | `/cs bloodmoon` | Make the next Chud Night a blood moon |
 | `/wave <n>`, `/wave stop` | Run or stop a test wave (no rewards) |
-| `/crystal heal`, `sethp <n>`, `setmax <hp>`, `invulnerable <true/false>`, `give`, `here`, `remove`, `tp` | Crystal tools (`setmax` sets the max HP) |
+| `/crystal heal`, `sethp <n>`, `setmax <hp>`, `invulnerable <true/false>`, `give`, `here`, `remove` | Crystal tools (`setmax` sets the max HP) |
 | `/vote check` | Prints the vote decision table (who passes with how many accepts and declines) |
 | `/cs odds` | Elite and jockey chances per tier, normal and blood moon |
 | `/cs flicker <seconds>` | Samples the Jammer/Hexer flicker for that long; the result goes to the server log |
@@ -51,4 +53,4 @@
 /cs spawn dead_king 1 6.0
 ```
 
-Replace the name with any mob from the section 5 tables, the 2.0 with any difficulty from 1.00 to 10.15, and the count with up to 30. The debug book (`/cs book 3.05`) gives clickable links for every mob at once. Bosses have no Elite form.
+Replace the name with any mob from the [Mobs](mobs.md#every-mob) tables, the 2.0 with any difficulty from 1.00 to 10.15, and the count with up to 30. The debug book (`/cs book 3.05`) gives clickable links for every mob at once. Bosses have no Elite form.

@@ -1,8 +1,8 @@
 ## Apotheosis (main late-game power)
 
-**Gear follows the bag's tier** (section 8). The base material comes from the tier: chainmail and stone at Tier 1, iron at Tiers 2–3, diamond at 4–6, netherite at 7–10. Common gear is one material step lower and Mythic gear one step higher. The affix rolls scale with the tier too, so a Tier 1 Mythic is excellent early and outclassed by the late campaign, while a Tier 9 Mythic still holds up in wave 10. Bows, crossbows and shields can roll at any tier.
+**Gear follows the bag's tier** (see [Loot bags](loot-bags.md#tiers)). The base material comes from the tier: chainmail and stone at Tier 1, iron at Tiers 2–3, diamond at 4–6, netherite at 7–10. Common gear is one material step lower and Mythic gear one step higher. The affix rolls scale with the tier too, so a Tier 1 Mythic is excellent early and outclassed by the late campaign, while a Tier 9 Mythic still holds up in wave 10. Bows, crossbows and shields can roll at any tier.
 
-Gear drops as **affix items** with a rarity, rolling random stats, effects, abilities and sockets. Loot bags are the only source (section 8): siege mobs drop nothing.
+Gear drops as **affix items** with a rarity, rolling random stats, effects, abilities and sockets. Loot bags are the only source (see [Loot bags](loot-bags.md)): siege mobs drop nothing.
 
 Six rarities. **Legendary** sits between Epic and Mythic: its affix values are halfway between theirs. Legendary and Mythic pulls are announced to the whole server.
 

@@ -1,6 +1,6 @@
 - **Join** `mc.dhz.app:28173` (type the port) with **client pack 0.3.1** (0.3.0 also works). It's survival: no structures, no natural hostile mobs (only Chud Nights and campaign waves spawn them), and you drop your items on death (they wait in a grave). When you take them back, the accessories you were wearing (rings, gloves, necklaces, your worn backpack…) go straight back into their slots.
 - **Before the start** everyone is in **adventure mode** and the clock is frozen at morning.
-- **Start:** a server operator runs `/start game`. The Siege Crystal appears at **0, 0** on a bedrock pyramid, trees and plants around it are cleared, it becomes **everyone's spawn point** (beds can't change it), everyone switches to survival, and Day 1 begins. **The first Chud Night comes 5 minutes later.**
+- **Start:** a server operator runs `/start game`. The Siege Crystal appears at **0, 0** on a bedrock pyramid, trees and plants around it are cleared, it becomes **everyone's spawn point** (beds can't change it, and they don't skip the night), everyone switches to survival, and Day 1 begins. **The first Chud Night comes 5 minutes later.**
 - **The loop:**
   1. **Day:** build your base and open loot bags. When you're ready, right-click the crystal and press **Skip day** to start a vote (at least half the players and at least 2 accepts; alone, your vote is enough): chuds arrive 5 seconds later.
   2. **Night:** a **Chud Night**. Mobs stream from the red spawn ring at the crystal until dawn. Survive it for the pot (bags by kills) and Team Emeralds; difficulty rises by 0.01 (it reads tier.nights, e.g. 3.07). Fail and it's morning at once, the crystal loses 20% of its max HP and comes back at 30%, and difficulty drops by 0.01. One night in twenty is a **blood moon**.
@@ -14,8 +14,8 @@
 **Tips:**
 
 - The 5×5×3 space around the crystal must stay empty; the level just below it (where the 3×3 bedrock pad is) is free, so you can floor the area.
-- Don't build in the **red ring**: mobs spawn there and nobody can place or break blocks inside it (a refused block stays in your hand). Build inside it (your base) or beyond it.
-- Mobs head for the crystal but turn on you if you hit them close up or walk right next to them (section 5).
+- Don't build in the **red ring**: mobs spawn there and nobody can place or break blocks inside it (a refused block stays in your hand; Blueprints and Fill Balls can currently still build there). Build inside it (your base) or beyond it.
+- Mobs head for the crystal but turn on you if you hit them close up or walk right next to them (see [Mobs](mobs.md)).
 - Kill **Merchants**, **Jammers** and **Hexers** fast: they drain emeralds, make your machines and spells cut out, and hide in the ring behind other lurkers.
 - Keep **Traders and Keepers** away from the walls, and kill **Vexes** first: they fly through walls to reach them.
 - Patch holes during the day with **Fill Balls**, and use **Blueprints** for instant walls and towers.

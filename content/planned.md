@@ -1,5 +1,5 @@
 - **Repair villagers** for walls and defenses (from the original design).
-- **Turret ownership and upkeep:** defenses last until a mob or explosion breaks them.
+- **Turret ownership and upkeep** (dropped for now: defenses last until a mob or explosion breaks them).
 - **A real red moon** needs a small client-side mod or resource pack switch (see Known limits).
 - **Wave tuning:** the ten waves are a first pass; numbers will change after playtests.
 - **Cosmetic blocks and detailing:** decorative blocks for building, beyond the one block per hardness tier from bags.
