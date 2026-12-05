@@ -25,7 +25,7 @@ Other blocks:
 - Natural stone counts as stone bricks.
 - Any other block uses its normal hardness.
 
-**Explosions** work like vanilla mob explosions for ordinary blocks: most are deleted and some drop as items. **Defense blocks from bag kits always drop** when a blast destroys them: IE gun and chemical turrets, tesla coils, SecurityCraft mines, claymores, Bouncing Betties and IMS, dispensers, Supplementaries cannons, barbed and razor wire, spike traps and stakes, Arrow Towers (with their arrows) and Frost Golems. Pick them up quickly: items on the ground are destroyed by the next explosion, fire or lava. **Loot bags on the ground can't be destroyed and never despawn.**
+**Explosions** work like vanilla mob explosions for ordinary blocks: most are deleted and some drop as items. **Defense blocks from bag kits always drop** when a blast destroys them: IE gun and chemical turrets, tesla coils, SecurityCraft mines, claymores, Bouncing Betties and IMS, dispensers, Supplementaries cannons, barbed and razor wire, spike traps and stakes, Arrow Towers (with their arrows), Frost Golems, and Open Modular Turrets bases and turrets. Pick them up quickly: items on the ground are destroyed by the next explosion, fire or lava. **Loot bags on the ground can't be destroyed and never despawn.**
 
 **Repairs:** Fill Balls patch craters and tunnels during the day, and Blueprints drop a finished wall or tower in one click (see [Loot bags](loot-bags.md#building-items)).
 
@@ -46,24 +46,26 @@ A creeper, demoman or ghast blast **wrecks every defense within its reach**, and
 
 Early defenses that fire on their own, from bag kits only. They can't be crafted.
 
-| | Arrow Tower | Frost Golem |
-|---|---|---|
-| Kit (first tier) | Tier 1: 1 tower + 64 arrows | Tier 2: 2 golems |
-| Range | 14 blocks | 10 blocks |
-| Attack | 1 arrow every 2.5 s at the nearest siege mob it can see, 4 damage | 1 snowball every 1 s: 1 damage + Slowness II for 2 s |
-| Damage per second (measured) | about 1 | about 0.5–0.8 (mainly slows) |
-| Ammo | Any arrows, loaded into it (tipped and spectral arrows fire as plain arrows); 64 arrows ≈ 160 s of shooting, so bring more | None |
-| Stopped by | Jammers (it cuts out, about 72% of the time with one Jammer) | Hexers (its snowballs fizzle) |
+| | Arrow Tower | Frost Golem | Disposable turret | Potato cannon | Crossbow turret |
+|---|---|---|---|---|---|
+| Kit (first tier) | Tier 1: 1 tower + 64 arrows | Tier 2: 2 golems | Tier 2: base, turret, 64 cobblestone | Tier 3: base, cannon, 64 potatoes | Tier 4: base, turret, 48 bolts |
+| Range | 14 blocks | 10 blocks | 10 blocks | 15 blocks | 15 blocks |
+| Attack | 1 arrow every 2.5 s at the nearest siege mob it can see, 4 damage | 1 snowball every 1 s: 1 damage + Slowness II for 2 s | Throws cobblestone | Fires potatoes | Fires bolts (not arrows) |
+| Damage per second (measured) | about 1 | about 0.5–0.8 (mainly slows) | about 1.2 | about 1.4 | about 1.6 |
+| Ammo | Any arrows, loaded into it (tipped and spectral arrows fire as plain arrows); 64 arrows ≈ 160 s of shooting, so bring more | None | Cobblestone or planks in the base | Potatoes in the base | Bolts in the base |
+| Stopped by | Jammers (it cuts out, about 72% of the time with one Jammer) | Hexers (its snowballs fizzle) | Jammers (cut out) | Jammers (cut out) | Jammers (cut out) |
 
-For comparison: the tier-4 SecurityCraft **Sentry** does about 1.6 per second with a 20-block reach and needs no ammo, and one player with a stone sword does about 4.
+For comparison: the tier-4 SecurityCraft **Sentry** does about 1.6 per second with a 20-block reach and needs no power or ammo, and one player with a stone sword does about 4.
 
-**Where they work:** only between the crystal and the red spawn ring, and they only aim at siege mobs there. Their arrows and snowballs pass through players, villagers and the crystal.
+**Where they work:** only between the crystal and the red spawn ring, and they only aim at siege mobs there. They never hurt players: Arrow Tower arrows and golem snowballs pass through players, villagers and the crystal; a turret shot that hits a player is used up and does no damage.
 
-**Limits:** at most **4 Arrow Towers** and **3 Frost Golems** at once, and each needs **4 blocks** to the nearest one of its kind. Placing one past the limit or too close is refused with a message; if more are standing, only the ones closest to the crystal work.
+**Limits:** at most **4 machines at once**, Arrow Towers and turrets together, and **3 Frost Golems**. Each needs **4 blocks** to the nearest one of its kind. Placing one past the limit or too close is refused with a message; if more are standing, only the ones closest to the crystal work.
+
+**Setting up an Open Modular Turret:** place the base, put the turret on top and the ammo in the base. A kit base comes **charged for about one night of shooting** and is already set to shoot mobs only. A base you break and place again keeps no free charge: recharge it with Immersive Engineering power. Upgrades and addons aren't available.
 
 **Frost Golems** have 20 HP; rain, water and warm biomes don't hurt them. Pick one up with sneak + empty hand.
 
-**Breaking:** a siege explosion right next to a tower or golem destroys it and it drops (an Arrow Tower keeps its arrows). Mobs digging through your walls can dig out an Arrow Tower like any block (it's as hard as a dispenser).
+**Breaking:** a siege explosion right next to a tower, golem or turret destroys it and it drops (an Arrow Tower keeps its arrows). Mobs digging through your walls can dig out an Arrow Tower like any block (it's as hard as a dispenser) and a turret's base and turret (like iron blocks); use a pickaxe to move your own turret.
 
 ## Immersive Engineering
 

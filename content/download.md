@@ -1,8 +1,8 @@
 [Download pack {{clientPack}}]({{mrpack}}){button primary} [All releases]({{repo}}/releases){button}
 
-**Client pack 0.3.1**: the same mods as 0.3.0, and it hides the Improved Mobs "Difficulty" number in the top-left corner. Updating from 0.3.0 is optional; 0.3.0 still joins. (0.3.0 has been required since server build 0.4.0, when Create and Create Big Cannons were removed; the 0.2.0 pack can't join.) · Minecraft 1.21.1 · NeoForge 21.1.265 · Java 21 · give the game **4 GB** of RAM · server `{{server}}` (whitelisted)
+**Client pack 0.4.0** (**required**; 0.3.0 and 0.3.1 can't join any more): 0.3.1's mods plus **Open Modular Turrets** for the new turrets (see [Defenses](defenses.md#turrets-and-towers)), and it still hides the Improved Mobs "Difficulty" number in the top-left corner. · Minecraft 1.21.1 · NeoForge 21.1.265 · Java 21 · give the game **4 GB** of RAM · server `{{server}}` (whitelisted)
 
-The `.mrpack` is a 9 KB Modrinth modpack file. It contains no mods itself: your launcher downloads all 48 client mods from Modrinth and checks every file's hash, so you always get exactly the versions the server runs.
+The `.mrpack` is a 1.4 MB Modrinth modpack file. Your launcher downloads 48 of the 49 client mods from Modrinth and checks every file's hash, so you always get exactly the versions the server runs. Open Modular Turrets isn't on Modrinth, so it's included in the file itself.
 
 **When you join, accept the server resource pack.** It only adds the name of the new Legendary gear rarity.
 
@@ -20,7 +20,7 @@ The `.mrpack` is a 9 KB Modrinth modpack file. It contains no mods itself: your 
 
 ## CurseForge app
 
-The CurseForge app **cannot import `.mrpack` files**, and these mods are pinned from Modrinth, so there is no public CurseForge profile. Ask the server admin for the private **CurseForge ZIP**, then:
+The CurseForge app **cannot import `.mrpack` files**, and most of these mods are pinned from Modrinth, so there is no public CurseForge profile. Ask the server admin for the private **CurseForge ZIP**, then:
 
 1. In the CurseForge app open **Minecraft → Create Custom Profile → import** (the small link at the top of the dialog).
 2. Choose the ZIP. It creates the profile with the right NeoForge version and all mods.
@@ -41,4 +41,6 @@ Each pack version gets a new release. Import the new file as a new instance (or 
 
 Each release's notes list the mods it removes.
 
-**From 0.3.0 to 0.3.1** no mods change, so you don't need to update. To hide the difficulty number in your 0.3.0 instance instead: in game, **Mods → Improved Mobs → Config**, turn **Show Difficulty** off. Or open the instance's `config/improvedmobs/client.toml` and change `"Show Difficulty" = true` to `"Show Difficulty" = false`.
+**From 0.3.x to 0.4.0** nothing is removed and one mod is added (Open Modular Turrets), but you **must** update: the server refuses 0.3.x clients. Import 0.4.0 as a new instance and copy over your `options.txt` for your settings and keybinds.
+
+**From 0.3.0 to 0.3.1** no mods change, so you didn't need to update. To hide the difficulty number in your 0.3.0 instance instead: in game, **Mods → Improved Mobs → Config**, turn **Show Difficulty** off. Or open the instance's `config/improvedmobs/client.toml` and change `"Show Difficulty" = true` to `"Show Difficulty" = false`.
