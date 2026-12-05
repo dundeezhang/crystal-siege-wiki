@@ -3,12 +3,12 @@
 - **Start:** a server operator runs `/start game`. The Siege Crystal appears at **0, 0** on a bedrock pyramid, trees and plants around it are cleared, it becomes **everyone's spawn point** (beds can't change it), everyone switches to survival, and Day 1 begins. **The first Chud Night comes 5 minutes later.**
 - **The loop:**
   1. **Day:** build your base and open loot bags. When you're ready, right-click the crystal and press **Skip day** to start a vote (at least half the players and at least 2 accepts; alone, your vote is enough): chuds arrive 5 seconds later.
-  2. **Night:** a **Chud Night**. Mobs stream from the red spawn ring at the crystal until dawn. Survive it for the pot (bags by kills) and Team Emeralds; difficulty rises by 0.1. Fail and it's morning at once, the crystal loses 20% of its max HP and comes back at 30%, and difficulty drops by 0.1. One night in twenty is a **blood moon**.
+  2. **Night:** a **Chud Night**. Mobs stream from the red spawn ring at the crystal until dawn. Survive it for the pot (bags by kills) and Team Emeralds; difficulty rises by 0.01 (it reads tier.nights, e.g. 3.07). Fail and it's morning at once, the crystal loses 20% of its max HP and comes back at 30%, and difficulty drops by 0.01. One night in twenty is a **blood moon**.
   3. **Campaign wave:** start it from the crystal menu whenever the crystal isn't under attack (everyone must vote yes), or it's forced after 15 Chud Nights. Ten handcrafted waves, each with a boss. Winning moves you to the next stage: better bags, a wider spawn ring.
 - **Loot bags are the only viable source of materials after the start:** blocks, metals, mod parts, mob drops, ammo, traps, workstations, backpacks, defenses, gear, Fill Balls, Blueprints and Gate Pearls (see Loot bags). Mobs drop nothing.
 - **Grow the crystal:** a **Crystal Keeper** (from a Keeper Egg) sells max HP for Team Emeralds. Later stages hit much harder, so aim for about 10,000 max HP by wave 10.
 - **Team Emeralds** are one shared balance for the whole team, spent at Traders and Crystal Keepers.
-- **Sidebar:** stage and nights, phase and timer, campaign countdown, Chud difficulty, blood moon, bag tier, crystal HP (green, yellow under attack, red under attack below 30%), Team Emeralds.
+- **Sidebar:** stage and nights, phase and timer, campaign countdown, Chud difficulty (tier.nights, e.g. 1.03), blood moon, bag tier, crystal HP (green, yellow under attack, red under attack below 30%), Team Emeralds.
 - **Tab list:** everyone's deaths.
 
 **Tips:**

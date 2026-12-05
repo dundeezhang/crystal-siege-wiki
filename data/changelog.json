@@ -2,6 +2,42 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.6.0",
+      "title": "Server build 0.6.0",
+      "date": "2026-12-04",
+      "summary": [
+        "**Live since December 4, 2026 at 8:40 pm (Toronto time).** Server-only update: client pack 0.3.0 or 0.3.1 both work."
+      ],
+      "sections": [
+        {
+          "title": "Difficulty",
+          "items": [
+            "**New notation: tier.nights, from 1.00 to 10.15.** The whole number is the campaign tier and the hundredths are Chud Night steps. Shown with two decimals everywhere.",
+            "**+0.01 per night you survive; −0.01 per night you fail**, never below X.00, and the failed night still counts. Winning a campaign wave moves you to the next tier at X.00; losing one puts you back to X.00. (It was +0.1 per night, starting at 1.0 + 0.5 per stage.)",
+            "**Mobs use the number for real**, on one curve to 10.15: spawn budget ×(1 + 0.25 × (tier − 1)) × (1 + 0.02 × steps), health ×(1 + 0.10 × (tier − 1) + 0.005 × steps), damage ×(1 + 0.08 × (tier − 1) + 0.004 × steps). Each tier is matched to the gear and defenses its bags give. See [Chud Nights](chud-nights.md) for the table.",
+            "**Night 1 (1.00)** is built for four players with stone swords: about 90 mobs over the night, 1–2 alive at a time if you keep up, 0–3 elites, vanilla Hard damage, no mob gear.",
+            "**Improved Mobs' own difficulty**, which gave mobs gear as days passed, is held at 0: this curve is the only scaling.",
+            "**Wave Bags at dawn:** the pot holds tier + night steps ÷ 5 Wave Bags per participant (rounded down: 1 at 1.00, 4 at 1.15, 13 at 10.15). Everyone gets one; the rest are dealt by kill points.",
+            "**Campaign wave n plays at n.05** (wave 1 at 1.05, wave 10 at 10.05). Bosses scale the same way from their own base HP (wave 10 boss ×1.925 health).",
+            "The current game's difficulty converts to the new notation automatically."
+          ]
+        },
+        {
+          "title": "Mobs",
+          "items": [
+            "**Smarter mobs:** they react almost instantly. No more standing still for seconds after hitting a wall or losing a target.",
+            "**Planned digging:** miners, wall wreckers and tunnelers pick the cheapest route to the crystal (by block hardness) when they spawn and dig straight through without hesitating. They only change plan if a player or villager distracts them, you change a block on their route (for example swap in obsidian), or they're completely blocked. Tunnelers walk through gaps and go under walls."
+          ]
+        },
+        {
+          "title": "Commands",
+          "items": [
+            "`/cs difficulty <1.00–10.15>` sets the tier and night steps. `/cs spawn` and `/cs book` take a difficulty from 1.00 to 10.15."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.5.2",
       "title": "Server build 0.5.2",
       "date": "2026-12-04",

@@ -14,6 +14,10 @@
 
 Every siege mob shows only its class as its name when you look at it: "Goon", "Elite Miner", "Lurker" (Merchants, Jammers and Hexers too), "Miner" (Wall Wreckers too). Bosses keep their names. Elites are 25% bigger, have **4× health and 2× damage**, and a gold name.
 
+**Smarter mobs:** siege mobs react almost instantly: no more standing still for seconds after hitting a wall or losing a target.
+
+**Planned digging:** miners, wall wreckers and tunnelers pick the cheapest route to the crystal (by siege hardness) when they spawn and dig straight through without hesitating. They only change plan if a player or villager distracts them, a block on their route changes (for example you swap in obsidian), or they're completely blocked. Tunnelers walk through gaps and go under walls.
+
 **Aggro rules** (melee / ranged mobs): a mob turns on you if you hit it from within **5 / 16** blocks, or walk within **2 / 6** blocks. It stays on you until **5 seconds** pass without either of you hitting the other, or you get **8 / 24** blocks away. Hitting it again, or it hitting you, refreshes the 5 seconds. A mob that has hit the crystal in the last 3 seconds is **locked on**: every one of those numbers is halved (2.5 / 8 hit range, 1 / 3 proximity, 2.5 s, 4 / 12 leash). **Bosses** stay on you 3× longer, follow you twice as far, and are never halved by locking on. Mobs treat **Traders and Crystal Keepers** like players for the proximity rule (they never hit back, so the hit rule doesn't apply). Wall Wreckers, Merchants, Jammers and Hexers ignore players entirely. Siege mobs never hurt each other.
 
 **Jockeys:** some mobs arrive with a rider: a second mob from the same roster (never a boss, sniper or lurker). Each rolls its own elite chance, and killing one leaves the other fighting. The chance is the same as the elite chance (1% per tier, so 10% at tier 10; ×4 on a blood moon).
@@ -24,7 +28,7 @@ Every siege mob shows only its class as its name when you look at it: "Goon", "E
 
 ## Every mob
 
-"Stage" is where it joins the Chud Night roster (stage 1 entries show the night). Cost is the spawn budget it uses. HP is the mod's default before difficulty and elite scaling.
+"Stage" is where it joins the Chud Night roster (stage 1 entries show the night). Cost is the spawn budget it uses. HP is the mod's default before difficulty and elite scaling (see [Chud Nights](chud-nights.md) for the difficulty curve).
 
 | Mob (`/cs spawn` name) | Entity | Class | Stage | Cost | Notes |
 |---|---|---|---|---|---|
@@ -113,6 +117,6 @@ Every siege mob shows only its class as its name when you look at it: "Goon", "E
 | maledictus | cataclysm:maledictus | 9 | 420 |
 | dead_king | irons_spellbooks:dead_king | 10 | 1000 |
 
-Boss HP also scales with the wave's difficulty (+15% per 1.0 above 1: wave 1 ×1.08, wave 10 ×1.75).
+Boss HP scales with the wave's difficulty on the same curve as other mobs, from its own base HP: wave 1 (1.05) ×1.025, wave 10 (10.05) ×1.925.
 
 **Testing mobs:** spawn eggs make ordinary mobs that ignore the crystal. Use the debug book or `/cs spawn` (section 9).

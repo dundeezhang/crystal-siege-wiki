@@ -1,13 +1,26 @@
 Every night (13000 to 23000, about 8 minutes) is a Chud Night once the game has started. The first one comes **5 minutes** after `/start game`. Mobs spawn continuously in the **spawn ring** and walk at the crystal. Spawning stops a little before dawn; at dawn every remaining chud vanishes.
 
-**Difficulty** starts at **1.0**. It rises **0.1** after a night you survive and drops **0.1** after a night you fail, but never below the stage's starting difficulty. It resets to the stage's starting difficulty when a stage starts or a campaign wave is lost. Starting difficulty: stage 1 = 1.0, +0.5 per stage (stage 10 = 5.5). The night count (k/15) advances whether you win or lose; a lost campaign wave sets it back to 1/15.
+**Difficulty** reads **tier.nights**, from **1.00** to **10.15**: the whole number is the campaign tier, the hundredths are Chud Night steps. It rises **0.01** after a night you survive and drops **0.01** after a night you fail, never below X.00 (the night still counts). Winning a campaign wave moves you to the next tier at X.00; losing one puts you back to X.00 of your tier. The night count (k/15) advances whether you win or lose; a lost campaign wave sets it back to 1/15. It's shown with two decimals everywhere (sidebar, crystal menu, chat).
+
+Difficulty drives the mobs directly, on one curve from 1.00 to 10.15. **Night 1 (1.00)** is built so four players with stone swords can clear it comfortably: about 90 mobs over the night, 1–2 alive at a time if you keep up, 0–3 elites, vanilla Hard damage and no mob gear. Each tier is matched to the gear and defenses that tier's bags give. Improved Mobs' own difficulty (which used to give mobs gear as days passed) is held at 0, so this curve is the only scaling.
+
+| Shown | Spawn budget | Mob health | Mob damage | Wave Bags per participant | Gear the tier assumes |
+|---|---|---|---|---|---|
+| 1.00 | ×1.00 | ×1.000 | ×1.000 | 1 | stone sword, leather/chain, spikes and wire |
+| 1.15 | ×1.30 | ×1.075 | ×1.060 | 4 | |
+| 2.00 | ×1.25 | ×1.100 | ×1.080 | 2 | iron sword, chainmail, claymores, cannon |
+| 2.15 | ×1.63 | ×1.175 | ×1.140 | 5 | |
+| 5.00 | ×2.00 | ×1.400 | ×1.320 | 5 | diamond, Rare/Epic affixes, sentries, gun turret, IMS |
+| 5.15 | ×2.60 | ×1.475 | ×1.380 | 8 | |
+| 10.00 | ×3.25 | ×1.900 | ×1.720 | 10 | netherite, Legendary/Mythic, chemical turret, tesla coil |
+| 10.15 | ×4.23 | ×1.975 | ×1.780 | 13 | |
 
 | | |
 |---|---|
-| Spawn budget | 16 points per minute × difficulty^1.5 × (0.75 + 0.25 × players) × warm-up (first night of a stage ×0.5, second ×0.65, third ×0.8): the first nights are easy but still need someone defending |
+| Spawn budget | Base budget × (1 + 0.25 × (tier − 1)) × (1 + 0.02 × night steps), scaled by players and by the warm-up (first night of a stage ×0.5, second ×0.65, third ×0.8) |
 | Mob costs | 0.5 (maggot) to 18 (giant brutes); see the roster |
 | Alive cap | 30 on the first night of a stage, +10 per night, up to 80 |
-| Stats | +15% health and +10% damage per 1.0 difficulty above 1 |
+| Stats | Health × (1 + 0.10 × (tier − 1) + 0.005 × night steps); damage × (1 + 0.08 × (tier − 1) + 0.004 × night steps) |
 | Elites | **1% per tier** (1% at tier 1, 10% at tier 10); ×4 on a blood moon (40% at tier 10). You hear an ominous trial-spawner sound where an elite appears, up to about 48 blocks away (once per group). |
 | Jockeys | Same chance, rolled separately: a second mob from the roster rides the spawned one (each rolls its own elite chance). The rider costs no budget but counts toward the alive cap. Killing one leaves the other. Snipers and lurkers never pair. |
 | Roster | Stage 1 opens with zombies, skeletons and spiders; maggots and husks join on night 3, miners and creepers on night 2, builders on 4, witches on 5, snipers on 6, merchants on 8. Every later stage adds its own mobs from the first night (section 5). |
@@ -15,9 +28,7 @@ Every night (13000 to 23000, about 8 minutes) is a Chud Night once the game has 
 
 **Dawn, if the crystal survived:**
 
-1. **The pot pays out.** Each player who was within 100 blocks of the crystal for at least half the night gets one Wave Bag. The rest of the pot is dealt one bag at a time to a random participant, weighted by their kill points + 2, so whoever kills more tends to get more:
-   - extra Wave Bags: players × (difficulty − 1) / 0.5, rounded down (difficulty 1.0–1.4 = none, 1.5–1.9 = one per player, …);
-   - Goon Bags: one per 12 kill points (a kill is 1 point, an elite 3), the remainder carries to the next night.
+1. **The pot pays out.** Each player who was within 100 blocks of the crystal for at least half the night is a participant. The pot holds **tier + night steps ÷ 5** Wave Bags per participant (rounded down: 1 at 1.00, 4 at 1.15, 13 at 10.15): everyone gets one, and the rest are dealt by kill points. **Goon Bags**, one per 12 kill points (a kill is 1 point, an elite 3; the remainder carries to the next night), are dealt one at a time to a random participant, weighted by their kill points + 2, so whoever kills more tends to get more.
 2. **Team Emeralds:** 10 + 4 × stage (doubled on a blood moon).
 3. Traders restock.
 

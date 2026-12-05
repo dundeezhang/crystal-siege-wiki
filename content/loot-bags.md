@@ -5,7 +5,7 @@
 | Bag | How you get it |
 |---|---|
 | **Goon Bag** | 2.5% chance from any kill during the fight (straight to the killer), and from the pot at dawn and after a campaign win (one per 12 or 10 kill points) |
-| **Wave Bag** | From completing a Chud Night or campaign wave (one each, plus more by difficulty and kills), and from clearing a Minor gate |
+| **Wave Bag** | From completing a Chud Night or campaign wave (a Chud Night's pot holds tier + night steps ÷ 5 per participant: one each, the rest by kill points), and from clearing a Minor gate |
 | **Elite Bag** | From killing Elites (20% each) and from clearing a Major gate. Never from night or wave completion rewards. |
 | **Boss Bag** | From winning a campaign wave (one for every player online) and from clearing a Grand gate |
 | Goon Bags only | Traders sometimes sell Goon Bags (never Wave, Elite or Boss Bags) |
