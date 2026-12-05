@@ -12,9 +12,9 @@
         {
           "title": "New: early towers",
           "items": [
-            "**Arrow Tower** (defense kit from tier-1 bags: 1 tower + 64 arrows). Place it inside the spawn ring and put arrows in it (any arrows, tipped ones too). Every 2.5 s it shoots the nearest siege mob it can see within 14 blocks, for 4 damage. Jammers make it cut out on and off.",
-            "**Frost Golem** (defense kit from tier-2 bags: 2 golems). Place it inside the spawn ring. Every second it throws a snowball at a siege mob within 10 blocks: 1 damage and Slowness II for 2 seconds. It has 20 HP and doesn't melt in rain or warm places. Hexers make its snowballs fizzle. Sneak + empty hand picks it up.",
-            "Both only work **inside the spawn ring** and only aim at siege mobs inside it, so they never shoot into or across the ring. Their shots pass through players, villagers and the crystal.",
+            "**Arrow Tower** (defense kit from tier-1 bags: 1 tower + 64 arrows). Place it between the crystal and the red spawn ring and put arrows in it (any arrows; tipped ones are fired as plain arrows). Every 2.5 s it shoots the nearest siege mob it can see within 14 blocks, for 4 damage. Jammers make it cut out on and off.",
+            "**Frost Golem** (defense kit from tier-2 bags: 2 golems). Place it between the crystal and the red spawn ring. Every second it throws a snowball at a siege mob within 10 blocks: 1 damage and Slowness II for 2 seconds. It has 20 HP and doesn't melt in rain or warm places. Hexers make its snowballs fizzle. Sneak + empty hand picks it up.",
+            "Both only work **between the crystal and the red spawn ring** (not in the red band, not beyond it) and only aim at siege mobs in that area, so they never shoot into or across the ring. Their shots pass through players, villagers and the crystal.",
             "A siege explosion right next to one destroys it, and it drops so you can pick it up and place it again (the tower drops its arrows too). Mobs digging through your walls can dig out an Arrow Tower like any block.",
             "**Limits:** up to 4 Arrow Towers and 3 Frost Golems work at once, and each needs 4 blocks of space from the next one of its kind."
           ]
@@ -22,7 +22,7 @@
         {
           "title": "Tower balance (measured on a test server)",
           "items": [
-            "**Arrow Tower:** about 1.1 damage per second, roughly a quarter of one player with a stone sword. A zombie takes about 17 s on its own. 64 arrows last about 160 s of shooting, so bring more. With one Jammer alive it fired about 72% of the time.",
+            "**Arrow Tower:** about 1 damage per second, roughly a quarter of one player with a stone sword. A zombie takes about 20 s on its own. 64 arrows last about 160 s of shooting, so bring more. With one Jammer alive it fired about 72% of the time.",
             "**Frost Golem:** about 0.5 to 0.8 damage per second, but it keeps its target slowed.",
             "**For comparison, the tier-4 Sentry:** about 1.6 damage per second, reaches 20 blocks and never needs ammo. Towers are a help, not a replacement for fighting: even 4 Arrow Towers add only about a quarter of what four players deal on the first night.",
             "**How rare:** an Arrow Tower kit is in about 1.5% of tier-1 Goon Bags, 3.6% of Wave Bags and 7% of Elite Bags. A Frost Golem kit is in about 0.8% of tier-2 Goon Bags and 1.9% of Wave Bags."
