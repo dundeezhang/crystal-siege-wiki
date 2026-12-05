@@ -4,9 +4,9 @@
     {
       "id": "0.6.3",
       "title": "Server build 0.6.3",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "summary": [
-        "**Not live yet: this goes live at the next server restart.** Server-only update: client pack 0.3.0 or 0.3.1 both work."
+        "**Live since December 5, 2026 at 12:48 pm (Toronto time).** Server-only update: client pack 0.3.0 or 0.3.1 both work."
       ],
       "sections": [
         {
