@@ -45,7 +45,7 @@ Every siege mob shows only its class as its name when you look at it: "Goon", "E
 | deepling | cataclysm:deepling | Goon | 6 | 3 | Trident |
 | undead_pillager | immersive_pillagers:undead_pillager | Goon (ranged) | 6 | 3 | Crossbow |
 | miner | minecraft:zombie + pickaxe | Miner | 1 (2) | 2 | |
-| tunneler | minecraft:zombie + shovel | Miner | 2 | 3 | Digs down 2 blocks before a wall, tunnels under it and comes up near the crystal: an attack from below |
+| tunneler | minecraft:zombie + shovel | Miner | 2 | 3 | Digs down 3 blocks before a wall, tunnels under it (a covered tunnel, not an open trench) and pillars up beside the crystal: an attack from below |
 | lumberjack | born_in_chaos_v1:zombie_lumberjack | Miner | 2 | 2.5 | |
 | termite | born_in_chaos_v1:diamond_termite | Miner | 3 | 3 | Armoured borer |
 | inquisitor | illagerinvasion:inquisitor | Miner | 5 | 6 | Shield |

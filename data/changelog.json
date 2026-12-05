@@ -2,6 +2,38 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.5.1",
+      "title": "Server build 0.5.1",
+      "date": "2026-12-04",
+      "summary": [
+        "**Live since December 4, 2026 at 8:00 pm (Toronto time).** Server-only update: client pack 0.3.0 or 0.3.1 both work. The server also started a brand-new world at 8:04 pm."
+      ],
+      "sections": [
+        {
+          "title": "Mobs",
+          "items": [
+            "**Tunnelers dig deeper:** they now go 3 blocks down, so their tunnel has a roof. Before, it was an open trench you could see and shoot into.",
+            "**Tunnelers climb out properly** beside the crystal: they pillar up instead of falling back down their hole.",
+            "**The campaign Merchant callout** (wave 2) now says: \"Kill it quickly: it pays a fixed bounty, and the longer it lives the more it keeps.\""
+          ]
+        },
+        {
+          "title": "Wiki fixes for 0.5.0",
+          "items": [
+            "**Reinforce** at the Crystal Keeper gives **+215** max HP at Tier 10 (the wiki said +216). Prices didn't change.",
+            "The **10,000 max HP** target for campaign wave 10 needs about **a third** of the team's emeralds (the wiki said half; half gets you to about 15,000)."
+          ]
+        },
+        {
+          "title": "Commands",
+          "items": [
+            "New for operators: `/cs selftest all|list|abort|<names>` runs the automated game checks and reports each one as passed or failed.",
+            "Test mobs spawned by operators no longer hurt siege mobs, so they behave exactly like real ones."
+          ]
+        }
+      ]
+    },
+    {
       "id": "client-0.3.1",
       "title": "Client pack 0.3.1",
       "date": "2026-12-04",

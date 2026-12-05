@@ -29,6 +29,7 @@
 | `/cs odds` | Elite and jockey chances per tier, normal and blood moon |
 | `/cs flicker <seconds>` | Samples the Jammer/Hexer flicker for that long; the result goes to the server log |
 | `/cs explosions` | Turns on or off logging of what each blast hits |
+| `/cs selftest all`, `list`, `abort`, `<names>` | Runs the automated game checks (one at a time, in a test area) and logs PASS/FAIL for each |
 | `/emeralds set <n>` | Set the Team Emerald balance |
 | `/bag give <kind> [tier] [count] [players]`, `/bag sim <kind> <tier> <bags>` | Bag items; simulate openings |
 | `/fillball <material> [count]` | Fill Balls (dirt, oak, cobblestone, stone_bricks, deepslate_bricks, concrete, obsidian) |
