@@ -23,7 +23,7 @@ Difficulty drives the mobs directly, on one curve from 1.00 to 10.15. **Night 1 
 | Stats | Health × (1 + 0.10 × (tier − 1) + 0.005 × night steps); damage × (1 + 0.08 × (tier − 1) + 0.004 × night steps) |
 | Elites | **1% per tier** (1% at tier 1, 10% at tier 10); ×4 on a blood moon (40% at tier 10). You hear an ominous trial-spawner sound where an elite appears, up to about 48 blocks away (once per group). |
 | Jockeys | Same chance, rolled separately: a second mob from the roster rides the spawned one (each rolls its own elite chance). The rider costs no budget but counts toward the alive cap. Killing one leaves the other. Snipers and lurkers never pair. |
-| Roster | Stage 1 opens with zombies, skeletons and spiders; maggots and husks join on night 3, miners and creepers on night 2, builders on 4, witches on 5, snipers on 6, merchants on 8. Every later stage adds its own mobs from the first night (section 5). |
+| Roster | Stage 1 opens with zombies, skeletons and spiders; maggots and husks join on night 3, miners and creepers on night 2, builders on 4, witches on 5, snipers on 6, merchants on 8. Every later stage adds its own mobs from the first night (section 5). **Fewer exploding mobs early:** in stage 1, creepers and other bombers are about 3% of the mobs (from night 2) and regular goons make up most of the rest; stage 2 is in between; from stage 3 the mix is the full roster. |
 | Empty server | The clock stops while nobody is online, so nights don't pass unattended. |
 
 **Dawn, if the crystal survived:**
