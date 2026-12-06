@@ -20,7 +20,14 @@ Six rarities. **Legendary** sits between Epic and Mythic: its affix values are h
 - **Salvage → reforge → augment:** the **Salvaging Table** breaks gear into rarity materials; the **Reforging Table** rerolls all affixes for a Sigil of Rebirth plus materials; the **Augmenting Table** upgrades or rerolls one affix for a Sigil of Enhancement plus XP. Sigil of Malice overcharges one affix and resets another; Supremacy overcharges all. Workstations (anvil, smithing table, gem cutting, salvaging, reforging, augmenting tables) drop from bags now and then.
 ## Everything else
 
-**Not obtainable right now:** the IE Revolver, Railgun and Chemical Thrower, the Mowzie's and Cataclysm weapons, the Taser and the Slingshot below aren't in bags, traders or mob drops at the moment, so you can't get them in normal play. They're described here for reference.
+**From bags (from server build 0.9.5):** the mod weapons below come as ready kits in loot bags, with their ammo, fuel or charge included. A bag holds one with a chance of **1% (Goon), 4% (Wave), 10% (Elite) or 20% (Boss)**. Each weapon has a first tier, and like gear, the strong ones are rarer above your bag's luck:
+
+- **Tier 1–2:** Slingshot (from Tier 1), Taser, Blowgun, Naga Fang Dagger, Mowzie's Spear, Black Steel Sword and Axe, Coral Spear.
+- **Tier 3–4:** Revolver (with 48 Casull cartridges), Wrought Axe, Athame, Khopesh, Coral Bardiche (Tier 3); Chemical Thrower (full of biodiesel), Earthrend Gauntlet, Ice Crystal, Tidal Claws, Cursed Bow (Tier 4).
+- **Tier 5–7:** Sol Visage, Sculptor Staff, Astrape, Soul Render, Gauntlet of Guard, Bulwark of the Flame, Gauntlet of Bulwark (Tier 5); Ceraunus, Annihilator, Meat Shredder, Gauntlet of Maelstrom, Void Forge (Tier 6); Wither Assault Shoulder Weapon (Tier 7).
+- **Tier 8–9, the strongest and rarest:** Railgun (comes charged) and The Incinerator (Tier 8), Laser Gatling (Tier 9).
+
+A weapon's first tier is where its damage is about that of the tier's best bag gear. The exact chance of each one, per bag kind and tier, is in the [loot sheet](loot-bags.md#whats-inside).
 
 - **Iron's Spells:** not in the game since 0.9.0. The mod stays in the pack (only the Dead King boss uses it), but no spell books, scrolls, inks, orbs or spell weapons come from bags, traders or mobs. Magic is [planned, not built](planned.md).
 - **Better Combat + Combat Roll:** arc swings hit several mobs; movesets for vanilla, Cataclysm and Born in Chaos weapons (other modded weapons unverified). The **Roll** keybind dodges.
