@@ -2,6 +2,52 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.9.0",
+      "title": "Server build 0.9.0",
+      "date": "2026-12-06",
+      "summary": [
+        "**Not live yet: this goes live at a later server restart.** Server-only update: same client pack as 0.7.1 and 0.8.0 (0.4.0), nothing new to download."
+      ],
+      "sections": [
+        {
+          "title": "Fixes",
+          "items": [
+            "**Skeletons with a rider shoot again.** A skeleton (or any bow or crossbow mob) carrying another mob on its back couldn't shoot. Now it does.",
+            "**Only the support witch throws potions.** Some ordinary mobs could spawn holding a splash or lingering potion of Harming and throw it at you (about 1 in 70). They no longer get them.",
+            "**Fewer enchanted bows on skeletons.** About 4 in 10 skeleton bows were enchanted; now it's 1 in 20. How fast they shoot is unchanged.",
+            "**Cactus comes with sand** in loot bags (a little more sand than cactus), so you can actually place it."
+          ]
+        },
+        {
+          "title": "Traps and loot",
+          "items": [
+            "**Bamboo spikes replace the old spike traps, barbed wire and stakes.** New defense kits: **Bamboo spikes** (8, from tier 1), **Poison spikes** (6, Poison for 9 s, from tier 1) and **Harming spikes** (4, Harming II, from tier 2). Spikes slow and hurt anything that walks on them, **players too** (unless you sneak). Tipped spikes never run out. Defusers can remove them.",
+            "**Undead mobs are hurt by Poison and Harming now**, from spikes, potions or arrows, instead of shrugging off Poison and being healed by Harming. This only applies to siege mobs; players work as before.",
+            "**Big dripleaf** can turn up in the traps part of a bag. Mobs walk onto it like ground, and it tips and drops them the vanilla way: a leaf only gives way once something stands on it for about a second, so it works best where mobs stop, like right in front of a wall.",
+            "**Removed from bags:** razor wire and tesla coil kits, and every Iron's Spells item (spell books, inks, upgrade orbs, arcane essence). The bag slot that gave a spell item now gives an extra enchanting supply roll instead, so bags are worth the same.",
+            "Trap kits are a little rarer now that there are fewer of them, but each is stronger, so on average a bag gives about as much trap damage as before."
+          ]
+        },
+        {
+          "title": "Gate pearls reworked",
+          "items": [
+            "**Gate pearls are now a low-risk way to test your defenses by day.** Using one sends **3 waves** of random mobs (like a Chud Night's, but never lurkers or bosses) at the **crystal**, each wave from one spot on the red spawn ring. The next wave comes after 10 seconds, or straight away if you've killed the last one.",
+            "No timer, no bar on screen and **no reward bag** for finishing. Mobs can still drop Goon Bags, and elites Elite Bags, as in a Chud Night.",
+            "**Small** pearls send 4 mobs a wave, **Big** pearls 8. Grand pearls are gone: old Minor pearls become Small and old Major and Grand pearls become Big (they rename themselves in your inventory).",
+            "Gate mobs don't burn in daylight. Chat says who used which pearl. You can't use one during a Chud Night or a campaign wave, and only one runs at a time.",
+            "**How risky:** tested against tiers 1, 4 and 7. Even 4 simple cobblestone Walls kept crystal damage near zero. With no defense at all it's usually small, but an unlucky pearl can hurt the crystal badly, so build something first."
+          ]
+        },
+        {
+          "title": "Other",
+          "items": [
+            "**Gate Wall and Keep doors open with a stone button on each side** instead of levers. Press either one; the door closes again by itself.",
+            "Operators can **pause the game** (`/cs pause`, `/cs resume`): the clock and all countdowns stop, mobs freeze and nothing can damage the crystal. The sidebar shows PAUSED."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.8.0",
       "title": "Server build 0.8.0",
       "date": "2026-12-05",
