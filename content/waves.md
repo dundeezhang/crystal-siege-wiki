@@ -1,4 +1,4 @@
-One handcrafted wave per stage, each ending with a boss. A wave starts from the crystal menu after **every** player online votes yes (any time the crystal isn't under attack), or by itself, with no vote, on the night after the 15th Chud Night of the stage. It stays night until the wave is won or lost; the crystal menu is closed meanwhile.
+One handcrafted wave per stage, each ending with a boss. A wave starts from the crystal menu after **every** player online votes yes (when the crystal hasn't been hit for 10 seconds; the wave starts after a 10-second countdown), or by itself, with no vote, on the night after the 15th Chud Night of the stage. It stays night until the wave is won or lost; the crystal menu is closed meanwhile.
 
 - **Groups** arrive on a schedule. Five seconds before each, a raid horn and a portal cloud mark where in the ring it will appear, and the Commander names notable groups and their compass direction.
 - **Difficulty:** campaign wave n plays at **n.05** (wave 1 at 1.05, wave 10 at 10.05) on the same curve as Chud Nights (see [Chud Nights](chud-nights.md)). Elite and jockey chances follow the wave's tier: 1% per tier (10% at wave 10).
@@ -6,9 +6,9 @@ One handcrafted wave per stage, each ending with a boss. A wave starts from the 
 - **Stragglers** glow two minutes after the last group spawns.
 - **Bosses** show a health bar under the crystal's.
 
-**Started during a Chud Night?** That night ends at once (its chuds vanish, no rewards, no penalty). It still counts toward the 15 nights and doesn't resume: when the wave ends, won or lost, it's the next morning.
+**Started during a Chud Night?** That night ends at once (its chuds vanish, no rewards, no penalty) and doesn't resume. When the wave ends, won or lost, it's the next morning and the night count starts again.
 
-**Win:** every player online gets **one Boss Bag**; participants also get a Wave Bag each and more by kills (players × ⌈wave ÷ 3⌉ extra Wave Bags, one Goon Bag per 10 kill points), the team gets **40 + 40 × wave** Team Emeralds, and the player with the most kills gets a **Keeper Egg**. Bags are the wave's tier (wave 1 = Tier 1). The stage advances: bag tier +1, spawn ring 8 blocks further out, Chud difficulty to the new baseline. Beating wave 10 wins the game; Chud Nights carry on at Tier 10.
+**Win:** every player online gets **one Boss Bag**; participants also get a Wave Bag each and more by kills (players × ⌈wave ÷ 3⌉ extra Wave Bags, one Goon Bag per 10 kill points), the team gets **40 + 40 × wave** Team Emeralds, and the participant with the most kill points gets a **Keeper Egg**. Bags are the wave's tier (wave 1 = Tier 1). The stage advances: bag tier +1, spawn ring 8 blocks further out, Chud difficulty to the new baseline. Beating wave 10 wins the game; Chud Nights carry on at Tier 10.
 
 **Loss:** it becomes the next morning and the pot is lost. The crystal keeps its max HP and reforms at **30% of max**. Chud difficulty goes back to **X.00** of your tier (for example 3.07 → 3.00) and the night count goes back to **1/15**.
 
@@ -22,8 +22,8 @@ One handcrafted wave per stage, each ending with a boss. A wave starts from the 
 | 6 | Harvest of Heads | Lord Pumpkinhead (666 HP; horse, lord, head) | 110 | Deeplings, wither skeletons, bulwarks, railgunners |
 | 7 | Ignition | Ignis (450 HP, fire phases) | 98 | Berserkers, firecallers, a Kobolediator |
 | 8 | Steel Rain | The Harbinger (390 HP, flies, missiles and lasers) | 115 | Two Jammers, three Wall Wreckers, sniper ring |
-| 9 | Curse of the Deep | Maledictus (420 HP, leaps) | 105 | Two Hexers, defusers, medics, Merchants |
-| 10 | The Dead King | The Dead King (1000 HP, flies in phase two) | 163 | Everything: jammers and hexers together, wreckers, the biggest horde |
+| 9 | Curse of the Deep | Maledictus (420 HP, leaps) | 105 | Two Hexers and two Jammers, defusers, medics, Merchants |
+| 10 | The Dead King | The Dead King (1000 HP, flies in phase two) | 163 | Everything: two Jammers and two Hexers again, four Wall Wreckers, the biggest horde |
 
 `/wave list` prints the same list in game. Operators can run any wave as a **test wave** (`/wave <n>`): no rewards, no stage change.
 

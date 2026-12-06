@@ -26,7 +26,7 @@ Every siege mob shows only its class as its name when you look at it: "Goon", "E
 
 **Gear on mobs:** goons never throw potions (only the support witch does); about 1 in 20 skeleton bows is enchanted, and mob armour isn't enchanted; archers carry nothing in their off hand, so they always shoot; ridden archers (a skeleton with a rider, say) shoot too. Mobs never carry Iron's Spells items.
 
-**Drops:** none. Each kill has a 2.5% chance of a Goon Bag, and each Elite a 20% chance of an Elite Bag, straight into the killer's inventory (on the ground if a turret or trap got it). Experience still drops.
+**Drops:** none. Each kill except bosses has a 2.5% chance of a Goon Bag, and each Elite a 20% chance of an Elite Bag, straight into the killer's inventory (on the ground if a turret or trap got it). Experience still drops.
 
 ## Every mob
 
@@ -78,9 +78,9 @@ Every siege mob shows only its class as its name when you look at it: "Goon", "E
 | aptrgangr | cataclysm:aptrgangr | Brute | 8 | 18 | Giant axe draugr |
 | witch | minecraft:witch | Support (ranged) | 1 (5) | 4 | Every 8 s gives mobs within 8 blocks Strength and Speed for 10 s |
 | aquifer | minecraft:drowned | Support | 2 | 3 | Puts out fire within 8, turns lava within 5 into cobblestone, unlits campfires; when stuck at a wall, a 10 s water column to swim up |
-| door_knight | born_in_chaos_v1:door_knight (2× HP) | Support | 3 | 5 | **Taunt**: takes half the damage aimed at any mob within 6 blocks |
+| door_knight | born_in_chaos_v1:door_knight (2× HP) | Support | 3 | 5 | **Taunt**: takes half the damage aimed at any non-Support mob within 6 blocks (witches, medics and other taunters aren't covered) |
 | defuser | born_in_chaos_v1:zombie_fisherman | Support | 3 | 4 | Removes **2** traps, mines, spikes, cobwebs, cactus, magma or TNT within **8** blocks every **1 s** (an Elite removes 4) |
-| roper | minecraft:pillager | Support (ranged) | 3 | 4 | **Rope**: once, when a wall 4–20 blocks ahead stands between it and the crystal, fires a rope to the top; mobs within 12 blocks still outside walk to it and climb over (rope lasts 2 min or until broken), then it shoots ordinary bolts. Chud Nights only |
+| roper | minecraft:pillager | Support (ranged) | 3 | 4 | **Rope**: once, when a wall 4–20 blocks ahead stands between it and the crystal, fires a rope to the top; mobs within 12 blocks still outside walk to it and climb over (rope lasts 2 min or until broken), then it shoots ordinary bolts. Not in campaign waves (except as a jockey rider); Chud Nights and Gate Pearl waves |
 | provoker | illagerinvasion:provoker | Support (ranged) | 4 | 5 | Buffs like the witch |
 | medic | raided:necromancer | Support (ranged) | 4 | 5 | Every 5 s heals mobs within 8 for 4 + 5% |
 | bulwark | immersiveengineering:bulwark (2× HP) | Support | 6 | 7 | Taunt |
@@ -90,7 +90,7 @@ Every siege mob shows only its class as its name when you look at it: "Goon", "E
 | phantom | minecraft:phantom | Hunter (flying) | 3 | 3 | |
 | savager | raided:savager | Hunter | 4 | 4 | Leaps |
 | illusioner | minecraft:illusioner | Hunter (ranged) | 4 | 6 | Blinds, decoys |
-| vex | minecraft:vex | Hunter (flying) | 5 | 4 | **Trader killer**: flies through walls to the nearest Trader or Crystal Keeper at any distance; goes for players only when no villager is left |
+| vex | minecraft:vex | Hunter (flying) | 5 | 4 | **Trader killer**: flies through walls to the nearest Trader or Crystal Keeper at any distance; goes for players when no villager is left (or when a player hits it or gets close) |
 | persecutor | born_in_chaos_v1:scarlet_persecutor | Hunter (flying) | 6 | 6 | |
 | endermaptera | cataclysm:endermaptera | Hunter | 7 | 5 | |
 | sniper | minecraft:skeleton | Lurker | 1 (6) | 4 | On an 8-high pillar in the ring, 96-block range, 1 s audible draw; waits when nobody is in sight |
