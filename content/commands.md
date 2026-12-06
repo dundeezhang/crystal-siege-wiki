@@ -18,10 +18,12 @@
 | Command | What it does |
 |---|---|
 | `/start game [again]` (old name: `/startgame`) | Start (or restart) the game: crystal at 0,0 on the bedrock pyramid, clears trees in the zone, survival for everyone, Day 1 (first night in 5 minutes), emeralds 0 |
+| `/start game reset`, then `/start game reset confirm` | A new game on a fresh world: the first command lists what goes (every build, chest, inventory, ender chest and advancement, the crystal, Team Emeralds and all progress) and what stays (whitelist, operators, settings, mods, seed and gamerules); confirm within 60 s. Everyone is disconnected, the old world is archived on the server (never deleted), and the server is back in about 2 minutes with the game started at Level 1 on the same seed |
 | `/cs spawn <mob> [count] [difficulty] [elite]` | Test mobs with the real AI, aggro rules and abilities. Use the names from the [mob list](mobs.md#every-mob); add `elite` for an Elite. Test mobs earn nothing. |
 | `/cs mobs [class]` | Lists every mob name by class |
 | `/cs book [difficulty]` | The debug book: a page per class, each mob with links to spawn one, five, or one Elite at that difficulty; tools on the last page |
 | `/cs clear` | Removes chud and test mobs |
+| `/cs lootdump` | Writes the full loot table (every drop of every bag at every tier, with its chance) as a spreadsheet file on the server; the same data is the [loot sheet](loot-bags.md#whats-inside) |
 | `/cs status` | Night, stage, difficulty, tier, ring, pot, emeralds, jammed |
 | `/cs difficulty <1.00–10.15>`, `/cs stage <n>`, `/cs nights <n>` | Set the Chud difficulty (tier and night steps), stage (also tier and ring) or nights this stage |
 | `/cs bloodmoon` | Make the next Chud Night a blood moon |

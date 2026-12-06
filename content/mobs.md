@@ -102,7 +102,7 @@ Every siege mob shows only its class as its name when you look at it: "Goon", "E
 | firecaller | illagerinvasion:firecaller | Lurker | 6 | 7 | Fire on players |
 | railgunner | immersiveengineering:fusilier | Lurker | 7 | 7 | Pillar railgun sniper |
 
-**Jammer:** while any Jammer is alive, IE gun and chemical turrets, SecurityCraft sentries, Arrow Towers, Open Modular Turrets, pistons and dispensers (not droppers, for now) **cut out at random**, anywhere in the world: off 1–4 s at a time, 25% of the time with one Jammer, 40% with two, 49% with three, never more than 62.5%. Nothing marks it; find it in the ring.
+**Jammer:** while any Jammer is alive, IE gun and chemical turrets, SecurityCraft sentries, Arrow Towers, Open Modular Turrets, pistons, dispensers and droppers **cut out at random**, anywhere in the world: off 1–4 s at a time, 25% of the time with one Jammer, 40% with two, 49% with three, never more than 62.5%. Nothing marks it; find it in the ring.
 **Hexer:** while any Hexer is alive, Frost Golems' snowballs fizzle at random by the same shares (25% with one Hexer, 40% with two, 49% with three). It has no effect on players. Nothing marks it either.
 
 ## Bosses

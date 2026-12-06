@@ -20,7 +20,7 @@ Boss: Sir Pumpkinhead.
 - **Crystal HP:** 500 or more.
 - **Gear:** stone sword or axe, leather to chainmail, a bow for the snipers. Mostly Common and Uncommon, the odd Rare.
 - **Kits by now:** about one each of bamboo or poison spikes, land mines, a dispenser trap and an Arrow Tower.
-- **Blueprints:** 3–4 cobblestone ones. Two Walls or a Thick Wall on the side the miners come from is plenty.
+- **Blueprints:** 3–4 cobblestone ones. Two Walls or a Big Wall on the side the miners come from is plenty.
 - **Plan:** fight at the crystal. One player goes out to the snipers. Keep the creepers off the walls. Witches buff the mobs around them, so kill them first when they arrive.
 
 ## Wave 2: Diggers and Rams

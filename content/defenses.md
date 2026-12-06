@@ -2,7 +2,7 @@
 
 In the real game these come from loot bags (see [Loot bags](loot-bags.md)). **Defense kits** in bags contain everything needed to use the defense at once: a gun turret comes with a Creative Accumulator, an Engineer's Hammer, a screwdriver, a lever and 48 bullets; a cannon with cannonballs and gunpowder. Operators can still use `/kit defenses` to test (Arrow Towers, Frost Golems and Open Modular Turrets aren't in it). Creative players are immune to damage, so test in survival.
 
-**Watch for Jammers** (see [Mobs](mobs.md)): while one is alive, IE turrets, SecurityCraft sentries, Arrow Towers, Open Modular Turrets, pistons and dispensers (not droppers, for now) cut out at random (25% of the time with one, more with several). **Defusers** remove traps, mines, spikes, cobwebs, cactus, magma and TNT near them, and **Aquifers** put out fire and turn lava into cobblestone.
+**Watch for Jammers** (see [Mobs](mobs.md)): while one is alive, IE turrets, SecurityCraft sentries, Arrow Towers, Open Modular Turrets, pistons, dispensers and droppers cut out at random (25% of the time with one, more with several). **Defusers** remove traps, mines, spikes, cobwebs, cactus, magma and TNT near them, and **Aquifers** put out fire and turn lava into cobblestone.
 
 ## Siege hardness
 
