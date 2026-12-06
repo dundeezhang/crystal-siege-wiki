@@ -29,7 +29,7 @@ Difficulty drives the mobs directly, on one curve from 1.00 to 10.15. **Night 1 
 
 **Dawn, if the crystal survived:**
 
-1. **The pot pays out.** Each player who was within 100 blocks of the crystal for at least half the night is a participant. The pot holds **tier + night steps ÷ 5** Wave Bags per participant (rounded down: 1 at 1.00, 4 at 1.15, 13 at 10.15): everyone gets one, and the rest are dealt by kill points. **Goon Bags**, one per 12 kill points (a kill is 1 point, an elite 3; the remainder carries to the next night), are dealt one at a time to a random participant, weighted by their kill points + 2, so whoever kills more tends to get more.
+1. **The pot pays out.** Each player who was within 100 blocks of the crystal for at least half the night is a participant. The pot holds **tier + night steps ÷ 5** Wave Bags per participant (rounded down: 1 at 1.00, 4 at 1.15, 13 at 10.15): everyone gets one, and the rest are dealt by kill points. **Goon Bags**, one per 12 kill points (a kill is 1 point, an elite 3; the remainder carries to the next night), are split by kill points (since 0.9.3): each participant gets bags × (their points + 2) ÷ everyone's (points + 2), rounded down, and any leftover bags go to whoever was closest to the next one (exact ties at random). The extra Wave Bags are split the same way. Example: 5 Goon Bags at 35 vs 28 kills is always 3 and 2. Only last hits count as your points; turret, tower and trap kills help the team pot but nobody's own points.
 2. **Team Emeralds:** 10 + 4 × stage (doubled on a blood moon).
 3. Traders restock.
 
