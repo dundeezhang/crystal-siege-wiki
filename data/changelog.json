@@ -2,6 +2,25 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.9.1",
+      "title": "Server build 0.9.1",
+      "date": "2026-12-06",
+      "summary": [
+        "**Not live yet: this goes live at a later server restart, after 0.9.0.** Server-only update: same client pack (0.4.0), nothing new to download."
+      ],
+      "sections": [
+        {
+          "title": "New mob: the rope Support",
+          "items": [
+            "From stage 3, Chud Nights can bring a **Support with a crossbow and one rope arrow**. When it reaches a wall between it and the crystal, it shoots the rope arrow at the top of the wall and a **rope hangs down the outside**. Mobs within about 12 blocks walk to the rope and **climb over**.",
+            "It only has one rope arrow. After that it shoots ordinary bolts at you and the crystal like any crossbowman.",
+            "The rope lasts 2 minutes. **Break it to cut off the climb**, or kill the Support before it reaches your wall.",
+            "**How strong:** on a test server, 4 zombies stuck behind a 4-high wall all got over within about 10 seconds of the rope going up; without it, none did. It's about as common as the Rigger with its ladders, so expect one or two on a night from stage 3."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.9.0",
       "title": "Server build 0.9.0",
       "date": "2026-12-06",
