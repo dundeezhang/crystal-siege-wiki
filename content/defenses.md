@@ -1,6 +1,6 @@
 **Defenses last until something breaks them.** Spikes and traps no longer wear out, and turrets have no upkeep: only a mob or a nearby explosion destroys them (see [Explosions and defenses](#explosions-and-defenses)). **Defusers** (see [Mobs](mobs.md)) are stronger to make up for it.
 
-In the real game these come from loot bags (see [Loot bags](loot-bags.md)). **Defense kits** in bags contain everything needed to use the defense at once: a gun turret comes with a Creative Accumulator, an Engineer's Hammer, a screwdriver, a lever and 48 bullets; a cannon with cannonballs and gunpowder. Operators can still use `/kit defenses` to test. Creative players are immune to damage, so test in survival.
+In the real game these come from loot bags (see [Loot bags](loot-bags.md)). **Defense kits** in bags contain everything needed to use the defense at once: a gun turret comes with a Creative Accumulator, an Engineer's Hammer, a screwdriver, a lever and 48 bullets; a cannon with cannonballs and gunpowder. Operators can still use `/kit defenses` to test (Arrow Towers, Frost Golems and Open Modular Turrets aren't in it). Creative players are immune to damage, so test in survival.
 
 **Watch for Jammers** (see [Mobs](mobs.md)): while one is alive, IE turrets, SecurityCraft sentries, Arrow Towers, Open Modular Turrets, pistons, dispensers and droppers cut out at random (25% of the time with one, more with several). **Defusers** remove traps, mines, spikes, cobwebs, cactus, magma and TNT near them, and **Aquifers** put out fire and turn lava into cobblestone.
 
@@ -53,15 +53,15 @@ Early defenses that fire on their own, from bag kits only. They can't be crafted
 | Attack | 1 arrow every 2.5 s at the nearest siege mob it can see, 4 damage | 1 snowball every 1 s: 1 damage + Slowness II for 2 s | Throws cobblestone | Fires potatoes | Fires bolts (not arrows) |
 | Damage per second (measured) | about 1 | about 0.5–0.8 (mainly slows) | about 1.2 | about 1.4 | about 1.6 |
 | Ammo | Any arrows, loaded into it (tipped and spectral arrows fire as plain arrows); 64 arrows ≈ 160 s of shooting, so bring more | None | Cobblestone or planks in the base | Potatoes in the base | Bolts in the base |
-| Stopped by | Jammers (it cuts out, about 72% of the time with one Jammer) | Hexers (its snowballs fizzle) | Jammers (cut out) | Jammers (cut out) | Jammers (cut out) |
+| Stopped by | Jammers (it cuts out about 25% of the time with one Jammer, more with several) | Hexers (its snowballs fizzle) | Jammers (cut out) | Jammers (cut out) | Jammers (cut out) |
 
 For comparison: the tier-4 SecurityCraft **Sentry** does about 1.6 per second with a 20-block reach and needs no power or ammo, and one player with a stone sword does about 4.
 
 **Where they work:** only between the crystal and the red spawn ring, and they only aim at siege mobs there. They never hurt players: Arrow Tower arrows and golem snowballs pass through players, villagers and the crystal; a turret shot that hits a player is used up and does no damage.
 
-**Limits:** at most **4 machines at once**, Arrow Towers and turrets together, and **3 Frost Golems**. Each needs **4 blocks** to the nearest one of its kind. Placing one past the limit or too close is refused with a message; if more are standing, only the ones closest to the crystal work.
+**Limits:** at most **4 machines at once**, Arrow Towers and Open Modular Turrets together (IE turrets and Sentries don't count), and **3 Frost Golems**. Arrow Towers and Frost Golems each need **4 blocks** to the nearest one of their kind. Placing one past the limit or too close is refused with a message; if more are standing, only the ones closest to the crystal work.
 
-**Setting up an Open Modular Turret:** place the base, put the turret on top and the ammo in the base. A kit base comes **charged for about one night of shooting** and is already set to shoot mobs only. A base you break and place again keeps no free charge: recharge it with Immersive Engineering power. Upgrades and addons aren't available.
+**Setting up an Open Modular Turret:** place the base, put the turret on top and the ammo in the base. A kit base comes **charged for about one night of shooting** and is already set to shoot mobs only. A base you break and place again isn't topped up again: recharge it with Immersive Engineering power. Upgrades and addons aren't available.
 
 **Frost Golems** have 20 HP; rain, water and warm biomes don't hurt them. Pick one up with sneak + empty hand.
 

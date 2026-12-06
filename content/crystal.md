@@ -6,10 +6,10 @@
 | Health bar | Green when full or regenerating, yellow under attack, red under attack below 30%. Boss bars appear under it. |
 | Sheep | The crystal's hitbox is a sheep inside it. It keeps its wool and can't be sheared, and it baas and flashes red whenever the crystal is hit. |
 | Hits | Every hit shows damage hearts, a red burst and sparks on the crystal, and plays a crystal-crack sound. The sound is lower, with breaking glass, below 30% HP. The health bar updates on each hit. |
-| What damages it | Hits from mobs (melee, arrows, mob magic) and explosions. Players can't damage it. **A projectile hits it once and disappears**: arrows no longer stick in it and keep hurting it. Leftover arrows, fireballs and other mob projectiles are cleared at dawn, at the end of each campaign wave and when a gate closes (your own thrown tridents stay). Mobs hit it harder at later stages (×1.3 per stage after the first: ×10.6 at stage 10), and **bosses hit it 5× harder** on top. |
+| What damages it | Hits from mobs (melee, arrows, mob magic) and explosions. Players and their machines (Arrow Towers, Frost Golems, Sentries, Open Modular and IE turrets) can't damage it. Arrows from a plain dispenser trap and other blasts or shots with no owner still do, so aim traps away from the crystal. **A projectile hits it once and disappears**: arrows no longer stick in it and keep hurting it. Leftover arrows, fireballs and other mob projectiles are cleared at dawn, at the end of each campaign wave and when a gate closes (your own thrown tridents stay). Mobs hit it harder at later stages (×1.3 per stage after the first: ×10.6 at stage 10), and **bosses hit it 5× harder** on top. |
 | Spawn point | Everyone respawns at the crystal; beds, anchors and `/spawnpoint` are blocked. |
 | No-build zone | 5×5 wide, 3 high, from the crystal's level up. No blocks or fluids: placing one there (or in the red spawn ring) is refused and you keep the block. The level below is free. Trees and plants there are removed at the start. |
-| Bedrock pyramid | The crystal sits on a 3×3 bedrock pad, with 5×5 under it, then 7×7, and so on to the bottom of the world (269 wide at the bottom). Explosions can never leave a pit the melee mobs can't reach. You can't dig below your base's centre. |
+| Bedrock pyramid | The crystal sits on a 3×3 bedrock pad, with 5×5 under it, then 7×7, and so on to the bottom of the world (about 270 wide at the bottom on the live map). Explosions can never leave a pit the melee mobs can't reach. You can't dig below your base's centre. |
 | Chud Night failure | The night ends at once and it becomes the **next morning**. Max HP drops by **20%** (never below 100), and the crystal reforms at **30% of the new max**: 500 max becomes 400 max with 120 HP. The night's pot is lost. |
 | Campaign wave failure | It becomes the next morning. Max HP **doesn't** change; the crystal reforms at **30% of max**. The pot is lost, Chud difficulty goes back to X.00 of the tier and the stage's night count restarts at 1/15. |
 
@@ -22,7 +22,7 @@
 
 The Crystal Keeper is a villager who sells the crystal **max HP** for Team Emeralds. Place one with a **Keeper Egg** (right-click a block). Keeper Eggs come from loot bags (an egg in a bag is a Keeper Egg 35% of the time, otherwise a Trader Egg), and every campaign-wave win gives one to the player with the most kills.
 
-Its shop shows End Crystal icons; hover over one to see what it gives and costs. Prices and amounts use the current bag tier, and both offers restock at dawn and after a campaign wave.
+Its shop shows End Crystal icons; hover over one to see what it gives and costs. Prices and amounts use the current bag tier, and both offers restock at dawn, after a failed Chud Night and after a won campaign wave.
 
 | Offer | What it gives | Price | Stock |
 |---|---|---|---|
