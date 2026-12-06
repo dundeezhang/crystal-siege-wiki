@@ -2,6 +2,22 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.9.2",
+      "title": "Server build 0.9.2",
+      "date": "2026-12-06",
+      "summary": [
+        "**Not live yet: this goes live at a later server restart, after 0.9.1.** Server-only update: same client pack (0.4.0), nothing new to download."
+      ],
+      "sections": [
+        {
+          "title": "Changes",
+          "items": [
+            "The **catacomb zombies** (from Iron's Spells) in campaign waves 4, 7 and 10 and in Chud Nights from stage 4 are now **armoured zombies**: ordinary zombies in an iron helmet and a chainmail chestplate. Same health, same numbers, about the same armour, so the waves are as hard as before. The Dead King stays as the wave 10 boss."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.9.1",
       "title": "Server build 0.9.1",
       "date": "2026-12-06",
