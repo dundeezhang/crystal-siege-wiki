@@ -10,14 +10,14 @@
 | `/crystal menu` | Opens the crystal menu |
 | `/crystal tp` | Teleports you to the crystal |
 | `/emeralds` | Team Emerald balance |
-| `/bag odds <kind> [tier]` | What a bag can give (Trader Egg and Keeper Egg chances listed separately) |
+| `/bag odds <kind> [tier]` | What a bag can give (kinds: goon, wave, elite, boss; Trader Egg and Keeper Egg chances listed separately). `/bag` on its own shows help |
 | `/wave list`, `/wave status` | The ten campaign waves; progress of the running one |
 
 **Operators only:**
 
 | Command | What it does |
 |---|---|
-| `/start game [again]` | Start (or restart) the game: crystal at 0,0 on the bedrock pyramid, clears trees in the zone, survival for everyone, Day 1 (first night in 5 minutes), emeralds 0 |
+| `/start game [again]` (old name: `/startgame`) | Start (or restart) the game: crystal at 0,0 on the bedrock pyramid, clears trees in the zone, survival for everyone, Day 1 (first night in 5 minutes), emeralds 0 |
 | `/cs spawn <mob> [count] [difficulty] [elite]` | Test mobs with the real AI, aggro rules and abilities. Use the names from the [mob list](mobs.md#every-mob); add `elite` for an Elite. Test mobs earn nothing. |
 | `/cs mobs [class]` | Lists every mob name by class |
 | `/cs book [difficulty]` | The debug book: a page per class, each mob with links to spawn one, five, or one Elite at that difficulty; tools on the last page |
@@ -27,6 +27,8 @@
 | `/cs bloodmoon` | Make the next Chud Night a blood moon |
 | `/wave <n>`, `/wave stop` | Run or stop a test wave (no rewards) |
 | `/crystal heal`, `sethp <n>`, `setmax <hp>`, `invulnerable <true/false>`, `give`, `here`, `remove` | Crystal tools (`setmax` sets the max HP) |
+| `/skipday force` (or `/ready force`) | Skips the day at once, with no vote |
+| `/cs campaign start` | Same as `/campaign start` |
 | `/vote check` | Prints the vote decision table (who passes with how many accepts and declines) |
 | `/cs odds` | Elite and jockey chances per tier, normal and blood moon |
 | `/cs flicker <seconds>` | Samples the Jammer/Hexer flicker for that long; the result goes to the server log |
@@ -34,10 +36,12 @@
 | `/cs selftest all`, `list`, `abort`, `<names>` | Runs the automated game checks (one at a time, in a test area) and logs PASS/FAIL for each |
 | `/emeralds set <n>` | Set the Team Emerald balance |
 | `/bag give <kind> [tier] [count] [players]`, `/bag sim <kind> <tier> <bags>` | Bag items; simulate openings |
-| `/fillball <material> [count]` | Fill Balls (dirt, oak, cobblestone, stone_bricks, deepslate_bricks, concrete, obsidian) |
+| `/fillball <material> [count]` | Fill Balls, 16 if no count (dirt, oak, cobblestone, stone_bricks, deepslate_bricks, concrete, obsidian) |
 | `/blueprint <design> <material> [count]` | Blueprints (wall, thick_wall, tower, pillbox, gate_wall, outpost, bastion; cobblestone to obsidian) |
-| `/gate give <small/big> <tier>`, `/gate open <kind>`, `/gate close`, `/gate status` | Gate Pearls and test gates |
+| `/gate give <small/big> <tier>`, `/gate open <small/big> <tier>`, `/gate close`, `/gate status` | Gate Pearls and test gates |
 | `/cs pause`, `/cs resume` | Pause the game: the clock, all countdowns and the day cycle stop, siege mobs freeze and can't be hurt, the crystal can't be hurt, projectiles in the air vanish, towers and turrets stop. The sidebar shows PAUSED; it survives a restart |
+| `/base <wave>`, then `/base <wave> confirm` | Pastes the recommended full base for campaign wave 1–10 around the placed crystal, for testing. **It clears everything in its area first, player builds included** (31×31 for wave 1 up to 39×39 from wave 7; only the crystal's own zone is left alone). The first command only says how big the area is and how many blocks would be destroyed; confirm within 60 s. Never use it near real builds |
+| `/base give <wave>`, `/base info <wave>` | A Test Base paper (right-click a block for the warning, again within 60 s to paste; not used up), or that wave's base described in chat. Test bases never come from bags |
 | `/kit …`, `/survival`, `/creative`, `/spectate`, `/heal` | Testing kits and game modes |
 
 **Spawning every mob type at a chosen difficulty**, elites included (run where you stand, near the crystal):

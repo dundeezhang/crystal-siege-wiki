@@ -8,7 +8,7 @@
 - **Loot bags are the only viable source of materials after the start:** blocks, metals, mod parts, mob drops, ammo, traps, workstations, backpacks, defenses, gear, Fill Balls, Blueprints and Gate Pearls (see Loot bags). Mobs drop nothing.
 - **Grow the crystal:** a **Crystal Keeper** (from a Keeper Egg) sells max HP for Team Emeralds. Later stages hit much harder, so aim for about 10,000 max HP by wave 10.
 - **Team Emeralds** are one shared balance for the whole team, spent at Traders and Crystal Keepers.
-- **Sidebar:** stage and nights, phase and timer, campaign countdown, Chud difficulty (tier.nights, e.g. 1.03), blood moon, bag tier, crystal HP (green, yellow under attack, red under attack below 30%), Team Emeralds.
+- **Sidebar:** stage and nights, phase and timer, campaign countdown, Chud difficulty (tier.nights, e.g. 1.03), blood moon, bag tier, crystal HP (green, yellow under attack, red under attack below 30%), Team Emeralds, and **PAUSED** while an operator has paused the game. During a wave the timer line reads Campaign n (or Test wave n).
 - **Tab list:** everyone's deaths.
 
 **Tips:**
