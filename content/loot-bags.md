@@ -108,9 +108,10 @@ Wave Bags (gear 60% of the time) by tier; Goon Bags roll like a Wave Bag one tie
 - Traders get a **random name** and **wander** like villagers near where you placed them (one that strays more than 16 blocks walks back). They can't be picked up or hurt by players, but **mobs can kill them**: siege mobs turn on them when close, like they do on players, Hunters go after them within 32 blocks, and **Vexes hunt them through walls**.
 - **Keeper Eggs** place a **Crystal Keeper**, who sells crystal max HP (see [Crystal](crystal.md#crystal-keeper)).
 
-| Typical trades (price in Team Emeralds) | |
+| Every trade (price in Team Emeralds), grouped by how often it shows up | |
 |---|---|
-| Common | 64 cobblestone 3, 32 logs 4, 32 stone bricks 5, 12 iron 8, 32 arrows 3, 16 bread 2, 8 XP bottles 6, 3 dispensers 6, 4 pistons 5 |
-| Uncommon | 2 diamonds 12, 4 ender pearls 10, an anvil 15, an enchanting table 20, 32 IE bullets 10, 8 steel 10, a lava bucket 6, a Goon Bag 15 |
-| Rare | 2 golden apples 20, 8 obsidian 25 (Tier 5+), a backpack 25, a Sigil of Socketing 20, a sentry 45 (Tier 4+), a totem 60 |
-| Very rare | a netherite ingot 90 (Tier 6+), an enchanted golden apple 100 (Tier 7+) |
+| Common | 64 cobblestone 3, 32 logs 4, 12 iron 8, 32 stone bricks 5, 16 coal 2, 32 arrows 3, 16 bread 2, 12 cooked beef 3 |
+| Uncommon | 16 glass 3, 16 redstone 4, 8 gunpowder 4, 8 XP bottles 6, 6 gold 6, 3 dispensers 6, 4 pistons 5, a shield 6, 32 IE bullets 10 (Tier 2+) |
+| Less common | 2 diamonds 12 (Tier 2+), 4 ender pearls 10 (Tier 2+), a lava bucket 6 (Tier 2+), 8 steel 10 (Tier 3+), an anvil 15 (Tier 2+), a Goon Bag 15 |
+| Rare | an enchanting table 20 (Tier 2+), 2 golden apples 20 (Tier 3+), 8 obsidian 25 (Tier 5+), a backpack 25, a Sigil of Socketing 20 (Tier 3+) |
+| Very rare | a totem 60 (Tier 3+), a sentry 45 (Tier 4+), a netherite ingot 90 (Tier 6+), an enchanted golden apple 100 (Tier 7+) |

@@ -20,6 +20,8 @@ Six rarities. **Legendary** sits between Epic and Mythic: its affix values are h
 - **Salvage → reforge → augment:** the **Salvaging Table** breaks gear into rarity materials; the **Reforging Table** rerolls all affixes for a Sigil of Rebirth plus materials; the **Augmenting Table** upgrades or rerolls one affix for a Sigil of Enhancement plus XP. Sigil of Malice overcharges one affix and resets another; Supremacy overcharges all. Workstations (anvil, smithing table, gem cutting, salvaging, reforging, augmenting tables) drop from bags now and then.
 ## Everything else
 
+**Not obtainable right now:** the IE Revolver, Railgun and Chemical Thrower, the Mowzie's and Cataclysm weapons, the Taser and the Slingshot below aren't in bags, traders or mob drops at the moment, so you can't get them in normal play. They're described here for reference.
+
 - **Iron's Spells:** not in the game since 0.9.0. The mod stays in the pack (only the Dead King boss uses it), but no spell books, scrolls, inks, orbs or spell weapons come from bags, traders or mobs. Magic is [planned, not built](planned.md).
 - **Better Combat + Combat Roll:** arc swings hit several mobs; movesets for vanilla, Cataclysm and Born in Chaos weapons (other modded weapons unverified). The **Roll** keybind dodges.
 - **IE:** Revolver (sneak-right-click to load cartridges; bayonet, magazine, electro and scope upgrades); Railgun (charge to 99, release; needs the Accumulator Backpack); Chemical Thrower (sneak-right-click for pilot flame); Heavy Plated Shield (Shock Emitters vaporize projectiles).

@@ -12,7 +12,7 @@
         {
           "title": "Fixes",
           "items": [
-            "**Your machines no longer hurt the crystal.** SecurityCraft Sentries (and other placed turrets) shooting at mobs right next to the crystal were damaging it, about 1,000–3,700 HP over a late campaign wave. Only enemies hurt the crystal now.",
+            "**Your machines no longer hurt the crystal.** SecurityCraft Sentries (and other placed turrets) shooting at mobs right next to the crystal were damaging it, about 1,000–3,700 HP over a late campaign wave. Players and their machines (towers, golems, Sentries and turrets) no longer hurt the crystal. Arrows from your own dispenser traps and other ownerless blasts still can (being fixed).",
             "**The crystal works on the creative test server again.** It lost its sheep as soon as it was placed there, so the game said no crystal was placed: no health bar, waves wouldn't start, and more crystals could be placed. The crystal's sheep, the Crystal Keeper and the traders now stay on servers set to remove animals and villagers, and a crystal that lost its sheep repairs itself (extra crystals are removed)."
           ]
         },

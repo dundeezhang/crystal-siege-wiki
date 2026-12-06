@@ -17,7 +17,7 @@
 - **The spawn ring is marked with red dust**, visible within 48 blocks, not a ground tint. Explosions and mob building still change blocks inside it; only players are stopped.
 - **"Legendary" needs the server resource pack** (accept it when you join). Without it the rarity shows as `rarity.crystalsiege:legendary`. Gear rolled before 0.4.0 keeps its old colours.
 - **Taunting tanks can't force turrets to target them**; they soak half the damage aimed at mobs near them instead.
-- **Jammers** stop IE turrets and tesla coils, SecurityCraft sentries, Arrow Towers, Open Modular Turrets, pistons, dispensers and droppers anywhere in the world; other redstone (lamps, doors, TNT) still works. **Hexers** only make Frost Golems' snowballs fizzle; they don't touch Apotheosis or Relics abilities.
+- **Jammers** stop IE turrets and tesla coils, SecurityCraft sentries, Arrow Towers, Open Modular Turrets, pistons and dispensers (not droppers, for now) anywhere in the world; other redstone (lamps, doors, TNT) still works. **Hexers** only make Frost Golems' snowballs fizzle; they don't touch Apotheosis or Relics abilities.
 - **Bosses use their own mod's AI** (only the Netherite Monstrosity has our fair version). Cataclysm bosses keep their built-in damage caps and drift back toward where they spawned.
 - **Elite brutes** walk through wood and other soft blocks, break soul sand, cobwebs, honey, slime and weak traps in their way and cross water and lava, but sturdier blocks and everything else still stop them.
 - **Merchants** that survive until dawn or the end of the wave keep what they drained and vanish. The balance never goes below 0.
