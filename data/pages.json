@@ -37,6 +37,13 @@
     "description": "Starting a campaign wave, its rewards, and the ten waves with their bosses."
   },
   {
+    "slug": "readiness",
+    "title": "Ready for wave N?",
+    "navLabel": "Wave readiness",
+    "group": "Playing",
+    "description": "What a team should have before each campaign wave: crystal HP, gear, kits, walls and a plan."
+  },
+  {
     "slug": "mobs",
     "title": "Mob roster",
     "group": "Playing",
