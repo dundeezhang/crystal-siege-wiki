@@ -41,6 +41,6 @@ Each pack version gets a new release. Import the new file as a new instance (or 
 
 Each release's notes list the mods it removes.
 
-**From 0.3.x to 0.4.0** nothing is removed and one mod is added (Open Modular Turrets), but you **must** update: the server refuses 0.3.x clients. Import 0.4.0 as a new instance and copy over your `options.txt` for your settings and keybinds.
+**From 0.3.x to 0.4.0** nothing is removed and one mod is added (Open Modular Turrets), but you **must** update: the server refuses 0.3.x clients. **Disconnected while joining, with a message about missing registry entries mentioning `openmodularturrets`?** You launched your old 0.3.x instance: start the 0.4.0 one instead. Import 0.4.0 as a new instance and copy over your `options.txt` for your settings and keybinds.
 
 **From 0.3.0 to 0.3.1** no mods change, so you didn't need to update. To hide the difficulty number in your 0.3.0 instance instead: in game, **Mods → Improved Mobs → Config**, turn **Show Difficulty** off. Or open the instance's `config/improvedmobs/client.toml` and change `"Show Difficulty" = true` to `"Show Difficulty" = false`.
