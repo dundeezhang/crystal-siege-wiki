@@ -15,7 +15,9 @@
             "**Goon Bags from the pot are now split by kill points instead of drawn at random.** At dawn (or after a campaign wave) each player gets their share of the bags: bags × (your points + 2) ÷ everyone's (points + 2), rounded down. Any bags left over go to whoever was closest to earning the next one, and an exact tie is settled at random. Example: 5 Goon Bags at 35 vs 28 kills is now always 3 and 2.",
             "**Why:** the old pot dealt each bag one at a time at random, weighted by points. With nearly equal kills that could still give one player every bag: 5 to 0 about 7% of the time at 35 vs 28 kills, which is how one night ended 6 Goon Bags to 1 (counting the bags that drop during the fight).",
             "Extra Wave Bags (when there are more than one per player) are split the same way. Everyone near the crystal for half the fight still gets one Wave Bag first, as before. A player with no kills still gets a small share and can win a leftover bag.",
-            "Bags that drop from kills during the fight (2.5% a kill) are unchanged and still random."
+            "**What counts as your points:** the kills you land the last hit on, 1 point a mob, 3 an elite, 10 a boss. Kills by turrets, towers and traps help the team pot but nobody's own points.",
+        "Unchanged: bags that drop during the fight (a Goon Bag 2.5% a kill, an Elite Bag 20% an elite) are still random, and everyone still gets a Boss Bag after a campaign wave.",
+        "The server now records each player's points and bags at payout, so if a split looks wrong we can check it."
           ]
         }
       ]
