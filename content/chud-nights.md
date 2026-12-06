@@ -6,13 +6,13 @@ Difficulty drives the mobs directly, on one curve from 1.00 to 10.15. **Night 1 
 
 | Shown | Spawn budget | Mob health | Mob damage | Wave Bags per participant | Gear the tier assumes |
 |---|---|---|---|---|---|
-| 1.00 | ×1.00 | ×1.000 | ×1.000 | 1 | stone sword, leather/chain, spikes and wire |
+| 1.00 | ×1.00 | ×1.000 | ×1.000 | 1 | stone sword, leather/chain, bamboo spikes, land mines |
 | 1.15 | ×1.30 | ×1.075 | ×1.060 | 4 | |
 | 2.00 | ×1.25 | ×1.100 | ×1.080 | 2 | iron sword, chainmail, claymores, cannon |
 | 2.15 | ×1.63 | ×1.175 | ×1.140 | 5 | |
 | 5.00 | ×2.00 | ×1.400 | ×1.320 | 5 | diamond, Rare/Epic affixes, sentries, gun turret, IMS |
 | 5.15 | ×2.60 | ×1.475 | ×1.380 | 8 | |
-| 10.00 | ×3.25 | ×1.900 | ×1.720 | 10 | netherite, Legendary/Mythic, chemical turret, tesla coil |
+| 10.00 | ×3.25 | ×1.900 | ×1.720 | 10 | netherite, Legendary/Mythic, chemical turret |
 | 10.15 | ×4.23 | ×1.975 | ×1.780 | 13 | |
 
 | | |

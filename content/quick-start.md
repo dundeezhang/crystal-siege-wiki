@@ -16,6 +16,6 @@
 - The 5×5×3 space around the crystal must stay empty; the level just below it (where the 3×3 bedrock pad is) is free, so you can floor the area.
 - Don't build in the **red ring**: mobs spawn there and nobody can place or break blocks inside it (a refused block stays in your hand; Blueprints skip it and Fill Balls never fill it). Build inside it (your base) or beyond it.
 - Mobs head for the crystal but turn on you if you hit them close up or walk right next to them (see [Mobs](mobs.md)).
-- Kill **Merchants**, **Jammers** and **Hexers** fast: they drain emeralds, make your machines and spells cut out, and hide in the ring behind other lurkers.
+- Kill **Merchants**, **Jammers** and **Hexers** fast: they drain emeralds, make your machines and Frost Golems cut out, and hide in the ring behind other lurkers.
 - Keep **Traders and Keepers** away from the walls, and kill **Vexes** first: they fly through walls to reach them.
 - Patch holes during the day with **Fill Balls**, and use **Blueprints** for instant walls and towers.

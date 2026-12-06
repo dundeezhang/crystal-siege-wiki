@@ -5,9 +5,9 @@
 | Bag | How you get it |
 |---|---|
 | **Goon Bag** | 2.5% chance from any kill during the fight (straight to the killer), and from the pot at dawn and after a campaign win (one per 12 or 10 kill points) |
-| **Wave Bag** | From completing a Chud Night or campaign wave (a Chud Night's pot holds tier + night steps ÷ 5 per participant: one each, the rest by kill points), and from clearing a Minor gate |
-| **Elite Bag** | From killing Elites (20% each) and from clearing a Major gate. Never from night or wave completion rewards. |
-| **Boss Bag** | From winning a campaign wave (one for every player online) and from clearing a Grand gate |
+| **Wave Bag** | From completing a Chud Night or campaign wave (a Chud Night's pot holds tier + night steps ÷ 5 per participant: one each, the rest by kill points) |
+| **Elite Bag** | From killing Elites (20% each), in a Chud Night, a campaign wave or a gate. Never from night or wave completion rewards. |
+| **Boss Bag** | From winning a campaign wave (one for every player online) |
 | Goon Bags only | Traders sometimes sell Goon Bags (never Wave, Elite or Boss Bags) |
 
 Failing a night or wave voids its pot (Wave Bags and the pot's Goon Bags), but bags that dropped from kills during the fight are yours.
@@ -26,7 +26,7 @@ Every bag has a **tier**, the number of the next campaign wave: stage 1 gives Ti
 | Gear | 15%: 1 piece | 60%: 1 piece | 1 piece: **5% Mythic, 50% Legendary**, else up to Epic; 30% a 2nd piece | **1 Legendary**, **20% a Mythic**, + 1 piece up to Epic |
 | Defense kit | 10% | 25% | 50% | 80% |
 | Apotheosis gem | 3% | 12% | 35% | 70% |
-| Spell item (ink, orb, spellbook) | 5% | 15% | 30% | 50% |
+| Extra enchanting roll | 5% | 15% | 30% | 50% |
 | Accessory (Artifacts, Relics) | 2% | 8% | 25% | 50% |
 | **Egg** (Trader Egg 65%, Keeper Egg 35%) | 1.5% | 4% | 8% | 15% |
 | **Fill Balls** (4–16) | 15% | 30% | 40% | 50% |
@@ -34,9 +34,9 @@ Every bag has a **tier**, the number of the next campaign wave: stage 1 gives Ti
 | **Gate Pearl** | 3% | 8% | 15% | 20% |
 | Waystone | 2% | 6% | 12% | 15% |
 
-**Supply categories** (each roll picks one): building 26% (one block per siege-hardness tier: dirt, oak, cobblestone, stone bricks, deepslate bricks, IE concrete and, from Tier 5, obsidian; stone, sand, gravel, blackstone bricks, crying obsidian and leaded concrete are gone), metals 18%, mod parts 10%, mob drops 9%, ammo 10%, enchanting 10%, **traps** 11% (dispensers, pistons, sticky pistons, observers, redstone, repeaters, tripwire hooks, pointed dripstone, cactus, campfires, cobwebs, magma, soul sand, lava and water buckets, hoppers, TNT), **workstations** 2% (crafting table, furnace, stonecutter, grindstone, smithing table, anvil, enchanting table, bookshelves, Apotheosis gem cutting, salvaging, reforging and augmenting tables, library, netherite upgrade template), **backpacks** 2% (the leather Traveler's Backpack, and its upgrades, the better ones rarer: crafting, furnace, smoker, stonecutter, tanks, anvil, pickup, refill, void, feeding, magnet, then iron, gold, diamond and netherite tier upgrades). No farming: seeds and animals are gone.
+**Supply categories** (each roll picks one): building 26% (one block per siege-hardness tier: dirt, oak, cobblestone, stone bricks, deepslate bricks, IE concrete and, from Tier 5, obsidian; stone, sand, gravel, blackstone bricks, crying obsidian and leaded concrete are gone), metals 18%, mod parts 10%, mob drops 9%, ammo 10%, enchanting 10% (books, lapis, XP bottles and the like; no Iron's Spells items), **traps** 11% (dispensers, pistons, sticky pistons, observers, redstone, repeaters, tripwire hooks, pointed dripstone, cactus (with a little more sand than cactus, so you can place it), big dripleaf, campfires, cobwebs, magma, soul sand, lava and water buckets, hoppers, TNT), **workstations** 2% (crafting table, furnace, stonecutter, grindstone, smithing table, anvil, enchanting table, bookshelves, Apotheosis gem cutting, salvaging, reforging and augmenting tables, library, netherite upgrade template), **backpacks** 2% (the leather Traveler's Backpack, and its upgrades, the better ones rarer: crafting, furnace, smoker, stonecutter, tanks, anvil, pickup, refill, void, feeding, magnet, then iron, gold, diamond and netherite tier upgrades). No farming: seeds and animals are gone.
 
-**Defense kits** contain everything to use them at once (the first tier each can appear at is in brackets): an **Arrow Tower** with 64 arrows (1); 2 **Frost Golems** and a **Disposable turret** with 64 cobblestone (2); a **Potato cannon** with 64 potatoes (3); a **Crossbow turret** with 48 bolts (4) (see [Turrets and towers](defenses.md#turrets-and-towers)); spike traps, a dispenser trap (2 dispensers, 48 arrows, tripwire hooks, string, redstone, a lever), barbed wire, land mines, stakes, bombs (1); razor wire, claymores, a cannon with 16 cannonballs and 16 gunpowder (2); bouncing betties (3); a SecurityCraft sentry (4); an **IE gun turret** with a Creative Accumulator, Engineer's Hammer, screwdriver, lever and 48 bullets, an IMS with 8 Bouncing Betties (5); a chemical turret with power kit and 3 buckets of biodiesel (7); a tesla coil with power kit (8). The chat explains the setup when you get one.
+**Defense kits** contain everything to use them at once (the first tier each can appear at is in brackets): an **Arrow Tower** with 64 arrows (1); 2 **Frost Golems** and a **Disposable turret** with 64 cobblestone (2); a **Potato cannon** with 64 potatoes (3); a **Crossbow turret** with 48 bolts (4) (see [Turrets and towers](defenses.md#turrets-and-towers)); **bamboo spikes** ×8 and **poison spikes** ×6 (1), a dispenser trap (2 dispensers, 48 arrows, tripwire hooks, string, redstone, a lever), land mines, bombs (1); **harming spikes** ×4, claymores, a cannon with 16 cannonballs and 16 gunpowder (2); bouncing betties (3); a SecurityCraft sentry (4); an **IE gun turret** with a Creative Accumulator, Engineer's Hammer, screwdriver, lever and 48 bullets, an IMS with 8 Bouncing Betties (5); a chemical turret with power kit and 3 buckets of biodiesel (7). Spikes are explained in [Defenses](defenses.md#bamboo-spikes). The chat explains the setup when you get one.
 
 ## Building items
 
@@ -53,21 +53,30 @@ Every bag has a **tier**, the number of the next campaign wave: stage 1 gives Ti
 | Thick Wall | 5 wide × 3 high × 2 deep, crenellated |
 | Tower | 3×3, 7 high, ladder inside, 5×5 platform on top |
 | Pillbox | 5×5 × 3 high, window slits, door at the back |
-| Gate Wall | 7 wide × 4 high × 1 deep, iron door with a lever on each side |
+| Gate Wall | 7 wide × 4 high × 1 deep, iron door with a stone button on each side (the door closes by itself) |
+| **Outpost** (from Tier 1) | 7 wide × 4 high wall with a step behind it to stand on and crenels on top; a machine spot at each end (39 blocks) |
+| **Bastion** (from Tier 3) | L-shaped corner wall, two arms 9 long × 2 thick × 4 high, walkway on top, ladder inside the corner, a machine spot at each end (143 blocks) |
 
-Materials: cobblestone, stone bricks (Tier 2+), deepslate bricks (3+), concrete (4+), obsidian (5+), with matching stairs, slabs and walls; stronger is rarer.
+Materials: cobblestone, stone bricks (Tier 2+), deepslate bricks (3+), concrete (4+), obsidian (5+), with matching stairs, slabs and walls; stronger is rarer. Outposts come in cobblestone or stone bricks, Bastions in cobblestone, stone bricks or deepslate bricks (never obsidian). Outposts and Bastions have an open roof, so flyers and archers still get in; the machine spots are ordinary blocks and the [4-machine limit](defenses.md#turrets-and-towers) still applies.
 
 ## Gate pearls
 
-A **Gate Pearl** starts a bonus fight whenever you like, day or night. Use it to open a gate 6 blocks ahead; mobs from the pearl's tier pour out in three bursts and **hunt players only** (never the crystal). Clear them before the timer runs out and **everyone within 48 blocks** gets the reward bag at the pearl's tier. If time runs out, the rest vanish and there's no reward.
+A **Gate Pearl** is a low-risk way to **test your defenses by day**. Right-click it and it sends **3 waves** of mobs at the **crystal**, each wave from one spot on the red spawn ring. The next wave comes 10 seconds later, or straight away if you've killed the last one. There's **no timer, no bar on screen and no reward bag** for finishing.
 
-| Pearl | Mobs | Timer | Reward |
-|---|---|---|---|
-| Minor | 12 | 90 s | Wave Bag |
-| Major | 25 (3 Elites) | 150 s | Elite Bag |
-| Grand | 40 (6 Elites + an Elite Brute captain) | 240 s | Boss Bag |
+| Pearl | Mobs | Difficulty |
+|---|---|---|
+| **Small** (green name) | 3 waves × 4 (12) | the pearl's tier, X.00 |
+| **Big** (aqua, bold) | 3 waves × 8 (24) | a bit harder, X.05 |
 
-The mob mix follows the pearl's tier like a Chud Night (few bombers in Tier 1 and 2 pearls), elite and jockey chances too (1% per tier), and gate kills can drop Goon and Elite Bags as in Chud Nights, but they don't add to the night's pot. Gates never spawn lurkers, snipers, wall wreckers or bosses. A Minor gate plays at X.00 difficulty, a Major at X.05 and a Grand at X.10 (X is the pearl's tier). One gate at a time, and only in the overworld.
+- Mobs are picked like a Chud Night's at the pearl's tier, but never lurkers or bosses.
+- Gate kills still drop bags as usual: a Goon Bag 2.5% per kill and an Elite Bag 20% per elite, at the pearl's tier. They don't add to the night's pot.
+- Gate mobs **don't burn in daylight** (your fire, lava, fire blocks and campfires still work on them).
+- Chat says who used which pearl. Only one gate runs at a time.
+- **Refused** (red message) without a placed crystal, during a Chud Night or campaign wave, while another gate is running, or while the game is paused.
+- **How risky:** a few simple Walls keep crystal damage near zero; with no defense at all it's usually small, but an unlucky pearl can hurt the crystal badly, so build something first.
+- Old pearls rename themselves: Minor becomes Small, Major and Grand become Big.
+
+**How often:** a bag holds a pearl 3% (Goon), 8% (Wave), 15% (Elite) or 20% (Boss) of the time. Big pearls are rarer at low luck (luck = bag tier, +1 Wave, +3 Elite or Boss): a Big pearl is 4.4% of pearls at luck 1, 9.2% at 2, 18.4% at 3 and 33.3% from 4 (so an Elite or Boss Bag pearl is a Big one a third of the time).
 
 ## Gear rarity in Goon and Wave Bags
 

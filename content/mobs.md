@@ -24,6 +24,8 @@ Every siege mob shows only its class as its name when you look at it: "Goon", "E
 
 **Lurkers stay in the ring:** a lurker that strays more than 2 blocks outside the ring band drops its target and walks back, and one more than 8 blocks out is moved back. Lurkers that deal damage (snipers, blazes, firecallers, railgunners) first go for players within 16 blocks of a Jammer, Hexer or Merchant, which deal no damage themselves.
 
+**Gear on mobs:** goons never throw potions (only the support witch does); about 1 in 20 skeleton bows is enchanted, and mob armour isn't enchanted; archers carry nothing in their off hand, so they always shoot; ridden archers (a skeleton with a rider, say) shoot too. Mobs never carry Iron's Spells items.
+
 **Drops:** none. Each kill has a 2.5% chance of a Goon Bag, and each Elite a 20% chance of an Elite Bag, straight into the killer's inventory (on the ground if a turret or trap got it). Experience still drops.
 
 ## Every mob
@@ -42,7 +44,7 @@ Every siege mob shows only its class as its name when you look at it: "Goon", "E
 | decrepit_skeleton | born_in_chaos_v1:decrepit_skeleton | Goon | 2 | 1.5 | |
 | zombie_clown | born_in_chaos_v1:zombie_clown | Goon | 3 | 2 | |
 | pumpkin_dunce | born_in_chaos_v1:pumpkin_dunce | Goon | 3 | 2 | |
-| catacombs_zombie | irons_spellbooks:catacombs_zombie | Goon | 4 | 2 | Armoured |
+| armoured_zombie | minecraft:zombie, iron helmet + chainmail chestplate | Goon | 4 | 2 | Armoured; never a baby |
 | draugr | cataclysm:draugr | Goon | 4 | 2.5 | |
 | siamese | born_in_chaos_v1:siamese_skeletons | Goon | 5 | 3 | Splits in two when killed |
 | koboleton | cataclysm:koboleton | Goon | 5 | 2.5 | Fast |
@@ -77,7 +79,8 @@ Every siege mob shows only its class as its name when you look at it: "Goon", "E
 | witch | minecraft:witch | Support (ranged) | 1 (5) | 4 | Every 8 s gives mobs within 8 blocks Strength and Speed for 10 s |
 | aquifer | minecraft:drowned | Support | 2 | 3 | Puts out fire within 8, turns lava within 5 into cobblestone, unlits campfires; when stuck at a wall, a 10 s water column to swim up |
 | door_knight | born_in_chaos_v1:door_knight (2× HP) | Support | 3 | 5 | **Taunt**: takes half the damage aimed at any mob within 6 blocks |
-| defuser | born_in_chaos_v1:zombie_fisherman | Support | 3 | 4 | Removes **2** traps, mines, wire, spikes, cobwebs, cactus, magma or TNT within **8** blocks every **1 s** (an Elite removes 4) |
+| defuser | born_in_chaos_v1:zombie_fisherman | Support | 3 | 4 | Removes **2** traps, mines, spikes, cobwebs, cactus, magma or TNT within **8** blocks every **1 s** (an Elite removes 4) |
+| roper | minecraft:pillager | Support (ranged) | 3 | 4 | **Rope**: once, when a wall 4–20 blocks ahead stands between it and the crystal, fires a rope to the top; mobs within 12 blocks still outside walk to it and climb over (rope lasts 2 min or until broken), then it shoots ordinary bolts. Chud Nights only |
 | provoker | illagerinvasion:provoker | Support (ranged) | 4 | 5 | Buffs like the witch |
 | medic | raided:necromancer | Support (ranged) | 4 | 5 | Every 5 s heals mobs within 8 for 4 + 5% |
 | bulwark | immersiveengineering:bulwark (2× HP) | Support | 6 | 7 | Taunt |
@@ -95,12 +98,12 @@ Every siege mob shows only its class as its name when you look at it: "Goon", "E
 | crossbow_sniper | minecraft:pillager | Lurker | 2 | 4 | Pillar sniper |
 | blaze | minecraft:blaze | Lurker (flying) | 4 | 5 | Fires at players within 32 |
 | jammer | raided:electromancer | Lurker | 4 | 8 | Deals no damage. **Jams machines** (below) |
-| hexer | illagerinvasion:sorcerer | Lurker | 5 | 8 | Deals no damage. **Silences magic** (below) |
+| hexer | illagerinvasion:sorcerer | Lurker | 5 | 8 | Deals no damage. **Frost Golems' snowballs fizzle** (below) |
 | firecaller | illagerinvasion:firecaller | Lurker | 6 | 7 | Fire on players |
 | railgunner | immersiveengineering:fusilier | Lurker | 7 | 7 | Pillar railgun sniper |
 
-**Jammer:** while any Jammer is alive, IE gun and chemical turrets and tesla coils, SecurityCraft sentries, pistons, dispensers and droppers **cut out at random**, anywhere in the world: off 1–4 s at a time, 25% of the time with one Jammer, 40% with two, 49% with three, never more than 62.5%. Nothing marks it; find it in the ring.
-**Hexer:** works the same way for Iron's Spells: while any Hexer is alive, casting fails at random by the same shares. Nothing marks it either.
+**Jammer:** while any Jammer is alive, IE gun and chemical turrets, SecurityCraft sentries, Arrow Towers, Open Modular Turrets, pistons, dispensers and droppers **cut out at random**, anywhere in the world: off 1–4 s at a time, 25% of the time with one Jammer, 40% with two, 49% with three, never more than 62.5%. Nothing marks it; find it in the ring.
+**Hexer:** while any Hexer is alive, Frost Golems' snowballs fizzle at random by the same shares (25% with one Hexer, 40% with two, 49% with three). It has no effect on players. Nothing marks it either.
 
 ## Bosses
 
@@ -115,7 +118,7 @@ Every siege mob shows only its class as its name when you look at it: "Goon", "E
 | ignis | cataclysm:ignis | 7 | 450 |
 | harbinger | cataclysm:the_harbinger (flies) | 8 | 390 |
 | maledictus | cataclysm:maledictus | 9 | 420 |
-| dead_king | irons_spellbooks:dead_king | 10 | 1000 |
+| dead_king | irons_spellbooks:dead_king (drops no Iron's Spells items) | 10 | 1000 |
 
 Boss HP scales with the wave's difficulty on the same curve as other mobs, from its own base HP: wave 1 (1.05) ×1.025, wave 10 (10.05) ×1.925.
 

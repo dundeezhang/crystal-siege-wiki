@@ -5,6 +5,7 @@
 - Bag opening, gear tiers and the Legendary/Mythic announcements (no player could open bags on the test server), Trader Eggs and purchases.
 - Elite visuals (size, gold names), the red ring particles, boss health bars, the crystal bar colours.
 - Bridge-egg ramps and aquifer water columns on real walls; defusers on real traps; jammers against real turrets.
+- The 0.8.0 to 0.9.2 additions with a real client (tested on a test server only): Outpost and Bastion previews, bamboo spikes, the rope Support, reworked Gate Pearls, the pause.
 - The 0.5.0 additions with a real client: votes, the Crystal Keeper shop, Fill Balls, Blueprints and their preview, Gate Pearls, the new builders and the tunneler on real walls, jockeys.
 - The grave accessory re-equip (0.6.2, refined in 0.6.3) hasn't been tested with a real client.
 - Open Modular Turrets hasn't been tested with a real client.
@@ -16,9 +17,9 @@
 - **The spawn ring is marked with red dust**, visible within 48 blocks, not a ground tint. Explosions and mob building still change blocks inside it; only players are stopped.
 - **"Legendary" needs the server resource pack** (accept it when you join). Without it the rarity shows as `rarity.crystalsiege:legendary`. Gear rolled before 0.4.0 keeps its old colours.
 - **Taunting tanks can't force turrets to target them**; they soak half the damage aimed at mobs near them instead.
-- **Jammers** stop IE turrets and tesla coils, SecurityCraft sentries, pistons, dispensers and droppers anywhere in the world; other redstone (lamps, doors, TNT) still works. **Hexers** only block Iron's Spells, not Apotheosis or Relics abilities.
+- **Jammers** stop IE turrets, SecurityCraft sentries, Arrow Towers, Open Modular Turrets, pistons, dispensers and droppers anywhere in the world; other redstone (lamps, doors, TNT) still works. **Hexers** only make Frost Golems' snowballs fizzle; they don't touch Apotheosis or Relics abilities.
 - **Bosses use their own mod's AI** (only the Netherite Monstrosity has our fair version). Cataclysm bosses keep their built-in damage caps and drift back toward where they spawned.
-- **Elite brutes** walk through wood and other soft blocks, break soul sand, cobwebs, honey, slime and weak traps in their way and cross water and lava, but sturdier Simply Traps blocks (hardness above 2) and everything else still stop them.
+- **Elite brutes** walk through wood and other soft blocks, break soul sand, cobwebs, honey, slime and weak traps in their way and cross water and lava, but sturdier blocks and everything else still stop them.
 - **Merchants** that survive until dawn or the end of the wave keep what they drained and vanish. The balance never goes below 0.
 - **Kill credit** goes to the player who landed the killing blow. Turret, trap and lava kills still add to the team pot (more Goon Bags at payout), but not to anyone's share weight.
 - **The bedrock pyramid** fills everything under the crystal down to the bottom of the world, 269 blocks wide at the bottom; ores and caves there are gone.

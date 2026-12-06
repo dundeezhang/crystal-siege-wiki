@@ -1,3 +1,4 @@
+- **Magic (Iron's Spells):** spells, spell books and spell weapons were taken out of the game in 0.9.0. The mod is still in the client pack, so magic can come back later as a designed part of the game.
 - **Repair villagers** for walls and defenses (from the original design).
 - **Turret ownership and upkeep** (dropped for now: defenses last until a mob or explosion breaks them).
 - **A real red moon** needs a small client-side mod or resource pack switch (see Known limits).

@@ -22,7 +22,7 @@
 | `/cs mobs [class]` | Lists every mob name by class |
 | `/cs book [difficulty]` | The debug book: a page per class, each mob with links to spawn one, five, or one Elite at that difficulty; tools on the last page |
 | `/cs clear` | Removes chud and test mobs |
-| `/cs status` | Night, stage, difficulty, tier, ring, pot, emeralds, jammed/silenced |
+| `/cs status` | Night, stage, difficulty, tier, ring, pot, emeralds, jammed |
 | `/cs difficulty <1.00–10.15>`, `/cs stage <n>`, `/cs nights <n>` | Set the Chud difficulty (tier and night steps), stage (also tier and ring) or nights this stage |
 | `/cs bloodmoon` | Make the next Chud Night a blood moon |
 | `/wave <n>`, `/wave stop` | Run or stop a test wave (no rewards) |
@@ -35,8 +35,9 @@
 | `/emeralds set <n>` | Set the Team Emerald balance |
 | `/bag give <kind> [tier] [count] [players]`, `/bag sim <kind> <tier> <bags>` | Bag items; simulate openings |
 | `/fillball <material> [count]` | Fill Balls (dirt, oak, cobblestone, stone_bricks, deepslate_bricks, concrete, obsidian) |
-| `/blueprint <design> <material> [count]` | Blueprints (wall, thick_wall, tower, pillbox, gate_wall; cobblestone to obsidian) |
-| `/gate give <minor/major/grand> …`, `/gate open <kind> <tier>`, `/gate close`, `/gate status` | Gate Pearls and test gates |
+| `/blueprint <design> <material> [count]` | Blueprints (wall, thick_wall, tower, pillbox, gate_wall, outpost, bastion; cobblestone to obsidian) |
+| `/gate give <small/big> <tier>`, `/gate open <kind>`, `/gate close`, `/gate status` | Gate Pearls and test gates |
+| `/cs pause`, `/cs resume` | Pause the game: the clock, all countdowns and the day cycle stop, siege mobs freeze and can't be hurt, the crystal can't be hurt, projectiles in the air vanish, towers and turrets stop. The sidebar shows PAUSED; it survives a restart |
 | `/kit …`, `/survival`, `/creative`, `/spectate`, `/heal` | Testing kits and game modes |
 
 **Spawning every mob type at a chosen difficulty**, elites included (run where you stand, near the crystal):
