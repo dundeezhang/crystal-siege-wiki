@@ -20,6 +20,8 @@ Every bag has a **tier**, the number of the next campaign wave: stage 1 gives Ti
 
 ## What's inside
 
+**Download every drop:** the full loot sheet lists every item each bag kind can give at every tier, with its chance per bag opened: [spreadsheet (.xlsx)](/downloads/crystalsiege-loot-0.9.5.xlsx), one sheet per bag kind with filters, or [CSV](/downloads/crystalsiege-loot-0.9.5.csv). It's generated from the game code for server build 0.9.5.
+
 | | Goon | Wave | Elite | Boss |
 |---|---|---|---|---|
 | Food | 1 roll | 1 | 1 | 1 |
