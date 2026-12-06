@@ -4,13 +4,15 @@
 
 | Bag | How you get it |
 |---|---|
-| **Goon Bag** | 2.5% chance from any kill during the fight (straight to the killer), and from the pot at dawn and after a campaign win (one per 12 or 10 kill points) |
-| **Wave Bag** | From completing a Chud Night or campaign wave (a Chud Night's pot holds tier + night steps ÷ 5 per participant: one each, the rest by kill points) |
-| **Elite Bag** | From killing Elites (20% each), in a Chud Night, a campaign wave or a gate. Never from night or wave completion rewards. |
+| **Goon Bag** | 2.5% chance from any siege mob kill except bosses (into the killer's inventory; kills by turrets or traps drop it on the ground), and from the pot: after a survived Chud Night one per 12 team kill points (leftover points carry to the next night), after a campaign win one per 10 |
+| **Wave Bag** | From completing a Chud Night or campaign wave (a Chud Night's pot holds tier + night steps ÷ 5 per participant; a campaign wave's holds 1 + wave ÷ 3, rounded up, per participant: 2 each for waves 1–3, 3 for 4–6, 4 for 7–9, 5 for wave 10). One each, the rest by kill points |
+| **Elite Bag** | From killing Elites (20% each; on the ground if a turret or trap got it), in a Chud Night, a campaign wave or a gate. Never from night or wave completion rewards. |
 | **Boss Bag** | From winning a campaign wave (one for every player online) |
 | Goon Bags only | Traders sometimes sell Goon Bags (never Wave, Elite or Boss Bags) |
 
-Failing a night or wave voids its pot (Wave Bags and the pot's Goon Bags), but bags that dropped from kills during the fight are yours.
+**Who gets the pot:** only players who stayed within 100 blocks of the crystal for at least half the fight. Everyone gets one Wave Bag first. The extra Wave Bags and all the pot's Goon Bags are split by your **kill points + 2** (last hit only: 1 a mob, 3 an Elite, 10 a boss). You get bags × (your points + 2) ÷ everyone's (points + 2), rounded down; leftover bags go to whoever was closest to the next one (exact ties at random). Turret and trap kills count toward the team's total but not toward anyone's own points.
+
+Failing a night or wave voids its pot (Wave Bags and the pot's Goon Bags; after a lost campaign wave there are no Boss Bags, Keeper Egg or Team Emeralds either), but bags that dropped from kills during the fight are yours.
 
 ## Tiers
 
@@ -34,7 +36,7 @@ Every bag has a **tier**, the number of the next campaign wave: stage 1 gives Ti
 | **Gate Pearl** | 3% | 8% | 15% | 20% |
 | Waystone | 2% | 6% | 12% | 15% |
 
-**Supply categories** (each roll picks one): building 26% (one block per siege-hardness tier: dirt, oak, cobblestone, stone bricks, deepslate bricks, IE concrete and, from Tier 5, obsidian; stone, sand, gravel, blackstone bricks, crying obsidian and leaded concrete are gone), metals 18%, mod parts 10%, mob drops 9%, ammo 10%, enchanting 10% (books, lapis, XP bottles and the like; no Iron's Spells items), **traps** 11% (dispensers, pistons, sticky pistons, observers, redstone, repeaters, tripwire hooks, pointed dripstone, cactus (with a little more sand than cactus, so you can place it), big dripleaf, campfires, cobwebs, magma, soul sand, lava and water buckets, hoppers, TNT), **workstations** 2% (crafting table, furnace, stonecutter, grindstone, smithing table, anvil, enchanting table, bookshelves, Apotheosis gem cutting, salvaging, reforging and augmenting tables, library, netherite upgrade template), **backpacks** 2% (the leather Traveler's Backpack, and its upgrades, the better ones rarer: crafting, furnace, smoker, stonecutter, tanks, anvil, pickup, refill, void, feeding, magnet, then iron, gold, diamond and netherite tier upgrades). No farming: seeds and animals are gone.
+**Supply categories** (each roll picks one): building 27% (wall blocks: dirt, oak logs and planks, cobblestone, stone bricks from Tier 2, deepslate bricks from 3, IE concrete from 4, obsidian from 5; plus glass, torches, ladders, chests, oak doors and fences, and from Tier 2 iron bars and iron doors; stone, sand, gravel, blackstone bricks, crying obsidian and leaded concrete are gone), metals 18%, mod parts 10%, mob drops 9%, ammo 10%, enchanting 10% (books, lapis, XP bottles and the like; no Iron's Spells items), **traps** 11% (dispensers, pistons, sticky pistons, observers, redstone, repeaters, tripwire hooks, pointed dripstone, cactus (with a little more sand than cactus, so you can place it), big dripleaf, campfires, cobwebs, magma, soul sand, lava and water buckets, hoppers, TNT), **workstations** 2% (crafting table, furnace, stonecutter, grindstone, smithing table, anvil, enchanting table, bookshelves, Apotheosis gem cutting, salvaging, reforging and augmenting tables, library, netherite upgrade template), **backpacks** 2% (the leather Traveler's Backpack, and its upgrades, the better ones rarer: crafting, furnace, smoker, stonecutter, tanks, anvil, pickup, refill, void, feeding, magnet, then iron, gold, diamond and netherite tier upgrades). No farming: seeds and animals are gone.
 
 **Defense kits** contain everything to use them at once (the first tier each can appear at is in brackets): an **Arrow Tower** with 64 arrows (1); 2 **Frost Golems** and a **Disposable turret** with 64 cobblestone (2); a **Potato cannon** with 64 potatoes (3); a **Crossbow turret** with 48 bolts (4) (see [Turrets and towers](defenses.md#turrets-and-towers)); **bamboo spikes** ×8 and **poison spikes** ×6 (1), a dispenser trap (2 dispensers, 48 arrows, tripwire hooks, string, redstone, a lever), land mines, bombs (1); **harming spikes** ×4, claymores, a cannon with 16 cannonballs and 16 gunpowder (2); bouncing betties (3); a SecurityCraft sentry (4); an **IE gun turret** with a Creative Accumulator, Engineer's Hammer, screwdriver, lever and 48 bullets, an IMS with 8 Bouncing Betties (5); a chemical turret with power kit and 3 buckets of biodiesel (7). Spikes are explained in [Defenses](defenses.md#bamboo-spikes). The chat explains the setup when you get one.
 
@@ -57,7 +59,7 @@ Every bag has a **tier**, the number of the next campaign wave: stage 1 gives Ti
 | **Outpost** (from Tier 1) | 7 wide × 4 high wall with a step behind it to stand on and crenels on top; a machine spot at each end (39 blocks) |
 | **Bastion** (from Tier 3) | L-shaped corner wall, two arms 9 long × 2 thick × 4 high, walkway on top, ladder inside the corner, a machine spot at each end (143 blocks) |
 
-Materials: cobblestone, stone bricks (Tier 2+), deepslate bricks (3+), concrete (4+), obsidian (5+), with matching stairs, slabs and walls; stronger is rarer. Outposts come in cobblestone or stone bricks, Bastions in cobblestone, stone bricks or deepslate bricks (never obsidian). Outposts and Bastions have an open roof, so flyers and archers still get in; the machine spots are ordinary blocks and the [4-machine limit](defenses.md#turrets-and-towers) still applies.
+Materials: cobblestone, stone bricks (Tier 2+), deepslate bricks (3+), concrete (4+), obsidian (5+), with matching slabs and walls; stronger is rarer. Outposts come in cobblestone or stone bricks, Bastions in cobblestone, stone bricks or deepslate bricks (never obsidian). Outposts and Bastions have an open roof, so flyers and archers still get in; the machine spots are ordinary blocks and the [4-machine limit](defenses.md#turrets-and-towers) still applies.
 
 ## Gate pearls
 
@@ -102,7 +104,7 @@ Wave Bags (gear 60% of the time) by tier; Goon Bags roll like a Wave Bag one tie
 ## Team Emeralds and Traders
 
 - **Team Emeralds** are shared by everyone (sidebar). Earned: surviving a Chud Night (10 + 4 × stage, doubled on a blood moon), winning a campaign wave (40 + 40 × wave), killing a Merchant (a fixed 10 + 4 × stage). Any emerald that lands in your inventory (an emerald block counts 9) is removed and added to the balance 1:1.
-- **Trader Eggs** all look the same. Right-click a block to place a trader: a villager with **1 to 8 random trades** from the current tier's pool, rarer goods less often, prices ±20%. Trades cost Team Emeralds; every purchase is announced ("X exchanged 12 Team Emeralds for 12× Iron Ingot"). Stock refills at every dawn and after every campaign wave.
+- **Trader Eggs** all look the same. Right-click a block to place a trader: a villager with **1 to 8 random trades** from the pool of the tier when you place it (its trades never change), rarer goods less often, prices ±20%. Trades cost Team Emeralds; every purchase is announced ("X exchanged 12 Team Emeralds for 12× Iron Ingot"). Stock refills every morning after a Chud Night (survived or failed) and after every campaign wave you win.
 - Traders get a **random name** and **wander** like villagers near where you placed them (one that strays more than 16 blocks walks back). They can't be picked up or hurt by players, but **mobs can kill them**: siege mobs turn on them when close, like they do on players, Hunters go after them within 32 blocks, and **Vexes hunt them through walls**.
 - **Keeper Eggs** place a **Crystal Keeper**, who sells crystal max HP (see [Crystal](crystal.md#crystal-keeper)).
 
