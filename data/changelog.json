@@ -29,8 +29,8 @@
             "**The Gate Wall no longer drops.** Gate Wall blueprints you already have still build it.",
             "**The Pillbox door faces you** when you place it, and it's an iron door with a stone button inside and out (mobs can't open it). It used to be an open doorway on the far side.",
             "**Every material builds the same design.** No more stone-brick walls or slabs on some materials and not others; each blueprint uses its material's main block.",
-            "**Rarity:** Wall (most common), then Floor/Roof, Pillbox, Tower and Big Wall (rarest). The Outpost and Bastion are unchanged.",
-            "**Materials follow the level:** oak levels 1–5, cobblestone 1–7, stone bricks 2–9, deepslate bricks 3–10, concrete 4–10, obsidian 5–10. A material gets rarer as it nears its last level (oak is 5% at level 5); obsidian starts rare at level 5 and is about 30% of all blueprints by level 10. Every bag kind uses the same material odds now. Block stacks in bags don't change."
+            "**Rarity:** Wall (most common), then Floor/Roof, Pillbox, Tower and Big Wall (rarest). The Outpost and Bastion keep their odds, but now come in every material like the rest, obsidian included from level 5 (they used to stop at stone bricks and deepslate bricks).",
+            "**Materials follow the level:** oak levels 1–5, cobblestone 1–7, stone bricks 2–9, deepslate bricks 3–10, concrete 4–10, obsidian 5–10. A material gets rarer as it nears its last level (oak is 5% at level 5); obsidian starts rare at level 5 and is 30% of all blueprints by level 10. Every bag kind uses the same material odds now. Block stacks in bags don't change."
           ]
         },
         {
@@ -40,7 +40,7 @@
             "**From level 1–2:** Slingshot (with snowballs and eggs), Taser, Blowgun (with 32 darts), Naga Fang Dagger, Mowzie's Spear, Black Steel Sword and Axe, Coral Spear.",
             "**From level 3–4:** Revolver (with 48 Casull cartridges), Wrought Axe, Athame, Khopesh, Coral Bardiche, Chemical Thrower (full of biodiesel), Earthrend Gauntlet, Ice Crystal, Tidal Claws, Cursed Bow (with 64 arrows).",
             "**From level 5–7:** Sol Visage, Sculptor Staff, Astrape, Soul Render, Gauntlet of Guard, Bulwark of the Flame, Gauntlet of Bulwark, Ceraunus, Annihilator, Meat Shredder, Gauntlet of Maelstrom, Void Forge, Wither Assault Shoulder Weapon.",
-            "**The strongest are rare and late:** the Railgun and the Incinerator from level 8, the Laser Gatling from level 9. The Railgun comes charged, with 32 steel rods and a Charging Station to recharge it.",
+            "**The strongest are rare and late:** the Railgun and the Incinerator from level 8, the Laser Gatling from level 9. The Railgun comes charged, with 32 steel rods, a Charging Station and a **Creative Accumulator** (endless power, the same one the gun turret kit has; it can also power turrets) to recharge it.",
             "**Balance:** each weapon starts at the first level where it does no more than 1.25× the damage per second of that level's sword from bags."
           ]
         },
@@ -49,7 +49,8 @@
           "items": [
             "**Your own traps no longer hurt the crystal.** Arrows from Dispenser trap kits, TNT and fire charges fired by dispensers were still damaging it (0.9.4 only covered machines). Enemy attacks still do.",
             "**Jammers now stop droppers too,** as the wiki always said; before, only dispensers were jammed.",
-            "**Peaceful warning:** on Peaceful the game removes every siege mob, so starting the game now warns the operator, and gate pearls say so instead of opening."
+            "**Peaceful warning:** on Peaceful the game removes every siege mob, so starting the game now warns the operator, and gate pearls say so instead of opening.",
+            "**Chud Nights aren't numbered in chat either:** the Team Emeralds reward and the blood moon message no longer say which night it is."
           ]
         },
         {
