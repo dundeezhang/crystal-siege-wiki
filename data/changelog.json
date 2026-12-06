@@ -12,10 +12,10 @@
         {
           "title": "New mob: the rope Support",
           "items": [
-            "From stage 3, Chud Nights can bring a **Support with a crossbow and one rope arrow**. When it reaches a wall between it and the crystal, it shoots the rope arrow at the top of the wall and a **rope hangs down the outside**. Mobs within about 12 blocks walk to the rope and **climb over**.",
+            "From stage 3, Chud Nights can bring a **Support with a crossbow and one rope arrow**. When it reaches a wall between it and the crystal, it **fires its rope to the top of the wall** and the rope hangs down the outside. Mobs within about 12 blocks walk to the rope and **climb over**.",
             "It only has one rope arrow. After that it shoots ordinary bolts at you and the crystal like any crossbowman.",
             "The rope lasts 2 minutes. **Break it to cut off the climb**, or kill the Support before it reaches your wall.",
-            "**How strong:** on a test server, 4 zombies stuck behind a 4-high wall all got over within about 10 seconds of the rope going up; without it, none did. It's about as common as the Rigger with its ladders, so expect one or two on a night from stage 3."
+            "**How strong:** on a test server, with 4 zombies stuck behind a 4-high wall, the first got over about 5 seconds after the rope went up and all 4 within 7 to 9 seconds; without it, none did. It's about as common as the Rigger with its ladders, so expect one or two on a night from stage 3."
           ]
         }
       ]
