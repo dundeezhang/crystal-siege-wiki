@@ -14,7 +14,8 @@
           "items": [
             "**Skeletons with a rider shoot again.** A skeleton (or any bow or crossbow mob) carrying another mob on its back couldn't shoot. Now it does.",
             "**Only the support witch throws potions.** Some ordinary mobs could spawn holding a splash or lingering potion of Harming and throw it at you (about 1 in 70). They no longer get them.",
-            "**Fewer enchanted bows on skeletons.** About 4 in 10 skeleton bows were enchanted; now it's 1 in 20. How fast they shoot is unchanged.",
+            "**Mobs no longer spawn holding Iron's Spells items.**",
+            "**Fewer enchanted bows on skeletons.** About 4 in 10 skeleton bows were enchanted; now it's 1 in 20. How fast they shoot is unchanged. Mobs' armour from the game's gear system is no longer enchanted either.",
             "**Cactus comes with sand** in loot bags (a little more sand than cactus), so you can actually place it."
           ]
         },
@@ -33,8 +34,8 @@
           "items": [
             "**Gate pearls are now a low-risk way to test your defenses by day.** Using one sends **3 waves** of random mobs (like a Chud Night's, but never lurkers or bosses) at the **crystal**, each wave from one spot on the red spawn ring. The next wave comes after 10 seconds, or straight away if you've killed the last one.",
             "No timer, no bar on screen and **no reward bag** for finishing. Mobs can still drop Goon Bags, and elites Elite Bags, as in a Chud Night.",
-            "**Small** pearls send 4 mobs a wave, **Big** pearls 8. Grand pearls are gone: old Minor pearls become Small and old Major and Grand pearls become Big (they rename themselves in your inventory).",
-            "Gate mobs don't burn in daylight. Chat says who used which pearl. You can't use one during a Chud Night or a campaign wave, and only one runs at a time.",
+            "**Small** pearls send 4 mobs a wave, **Big** pearls 8. Grand pearls are gone: old Minor pearls become Small and old Major and Grand pearls become Big (they rename themselves in your inventory). With Grand gone, Big pearls turn up in bags a bit more often than before.",
+            "Gate mobs don't burn in daylight. Chat says who used which pearl. You need a placed crystal to use one, you can't use one during a Chud Night or a campaign wave, and only one runs at a time. Kills from a gate don't add to the Chud Night's loot pot.",
             "**How risky:** tested against tiers 1, 4 and 7. Even 4 simple cobblestone Walls kept crystal damage near zero. With no defense at all it's usually small, but an unlucky pearl can hurt the crystal badly, so build something first."
           ]
         },
@@ -42,7 +43,8 @@
           "title": "Other",
           "items": [
             "**Gate Wall and Keep doors open with a stone button on each side** instead of levers. Press either one; the door closes again by itself.",
-            "Operators can **pause the game** (`/cs pause`, `/cs resume`): the clock and all countdowns stop, mobs freeze and nothing can damage the crystal. The sidebar shows PAUSED."
+            "Operators can **pause the game** (`/cs pause`, `/cs resume`): the clock and all countdowns stop, mobs freeze, nothing can damage the crystal, arrows and other projectiles in the air disappear, and towers and turrets stop firing. The sidebar shows PAUSED.",
+            "The **Hexer** now only makes Frost Golems' snowballs fizzle (there's no player magic any more), and its wave warnings say so."
           ]
         }
       ]
