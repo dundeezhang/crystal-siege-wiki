@@ -2,6 +2,25 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.9.3",
+      "title": "Server build 0.9.3",
+      "date": "2026-12-06",
+      "summary": [
+        "**Not on the server yet.** Server-only update: same client pack (0.4.0), nothing new to download."
+      ],
+      "sections": [
+        {
+          "title": "Changes",
+          "items": [
+            "**Goon Bags from the pot are now split by kill points instead of drawn at random.** At dawn (or after a campaign wave) each player gets their share of the bags: bags × (your points + 2) ÷ everyone's (points + 2), rounded down. Any bags left over go to whoever was closest to earning the next one, and an exact tie is settled at random. Example: 5 Goon Bags at 35 vs 28 kills is now always 3 and 2.",
+            "**Why:** the old pot dealt each bag one at a time at random, weighted by points. With nearly equal kills that could still give one player every bag: 5 to 0 about 7% of the time at 35 vs 28 kills, which is how one night ended 6 Goon Bags to 1 (counting the bags that drop during the fight).",
+            "Extra Wave Bags (when there are more than one per player) are split the same way. Everyone near the crystal for half the fight still gets one Wave Bag first, as before. A player with no kills still gets a small share and can win a leftover bag.",
+            "Bags that drop from kills during the fight (2.5% a kill) are unchanged and still random."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.9.2",
       "title": "Server build 0.9.2",
       "date": "2026-12-06",
