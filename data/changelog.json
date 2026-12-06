@@ -2,6 +2,29 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.9.4",
+      "title": "Server build 0.9.4",
+      "date": "2026-12-06",
+      "summary": [
+        "**Not on the server yet.** Server-only update: same client pack (0.4.0), nothing new to download."
+      ],
+      "sections": [
+        {
+          "title": "Fixes",
+          "items": [
+            "**Your machines no longer hurt the crystal.** SecurityCraft Sentries (and other placed turrets) shooting at mobs right next to the crystal were damaging it, about 1,000–3,700 HP over a late campaign wave. Only enemies hurt the crystal now.",
+            "**The crystal works on the creative test server again.** It lost its sheep as soon as it was placed there, so the game said no crystal was placed: no health bar, waves wouldn't start, and more crystals could be placed. The crystal's sheep, the Crystal Keeper and the traders now stay on servers set to remove animals and villagers, and a crystal that lost its sheep repairs itself (extra crystals are removed)."
+          ]
+        },
+        {
+          "title": "For testers (operators only)",
+          "items": [
+            "**Test bases:** operators can paste the recommended full base for any campaign wave (1–10) around the crystal with `/base <wave>` (it says how many blocks it would destroy, then `/base <wave> confirm`), or with a Test Base paper from `/base give <wave>`. Each base has walls with iron gates, machines on the corners, Frost Golems, rings of bamboo spikes and land mines outside, and inside a workshop, a villager pen, beds and stocked chests. **It clears everything in its area first.** These are for testing waves and never drop from bags."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.9.3",
       "title": "Server build 0.9.3",
       "date": "2026-12-06",
@@ -16,8 +39,8 @@
             "**Why:** the old pot dealt each bag one at a time at random, weighted by points. With nearly equal kills that could still give one player every bag: 5 to 0 about 7% of the time at 35 vs 28 kills, which is how one night ended 6 Goon Bags to 1 (counting the bags that drop during the fight).",
             "Extra Wave Bags (when there are more than one per player) are split the same way. Everyone near the crystal for half the fight still gets one Wave Bag first, as before. A player with no kills still gets a small share and can win a leftover bag.",
             "**What counts as your points:** the kills you land the last hit on, 1 point a mob, 3 an elite, 10 a boss. Kills by turrets, towers and traps help the team pot but nobody's own points.",
-        "Unchanged: bags that drop during the fight (a Goon Bag 2.5% a kill, an Elite Bag 20% an elite) are still random, and everyone still gets a Boss Bag after a campaign wave.",
-        "The server now records each player's points and bags at payout, so if a split looks wrong we can check it."
+            "Unchanged: bags that drop during the fight (a Goon Bag 2.5% a kill, an Elite Bag 20% an elite) are still random, and everyone still gets a Boss Bag after a campaign wave.",
+            "The server now records each player's points and bags at payout, so if a split looks wrong we can check it."
           ]
         }
       ]
