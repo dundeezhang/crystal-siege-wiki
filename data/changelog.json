@@ -12,7 +12,9 @@
         {
           "title": "Changes",
           "items": [
-            "The **catacomb zombies** (from Iron's Spells) in campaign waves 4, 7 and 10 and in Chud Nights from stage 4 are now **armoured zombies**: ordinary zombies in an iron helmet and a chainmail chestplate. Same health, same numbers, about the same armour, so the waves are as hard as before. The Dead King stays as the wave 10 boss."
+            "The **catacomb zombies** (from Iron's Spells) in campaign waves 4, 7 and 10 and in Chud Nights from stage 4 are now **armoured zombies**: ordinary zombies in an iron helmet and a chainmail chestplate. Same health, same numbers, about the same armour, so the waves are as hard as before. The Dead King stays as the wave 10 boss.",
+            "**The Dead King no longer drops Iron's Spells items** (it was still dropping arcane essence and a key, and could drop a spell book or staff).",
+            "**Skeletons and other archers always shoot now.** About 1 in 10 spawned holding an extra item in their other hand (a shield, snowball, ender pearl and the like) and kept trying to use that instead of their bow. Archers no longer get those items."
           ]
         }
       ]
