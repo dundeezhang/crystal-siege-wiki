@@ -2,6 +2,67 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.9.5",
+      "title": "Server build 0.9.5",
+      "date": "2026-12-06",
+      "summary": [
+        "**Not live yet: comes with the next server restart.** Server-only update: same client pack (0.4.0), nothing new to download."
+      ],
+      "sections": [
+        {
+          "title": "Sidebar and levels",
+          "items": [
+            "**Stages are now Levels.** A level is one campaign wave and the Chud Nights before it, and its bags are that tier. The sidebar shows **Level N**; chat and the crystal menu say level too.",
+            "**Chud Nights aren't numbered any more.** The sidebar shows **Chud Night** with the time to dawn, or **Next night** with the time to dusk. The N/15 night counter and the day counter are gone.",
+            "**Still 15 Chud Nights per level** before the campaign wave is forced. When 3 are left, chat warns you and the sidebar shows **Chud Nights left 3** (then 2, 1).",
+            "**After the last Chud Night** the sidebar shows **Next night: Campaign Wave N (forced)** with a countdown, and chat says the campaign wave comes tonight.",
+            "**Difficulty is written with a hyphen:** 1-02 instead of 1.02 (level 1, 2 nights in), everywhere you see it.",
+            "**Bag tier is off the sidebar** (it's always your level)."
+          ]
+        },
+        {
+          "title": "Blueprints",
+          "items": [
+            "**New material: oak planks.** The weakest and most common, early on.",
+            "**New design: Floor/Roof.** A 5×5 sheet, 1 block thick. Lay it as a floor, or on top of walls as a roof.",
+            "**The Thick Wall is now the Big Wall:** 7 long, 5 high, 3 thick. Thick Wall blueprints you already have build the Big Wall.",
+            "**The Gate Wall no longer drops.** Gate Wall blueprints you already have still build it.",
+            "**The Pillbox door faces you** when you place it, and it's an iron door with a stone button inside and out (mobs can't open it). It used to be an open doorway on the far side.",
+            "**Every material builds the same design.** No more stone-brick walls or slabs on some materials and not others; each blueprint uses its material's main block.",
+            "**Rarity:** Wall (most common), then Floor/Roof, Pillbox, Tower and Big Wall (rarest). The Outpost and Bastion are unchanged.",
+            "**Materials follow the level:** oak levels 1–5, cobblestone 1–7, stone bricks 2–9, deepslate bricks 3–10, concrete 4–10, obsidian 5–10. A material gets rarer as it nears its last level (oak is 5% at level 5); obsidian starts rare at level 5 and is about 30% of all blueprints by level 10. Every bag kind uses the same material odds now. Block stacks in bags don't change."
+          ]
+        },
+        {
+          "title": "Weapons in bags",
+          "items": [
+            "**Mod weapons now drop from bags.** Before, they were only in operators' kits. A bag can hold one weapon kit: Goon 1%, Wave 4%, Elite 10%, Boss 20%. Each kit comes ready to use, with its ammo, fuel or charge.",
+            "**From level 1–2:** Slingshot (with snowballs and eggs), Taser, Blowgun (with 32 darts), Naga Fang Dagger, Mowzie's Spear, Black Steel Sword and Axe, Coral Spear.",
+            "**From level 3–4:** Revolver (with 48 Casull cartridges), Wrought Axe, Athame, Khopesh, Coral Bardiche, Chemical Thrower (full of biodiesel), Earthrend Gauntlet, Ice Crystal, Tidal Claws, Cursed Bow (with 64 arrows).",
+            "**From level 5–7:** Sol Visage, Sculptor Staff, Astrape, Soul Render, Gauntlet of Guard, Bulwark of the Flame, Gauntlet of Bulwark, Ceraunus, Annihilator, Meat Shredder, Gauntlet of Maelstrom, Void Forge, Wither Assault Shoulder Weapon.",
+            "**The strongest are rare and late:** the Railgun and the Incinerator from level 8, the Laser Gatling from level 9. The Railgun comes charged, with 32 steel rods and a Charging Station to recharge it.",
+            "**Balance:** each weapon starts at the first level where it does no more than 1.25× the damage per second of that level's sword from bags."
+          ]
+        },
+        {
+          "title": "Fixes",
+          "items": [
+            "**Your own traps no longer hurt the crystal.** Arrows from Dispenser trap kits, TNT and fire charges fired by dispensers were still damaging it (0.9.4 only covered machines). Enemy attacks still do.",
+            "**Jammers now stop droppers too,** as the wiki always said; before, only dispensers were jammed.",
+            "**Peaceful warning:** on Peaceful the game removes every siege mob, so starting the game now warns the operator, and gate pearls say so instead of opening."
+          ]
+        },
+        {
+          "title": "For operators",
+          "items": [
+            "**`/start game reset`** starts a new game on a fresh world. It first lists exactly what goes (every build, chest, inventory, ender chest and advancement, the crystal, Team Emeralds and all progress) and what stays (whitelist, operators, settings, mods, seed and gamerules); `/start game reset confirm` within 60 seconds does it. Everyone is disconnected, the old world is archived on the server (never deleted), and the server is back in about 2 minutes with the game already started at Level 1, on the same seed. `/start game again` is unchanged (it restarts the game in the same world).",
+            "**`/cs lootdump`** writes the full loot table, every drop of every bag at every tier with its chance, as a spreadsheet file on the server.",
+            "**`/cs status`** says level and shows difficulty with a hyphen."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.9.4",
       "title": "Server build 0.9.4",
       "date": "2026-12-06",
