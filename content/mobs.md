@@ -20,7 +20,7 @@ Every siege mob shows only its class as its name when you look at it: "Goon", "E
 
 **Aggro rules** (melee / ranged mobs): a mob turns on you if you hit it from within **5 / 16** blocks, or walk within **2 / 6** blocks. It stays on you until **5 seconds** pass without either of you hitting the other, or you get **8 / 24** blocks away. Hitting it again, or it hitting you, refreshes the 5 seconds. A mob that has hit the crystal in the last 3 seconds is **locked on**: every one of those numbers is halved (2.5 / 8 hit range, 1 / 3 proximity, 2.5 s, 4 / 12 leash). **Bosses** stay on you 3× longer, follow you twice as far, and are never halved by locking on. Mobs treat **Traders and Crystal Keepers** like players for the proximity rule (they never hit back, so the hit rule doesn't apply). Wall Wreckers, Merchants, Jammers and Hexers ignore players entirely. Siege mobs never hurt each other.
 
-**Jockeys:** some mobs arrive with a rider: a second mob from anything this stage has unlocked, even mobs tonight's roster hasn't reached yet (never a boss, sniper or lurker). Each rolls its own elite chance, and killing one leaves the other fighting. The chance is the same as the elite chance (1% per tier, so 10% at tier 10; ×4 on a blood moon).
+**Jockeys:** some mobs arrive with a rider: a second mob from anything this level has unlocked, even mobs tonight's roster hasn't reached yet (never a boss, sniper or lurker). Each rolls its own elite chance, and killing one leaves the other fighting. The chance is the same as the elite chance (1% per tier, so 10% at tier 10; ×4 on a blood moon).
 
 **Lurkers stay in the ring:** a lurker that strays more than 2 blocks outside the ring band drops its target and walks back, and one more than 8 blocks out is moved back. Lurkers that deal damage (snipers, blazes, firecallers, railgunners) first go for players within 16 blocks of a Jammer, Hexer or Merchant, which deal no damage themselves.
 
@@ -30,9 +30,9 @@ Every siege mob shows only its class as its name when you look at it: "Goon", "E
 
 ## Every mob
 
-"Stage" is where it joins the Chud Night roster (stage 1 entries show the night). Cost is the spawn budget it uses. HP is the mod's default before difficulty and elite scaling (see [Chud Nights](chud-nights.md) for the difficulty curve).
+"Level" is where it joins the Chud Night roster (level 1 entries show which of its Chud Nights, in brackets). Cost is the spawn budget it uses. HP is the mod's default before difficulty and elite scaling (see [Chud Nights](chud-nights.md) for the difficulty curve).
 
-| Mob (`/cs spawn` name) | Entity | Class | Stage | Cost | Notes |
+| Mob (`/cs spawn` name) | Entity | Class | Level | Cost | Notes |
 |---|---|---|---|---|---|
 | zombie | minecraft:zombie | Goon | 1 (night 1) | 1 | 15% babies |
 | skeleton | minecraft:skeleton | Goon (ranged) | 1 (1) | 1.5 | Shoots the crystal |
@@ -94,7 +94,7 @@ Every siege mob shows only its class as its name when you look at it: "Goon", "E
 | persecutor | born_in_chaos_v1:scarlet_persecutor | Hunter (flying) | 6 | 6 | |
 | endermaptera | cataclysm:endermaptera | Hunter | 7 | 5 | |
 | sniper | minecraft:skeleton | Lurker | 1 (6) | 4 | On an 8-high pillar in the ring, 96-block range, 1 s audible draw; waits when nobody is in sight |
-| merchant | minecraft:wandering_trader | Lurker | 1 (8) | 4 | Deals no damage. **Drains 1 Team Emerald every 5 s**; killing it pays a fixed **10 + 4 × stage**, however much it drained (kill it within about 70 s at stage 1 to come out ahead, longer later: 5 s per emerald of the payout). The balance never goes below 0 |
+| merchant | minecraft:wandering_trader | Lurker | 1 (8) | 4 | Deals no damage. **Drains 1 Team Emerald every 5 s**; killing it pays a fixed **10 + 4 × level**, however much it drained (kill it within about 70 s on level 1 to come out ahead, longer later: 5 s per emerald of the payout). The balance never goes below 0 |
 | crossbow_sniper | minecraft:pillager | Lurker | 2 | 4 | Pillar sniper |
 | blaze | minecraft:blaze | Lurker (flying) | 4 | 5 | Fires at players within 32 |
 | jammer | raided:electromancer | Lurker | 4 | 8 | Deals no damage. **Jams machines** (below) |
@@ -120,6 +120,6 @@ Every siege mob shows only its class as its name when you look at it: "Goon", "E
 | maledictus | cataclysm:maledictus | 9 | 420 |
 | dead_king | irons_spellbooks:dead_king (drops no Iron's Spells items) | 10 | 1000 |
 
-Boss HP scales with the wave's difficulty on the same curve as other mobs, from its own base HP: wave 1 (1.05) ×1.025, wave 10 (10.05) ×1.925.
+Boss HP scales with the wave's difficulty on the same curve as other mobs, from its own base HP: wave 1 (1-05) ×1.025, wave 10 (10-05) ×1.925.
 
 **Testing mobs:** spawn eggs make ordinary mobs that ignore the crystal. Use the debug book or `/cs spawn` (see [Commands](commands.md)).

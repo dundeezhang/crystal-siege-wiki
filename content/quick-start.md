@@ -1,14 +1,19 @@
 - **Join** `mc.dhz.app:28173` (type the port) with **client pack 0.4.0** (required; older packs can't join). It's survival: no structures, no natural hostile mobs (only Chud Nights and campaign waves spawn them), and you drop your items on death (they wait in a grave). When you take them back, accessories you were wearing (rings, gloves, necklaces, your worn backpack…) go straight back into their slot, even if your inventory is full. If that slot is already taken, the accessory goes to your inventory instead, or stays in your grave if your inventory is full. Items you were only carrying are never equipped, and Curse of Binding items are never equipped automatically.
 - **Before the start** everyone is in **adventure mode** and the clock is frozen at morning.
-- **Start:** a server operator runs `/start game`. The Siege Crystal appears at **0, 0** on a bedrock pyramid, trees and plants around it are cleared, it becomes **everyone's spawn point** (beds can't change it, and they don't skip the night), everyone switches to survival, and Day 1 begins. **The first Chud Night comes 5 minutes later.**
+- **Start:** a server operator runs `/start game`. The Siege Crystal appears at **0, 0** on a bedrock pyramid, trees and plants around it are cleared, it becomes **everyone's spawn point** (beds can't change it, and they don't skip the night), everyone switches to survival, and **Level 1** begins. **The first Chud Night comes 5 minutes later.**
 - **The loop:**
   1. **Day:** build your base and open loot bags. When you're ready, right-click the crystal and press **Skip day** to start a vote (at least half the players and at least 2 accepts; alone, your vote is enough): chuds arrive 5 seconds later.
-  2. **Night:** a **Chud Night**. Mobs stream from the red spawn ring at the crystal until dawn. Survive it for the pot (bags by kills) and Team Emeralds; difficulty rises by 0.01 (it reads tier.nights, e.g. 3.07). Fail and it's morning at once, the crystal loses 20% of its max HP and comes back at 30%, and difficulty drops by 0.01. One night in twenty is a **blood moon**.
-  3. **Campaign wave:** start it from the crystal menu whenever the crystal isn't under attack (everyone must vote yes), or it's forced after 15 Chud Nights. Ten handcrafted waves, each with a boss. Winning moves you to the next stage: better bags, a wider spawn ring.
+  2. **Night:** a **Chud Night**. Mobs stream from the red spawn ring at the crystal until dawn. Survive it for the pot (bags by kills) and Team Emeralds; difficulty rises one step (it reads level-steps, e.g. 3-07). Fail and it's morning at once, the crystal loses 20% of its max HP and comes back at 30%, and difficulty drops a step. One night in twenty is a **blood moon**.
+  3. **Campaign wave:** start it from the crystal menu whenever the crystal isn't under attack (everyone must vote yes), or it's forced after 15 Chud Nights (chat warns you when 3 are left). Ten handcrafted waves, each with a boss. A **level** is one campaign wave and the Chud Nights before it; winning moves you to the next level: better bags, a wider spawn ring.
 - **Loot bags are the only viable source of materials after the start:** blocks, metals, mod parts, mob drops, ammo, traps, workstations, backpacks, defenses, gear, Fill Balls, Blueprints and Gate Pearls (see Loot bags). Mobs drop nothing.
-- **Grow the crystal:** a **Crystal Keeper** (from a Keeper Egg) sells max HP for Team Emeralds. Later stages hit much harder, so aim for about 10,000 max HP by wave 10.
+- **Grow the crystal:** a **Crystal Keeper** (from a Keeper Egg) sells max HP for Team Emeralds. Later levels hit much harder, so aim for about 10,000 max HP by wave 10.
 - **Team Emeralds** are one shared balance for the whole team, spent at Traders and Crystal Keepers.
-- **Sidebar:** stage and nights, phase and timer, campaign countdown, Chud difficulty (tier.nights, e.g. 1.03), blood moon, bag tier, crystal HP (green, yellow under attack, red under attack below 30%), Team Emeralds, and **PAUSED** while an operator has paused the game. During a wave the timer line reads Campaign n (or Test wave n).
+- **Sidebar**, top to bottom:
+  - **Level N**.
+  - One timer line: **Next night** with the time to dusk by day, **Chud Night** with the time to dawn at night; after the 15th Chud Night, **Next night: Campaign Wave N (forced)** and **Starts in** a countdown; during a wave, **Campaign N** (or Test wave N) with what's left.
+  - **Chud Nights left** 3, 2, 1 when the forced wave is close.
+  - **Difficulty** (level-steps, e.g. 1-02), **BLOOD MOON** when there is one, **Crystal** HP (green, yellow under attack, red under attack below 30%), **Team Emeralds**, and **PAUSED** while an operator has paused the game.
+  - Chud Nights aren't numbered anywhere; bags are always your level's tier.
 - **Tab list:** everyone's deaths.
 
 **Tips:**

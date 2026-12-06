@@ -23,7 +23,7 @@
 - **Merchants** that survive until dawn or the end of the wave keep what they drained and vanish. The balance never goes below 0.
 - **Kill credit** goes to the player who landed the killing blow. Turret, trap and lava kills still add to the team pot (more Goon Bags at payout), but not to anyone's share weight.
 - **The bedrock pyramid** fills everything under the crystal down to the bottom of the world, 269 blocks wide at the bottom; ores and caves there are gone.
-- **The crystal starts at 500 max HP** and later stages hit it up to ×10.6 harder (bosses ×5 more). Without Crystal Keeper upgrades, late waves will break it fast.
+- **The crystal starts at 500 max HP** and later levels hit it up to ×10.6 harder (bosses ×5 more). Without Crystal Keeper upgrades, late waves will break it fast.
 - **Blueprint previews are particle outlines,** not a full hologram of the blocks like Litematica; that needs a client mod.
 - **Siege hardness is for mobs and explosions only.** Your own mining speed is vanilla, so deepslate bricks and IE concrete don't take longer for you to break.
 - **Jammers and Hexers have no markers.** Their effect flickers on and off at random; find them in the spawn ring.

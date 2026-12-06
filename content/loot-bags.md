@@ -16,7 +16,7 @@ Failing a night or wave voids its pot (Wave Bags and the pot's Goon Bags; after 
 
 ## Tiers
 
-Every bag has a **tier**, the number of the next campaign wave: stage 1 gives Tier 1 bags; after the first campaign wave, Chud Nights give Tier 2. A campaign wave's Boss Bags are that wave's tier (wave 1 = Tier 1). **All bags of a tier share one loot pool**; a better kind or a higher tier only shifts the odds toward stronger entries. Each entry has a first tier (obsidian from Tier 5, netherite ingots from 8) and a power; entries above the bag's luck (tier + 0 Goon, +1 Wave, +3 Elite or Boss) get 55% rarer per step.
+Every bag has a **tier**, the number of your **level** (the next campaign wave): level 1 gives Tier 1 bags; after the first campaign wave, Chud Nights give Tier 2. A campaign wave's Boss Bags are that wave's tier (wave 1 = Tier 1). **All bags of a tier share one loot pool**; a better kind or a higher tier only shifts the odds toward stronger entries. Each entry has a first tier (obsidian from Tier 5, netherite ingots from 8) and a power; entries above the bag's luck (tier + 0 Goon, +1 Wave, +3 Elite or Boss) get 55% rarer per step.
 
 ## What's inside
 
@@ -51,17 +51,34 @@ Every bag has a **tier**, the number of the next campaign wave: stage 1 gives Ti
 
 **Blueprints** place a whole prebuilt in one click, with every block included. Hold one to see a particle outline of the build where you're looking (white = placed, red = blocked); right-click a block to build it **in front of you, facing the way you're looking**. It works any time, day or night, even on top of mobs. It only fills air, plants, snow and fluids, never your blocks, bedrock or the crystal zone, and skips any blocks that fall in the red spawn ring. It needs **at least half its blocks to fit**, otherwise it refuses and you keep it.
 
-| Design | Size |
-|---|---|
-| Wall | 5 wide × 3 high × 1 deep |
-| Thick Wall | 5 wide × 3 high × 2 deep, crenellated |
-| Tower | 3×3, 7 high, ladder inside, 5×5 platform on top |
-| Pillbox | 5×5 × 3 high, window slits, door at the back |
-| Gate Wall | 7 wide × 4 high × 1 deep, iron door with a stone button on each side (the door closes by itself) |
-| **Outpost** (from Tier 1) | 7 wide × 4 high wall with a step behind it to stand on and crenels on top; a machine spot at each end (39 blocks) |
-| **Bastion** (from Tier 3) | L-shaped corner wall, two arms 9 long × 2 thick × 4 high, walkway on top, ladder inside the corner, a machine spot at each end (143 blocks) |
+| Design | Size | How common |
+|---|---|---|
+| Wall | 5 wide × 3 high × 1 deep | the most common |
+| Floor/Roof | a 5×5 sheet, 1 thick: lay it as a floor, or on top of walls as a roof | common |
+| Pillbox | 5×5 × 3 high, window slits, an iron door facing you with a stone button inside and out (mobs can't open it) | less common |
+| **Outpost** | 7 wide × 4 high wall with a step behind it to stand on and crenels on top; a machine spot at each end | less common |
+| Tower | 3×3, 7 high, ladder inside, 5×5 platform on top | rare |
+| Big Wall | 7 long × 5 high × 3 thick | the rarest |
+| **Bastion** (from Tier 3) | L-shaped corner wall, two arms 9 long × 2 thick × 4 high, walkway on top, ladder inside the corner, a machine spot at each end | the rarest |
 
-Materials: cobblestone, stone bricks (Tier 2+), deepslate bricks (3+), concrete (4+), obsidian (5+), with matching slabs and walls; stronger is rarer. Outposts come in cobblestone or stone bricks, Bastions in cobblestone, stone bricks or deepslate bricks (never obsidian). Outposts and Bastions have an open roof, so flyers and archers still get in; the machine spots are ordinary blocks and the [4-machine limit](defenses.md#turrets-and-towers) still applies.
+Old **Thick Wall** blueprints build the Big Wall. The **Gate Wall** no longer drops; ones you already have still build it.
+
+**Materials follow the level.** Every design comes in every material, built from that material's main block. A material gets rarer as it nears its last level; obsidian starts rare at level 5. The same odds apply to every bag kind (share of blueprints, %):
+
+| Level | Oak | Cobblestone | Stone bricks | Deepslate bricks | Concrete | Obsidian |
+|---|---|---|---|---|---|---|
+| 1 | 60 | 40 | | | | |
+| 2 | 45 | 40 | 15 | | | |
+| 3 | 30 | 35 | 25 | 10 | | |
+| 4 | 18 | 30 | 27 | 17 | 8 | |
+| 5 | 5 | 22 | 28 | 24 | 15 | 6 |
+| 6 | | 14 | 26 | 28 | 22 | 10 |
+| 7 | | 5 | 22 | 30 | 29 | 14 |
+| 8 | | | 14 | 30 | 38 | 18 |
+| 9 | | | 5 | 28 | 43 | 24 |
+| 10 | | | | 25 | 45 | 30 |
+
+A bag holds a blueprint 5% (Goon), 15% (Wave), 25% (Elite) or 35% (Boss) of the time. Outposts and Bastions have an open roof, so flyers and archers still get in; the machine spots are ordinary blocks and the [4-machine limit](defenses.md#turrets-and-towers) still applies.
 
 ## Gate pearls
 
@@ -69,10 +86,11 @@ A **Gate Pearl** is a low-risk way to **test your defenses by day**. Right-click
 
 | Pearl | Mobs | Difficulty |
 |---|---|---|
-| **Small** (green name) | 3 waves × 4 (12) | the pearl's tier, X.00 |
-| **Big** (aqua, bold) | 3 waves × 8 (24) | a bit harder, X.05 |
+| **Small** (green name) | 3 waves × 4 (12) | the pearl's tier, N-00 |
+| **Big** (aqua, bold) | 3 waves × 8 (24) | a bit harder, N-05 |
 
 - Mobs are picked like a Chud Night's at the pearl's tier, but never lurkers or bosses.
+- **Not on Peaceful:** Peaceful removes every siege mob, so a pearl says so instead of opening.
 - Gate kills still drop bags as usual: a Goon Bag 2.5% per kill and an Elite Bag 20% per elite, at the pearl's tier. They don't add to the night's pot.
 - Gate mobs **don't burn in daylight** (your fire, lava, fire blocks and campfires still work on them).
 - Chat says who used which pearl. Only one gate runs at a time.
@@ -99,13 +117,13 @@ Wave Bags (gear 60% of the time) by tier; Goon Bags roll like a Wave Bag one tie
 | 9 | 0.0% | 0.4% | 12.1% | 64.2% | 22.5% | 0.8% |
 | 10 | 0.0% | 0.1% | 6.0% | 57.0% | 35.7% | 1.1% |
 
-**Gear strength follows the tier:** base material (chainmail at Tier 1, iron 2–3, diamond 4–6, netherite 7–10; Common one step lower, Mythic one higher) and affix roll strength (Tier 1 rolls low, Tier 10 near the top; Legendary rolls a bit higher and Mythic much higher). A Tier 1 Mythic carries you through the early stages and is outclassed later; a Tier 9 Mythic still holds up in wave 10. Legendary and Mythic pulls are announced to everyone.
+**Gear strength follows the tier:** base material (chainmail at Tier 1, iron 2–3, diamond 4–6, netherite 7–10; Common one step lower, Mythic one higher) and affix roll strength (Tier 1 rolls low, Tier 10 near the top; Legendary rolls a bit higher and Mythic much higher). A Tier 1 Mythic carries you through the early levels and is outclassed later; a Tier 9 Mythic still holds up in wave 10. Legendary and Mythic pulls are announced to everyone.
 
 `/bag odds <kind> [tier]` shows these numbers in game.
 
 ## Team Emeralds and Traders
 
-- **Team Emeralds** are shared by everyone (sidebar). Earned: surviving a Chud Night (10 + 4 × stage, doubled on a blood moon), winning a campaign wave (40 + 40 × wave), killing a Merchant (a fixed 10 + 4 × stage). Any emerald that lands in your inventory (an emerald block counts 9) is removed and added to the balance 1:1.
+- **Team Emeralds** are shared by everyone (sidebar). Earned: surviving a Chud Night (10 + 4 × level, doubled on a blood moon), winning a campaign wave (40 + 40 × wave), killing a Merchant (a fixed 10 + 4 × level). Any emerald that lands in your inventory (an emerald block counts 9) is removed and added to the balance 1:1.
 - **Trader Eggs** all look the same. Right-click a block to place a trader: a villager with **1 to 8 random trades** from the pool of the tier when you place it (its trades never change), rarer goods less often, prices ±20%. Trades cost Team Emeralds; every purchase is announced ("X exchanged 12 Team Emeralds for 12× Iron Ingot"). Stock refills every morning after a Chud Night (survived or failed) and after every campaign wave you win.
 - Traders get a **random name** and **wander** like villagers near where you placed them (one that strays more than 16 blocks walks back). They can't be picked up or hurt by players, but **mobs can kill them**: siege mobs turn on them when close, like they do on players, Hunters go after them within 32 blocks, and **Vexes hunt them through walls**.
 - **Keeper Eggs** place a **Crystal Keeper**, who sells crystal max HP (see [Crystal](crystal.md#crystal-keeper)).

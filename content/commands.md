@@ -17,15 +17,15 @@
 
 | Command | What it does |
 |---|---|
-| `/start game [again]` (old name: `/startgame`) | Start (or restart) the game: crystal at 0,0 on the bedrock pyramid, clears trees in the zone, survival for everyone, Day 1 (first night in 5 minutes), emeralds 0 |
+| `/start game [again]` (old name: `/startgame`) | Start (or restart) the game: crystal at 0,0 on the bedrock pyramid, clears trees in the zone, survival for everyone, Level 1 (first Chud Night in 5 minutes), emeralds 0. On Peaceful it warns you: Peaceful removes every siege mob |
 | `/start game reset`, then `/start game reset confirm` | A new game on a fresh world: the first command lists what goes (every build, chest, inventory, ender chest and advancement, the crystal, Team Emeralds and all progress) and what stays (whitelist, operators, settings, mods, seed and gamerules); confirm within 60 s. Everyone is disconnected, the old world is archived on the server (never deleted), and the server is back in about 2 minutes with the game started at Level 1 on the same seed |
 | `/cs spawn <mob> [count] [difficulty] [elite]` | Test mobs with the real AI, aggro rules and abilities. Use the names from the [mob list](mobs.md#every-mob); add `elite` for an Elite. Test mobs earn nothing. |
 | `/cs mobs [class]` | Lists every mob name by class |
 | `/cs book [difficulty]` | The debug book: a page per class, each mob with links to spawn one, five, or one Elite at that difficulty; tools on the last page |
 | `/cs clear` | Removes chud and test mobs |
 | `/cs lootdump` | Writes the full loot table (every drop of every bag at every tier, with its chance) as a spreadsheet file on the server; the same data is the [loot sheet](loot-bags.md#whats-inside) |
-| `/cs status` | Night, stage, difficulty, tier, ring, pot, emeralds, jammed |
-| `/cs difficulty <1.00–10.15>`, `/cs stage <n>`, `/cs nights <n>` | Set the Chud difficulty (tier and night steps), stage (also tier and ring) or nights this stage |
+| `/cs status` | Day or night, blood moon, level and Chud Nights this level, difficulty (1-02), bag tier, ring, chuds alive, pot, emeralds, campaign, jammed |
+| `/cs difficulty <1.00–10.15>`, `/cs stage <n>`, `/cs nights <n>` | Set the Chud difficulty (typed as a decimal: 1.02 is shown as 1-02), the level (also bag tier and ring) or the Chud Nights this level |
 | `/cs bloodmoon` | Make the next Chud Night a blood moon |
 | `/wave <n>`, `/wave stop` | Run or stop a test wave (no rewards) |
 | `/crystal heal`, `sethp <n>`, `setmax <hp>`, `invulnerable <true/false>`, `give`, `here`, `remove` | Crystal tools (`setmax` sets the max HP) |
@@ -39,7 +39,7 @@
 | `/emeralds set <n>` | Set the Team Emerald balance |
 | `/bag give <kind> [tier] [count] [players]`, `/bag sim <kind> <tier> <bags>` | Bag items; simulate openings |
 | `/fillball <material> [count]` | Fill Balls, 16 if no count (dirt, oak, cobblestone, stone_bricks, deepslate_bricks, concrete, obsidian) |
-| `/blueprint <design> <material> [count]` | Blueprints (wall, thick_wall, tower, pillbox, gate_wall, outpost, bastion; cobblestone to obsidian) |
+| `/blueprint <design> <material> [count]` | Blueprints (wall, floor, pillbox, tower, big_wall, outpost, bastion, gate_wall; oak, cobblestone, stone_bricks, deepslate_bricks, concrete, obsidian) |
 | `/gate give <small/big> <tier>`, `/gate open <small/big> <tier>`, `/gate close`, `/gate status` | Gate Pearls and test gates |
 | `/cs pause`, `/cs resume` | Pause the game: the clock, all countdowns and the day cycle stop, siege mobs freeze and can't be hurt, the crystal can't be hurt, projectiles in the air vanish, towers and turrets stop. The sidebar shows PAUSED; it survives a restart |
 | `/base <wave>`, then `/base <wave> confirm` | Pastes the recommended full base for campaign wave 1–10 around the placed crystal, for testing. **It clears everything in its area first, player builds included** (31×31 for wave 1 up to 39×39 from wave 7; only the crystal's own zone is left alone). The first command only says how big the area is and how many blocks would be destroyed; confirm within 60 s. Never use it near real builds |
@@ -60,4 +60,4 @@
 /cs spawn dead_king 1 6.0
 ```
 
-Replace the name with any mob from the [Mobs](mobs.md#every-mob) tables, the 2.0 with any difficulty from 1.00 to 10.15, and the count with up to 30. The debug book (`/cs book 3.05`) gives clickable links for every mob at once. Bosses have no Elite form.
+Replace the name with any mob from the [Mobs](mobs.md#every-mob) tables, the 2.0 with any difficulty from 1.00 to 10.15 (operators type a decimal: 3.05 is the 3-05 players see), and the count with up to 30. The debug book (`/cs book 3.05`) gives clickable links for every mob at once. Bosses have no Elite form.

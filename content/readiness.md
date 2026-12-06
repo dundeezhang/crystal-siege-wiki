@@ -8,7 +8,7 @@ What a team of four should have before each campaign wave: crystal HP, gear, def
 - **Gear** is what the Wave Bags of that tier give out. You don't need every piece to be that good, but most of the team should be close.
 - **Crystal HP** is the max HP we suggest before the wave. The sidebar shows it, and you can raise it at the Crystal Keeper.
 - **Kits** are the defense kits a team usually has rolled by then. Most kits get used up during Chud Nights, so keep some in reserve for the wave.
-- **Blueprints** are the prebuilt walls from bags. Better materials take longer for diggers to break and survive more blasts.
+- **Blueprints** are the prebuilt walls from bags (counts are rough: about how many a team has collected by then). Better materials take longer for diggers to break and survive more blasts; oak is the weakest.
 - **Machines:** only 4 can fire at once (Arrow Towers and turrets together). Frost Golems are separate, up to 3.
 - A full team at the expected gear level kills about as fast as the wave spawns. If you are well under that, mobs pile up at the crystal.
 
@@ -20,7 +20,7 @@ Boss: Sir Pumpkinhead.
 - **Crystal HP:** 500 or more.
 - **Gear:** stone sword or axe, leather to chainmail, a bow for the snipers. Mostly Common and Uncommon, the odd Rare.
 - **Kits by now:** about one each of bamboo or poison spikes, land mines, a dispenser trap and an Arrow Tower.
-- **Blueprints:** 3–4 cobblestone ones. Two Walls or a Big Wall on the side the miners come from is plenty.
+- **Blueprints:** 3–4, about half oak and half cobblestone. Two Walls or a Big Wall on the side the miners come from is plenty.
 - **Plan:** fight at the crystal. One player goes out to the snipers. Keep the creepers off the walls. Witches buff the mobs around them, so kill them first when they arrive.
 
 ## Wave 2: Diggers and Rams
@@ -31,7 +31,7 @@ Boss: the Siege Ram.
 - **Crystal HP:** about 700.
 - **Gear:** iron sword, chainmail to iron armour, mostly Uncommon with a quarter Rare.
 - **Kits by now:** 2–3 each of the tier-1 traps and Arrow Towers. Maybe a pair of Frost Golems, a Disposable turret, Claymores or Harming spikes.
-- **Blueprints:** about 9 cobblestone and 3 stone brick.
+- **Blueprints:** about 12: 6 oak, 5 cobblestone, 1 stone brick. Put the cobblestone ones where the Ram and the Wrecker come.
 - **Plan:** don't trust a single wall. The Ram and the Wrecker smash straight through it. Put walls a few blocks out so mobs stop at them while you hit them. Kill the Merchant fast. Focus the Ram when it shows up at 70 s.
 
 ## Wave 3: Frost and Fang
@@ -42,7 +42,7 @@ Boss: Krampus.
 - **Crystal HP:** about 1,000.
 - **Gear:** iron, now 40% Rare with a few Epic pieces. Shields help against the hounds.
 - **Kits by now:** 4–5 each of the tier-1 traps, about 2 pairs of Frost Golems and 2 Disposable turrets. Possibly a Potato cannon or Bouncing Betties.
-- **Blueprints:** about 14 cobblestone, 7 stone brick, 1–2 deepslate.
+- **Blueprints:** about 22: 9 oak, 8 cobblestone, 4 stone brick, 1 deepslate.
 - **Plan:** defusers make traps unreliable, so lean on swords and turrets. Kill the Door Knights first or every other mob takes half damage. Stick together when the hounds arrive.
 
 ## Wave 4: Iron Tide
@@ -53,7 +53,7 @@ Boss: the Invoker.
 - **Crystal HP:** about 1,400.
 - **Gear:** diamond starts here. Half your gear is Rare, 14% Epic.
 - **Kits by now:** plenty of tier-1 and tier-2 kits, about 2 Potato cannons, maybe a Crossbow turret or a Sentry.
-- **Blueprints:** about 19 cobblestone, 12 stone brick, 5 deepslate.
+- **Blueprints:** about 36: 11 oak, 12 cobblestone, 8 stone brick, 3–4 deepslate, maybe a concrete one.
 - **Plan:** kill the Jammer at 10 s and your machines stay on. Use deepslate for walls that face demomen, because it survives half of each blast. Bring melee or explosives for the Invoker.
 
 ## Wave 5: The Monstrosity
@@ -64,7 +64,7 @@ Boss: the Netherite Monstrosity.
 - **Crystal HP:** about 1,900.
 - **Gear:** diamond, about half Rare and a quarter Epic, the first Legendaries.
 - **Kits by now:** about 2 Crossbow turrets or Sentries, maybe a Gun turret or an IMS.
-- **Blueprints:** deepslate is common now, with a few concrete ones.
+- **Blueprints:** deepslate and stone brick are common now, with some concrete and your first obsidian (from level 5).
 - **Plan:** this wave has the most mobs before wave 10. Shoot the ghasts down early. Leave the Monstrosity's flame ring before it slams, then punish the recovery.
 
 ## Wave 6: Harvest of Heads
