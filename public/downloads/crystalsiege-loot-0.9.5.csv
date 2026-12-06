@@ -94,7 +94,8 @@ goon,1,blueprint,5.0000,1,blueprint,blueprint:tower:oak,Blueprint: Oak Tower,1,6
 goon,1,blueprint,5.0000,1,blueprint,blueprint:tower:cobblestone,Blueprint: Cobblestone Tower,1,4.3478,0.2174
 goon,1,blueprint,5.0000,1,blueprint,blueprint:big_wall:oak,Blueprint: Oak Big Wall,1,5.2174,0.2609
 goon,1,blueprint,5.0000,1,blueprint,blueprint:big_wall:cobblestone,Blueprint: Cobblestone Big Wall,1,3.4783,0.1739
-goon,1,blueprint,5.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,13.0435,0.6522
+goon,1,blueprint,5.0000,1,blueprint,blueprint:outpost:oak,Blueprint: Oak Outpost,1,7.8261,0.3913
+goon,1,blueprint,5.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,5.2174,0.2609
 goon,1,gate pearl,3.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 1),1,95.6423,2.8693
 goon,1,gate pearl,3.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 1),1,4.3577,0.1307
 goon,1,weapon,1.0000,1,weapon,weapon:slingshot,Slingshot (1× Slingshot + 16× Snowball + 16× Egg),1 kit,100.0000,1.0000
@@ -238,8 +239,9 @@ goon,2,blueprint,5.0000,1,blueprint,blueprint:tower:stone_bricks,Blueprint: Ston
 goon,2,blueprint,5.0000,1,blueprint,blueprint:big_wall:oak,Blueprint: Oak Big Wall,1,3.9130,0.1957
 goon,2,blueprint,5.0000,1,blueprint,blueprint:big_wall:cobblestone,Blueprint: Cobblestone Big Wall,1,3.4783,0.1739
 goon,2,blueprint,5.0000,1,blueprint,blueprint:big_wall:stone_bricks,Blueprint: Stone Bricks Big Wall,1,1.3043,0.0652
-goon,2,blueprint,5.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,9.4862,0.4743
-goon,2,blueprint,5.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,3.5573,0.1779
+goon,2,blueprint,5.0000,1,blueprint,blueprint:outpost:oak,Blueprint: Oak Outpost,1,5.8696,0.2935
+goon,2,blueprint,5.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,5.2174,0.2609
+goon,2,blueprint,5.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,1.9565,0.0978
 goon,2,gate pearl,3.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 2),1,90.8059,2.7242
 goon,2,gate pearl,3.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 2),1,9.1941,0.2758
 goon,2,weapon,1.0000,1,weapon,weapon:slingshot,Slingshot (1× Slingshot + 16× Snowball + 16× Egg),1 kit,25.9403,0.2594
@@ -420,11 +422,14 @@ goon,3,blueprint,5.0000,1,blueprint,blueprint:big_wall:oak,Blueprint: Oak Big Wa
 goon,3,blueprint,5.0000,1,blueprint,blueprint:big_wall:cobblestone,Blueprint: Cobblestone Big Wall,1,2.8000,0.1400
 goon,3,blueprint,5.0000,1,blueprint,blueprint:big_wall:stone_bricks,Blueprint: Stone Bricks Big Wall,1,2.0000,0.1000
 goon,3,blueprint,5.0000,1,blueprint,blueprint:big_wall:deepslate_bricks,Blueprint: Deepslate Bricks Big Wall,1,0.8000,0.0400
-goon,3,blueprint,5.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,7.0000,0.3500
-goon,3,blueprint,5.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,5.0000,0.2500
-goon,3,blueprint,5.0000,1,blueprint,blueprint:bastion:cobblestone,Blueprint: Cobblestone Bastion,1,4.0000,0.2000
-goon,3,blueprint,5.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,2.8571,0.1429
-goon,3,blueprint,5.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,1.1429,0.0571
+goon,3,blueprint,5.0000,1,blueprint,blueprint:outpost:oak,Blueprint: Oak Outpost,1,3.6000,0.1800
+goon,3,blueprint,5.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,4.2000,0.2100
+goon,3,blueprint,5.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,3.0000,0.1500
+goon,3,blueprint,5.0000,1,blueprint,blueprint:outpost:deepslate_bricks,Blueprint: Deepslate Bricks Outpost,1,1.2000,0.0600
+goon,3,blueprint,5.0000,1,blueprint,blueprint:bastion:oak,Blueprint: Oak Bastion,1,2.4000,0.1200
+goon,3,blueprint,5.0000,1,blueprint,blueprint:bastion:cobblestone,Blueprint: Cobblestone Bastion,1,2.8000,0.1400
+goon,3,blueprint,5.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,2.0000,0.1000
+goon,3,blueprint,5.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,0.8000,0.0400
 goon,3,gate pearl,3.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 3),1,81.6327,2.4490
 goon,3,gate pearl,3.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 3),1,18.3673,0.5510
 goon,3,weapon,1.0000,1,weapon,weapon:slingshot,Slingshot (1× Slingshot + 16× Snowball + 16× Egg),1 kit,17.1086,0.1711
@@ -626,11 +631,16 @@ goon,4,blueprint,5.0000,1,blueprint,blueprint:big_wall:cobblestone,Blueprint: Co
 goon,4,blueprint,5.0000,1,blueprint,blueprint:big_wall:stone_bricks,Blueprint: Stone Bricks Big Wall,1,2.1600,0.1080
 goon,4,blueprint,5.0000,1,blueprint,blueprint:big_wall:deepslate_bricks,Blueprint: Deepslate Bricks Big Wall,1,1.3600,0.0680
 goon,4,blueprint,5.0000,1,blueprint,blueprint:big_wall:concrete,Blueprint: Concrete Big Wall,1,0.6400,0.0320
-goon,4,blueprint,5.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,6.3158,0.3158
-goon,4,blueprint,5.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,5.6842,0.2842
-goon,4,blueprint,5.0000,1,blueprint,blueprint:bastion:cobblestone,Blueprint: Cobblestone Bastion,1,3.2432,0.1622
-goon,4,blueprint,5.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,2.9189,0.1459
-goon,4,blueprint,5.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,1.8378,0.0919
+goon,4,blueprint,5.0000,1,blueprint,blueprint:outpost:oak,Blueprint: Oak Outpost,1,2.1600,0.1080
+goon,4,blueprint,5.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,3.6000,0.1800
+goon,4,blueprint,5.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,3.2400,0.1620
+goon,4,blueprint,5.0000,1,blueprint,blueprint:outpost:deepslate_bricks,Blueprint: Deepslate Bricks Outpost,1,2.0400,0.1020
+goon,4,blueprint,5.0000,1,blueprint,blueprint:outpost:concrete,Blueprint: Concrete Outpost,1,0.9600,0.0480
+goon,4,blueprint,5.0000,1,blueprint,blueprint:bastion:oak,Blueprint: Oak Bastion,1,1.4400,0.0720
+goon,4,blueprint,5.0000,1,blueprint,blueprint:bastion:cobblestone,Blueprint: Cobblestone Bastion,1,2.4000,0.1200
+goon,4,blueprint,5.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,2.1600,0.1080
+goon,4,blueprint,5.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,1.3600,0.0680
+goon,4,blueprint,5.0000,1,blueprint,blueprint:bastion:concrete,Blueprint: Concrete Bastion,1,0.6400,0.0320
 goon,4,gate pearl,3.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 4),1,66.6667,2.0000
 goon,4,gate pearl,3.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 4),1,33.3333,1.0000
 goon,4,weapon,1.0000,1,weapon,weapon:slingshot,Slingshot (1× Slingshot + 16× Snowball + 16× Egg),1 kit,12.9534,0.1295
@@ -855,11 +865,18 @@ goon,5,blueprint,5.0000,1,blueprint,blueprint:big_wall:stone_bricks,Blueprint: S
 goon,5,blueprint,5.0000,1,blueprint,blueprint:big_wall:deepslate_bricks,Blueprint: Deepslate Bricks Big Wall,1,1.9200,0.0960
 goon,5,blueprint,5.0000,1,blueprint,blueprint:big_wall:concrete,Blueprint: Concrete Big Wall,1,1.2000,0.0600
 goon,5,blueprint,5.0000,1,blueprint,blueprint:big_wall:obsidian,Blueprint: Obsidian Big Wall,1,0.4800,0.0240
-goon,5,blueprint,5.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,5.2800,0.2640
-goon,5,blueprint,5.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,6.7200,0.3360
-goon,5,blueprint,5.0000,1,blueprint,blueprint:bastion:cobblestone,Blueprint: Cobblestone Bastion,1,2.3784,0.1189
-goon,5,blueprint,5.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,3.0270,0.1514
-goon,5,blueprint,5.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,2.5946,0.1297
+goon,5,blueprint,5.0000,1,blueprint,blueprint:outpost:oak,Blueprint: Oak Outpost,1,0.6000,0.0300
+goon,5,blueprint,5.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,2.6400,0.1320
+goon,5,blueprint,5.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,3.3600,0.1680
+goon,5,blueprint,5.0000,1,blueprint,blueprint:outpost:deepslate_bricks,Blueprint: Deepslate Bricks Outpost,1,2.8800,0.1440
+goon,5,blueprint,5.0000,1,blueprint,blueprint:outpost:concrete,Blueprint: Concrete Outpost,1,1.8000,0.0900
+goon,5,blueprint,5.0000,1,blueprint,blueprint:outpost:obsidian,Blueprint: Obsidian Outpost,1,0.7200,0.0360
+goon,5,blueprint,5.0000,1,blueprint,blueprint:bastion:oak,Blueprint: Oak Bastion,1,0.4000,0.0200
+goon,5,blueprint,5.0000,1,blueprint,blueprint:bastion:cobblestone,Blueprint: Cobblestone Bastion,1,1.7600,0.0880
+goon,5,blueprint,5.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,2.2400,0.1120
+goon,5,blueprint,5.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,1.9200,0.0960
+goon,5,blueprint,5.0000,1,blueprint,blueprint:bastion:concrete,Blueprint: Concrete Bastion,1,1.2000,0.0600
+goon,5,blueprint,5.0000,1,blueprint,blueprint:bastion:obsidian,Blueprint: Obsidian Bastion,1,0.4800,0.0240
 goon,5,gate pearl,3.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 5),1,66.6667,2.0000
 goon,5,gate pearl,3.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 5),1,33.3333,1.0000
 goon,5,weapon,1.0000,1,weapon,weapon:slingshot,Slingshot (1× Slingshot + 16× Snowball + 16× Egg),1 kit,10.5764,0.1058
@@ -1092,11 +1109,16 @@ goon,6,blueprint,5.0000,1,blueprint,blueprint:big_wall:stone_bricks,Blueprint: S
 goon,6,blueprint,5.0000,1,blueprint,blueprint:big_wall:deepslate_bricks,Blueprint: Deepslate Bricks Big Wall,1,2.2400,0.1120
 goon,6,blueprint,5.0000,1,blueprint,blueprint:big_wall:concrete,Blueprint: Concrete Big Wall,1,1.7600,0.0880
 goon,6,blueprint,5.0000,1,blueprint,blueprint:big_wall:obsidian,Blueprint: Obsidian Big Wall,1,0.8000,0.0400
-goon,6,blueprint,5.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,4.2000,0.2100
-goon,6,blueprint,5.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,7.8000,0.3900
-goon,6,blueprint,5.0000,1,blueprint,blueprint:bastion:cobblestone,Blueprint: Cobblestone Bastion,1,1.6471,0.0824
-goon,6,blueprint,5.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,3.0588,0.1529
-goon,6,blueprint,5.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,3.2941,0.1647
+goon,6,blueprint,5.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,1.6800,0.0840
+goon,6,blueprint,5.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,3.1200,0.1560
+goon,6,blueprint,5.0000,1,blueprint,blueprint:outpost:deepslate_bricks,Blueprint: Deepslate Bricks Outpost,1,3.3600,0.1680
+goon,6,blueprint,5.0000,1,blueprint,blueprint:outpost:concrete,Blueprint: Concrete Outpost,1,2.6400,0.1320
+goon,6,blueprint,5.0000,1,blueprint,blueprint:outpost:obsidian,Blueprint: Obsidian Outpost,1,1.2000,0.0600
+goon,6,blueprint,5.0000,1,blueprint,blueprint:bastion:cobblestone,Blueprint: Cobblestone Bastion,1,1.1200,0.0560
+goon,6,blueprint,5.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,2.0800,0.1040
+goon,6,blueprint,5.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,2.2400,0.1120
+goon,6,blueprint,5.0000,1,blueprint,blueprint:bastion:concrete,Blueprint: Concrete Bastion,1,1.7600,0.0880
+goon,6,blueprint,5.0000,1,blueprint,blueprint:bastion:obsidian,Blueprint: Obsidian Bastion,1,0.8000,0.0400
 goon,6,gate pearl,3.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 6),1,66.6667,2.0000
 goon,6,gate pearl,3.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 6),1,33.3333,1.0000
 goon,6,weapon,1.0000,1,weapon,weapon:slingshot,Slingshot (1× Slingshot + 16× Snowball + 16× Egg),1 kit,9.1324,0.0913
@@ -1339,11 +1361,16 @@ goon,7,blueprint,5.0000,1,blueprint,blueprint:big_wall:stone_bricks,Blueprint: S
 goon,7,blueprint,5.0000,1,blueprint,blueprint:big_wall:deepslate_bricks,Blueprint: Deepslate Bricks Big Wall,1,2.4000,0.1200
 goon,7,blueprint,5.0000,1,blueprint,blueprint:big_wall:concrete,Blueprint: Concrete Big Wall,1,2.3200,0.1160
 goon,7,blueprint,5.0000,1,blueprint,blueprint:big_wall:obsidian,Blueprint: Obsidian Big Wall,1,1.1200,0.0560
-goon,7,blueprint,5.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,2.2222,0.1111
-goon,7,blueprint,5.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,9.7778,0.4889
-goon,7,blueprint,5.0000,1,blueprint,blueprint:bastion:cobblestone,Blueprint: Cobblestone Bastion,1,0.7018,0.0351
-goon,7,blueprint,5.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,3.0877,0.1544
-goon,7,blueprint,5.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,4.2105,0.2105
+goon,7,blueprint,5.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,0.6000,0.0300
+goon,7,blueprint,5.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,2.6400,0.1320
+goon,7,blueprint,5.0000,1,blueprint,blueprint:outpost:deepslate_bricks,Blueprint: Deepslate Bricks Outpost,1,3.6000,0.1800
+goon,7,blueprint,5.0000,1,blueprint,blueprint:outpost:concrete,Blueprint: Concrete Outpost,1,3.4800,0.1740
+goon,7,blueprint,5.0000,1,blueprint,blueprint:outpost:obsidian,Blueprint: Obsidian Outpost,1,1.6800,0.0840
+goon,7,blueprint,5.0000,1,blueprint,blueprint:bastion:cobblestone,Blueprint: Cobblestone Bastion,1,0.4000,0.0200
+goon,7,blueprint,5.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,1.7600,0.0880
+goon,7,blueprint,5.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,2.4000,0.1200
+goon,7,blueprint,5.0000,1,blueprint,blueprint:bastion:concrete,Blueprint: Concrete Bastion,1,2.3200,0.1160
+goon,7,blueprint,5.0000,1,blueprint,blueprint:bastion:obsidian,Blueprint: Obsidian Bastion,1,1.1200,0.0560
 goon,7,gate pearl,3.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 7),1,66.6667,2.0000
 goon,7,gate pearl,3.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 7),1,33.3333,1.0000
 goon,7,weapon,1.0000,1,weapon,weapon:slingshot,Slingshot (1× Slingshot + 16× Snowball + 16× Egg),1 kit,8.6281,0.0863
@@ -1586,9 +1613,14 @@ goon,8,blueprint,5.0000,1,blueprint,blueprint:big_wall:stone_bricks,Blueprint: S
 goon,8,blueprint,5.0000,1,blueprint,blueprint:big_wall:deepslate_bricks,Blueprint: Deepslate Bricks Big Wall,1,2.4000,0.1200
 goon,8,blueprint,5.0000,1,blueprint,blueprint:big_wall:concrete,Blueprint: Concrete Big Wall,1,3.0400,0.1520
 goon,8,blueprint,5.0000,1,blueprint,blueprint:big_wall:obsidian,Blueprint: Obsidian Big Wall,1,1.4400,0.0720
-goon,8,blueprint,5.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,12.0000,0.6000
-goon,8,blueprint,5.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,2.5455,0.1273
-goon,8,blueprint,5.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,5.4545,0.2727
+goon,8,blueprint,5.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,1.6800,0.0840
+goon,8,blueprint,5.0000,1,blueprint,blueprint:outpost:deepslate_bricks,Blueprint: Deepslate Bricks Outpost,1,3.6000,0.1800
+goon,8,blueprint,5.0000,1,blueprint,blueprint:outpost:concrete,Blueprint: Concrete Outpost,1,4.5600,0.2280
+goon,8,blueprint,5.0000,1,blueprint,blueprint:outpost:obsidian,Blueprint: Obsidian Outpost,1,2.1600,0.1080
+goon,8,blueprint,5.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,1.1200,0.0560
+goon,8,blueprint,5.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,2.4000,0.1200
+goon,8,blueprint,5.0000,1,blueprint,blueprint:bastion:concrete,Blueprint: Concrete Bastion,1,3.0400,0.1520
+goon,8,blueprint,5.0000,1,blueprint,blueprint:bastion:obsidian,Blueprint: Obsidian Bastion,1,1.4400,0.0720
 goon,8,gate pearl,3.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 8),1,66.6667,2.0000
 goon,8,gate pearl,3.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 8),1,33.3333,1.0000
 goon,8,weapon,1.0000,1,weapon,weapon:slingshot,Slingshot (1× Slingshot + 16× Snowball + 16× Egg),1 kit,8.4818,0.0848
@@ -1835,9 +1867,14 @@ goon,9,blueprint,5.0000,1,blueprint,blueprint:big_wall:stone_bricks,Blueprint: S
 goon,9,blueprint,5.0000,1,blueprint,blueprint:big_wall:deepslate_bricks,Blueprint: Deepslate Bricks Big Wall,1,2.2400,0.1120
 goon,9,blueprint,5.0000,1,blueprint,blueprint:big_wall:concrete,Blueprint: Concrete Big Wall,1,3.4400,0.1720
 goon,9,blueprint,5.0000,1,blueprint,blueprint:big_wall:obsidian,Blueprint: Obsidian Big Wall,1,1.9200,0.0960
-goon,9,blueprint,5.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,12.0000,0.6000
-goon,9,blueprint,5.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,1.2121,0.0606
-goon,9,blueprint,5.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,6.7879,0.3394
+goon,9,blueprint,5.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,0.6000,0.0300
+goon,9,blueprint,5.0000,1,blueprint,blueprint:outpost:deepslate_bricks,Blueprint: Deepslate Bricks Outpost,1,3.3600,0.1680
+goon,9,blueprint,5.0000,1,blueprint,blueprint:outpost:concrete,Blueprint: Concrete Outpost,1,5.1600,0.2580
+goon,9,blueprint,5.0000,1,blueprint,blueprint:outpost:obsidian,Blueprint: Obsidian Outpost,1,2.8800,0.1440
+goon,9,blueprint,5.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,0.4000,0.0200
+goon,9,blueprint,5.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,2.2400,0.1120
+goon,9,blueprint,5.0000,1,blueprint,blueprint:bastion:concrete,Blueprint: Concrete Bastion,1,3.4400,0.1720
+goon,9,blueprint,5.0000,1,blueprint,blueprint:bastion:obsidian,Blueprint: Obsidian Bastion,1,1.9200,0.0960
 goon,9,gate pearl,3.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 9),1,66.6667,2.0000
 goon,9,gate pearl,3.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 9),1,33.3333,1.0000
 goon,9,weapon,1.0000,1,weapon,weapon:slingshot,Slingshot (1× Slingshot + 16× Snowball + 16× Egg),1 kit,8.3717,0.0837
@@ -2065,23 +2102,27 @@ goon,10,fill ball,15.0000,1,fill ball,fillball:stone_bricks,Stone Bricks Fill Ba
 goon,10,fill ball,15.0000,1,fill ball,fillball:deepslate_bricks,Deepslate Bricks Fill Ball,8-16,13.3333,2.0000
 goon,10,fill ball,15.0000,1,fill ball,fillball:concrete,Concrete Fill Ball,4-8,10.0000,1.5000
 goon,10,fill ball,15.0000,1,fill ball,fillball:obsidian,Obsidian Fill Ball,4-8,6.6667,1.0000
-goon,10,blueprint,5.0000,1,blueprint,blueprint:wall:deepslate_bricks,Blueprint: Deepslate Bricks Wall,1,6.1600,0.3080
-goon,10,blueprint,5.0000,1,blueprint,blueprint:wall:concrete,Blueprint: Concrete Wall,1,11.7600,0.5880
-goon,10,blueprint,5.0000,1,blueprint,blueprint:wall:obsidian,Blueprint: Obsidian Wall,1,10.0800,0.5040
-goon,10,blueprint,5.0000,1,blueprint,blueprint:floor:deepslate_bricks,Blueprint: Deepslate Bricks Floor/Roof,1,4.4000,0.2200
-goon,10,blueprint,5.0000,1,blueprint,blueprint:floor:concrete,Blueprint: Concrete Floor/Roof,1,8.4000,0.4200
-goon,10,blueprint,5.0000,1,blueprint,blueprint:floor:obsidian,Blueprint: Obsidian Floor/Roof,1,7.2000,0.3600
-goon,10,blueprint,5.0000,1,blueprint,blueprint:pillbox:deepslate_bricks,Blueprint: Deepslate Bricks Pillbox,1,3.0800,0.1540
-goon,10,blueprint,5.0000,1,blueprint,blueprint:pillbox:concrete,Blueprint: Concrete Pillbox,1,5.8800,0.2940
-goon,10,blueprint,5.0000,1,blueprint,blueprint:pillbox:obsidian,Blueprint: Obsidian Pillbox,1,5.0400,0.2520
-goon,10,blueprint,5.0000,1,blueprint,blueprint:tower:deepslate_bricks,Blueprint: Deepslate Bricks Tower,1,2.2000,0.1100
-goon,10,blueprint,5.0000,1,blueprint,blueprint:tower:concrete,Blueprint: Concrete Tower,1,4.2000,0.2100
-goon,10,blueprint,5.0000,1,blueprint,blueprint:tower:obsidian,Blueprint: Obsidian Tower,1,3.6000,0.1800
-goon,10,blueprint,5.0000,1,blueprint,blueprint:big_wall:deepslate_bricks,Blueprint: Deepslate Bricks Big Wall,1,1.7600,0.0880
-goon,10,blueprint,5.0000,1,blueprint,blueprint:big_wall:concrete,Blueprint: Concrete Big Wall,1,3.3600,0.1680
-goon,10,blueprint,5.0000,1,blueprint,blueprint:big_wall:obsidian,Blueprint: Obsidian Big Wall,1,2.8800,0.1440
-goon,10,blueprint,5.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,12.0000,0.6000
-goon,10,blueprint,5.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,8.0000,0.4000
+goon,10,blueprint,5.0000,1,blueprint,blueprint:wall:deepslate_bricks,Blueprint: Deepslate Bricks Wall,1,7.0000,0.3500
+goon,10,blueprint,5.0000,1,blueprint,blueprint:wall:concrete,Blueprint: Concrete Wall,1,12.6000,0.6300
+goon,10,blueprint,5.0000,1,blueprint,blueprint:wall:obsidian,Blueprint: Obsidian Wall,1,8.4000,0.4200
+goon,10,blueprint,5.0000,1,blueprint,blueprint:floor:deepslate_bricks,Blueprint: Deepslate Bricks Floor/Roof,1,5.0000,0.2500
+goon,10,blueprint,5.0000,1,blueprint,blueprint:floor:concrete,Blueprint: Concrete Floor/Roof,1,9.0000,0.4500
+goon,10,blueprint,5.0000,1,blueprint,blueprint:floor:obsidian,Blueprint: Obsidian Floor/Roof,1,6.0000,0.3000
+goon,10,blueprint,5.0000,1,blueprint,blueprint:pillbox:deepslate_bricks,Blueprint: Deepslate Bricks Pillbox,1,3.5000,0.1750
+goon,10,blueprint,5.0000,1,blueprint,blueprint:pillbox:concrete,Blueprint: Concrete Pillbox,1,6.3000,0.3150
+goon,10,blueprint,5.0000,1,blueprint,blueprint:pillbox:obsidian,Blueprint: Obsidian Pillbox,1,4.2000,0.2100
+goon,10,blueprint,5.0000,1,blueprint,blueprint:tower:deepslate_bricks,Blueprint: Deepslate Bricks Tower,1,2.5000,0.1250
+goon,10,blueprint,5.0000,1,blueprint,blueprint:tower:concrete,Blueprint: Concrete Tower,1,4.5000,0.2250
+goon,10,blueprint,5.0000,1,blueprint,blueprint:tower:obsidian,Blueprint: Obsidian Tower,1,3.0000,0.1500
+goon,10,blueprint,5.0000,1,blueprint,blueprint:big_wall:deepslate_bricks,Blueprint: Deepslate Bricks Big Wall,1,2.0000,0.1000
+goon,10,blueprint,5.0000,1,blueprint,blueprint:big_wall:concrete,Blueprint: Concrete Big Wall,1,3.6000,0.1800
+goon,10,blueprint,5.0000,1,blueprint,blueprint:big_wall:obsidian,Blueprint: Obsidian Big Wall,1,2.4000,0.1200
+goon,10,blueprint,5.0000,1,blueprint,blueprint:outpost:deepslate_bricks,Blueprint: Deepslate Bricks Outpost,1,3.0000,0.1500
+goon,10,blueprint,5.0000,1,blueprint,blueprint:outpost:concrete,Blueprint: Concrete Outpost,1,5.4000,0.2700
+goon,10,blueprint,5.0000,1,blueprint,blueprint:outpost:obsidian,Blueprint: Obsidian Outpost,1,3.6000,0.1800
+goon,10,blueprint,5.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,2.0000,0.1000
+goon,10,blueprint,5.0000,1,blueprint,blueprint:bastion:concrete,Blueprint: Concrete Bastion,1,3.6000,0.1800
+goon,10,blueprint,5.0000,1,blueprint,blueprint:bastion:obsidian,Blueprint: Obsidian Bastion,1,2.4000,0.1200
 goon,10,gate pearl,3.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 10),1,66.6667,2.0000
 goon,10,gate pearl,3.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 10),1,33.3333,1.0000
 goon,10,weapon,1.0000,1,weapon,weapon:slingshot,Slingshot (1× Slingshot + 16× Snowball + 16× Egg),1 kit,8.3333,0.0833
@@ -2213,7 +2254,8 @@ wave,1,blueprint,15.0000,1,blueprint,blueprint:tower:oak,Blueprint: Oak Tower,1,
 wave,1,blueprint,15.0000,1,blueprint,blueprint:tower:cobblestone,Blueprint: Cobblestone Tower,1,4.3478,0.6522
 wave,1,blueprint,15.0000,1,blueprint,blueprint:big_wall:oak,Blueprint: Oak Big Wall,1,5.2174,0.7826
 wave,1,blueprint,15.0000,1,blueprint,blueprint:big_wall:cobblestone,Blueprint: Cobblestone Big Wall,1,3.4783,0.5217
-wave,1,blueprint,15.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,13.0435,1.9565
+wave,1,blueprint,15.0000,1,blueprint,blueprint:outpost:oak,Blueprint: Oak Outpost,1,7.8261,1.1739
+wave,1,blueprint,15.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,5.2174,0.7826
 wave,1,gate pearl,8.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 1),1,90.8059,7.2645
 wave,1,gate pearl,8.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 1),1,9.1941,0.7355
 wave,1,weapon,4.0000,1,weapon,weapon:slingshot,Slingshot (1× Slingshot + 16× Snowball + 16× Egg),1 kit,100.0000,4.0000
@@ -2357,8 +2399,9 @@ wave,2,blueprint,15.0000,1,blueprint,blueprint:tower:stone_bricks,Blueprint: Sto
 wave,2,blueprint,15.0000,1,blueprint,blueprint:big_wall:oak,Blueprint: Oak Big Wall,1,3.9130,0.5870
 wave,2,blueprint,15.0000,1,blueprint,blueprint:big_wall:cobblestone,Blueprint: Cobblestone Big Wall,1,3.4783,0.5217
 wave,2,blueprint,15.0000,1,blueprint,blueprint:big_wall:stone_bricks,Blueprint: Stone Bricks Big Wall,1,1.3043,0.1957
-wave,2,blueprint,15.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,9.4862,1.4229
-wave,2,blueprint,15.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,3.5573,0.5336
+wave,2,blueprint,15.0000,1,blueprint,blueprint:outpost:oak,Blueprint: Oak Outpost,1,5.8696,0.8804
+wave,2,blueprint,15.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,5.2174,0.7826
+wave,2,blueprint,15.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,1.9565,0.2935
 wave,2,gate pearl,8.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 2),1,81.6327,6.5306
 wave,2,gate pearl,8.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 2),1,18.3673,1.4694
 wave,2,weapon,4.0000,1,weapon,weapon:slingshot,Slingshot (1× Slingshot + 16× Snowball + 16× Egg),1 kit,20.4082,0.8163
@@ -2539,11 +2582,14 @@ wave,3,blueprint,15.0000,1,blueprint,blueprint:big_wall:oak,Blueprint: Oak Big W
 wave,3,blueprint,15.0000,1,blueprint,blueprint:big_wall:cobblestone,Blueprint: Cobblestone Big Wall,1,2.8000,0.4200
 wave,3,blueprint,15.0000,1,blueprint,blueprint:big_wall:stone_bricks,Blueprint: Stone Bricks Big Wall,1,2.0000,0.3000
 wave,3,blueprint,15.0000,1,blueprint,blueprint:big_wall:deepslate_bricks,Blueprint: Deepslate Bricks Big Wall,1,0.8000,0.1200
-wave,3,blueprint,15.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,7.0000,1.0500
-wave,3,blueprint,15.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,5.0000,0.7500
-wave,3,blueprint,15.0000,1,blueprint,blueprint:bastion:cobblestone,Blueprint: Cobblestone Bastion,1,4.0000,0.6000
-wave,3,blueprint,15.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,2.8571,0.4286
-wave,3,blueprint,15.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,1.1429,0.1714
+wave,3,blueprint,15.0000,1,blueprint,blueprint:outpost:oak,Blueprint: Oak Outpost,1,3.6000,0.5400
+wave,3,blueprint,15.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,4.2000,0.6300
+wave,3,blueprint,15.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,3.0000,0.4500
+wave,3,blueprint,15.0000,1,blueprint,blueprint:outpost:deepslate_bricks,Blueprint: Deepslate Bricks Outpost,1,1.2000,0.1800
+wave,3,blueprint,15.0000,1,blueprint,blueprint:bastion:oak,Blueprint: Oak Bastion,1,2.4000,0.3600
+wave,3,blueprint,15.0000,1,blueprint,blueprint:bastion:cobblestone,Blueprint: Cobblestone Bastion,1,2.8000,0.4200
+wave,3,blueprint,15.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,2.0000,0.3000
+wave,3,blueprint,15.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,0.8000,0.1200
 wave,3,gate pearl,8.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 3),1,66.6667,5.3333
 wave,3,gate pearl,8.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 3),1,33.3333,2.6667
 wave,3,weapon,4.0000,1,weapon,weapon:slingshot,Slingshot (1× Slingshot + 16× Snowball + 16× Egg),1 kit,14.2857,0.5714
@@ -2745,11 +2791,16 @@ wave,4,blueprint,15.0000,1,blueprint,blueprint:big_wall:cobblestone,Blueprint: C
 wave,4,blueprint,15.0000,1,blueprint,blueprint:big_wall:stone_bricks,Blueprint: Stone Bricks Big Wall,1,2.1600,0.3240
 wave,4,blueprint,15.0000,1,blueprint,blueprint:big_wall:deepslate_bricks,Blueprint: Deepslate Bricks Big Wall,1,1.3600,0.2040
 wave,4,blueprint,15.0000,1,blueprint,blueprint:big_wall:concrete,Blueprint: Concrete Big Wall,1,0.6400,0.0960
-wave,4,blueprint,15.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,6.3158,0.9474
-wave,4,blueprint,15.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,5.6842,0.8526
-wave,4,blueprint,15.0000,1,blueprint,blueprint:bastion:cobblestone,Blueprint: Cobblestone Bastion,1,3.2432,0.4865
-wave,4,blueprint,15.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,2.9189,0.4378
-wave,4,blueprint,15.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,1.8378,0.2757
+wave,4,blueprint,15.0000,1,blueprint,blueprint:outpost:oak,Blueprint: Oak Outpost,1,2.1600,0.3240
+wave,4,blueprint,15.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,3.6000,0.5400
+wave,4,blueprint,15.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,3.2400,0.4860
+wave,4,blueprint,15.0000,1,blueprint,blueprint:outpost:deepslate_bricks,Blueprint: Deepslate Bricks Outpost,1,2.0400,0.3060
+wave,4,blueprint,15.0000,1,blueprint,blueprint:outpost:concrete,Blueprint: Concrete Outpost,1,0.9600,0.1440
+wave,4,blueprint,15.0000,1,blueprint,blueprint:bastion:oak,Blueprint: Oak Bastion,1,1.4400,0.2160
+wave,4,blueprint,15.0000,1,blueprint,blueprint:bastion:cobblestone,Blueprint: Cobblestone Bastion,1,2.4000,0.3600
+wave,4,blueprint,15.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,2.1600,0.3240
+wave,4,blueprint,15.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,1.3600,0.2040
+wave,4,blueprint,15.0000,1,blueprint,blueprint:bastion:concrete,Blueprint: Concrete Bastion,1,0.6400,0.0960
 wave,4,gate pearl,8.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 4),1,66.6667,5.3333
 wave,4,gate pearl,8.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 4),1,33.3333,2.6667
 wave,4,weapon,4.0000,1,weapon,weapon:slingshot,Slingshot (1× Slingshot + 16× Snowball + 16× Egg),1 kit,11.6279,0.4651
@@ -2974,11 +3025,18 @@ wave,5,blueprint,15.0000,1,blueprint,blueprint:big_wall:stone_bricks,Blueprint: 
 wave,5,blueprint,15.0000,1,blueprint,blueprint:big_wall:deepslate_bricks,Blueprint: Deepslate Bricks Big Wall,1,1.9200,0.2880
 wave,5,blueprint,15.0000,1,blueprint,blueprint:big_wall:concrete,Blueprint: Concrete Big Wall,1,1.2000,0.1800
 wave,5,blueprint,15.0000,1,blueprint,blueprint:big_wall:obsidian,Blueprint: Obsidian Big Wall,1,0.4800,0.0720
-wave,5,blueprint,15.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,5.2800,0.7920
-wave,5,blueprint,15.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,6.7200,1.0080
-wave,5,blueprint,15.0000,1,blueprint,blueprint:bastion:cobblestone,Blueprint: Cobblestone Bastion,1,2.3784,0.3568
-wave,5,blueprint,15.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,3.0270,0.4541
-wave,5,blueprint,15.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,2.5946,0.3892
+wave,5,blueprint,15.0000,1,blueprint,blueprint:outpost:oak,Blueprint: Oak Outpost,1,0.6000,0.0900
+wave,5,blueprint,15.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,2.6400,0.3960
+wave,5,blueprint,15.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,3.3600,0.5040
+wave,5,blueprint,15.0000,1,blueprint,blueprint:outpost:deepslate_bricks,Blueprint: Deepslate Bricks Outpost,1,2.8800,0.4320
+wave,5,blueprint,15.0000,1,blueprint,blueprint:outpost:concrete,Blueprint: Concrete Outpost,1,1.8000,0.2700
+wave,5,blueprint,15.0000,1,blueprint,blueprint:outpost:obsidian,Blueprint: Obsidian Outpost,1,0.7200,0.1080
+wave,5,blueprint,15.0000,1,blueprint,blueprint:bastion:oak,Blueprint: Oak Bastion,1,0.4000,0.0600
+wave,5,blueprint,15.0000,1,blueprint,blueprint:bastion:cobblestone,Blueprint: Cobblestone Bastion,1,1.7600,0.2640
+wave,5,blueprint,15.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,2.2400,0.3360
+wave,5,blueprint,15.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,1.9200,0.2880
+wave,5,blueprint,15.0000,1,blueprint,blueprint:bastion:concrete,Blueprint: Concrete Bastion,1,1.2000,0.1800
+wave,5,blueprint,15.0000,1,blueprint,blueprint:bastion:obsidian,Blueprint: Obsidian Bastion,1,0.4800,0.0720
 wave,5,gate pearl,8.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 5),1,66.6667,5.3333
 wave,5,gate pearl,8.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 5),1,33.3333,2.6667
 wave,5,weapon,4.0000,1,weapon,weapon:slingshot,Slingshot (1× Slingshot + 16× Snowball + 16× Egg),1 kit,9.5238,0.3810
@@ -3211,11 +3269,16 @@ wave,6,blueprint,15.0000,1,blueprint,blueprint:big_wall:stone_bricks,Blueprint: 
 wave,6,blueprint,15.0000,1,blueprint,blueprint:big_wall:deepslate_bricks,Blueprint: Deepslate Bricks Big Wall,1,2.2400,0.3360
 wave,6,blueprint,15.0000,1,blueprint,blueprint:big_wall:concrete,Blueprint: Concrete Big Wall,1,1.7600,0.2640
 wave,6,blueprint,15.0000,1,blueprint,blueprint:big_wall:obsidian,Blueprint: Obsidian Big Wall,1,0.8000,0.1200
-wave,6,blueprint,15.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,4.2000,0.6300
-wave,6,blueprint,15.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,7.8000,1.1700
-wave,6,blueprint,15.0000,1,blueprint,blueprint:bastion:cobblestone,Blueprint: Cobblestone Bastion,1,1.6471,0.2471
-wave,6,blueprint,15.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,3.0588,0.4588
-wave,6,blueprint,15.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,3.2941,0.4941
+wave,6,blueprint,15.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,1.6800,0.2520
+wave,6,blueprint,15.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,3.1200,0.4680
+wave,6,blueprint,15.0000,1,blueprint,blueprint:outpost:deepslate_bricks,Blueprint: Deepslate Bricks Outpost,1,3.3600,0.5040
+wave,6,blueprint,15.0000,1,blueprint,blueprint:outpost:concrete,Blueprint: Concrete Outpost,1,2.6400,0.3960
+wave,6,blueprint,15.0000,1,blueprint,blueprint:outpost:obsidian,Blueprint: Obsidian Outpost,1,1.2000,0.1800
+wave,6,blueprint,15.0000,1,blueprint,blueprint:bastion:cobblestone,Blueprint: Cobblestone Bastion,1,1.1200,0.1680
+wave,6,blueprint,15.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,2.0800,0.3120
+wave,6,blueprint,15.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,2.2400,0.3360
+wave,6,blueprint,15.0000,1,blueprint,blueprint:bastion:concrete,Blueprint: Concrete Bastion,1,1.7600,0.2640
+wave,6,blueprint,15.0000,1,blueprint,blueprint:bastion:obsidian,Blueprint: Obsidian Bastion,1,0.8000,0.1200
 wave,6,gate pearl,8.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 6),1,66.6667,5.3333
 wave,6,gate pearl,8.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 6),1,33.3333,2.6667
 wave,6,weapon,4.0000,1,weapon,weapon:slingshot,Slingshot (1× Slingshot + 16× Snowball + 16× Egg),1 kit,8.6957,0.3478
@@ -3458,11 +3521,16 @@ wave,7,blueprint,15.0000,1,blueprint,blueprint:big_wall:stone_bricks,Blueprint: 
 wave,7,blueprint,15.0000,1,blueprint,blueprint:big_wall:deepslate_bricks,Blueprint: Deepslate Bricks Big Wall,1,2.4000,0.3600
 wave,7,blueprint,15.0000,1,blueprint,blueprint:big_wall:concrete,Blueprint: Concrete Big Wall,1,2.3200,0.3480
 wave,7,blueprint,15.0000,1,blueprint,blueprint:big_wall:obsidian,Blueprint: Obsidian Big Wall,1,1.1200,0.1680
-wave,7,blueprint,15.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,2.2222,0.3333
-wave,7,blueprint,15.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,9.7778,1.4667
-wave,7,blueprint,15.0000,1,blueprint,blueprint:bastion:cobblestone,Blueprint: Cobblestone Bastion,1,0.7018,0.1053
-wave,7,blueprint,15.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,3.0877,0.4632
-wave,7,blueprint,15.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,4.2105,0.6316
+wave,7,blueprint,15.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,0.6000,0.0900
+wave,7,blueprint,15.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,2.6400,0.3960
+wave,7,blueprint,15.0000,1,blueprint,blueprint:outpost:deepslate_bricks,Blueprint: Deepslate Bricks Outpost,1,3.6000,0.5400
+wave,7,blueprint,15.0000,1,blueprint,blueprint:outpost:concrete,Blueprint: Concrete Outpost,1,3.4800,0.5220
+wave,7,blueprint,15.0000,1,blueprint,blueprint:outpost:obsidian,Blueprint: Obsidian Outpost,1,1.6800,0.2520
+wave,7,blueprint,15.0000,1,blueprint,blueprint:bastion:cobblestone,Blueprint: Cobblestone Bastion,1,0.4000,0.0600
+wave,7,blueprint,15.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,1.7600,0.2640
+wave,7,blueprint,15.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,2.4000,0.3600
+wave,7,blueprint,15.0000,1,blueprint,blueprint:bastion:concrete,Blueprint: Concrete Bastion,1,2.3200,0.3480
+wave,7,blueprint,15.0000,1,blueprint,blueprint:bastion:obsidian,Blueprint: Obsidian Bastion,1,1.1200,0.1680
 wave,7,gate pearl,8.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 7),1,66.6667,5.3333
 wave,7,gate pearl,8.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 7),1,33.3333,2.6667
 wave,7,weapon,4.0000,1,weapon,weapon:slingshot,Slingshot (1× Slingshot + 16× Snowball + 16× Egg),1 kit,8.5470,0.3419
@@ -3705,9 +3773,14 @@ wave,8,blueprint,15.0000,1,blueprint,blueprint:big_wall:stone_bricks,Blueprint: 
 wave,8,blueprint,15.0000,1,blueprint,blueprint:big_wall:deepslate_bricks,Blueprint: Deepslate Bricks Big Wall,1,2.4000,0.3600
 wave,8,blueprint,15.0000,1,blueprint,blueprint:big_wall:concrete,Blueprint: Concrete Big Wall,1,3.0400,0.4560
 wave,8,blueprint,15.0000,1,blueprint,blueprint:big_wall:obsidian,Blueprint: Obsidian Big Wall,1,1.4400,0.2160
-wave,8,blueprint,15.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,12.0000,1.8000
-wave,8,blueprint,15.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,2.5455,0.3818
-wave,8,blueprint,15.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,5.4545,0.8182
+wave,8,blueprint,15.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,1.6800,0.2520
+wave,8,blueprint,15.0000,1,blueprint,blueprint:outpost:deepslate_bricks,Blueprint: Deepslate Bricks Outpost,1,3.6000,0.5400
+wave,8,blueprint,15.0000,1,blueprint,blueprint:outpost:concrete,Blueprint: Concrete Outpost,1,4.5600,0.6840
+wave,8,blueprint,15.0000,1,blueprint,blueprint:outpost:obsidian,Blueprint: Obsidian Outpost,1,2.1600,0.3240
+wave,8,blueprint,15.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,1.1200,0.1680
+wave,8,blueprint,15.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,2.4000,0.3600
+wave,8,blueprint,15.0000,1,blueprint,blueprint:bastion:concrete,Blueprint: Concrete Bastion,1,3.0400,0.4560
+wave,8,blueprint,15.0000,1,blueprint,blueprint:bastion:obsidian,Blueprint: Obsidian Bastion,1,1.4400,0.2160
 wave,8,gate pearl,8.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 8),1,66.6667,5.3333
 wave,8,gate pearl,8.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 8),1,33.3333,2.6667
 wave,8,weapon,4.0000,1,weapon,weapon:slingshot,Slingshot (1× Slingshot + 16× Snowball + 16× Egg),1 kit,8.4034,0.3361
@@ -3954,9 +4027,14 @@ wave,9,blueprint,15.0000,1,blueprint,blueprint:big_wall:stone_bricks,Blueprint: 
 wave,9,blueprint,15.0000,1,blueprint,blueprint:big_wall:deepslate_bricks,Blueprint: Deepslate Bricks Big Wall,1,2.2400,0.3360
 wave,9,blueprint,15.0000,1,blueprint,blueprint:big_wall:concrete,Blueprint: Concrete Big Wall,1,3.4400,0.5160
 wave,9,blueprint,15.0000,1,blueprint,blueprint:big_wall:obsidian,Blueprint: Obsidian Big Wall,1,1.9200,0.2880
-wave,9,blueprint,15.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,12.0000,1.8000
-wave,9,blueprint,15.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,1.2121,0.1818
-wave,9,blueprint,15.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,6.7879,1.0182
+wave,9,blueprint,15.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,0.6000,0.0900
+wave,9,blueprint,15.0000,1,blueprint,blueprint:outpost:deepslate_bricks,Blueprint: Deepslate Bricks Outpost,1,3.3600,0.5040
+wave,9,blueprint,15.0000,1,blueprint,blueprint:outpost:concrete,Blueprint: Concrete Outpost,1,5.1600,0.7740
+wave,9,blueprint,15.0000,1,blueprint,blueprint:outpost:obsidian,Blueprint: Obsidian Outpost,1,2.8800,0.4320
+wave,9,blueprint,15.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,0.4000,0.0600
+wave,9,blueprint,15.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,2.2400,0.3360
+wave,9,blueprint,15.0000,1,blueprint,blueprint:bastion:concrete,Blueprint: Concrete Bastion,1,3.4400,0.5160
+wave,9,blueprint,15.0000,1,blueprint,blueprint:bastion:obsidian,Blueprint: Obsidian Bastion,1,1.9200,0.2880
 wave,9,gate pearl,8.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 9),1,66.6667,5.3333
 wave,9,gate pearl,8.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 9),1,33.3333,2.6667
 wave,9,weapon,4.0000,1,weapon,weapon:slingshot,Slingshot (1× Slingshot + 16× Snowball + 16× Egg),1 kit,8.3333,0.3333
@@ -4184,23 +4262,27 @@ wave,10,fill ball,30.0000,1,fill ball,fillball:stone_bricks,Stone Bricks Fill Ba
 wave,10,fill ball,30.0000,1,fill ball,fillball:deepslate_bricks,Deepslate Bricks Fill Ball,8-16,13.3333,4.0000
 wave,10,fill ball,30.0000,1,fill ball,fillball:concrete,Concrete Fill Ball,4-8,10.0000,3.0000
 wave,10,fill ball,30.0000,1,fill ball,fillball:obsidian,Obsidian Fill Ball,4-8,6.6667,2.0000
-wave,10,blueprint,15.0000,1,blueprint,blueprint:wall:deepslate_bricks,Blueprint: Deepslate Bricks Wall,1,6.1600,0.9240
-wave,10,blueprint,15.0000,1,blueprint,blueprint:wall:concrete,Blueprint: Concrete Wall,1,11.7600,1.7640
-wave,10,blueprint,15.0000,1,blueprint,blueprint:wall:obsidian,Blueprint: Obsidian Wall,1,10.0800,1.5120
-wave,10,blueprint,15.0000,1,blueprint,blueprint:floor:deepslate_bricks,Blueprint: Deepslate Bricks Floor/Roof,1,4.4000,0.6600
-wave,10,blueprint,15.0000,1,blueprint,blueprint:floor:concrete,Blueprint: Concrete Floor/Roof,1,8.4000,1.2600
-wave,10,blueprint,15.0000,1,blueprint,blueprint:floor:obsidian,Blueprint: Obsidian Floor/Roof,1,7.2000,1.0800
-wave,10,blueprint,15.0000,1,blueprint,blueprint:pillbox:deepslate_bricks,Blueprint: Deepslate Bricks Pillbox,1,3.0800,0.4620
-wave,10,blueprint,15.0000,1,blueprint,blueprint:pillbox:concrete,Blueprint: Concrete Pillbox,1,5.8800,0.8820
-wave,10,blueprint,15.0000,1,blueprint,blueprint:pillbox:obsidian,Blueprint: Obsidian Pillbox,1,5.0400,0.7560
-wave,10,blueprint,15.0000,1,blueprint,blueprint:tower:deepslate_bricks,Blueprint: Deepslate Bricks Tower,1,2.2000,0.3300
-wave,10,blueprint,15.0000,1,blueprint,blueprint:tower:concrete,Blueprint: Concrete Tower,1,4.2000,0.6300
-wave,10,blueprint,15.0000,1,blueprint,blueprint:tower:obsidian,Blueprint: Obsidian Tower,1,3.6000,0.5400
-wave,10,blueprint,15.0000,1,blueprint,blueprint:big_wall:deepslate_bricks,Blueprint: Deepslate Bricks Big Wall,1,1.7600,0.2640
-wave,10,blueprint,15.0000,1,blueprint,blueprint:big_wall:concrete,Blueprint: Concrete Big Wall,1,3.3600,0.5040
-wave,10,blueprint,15.0000,1,blueprint,blueprint:big_wall:obsidian,Blueprint: Obsidian Big Wall,1,2.8800,0.4320
-wave,10,blueprint,15.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,12.0000,1.8000
-wave,10,blueprint,15.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,8.0000,1.2000
+wave,10,blueprint,15.0000,1,blueprint,blueprint:wall:deepslate_bricks,Blueprint: Deepslate Bricks Wall,1,7.0000,1.0500
+wave,10,blueprint,15.0000,1,blueprint,blueprint:wall:concrete,Blueprint: Concrete Wall,1,12.6000,1.8900
+wave,10,blueprint,15.0000,1,blueprint,blueprint:wall:obsidian,Blueprint: Obsidian Wall,1,8.4000,1.2600
+wave,10,blueprint,15.0000,1,blueprint,blueprint:floor:deepslate_bricks,Blueprint: Deepslate Bricks Floor/Roof,1,5.0000,0.7500
+wave,10,blueprint,15.0000,1,blueprint,blueprint:floor:concrete,Blueprint: Concrete Floor/Roof,1,9.0000,1.3500
+wave,10,blueprint,15.0000,1,blueprint,blueprint:floor:obsidian,Blueprint: Obsidian Floor/Roof,1,6.0000,0.9000
+wave,10,blueprint,15.0000,1,blueprint,blueprint:pillbox:deepslate_bricks,Blueprint: Deepslate Bricks Pillbox,1,3.5000,0.5250
+wave,10,blueprint,15.0000,1,blueprint,blueprint:pillbox:concrete,Blueprint: Concrete Pillbox,1,6.3000,0.9450
+wave,10,blueprint,15.0000,1,blueprint,blueprint:pillbox:obsidian,Blueprint: Obsidian Pillbox,1,4.2000,0.6300
+wave,10,blueprint,15.0000,1,blueprint,blueprint:tower:deepslate_bricks,Blueprint: Deepslate Bricks Tower,1,2.5000,0.3750
+wave,10,blueprint,15.0000,1,blueprint,blueprint:tower:concrete,Blueprint: Concrete Tower,1,4.5000,0.6750
+wave,10,blueprint,15.0000,1,blueprint,blueprint:tower:obsidian,Blueprint: Obsidian Tower,1,3.0000,0.4500
+wave,10,blueprint,15.0000,1,blueprint,blueprint:big_wall:deepslate_bricks,Blueprint: Deepslate Bricks Big Wall,1,2.0000,0.3000
+wave,10,blueprint,15.0000,1,blueprint,blueprint:big_wall:concrete,Blueprint: Concrete Big Wall,1,3.6000,0.5400
+wave,10,blueprint,15.0000,1,blueprint,blueprint:big_wall:obsidian,Blueprint: Obsidian Big Wall,1,2.4000,0.3600
+wave,10,blueprint,15.0000,1,blueprint,blueprint:outpost:deepslate_bricks,Blueprint: Deepslate Bricks Outpost,1,3.0000,0.4500
+wave,10,blueprint,15.0000,1,blueprint,blueprint:outpost:concrete,Blueprint: Concrete Outpost,1,5.4000,0.8100
+wave,10,blueprint,15.0000,1,blueprint,blueprint:outpost:obsidian,Blueprint: Obsidian Outpost,1,3.6000,0.5400
+wave,10,blueprint,15.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,2.0000,0.3000
+wave,10,blueprint,15.0000,1,blueprint,blueprint:bastion:concrete,Blueprint: Concrete Bastion,1,3.6000,0.5400
+wave,10,blueprint,15.0000,1,blueprint,blueprint:bastion:obsidian,Blueprint: Obsidian Bastion,1,2.4000,0.3600
 wave,10,gate pearl,8.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 10),1,66.6667,5.3333
 wave,10,gate pearl,8.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 10),1,33.3333,2.6667
 wave,10,weapon,4.0000,1,weapon,weapon:slingshot,Slingshot (1× Slingshot + 16× Snowball + 16× Egg),1 kit,8.3333,0.3333
@@ -4336,7 +4418,8 @@ elite,1,blueprint,25.0000,1,blueprint,blueprint:tower:oak,Blueprint: Oak Tower,1
 elite,1,blueprint,25.0000,1,blueprint,blueprint:tower:cobblestone,Blueprint: Cobblestone Tower,1,4.3478,1.0870
 elite,1,blueprint,25.0000,1,blueprint,blueprint:big_wall:oak,Blueprint: Oak Big Wall,1,5.2174,1.3043
 elite,1,blueprint,25.0000,1,blueprint,blueprint:big_wall:cobblestone,Blueprint: Cobblestone Big Wall,1,3.4783,0.8696
-elite,1,blueprint,25.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,13.0435,3.2609
+elite,1,blueprint,25.0000,1,blueprint,blueprint:outpost:oak,Blueprint: Oak Outpost,1,7.8261,1.9565
+elite,1,blueprint,25.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,5.2174,1.3043
 elite,1,gate pearl,15.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 1),1,66.6667,10.0000
 elite,1,gate pearl,15.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 1),1,33.3333,5.0000
 elite,1,weapon,10.0000,1,weapon,weapon:slingshot,Slingshot (1× Slingshot + 16× Snowball + 16× Egg),1 kit,100.0000,10.0000
@@ -4484,8 +4567,9 @@ elite,2,blueprint,25.0000,1,blueprint,blueprint:tower:stone_bricks,Blueprint: St
 elite,2,blueprint,25.0000,1,blueprint,blueprint:big_wall:oak,Blueprint: Oak Big Wall,1,3.9130,0.9783
 elite,2,blueprint,25.0000,1,blueprint,blueprint:big_wall:cobblestone,Blueprint: Cobblestone Big Wall,1,3.4783,0.8696
 elite,2,blueprint,25.0000,1,blueprint,blueprint:big_wall:stone_bricks,Blueprint: Stone Bricks Big Wall,1,1.3043,0.3261
-elite,2,blueprint,25.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,9.4862,2.3715
-elite,2,blueprint,25.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,3.5573,0.8893
+elite,2,blueprint,25.0000,1,blueprint,blueprint:outpost:oak,Blueprint: Oak Outpost,1,5.8696,1.4674
+elite,2,blueprint,25.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,5.2174,1.3043
+elite,2,blueprint,25.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,1.9565,0.4891
 elite,2,gate pearl,15.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 2),1,66.6667,10.0000
 elite,2,gate pearl,15.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 2),1,33.3333,5.0000
 elite,2,weapon,10.0000,1,weapon,weapon:slingshot,Slingshot (1× Slingshot + 16× Snowball + 16× Egg),1 kit,20.4082,2.0408
@@ -4670,11 +4754,14 @@ elite,3,blueprint,25.0000,1,blueprint,blueprint:big_wall:oak,Blueprint: Oak Big 
 elite,3,blueprint,25.0000,1,blueprint,blueprint:big_wall:cobblestone,Blueprint: Cobblestone Big Wall,1,2.8000,0.7000
 elite,3,blueprint,25.0000,1,blueprint,blueprint:big_wall:stone_bricks,Blueprint: Stone Bricks Big Wall,1,2.0000,0.5000
 elite,3,blueprint,25.0000,1,blueprint,blueprint:big_wall:deepslate_bricks,Blueprint: Deepslate Bricks Big Wall,1,0.8000,0.2000
-elite,3,blueprint,25.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,7.0000,1.7500
-elite,3,blueprint,25.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,5.0000,1.2500
-elite,3,blueprint,25.0000,1,blueprint,blueprint:bastion:cobblestone,Blueprint: Cobblestone Bastion,1,4.0000,1.0000
-elite,3,blueprint,25.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,2.8571,0.7143
-elite,3,blueprint,25.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,1.1429,0.2857
+elite,3,blueprint,25.0000,1,blueprint,blueprint:outpost:oak,Blueprint: Oak Outpost,1,3.6000,0.9000
+elite,3,blueprint,25.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,4.2000,1.0500
+elite,3,blueprint,25.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,3.0000,0.7500
+elite,3,blueprint,25.0000,1,blueprint,blueprint:outpost:deepslate_bricks,Blueprint: Deepslate Bricks Outpost,1,1.2000,0.3000
+elite,3,blueprint,25.0000,1,blueprint,blueprint:bastion:oak,Blueprint: Oak Bastion,1,2.4000,0.6000
+elite,3,blueprint,25.0000,1,blueprint,blueprint:bastion:cobblestone,Blueprint: Cobblestone Bastion,1,2.8000,0.7000
+elite,3,blueprint,25.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,2.0000,0.5000
+elite,3,blueprint,25.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,0.8000,0.2000
 elite,3,gate pearl,15.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 3),1,66.6667,10.0000
 elite,3,gate pearl,15.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 3),1,33.3333,5.0000
 elite,3,weapon,10.0000,1,weapon,weapon:slingshot,Slingshot (1× Slingshot + 16× Snowball + 16× Egg),1 kit,14.2857,1.4286
@@ -4880,11 +4967,16 @@ elite,4,blueprint,25.0000,1,blueprint,blueprint:big_wall:cobblestone,Blueprint: 
 elite,4,blueprint,25.0000,1,blueprint,blueprint:big_wall:stone_bricks,Blueprint: Stone Bricks Big Wall,1,2.1600,0.5400
 elite,4,blueprint,25.0000,1,blueprint,blueprint:big_wall:deepslate_bricks,Blueprint: Deepslate Bricks Big Wall,1,1.3600,0.3400
 elite,4,blueprint,25.0000,1,blueprint,blueprint:big_wall:concrete,Blueprint: Concrete Big Wall,1,0.6400,0.1600
-elite,4,blueprint,25.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,6.3158,1.5789
-elite,4,blueprint,25.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,5.6842,1.4211
-elite,4,blueprint,25.0000,1,blueprint,blueprint:bastion:cobblestone,Blueprint: Cobblestone Bastion,1,3.2432,0.8108
-elite,4,blueprint,25.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,2.9189,0.7297
-elite,4,blueprint,25.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,1.8378,0.4595
+elite,4,blueprint,25.0000,1,blueprint,blueprint:outpost:oak,Blueprint: Oak Outpost,1,2.1600,0.5400
+elite,4,blueprint,25.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,3.6000,0.9000
+elite,4,blueprint,25.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,3.2400,0.8100
+elite,4,blueprint,25.0000,1,blueprint,blueprint:outpost:deepslate_bricks,Blueprint: Deepslate Bricks Outpost,1,2.0400,0.5100
+elite,4,blueprint,25.0000,1,blueprint,blueprint:outpost:concrete,Blueprint: Concrete Outpost,1,0.9600,0.2400
+elite,4,blueprint,25.0000,1,blueprint,blueprint:bastion:oak,Blueprint: Oak Bastion,1,1.4400,0.3600
+elite,4,blueprint,25.0000,1,blueprint,blueprint:bastion:cobblestone,Blueprint: Cobblestone Bastion,1,2.4000,0.6000
+elite,4,blueprint,25.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,2.1600,0.5400
+elite,4,blueprint,25.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,1.3600,0.3400
+elite,4,blueprint,25.0000,1,blueprint,blueprint:bastion:concrete,Blueprint: Concrete Bastion,1,0.6400,0.1600
 elite,4,gate pearl,15.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 4),1,66.6667,10.0000
 elite,4,gate pearl,15.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 4),1,33.3333,5.0000
 elite,4,weapon,10.0000,1,weapon,weapon:slingshot,Slingshot (1× Slingshot + 16× Snowball + 16× Egg),1 kit,11.6279,1.1628
@@ -5113,11 +5205,18 @@ elite,5,blueprint,25.0000,1,blueprint,blueprint:big_wall:stone_bricks,Blueprint:
 elite,5,blueprint,25.0000,1,blueprint,blueprint:big_wall:deepslate_bricks,Blueprint: Deepslate Bricks Big Wall,1,1.9200,0.4800
 elite,5,blueprint,25.0000,1,blueprint,blueprint:big_wall:concrete,Blueprint: Concrete Big Wall,1,1.2000,0.3000
 elite,5,blueprint,25.0000,1,blueprint,blueprint:big_wall:obsidian,Blueprint: Obsidian Big Wall,1,0.4800,0.1200
-elite,5,blueprint,25.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,5.2800,1.3200
-elite,5,blueprint,25.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,6.7200,1.6800
-elite,5,blueprint,25.0000,1,blueprint,blueprint:bastion:cobblestone,Blueprint: Cobblestone Bastion,1,2.3784,0.5946
-elite,5,blueprint,25.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,3.0270,0.7568
-elite,5,blueprint,25.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,2.5946,0.6486
+elite,5,blueprint,25.0000,1,blueprint,blueprint:outpost:oak,Blueprint: Oak Outpost,1,0.6000,0.1500
+elite,5,blueprint,25.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,2.6400,0.6600
+elite,5,blueprint,25.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,3.3600,0.8400
+elite,5,blueprint,25.0000,1,blueprint,blueprint:outpost:deepslate_bricks,Blueprint: Deepslate Bricks Outpost,1,2.8800,0.7200
+elite,5,blueprint,25.0000,1,blueprint,blueprint:outpost:concrete,Blueprint: Concrete Outpost,1,1.8000,0.4500
+elite,5,blueprint,25.0000,1,blueprint,blueprint:outpost:obsidian,Blueprint: Obsidian Outpost,1,0.7200,0.1800
+elite,5,blueprint,25.0000,1,blueprint,blueprint:bastion:oak,Blueprint: Oak Bastion,1,0.4000,0.1000
+elite,5,blueprint,25.0000,1,blueprint,blueprint:bastion:cobblestone,Blueprint: Cobblestone Bastion,1,1.7600,0.4400
+elite,5,blueprint,25.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,2.2400,0.5600
+elite,5,blueprint,25.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,1.9200,0.4800
+elite,5,blueprint,25.0000,1,blueprint,blueprint:bastion:concrete,Blueprint: Concrete Bastion,1,1.2000,0.3000
+elite,5,blueprint,25.0000,1,blueprint,blueprint:bastion:obsidian,Blueprint: Obsidian Bastion,1,0.4800,0.1200
 elite,5,gate pearl,15.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 5),1,66.6667,10.0000
 elite,5,gate pearl,15.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 5),1,33.3333,5.0000
 elite,5,weapon,10.0000,1,weapon,weapon:slingshot,Slingshot (1× Slingshot + 16× Snowball + 16× Egg),1 kit,9.5238,0.9524
@@ -5354,11 +5453,16 @@ elite,6,blueprint,25.0000,1,blueprint,blueprint:big_wall:stone_bricks,Blueprint:
 elite,6,blueprint,25.0000,1,blueprint,blueprint:big_wall:deepslate_bricks,Blueprint: Deepslate Bricks Big Wall,1,2.2400,0.5600
 elite,6,blueprint,25.0000,1,blueprint,blueprint:big_wall:concrete,Blueprint: Concrete Big Wall,1,1.7600,0.4400
 elite,6,blueprint,25.0000,1,blueprint,blueprint:big_wall:obsidian,Blueprint: Obsidian Big Wall,1,0.8000,0.2000
-elite,6,blueprint,25.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,4.2000,1.0500
-elite,6,blueprint,25.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,7.8000,1.9500
-elite,6,blueprint,25.0000,1,blueprint,blueprint:bastion:cobblestone,Blueprint: Cobblestone Bastion,1,1.6471,0.4118
-elite,6,blueprint,25.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,3.0588,0.7647
-elite,6,blueprint,25.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,3.2941,0.8235
+elite,6,blueprint,25.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,1.6800,0.4200
+elite,6,blueprint,25.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,3.1200,0.7800
+elite,6,blueprint,25.0000,1,blueprint,blueprint:outpost:deepslate_bricks,Blueprint: Deepslate Bricks Outpost,1,3.3600,0.8400
+elite,6,blueprint,25.0000,1,blueprint,blueprint:outpost:concrete,Blueprint: Concrete Outpost,1,2.6400,0.6600
+elite,6,blueprint,25.0000,1,blueprint,blueprint:outpost:obsidian,Blueprint: Obsidian Outpost,1,1.2000,0.3000
+elite,6,blueprint,25.0000,1,blueprint,blueprint:bastion:cobblestone,Blueprint: Cobblestone Bastion,1,1.1200,0.2800
+elite,6,blueprint,25.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,2.0800,0.5200
+elite,6,blueprint,25.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,2.2400,0.5600
+elite,6,blueprint,25.0000,1,blueprint,blueprint:bastion:concrete,Blueprint: Concrete Bastion,1,1.7600,0.4400
+elite,6,blueprint,25.0000,1,blueprint,blueprint:bastion:obsidian,Blueprint: Obsidian Bastion,1,0.8000,0.2000
 elite,6,gate pearl,15.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 6),1,66.6667,10.0000
 elite,6,gate pearl,15.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 6),1,33.3333,5.0000
 elite,6,weapon,10.0000,1,weapon,weapon:slingshot,Slingshot (1× Slingshot + 16× Snowball + 16× Egg),1 kit,8.6957,0.8696
@@ -5605,11 +5709,16 @@ elite,7,blueprint,25.0000,1,blueprint,blueprint:big_wall:stone_bricks,Blueprint:
 elite,7,blueprint,25.0000,1,blueprint,blueprint:big_wall:deepslate_bricks,Blueprint: Deepslate Bricks Big Wall,1,2.4000,0.6000
 elite,7,blueprint,25.0000,1,blueprint,blueprint:big_wall:concrete,Blueprint: Concrete Big Wall,1,2.3200,0.5800
 elite,7,blueprint,25.0000,1,blueprint,blueprint:big_wall:obsidian,Blueprint: Obsidian Big Wall,1,1.1200,0.2800
-elite,7,blueprint,25.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,2.2222,0.5556
-elite,7,blueprint,25.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,9.7778,2.4444
-elite,7,blueprint,25.0000,1,blueprint,blueprint:bastion:cobblestone,Blueprint: Cobblestone Bastion,1,0.7018,0.1754
-elite,7,blueprint,25.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,3.0877,0.7719
-elite,7,blueprint,25.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,4.2105,1.0526
+elite,7,blueprint,25.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,0.6000,0.1500
+elite,7,blueprint,25.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,2.6400,0.6600
+elite,7,blueprint,25.0000,1,blueprint,blueprint:outpost:deepslate_bricks,Blueprint: Deepslate Bricks Outpost,1,3.6000,0.9000
+elite,7,blueprint,25.0000,1,blueprint,blueprint:outpost:concrete,Blueprint: Concrete Outpost,1,3.4800,0.8700
+elite,7,blueprint,25.0000,1,blueprint,blueprint:outpost:obsidian,Blueprint: Obsidian Outpost,1,1.6800,0.4200
+elite,7,blueprint,25.0000,1,blueprint,blueprint:bastion:cobblestone,Blueprint: Cobblestone Bastion,1,0.4000,0.1000
+elite,7,blueprint,25.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,1.7600,0.4400
+elite,7,blueprint,25.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,2.4000,0.6000
+elite,7,blueprint,25.0000,1,blueprint,blueprint:bastion:concrete,Blueprint: Concrete Bastion,1,2.3200,0.5800
+elite,7,blueprint,25.0000,1,blueprint,blueprint:bastion:obsidian,Blueprint: Obsidian Bastion,1,1.1200,0.2800
 elite,7,gate pearl,15.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 7),1,66.6667,10.0000
 elite,7,gate pearl,15.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 7),1,33.3333,5.0000
 elite,7,weapon,10.0000,1,weapon,weapon:slingshot,Slingshot (1× Slingshot + 16× Snowball + 16× Egg),1 kit,8.5470,0.8547
@@ -5856,9 +5965,14 @@ elite,8,blueprint,25.0000,1,blueprint,blueprint:big_wall:stone_bricks,Blueprint:
 elite,8,blueprint,25.0000,1,blueprint,blueprint:big_wall:deepslate_bricks,Blueprint: Deepslate Bricks Big Wall,1,2.4000,0.6000
 elite,8,blueprint,25.0000,1,blueprint,blueprint:big_wall:concrete,Blueprint: Concrete Big Wall,1,3.0400,0.7600
 elite,8,blueprint,25.0000,1,blueprint,blueprint:big_wall:obsidian,Blueprint: Obsidian Big Wall,1,1.4400,0.3600
-elite,8,blueprint,25.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,12.0000,3.0000
-elite,8,blueprint,25.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,2.5455,0.6364
-elite,8,blueprint,25.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,5.4545,1.3636
+elite,8,blueprint,25.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,1.6800,0.4200
+elite,8,blueprint,25.0000,1,blueprint,blueprint:outpost:deepslate_bricks,Blueprint: Deepslate Bricks Outpost,1,3.6000,0.9000
+elite,8,blueprint,25.0000,1,blueprint,blueprint:outpost:concrete,Blueprint: Concrete Outpost,1,4.5600,1.1400
+elite,8,blueprint,25.0000,1,blueprint,blueprint:outpost:obsidian,Blueprint: Obsidian Outpost,1,2.1600,0.5400
+elite,8,blueprint,25.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,1.1200,0.2800
+elite,8,blueprint,25.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,2.4000,0.6000
+elite,8,blueprint,25.0000,1,blueprint,blueprint:bastion:concrete,Blueprint: Concrete Bastion,1,3.0400,0.7600
+elite,8,blueprint,25.0000,1,blueprint,blueprint:bastion:obsidian,Blueprint: Obsidian Bastion,1,1.4400,0.3600
 elite,8,gate pearl,15.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 8),1,66.6667,10.0000
 elite,8,gate pearl,15.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 8),1,33.3333,5.0000
 elite,8,weapon,10.0000,1,weapon,weapon:slingshot,Slingshot (1× Slingshot + 16× Snowball + 16× Egg),1 kit,8.4034,0.8403
@@ -6109,9 +6223,14 @@ elite,9,blueprint,25.0000,1,blueprint,blueprint:big_wall:stone_bricks,Blueprint:
 elite,9,blueprint,25.0000,1,blueprint,blueprint:big_wall:deepslate_bricks,Blueprint: Deepslate Bricks Big Wall,1,2.2400,0.5600
 elite,9,blueprint,25.0000,1,blueprint,blueprint:big_wall:concrete,Blueprint: Concrete Big Wall,1,3.4400,0.8600
 elite,9,blueprint,25.0000,1,blueprint,blueprint:big_wall:obsidian,Blueprint: Obsidian Big Wall,1,1.9200,0.4800
-elite,9,blueprint,25.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,12.0000,3.0000
-elite,9,blueprint,25.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,1.2121,0.3030
-elite,9,blueprint,25.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,6.7879,1.6970
+elite,9,blueprint,25.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,0.6000,0.1500
+elite,9,blueprint,25.0000,1,blueprint,blueprint:outpost:deepslate_bricks,Blueprint: Deepslate Bricks Outpost,1,3.3600,0.8400
+elite,9,blueprint,25.0000,1,blueprint,blueprint:outpost:concrete,Blueprint: Concrete Outpost,1,5.1600,1.2900
+elite,9,blueprint,25.0000,1,blueprint,blueprint:outpost:obsidian,Blueprint: Obsidian Outpost,1,2.8800,0.7200
+elite,9,blueprint,25.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,0.4000,0.1000
+elite,9,blueprint,25.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,2.2400,0.5600
+elite,9,blueprint,25.0000,1,blueprint,blueprint:bastion:concrete,Blueprint: Concrete Bastion,1,3.4400,0.8600
+elite,9,blueprint,25.0000,1,blueprint,blueprint:bastion:obsidian,Blueprint: Obsidian Bastion,1,1.9200,0.4800
 elite,9,gate pearl,15.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 9),1,66.6667,10.0000
 elite,9,gate pearl,15.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 9),1,33.3333,5.0000
 elite,9,weapon,10.0000,1,weapon,weapon:slingshot,Slingshot (1× Slingshot + 16× Snowball + 16× Egg),1 kit,8.3333,0.8333
@@ -6343,23 +6462,27 @@ elite,10,fill ball,40.0000,1,fill ball,fillball:stone_bricks,Stone Bricks Fill B
 elite,10,fill ball,40.0000,1,fill ball,fillball:deepslate_bricks,Deepslate Bricks Fill Ball,8-16,13.3333,5.3333
 elite,10,fill ball,40.0000,1,fill ball,fillball:concrete,Concrete Fill Ball,4-8,10.0000,4.0000
 elite,10,fill ball,40.0000,1,fill ball,fillball:obsidian,Obsidian Fill Ball,4-8,6.6667,2.6667
-elite,10,blueprint,25.0000,1,blueprint,blueprint:wall:deepslate_bricks,Blueprint: Deepslate Bricks Wall,1,6.1600,1.5400
-elite,10,blueprint,25.0000,1,blueprint,blueprint:wall:concrete,Blueprint: Concrete Wall,1,11.7600,2.9400
-elite,10,blueprint,25.0000,1,blueprint,blueprint:wall:obsidian,Blueprint: Obsidian Wall,1,10.0800,2.5200
-elite,10,blueprint,25.0000,1,blueprint,blueprint:floor:deepslate_bricks,Blueprint: Deepslate Bricks Floor/Roof,1,4.4000,1.1000
-elite,10,blueprint,25.0000,1,blueprint,blueprint:floor:concrete,Blueprint: Concrete Floor/Roof,1,8.4000,2.1000
-elite,10,blueprint,25.0000,1,blueprint,blueprint:floor:obsidian,Blueprint: Obsidian Floor/Roof,1,7.2000,1.8000
-elite,10,blueprint,25.0000,1,blueprint,blueprint:pillbox:deepslate_bricks,Blueprint: Deepslate Bricks Pillbox,1,3.0800,0.7700
-elite,10,blueprint,25.0000,1,blueprint,blueprint:pillbox:concrete,Blueprint: Concrete Pillbox,1,5.8800,1.4700
-elite,10,blueprint,25.0000,1,blueprint,blueprint:pillbox:obsidian,Blueprint: Obsidian Pillbox,1,5.0400,1.2600
-elite,10,blueprint,25.0000,1,blueprint,blueprint:tower:deepslate_bricks,Blueprint: Deepslate Bricks Tower,1,2.2000,0.5500
-elite,10,blueprint,25.0000,1,blueprint,blueprint:tower:concrete,Blueprint: Concrete Tower,1,4.2000,1.0500
-elite,10,blueprint,25.0000,1,blueprint,blueprint:tower:obsidian,Blueprint: Obsidian Tower,1,3.6000,0.9000
-elite,10,blueprint,25.0000,1,blueprint,blueprint:big_wall:deepslate_bricks,Blueprint: Deepslate Bricks Big Wall,1,1.7600,0.4400
-elite,10,blueprint,25.0000,1,blueprint,blueprint:big_wall:concrete,Blueprint: Concrete Big Wall,1,3.3600,0.8400
-elite,10,blueprint,25.0000,1,blueprint,blueprint:big_wall:obsidian,Blueprint: Obsidian Big Wall,1,2.8800,0.7200
-elite,10,blueprint,25.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,12.0000,3.0000
-elite,10,blueprint,25.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,8.0000,2.0000
+elite,10,blueprint,25.0000,1,blueprint,blueprint:wall:deepslate_bricks,Blueprint: Deepslate Bricks Wall,1,7.0000,1.7500
+elite,10,blueprint,25.0000,1,blueprint,blueprint:wall:concrete,Blueprint: Concrete Wall,1,12.6000,3.1500
+elite,10,blueprint,25.0000,1,blueprint,blueprint:wall:obsidian,Blueprint: Obsidian Wall,1,8.4000,2.1000
+elite,10,blueprint,25.0000,1,blueprint,blueprint:floor:deepslate_bricks,Blueprint: Deepslate Bricks Floor/Roof,1,5.0000,1.2500
+elite,10,blueprint,25.0000,1,blueprint,blueprint:floor:concrete,Blueprint: Concrete Floor/Roof,1,9.0000,2.2500
+elite,10,blueprint,25.0000,1,blueprint,blueprint:floor:obsidian,Blueprint: Obsidian Floor/Roof,1,6.0000,1.5000
+elite,10,blueprint,25.0000,1,blueprint,blueprint:pillbox:deepslate_bricks,Blueprint: Deepslate Bricks Pillbox,1,3.5000,0.8750
+elite,10,blueprint,25.0000,1,blueprint,blueprint:pillbox:concrete,Blueprint: Concrete Pillbox,1,6.3000,1.5750
+elite,10,blueprint,25.0000,1,blueprint,blueprint:pillbox:obsidian,Blueprint: Obsidian Pillbox,1,4.2000,1.0500
+elite,10,blueprint,25.0000,1,blueprint,blueprint:tower:deepslate_bricks,Blueprint: Deepslate Bricks Tower,1,2.5000,0.6250
+elite,10,blueprint,25.0000,1,blueprint,blueprint:tower:concrete,Blueprint: Concrete Tower,1,4.5000,1.1250
+elite,10,blueprint,25.0000,1,blueprint,blueprint:tower:obsidian,Blueprint: Obsidian Tower,1,3.0000,0.7500
+elite,10,blueprint,25.0000,1,blueprint,blueprint:big_wall:deepslate_bricks,Blueprint: Deepslate Bricks Big Wall,1,2.0000,0.5000
+elite,10,blueprint,25.0000,1,blueprint,blueprint:big_wall:concrete,Blueprint: Concrete Big Wall,1,3.6000,0.9000
+elite,10,blueprint,25.0000,1,blueprint,blueprint:big_wall:obsidian,Blueprint: Obsidian Big Wall,1,2.4000,0.6000
+elite,10,blueprint,25.0000,1,blueprint,blueprint:outpost:deepslate_bricks,Blueprint: Deepslate Bricks Outpost,1,3.0000,0.7500
+elite,10,blueprint,25.0000,1,blueprint,blueprint:outpost:concrete,Blueprint: Concrete Outpost,1,5.4000,1.3500
+elite,10,blueprint,25.0000,1,blueprint,blueprint:outpost:obsidian,Blueprint: Obsidian Outpost,1,3.6000,0.9000
+elite,10,blueprint,25.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,2.0000,0.5000
+elite,10,blueprint,25.0000,1,blueprint,blueprint:bastion:concrete,Blueprint: Concrete Bastion,1,3.6000,0.9000
+elite,10,blueprint,25.0000,1,blueprint,blueprint:bastion:obsidian,Blueprint: Obsidian Bastion,1,2.4000,0.6000
 elite,10,gate pearl,15.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 10),1,66.6667,10.0000
 elite,10,gate pearl,15.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 10),1,33.3333,5.0000
 elite,10,weapon,10.0000,1,weapon,weapon:slingshot,Slingshot (1× Slingshot + 16× Snowball + 16× Egg),1 kit,8.3333,0.8333
@@ -6491,7 +6614,8 @@ boss,1,blueprint,35.0000,1,blueprint,blueprint:tower:oak,Blueprint: Oak Tower,1,
 boss,1,blueprint,35.0000,1,blueprint,blueprint:tower:cobblestone,Blueprint: Cobblestone Tower,1,4.3478,1.5217
 boss,1,blueprint,35.0000,1,blueprint,blueprint:big_wall:oak,Blueprint: Oak Big Wall,1,5.2174,1.8261
 boss,1,blueprint,35.0000,1,blueprint,blueprint:big_wall:cobblestone,Blueprint: Cobblestone Big Wall,1,3.4783,1.2174
-boss,1,blueprint,35.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,13.0435,4.5652
+boss,1,blueprint,35.0000,1,blueprint,blueprint:outpost:oak,Blueprint: Oak Outpost,1,7.8261,2.7391
+boss,1,blueprint,35.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,5.2174,1.8261
 boss,1,gate pearl,20.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 1),1,66.6667,13.3333
 boss,1,gate pearl,20.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 1),1,33.3333,6.6667
 boss,1,weapon,20.0000,1,weapon,weapon:slingshot,Slingshot (1× Slingshot + 16× Snowball + 16× Egg),1 kit,100.0000,20.0000
@@ -6635,8 +6759,9 @@ boss,2,blueprint,35.0000,1,blueprint,blueprint:tower:stone_bricks,Blueprint: Sto
 boss,2,blueprint,35.0000,1,blueprint,blueprint:big_wall:oak,Blueprint: Oak Big Wall,1,3.9130,1.3696
 boss,2,blueprint,35.0000,1,blueprint,blueprint:big_wall:cobblestone,Blueprint: Cobblestone Big Wall,1,3.4783,1.2174
 boss,2,blueprint,35.0000,1,blueprint,blueprint:big_wall:stone_bricks,Blueprint: Stone Bricks Big Wall,1,1.3043,0.4565
-boss,2,blueprint,35.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,9.4862,3.3202
-boss,2,blueprint,35.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,3.5573,1.2451
+boss,2,blueprint,35.0000,1,blueprint,blueprint:outpost:oak,Blueprint: Oak Outpost,1,5.8696,2.0543
+boss,2,blueprint,35.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,5.2174,1.8261
+boss,2,blueprint,35.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,1.9565,0.6848
 boss,2,gate pearl,20.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 2),1,66.6667,13.3333
 boss,2,gate pearl,20.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 2),1,33.3333,6.6667
 boss,2,weapon,20.0000,1,weapon,weapon:slingshot,Slingshot (1× Slingshot + 16× Snowball + 16× Egg),1 kit,20.4082,4.0816
@@ -6817,11 +6942,14 @@ boss,3,blueprint,35.0000,1,blueprint,blueprint:big_wall:oak,Blueprint: Oak Big W
 boss,3,blueprint,35.0000,1,blueprint,blueprint:big_wall:cobblestone,Blueprint: Cobblestone Big Wall,1,2.8000,0.9800
 boss,3,blueprint,35.0000,1,blueprint,blueprint:big_wall:stone_bricks,Blueprint: Stone Bricks Big Wall,1,2.0000,0.7000
 boss,3,blueprint,35.0000,1,blueprint,blueprint:big_wall:deepslate_bricks,Blueprint: Deepslate Bricks Big Wall,1,0.8000,0.2800
-boss,3,blueprint,35.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,7.0000,2.4500
-boss,3,blueprint,35.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,5.0000,1.7500
-boss,3,blueprint,35.0000,1,blueprint,blueprint:bastion:cobblestone,Blueprint: Cobblestone Bastion,1,4.0000,1.4000
-boss,3,blueprint,35.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,2.8571,1.0000
-boss,3,blueprint,35.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,1.1429,0.4000
+boss,3,blueprint,35.0000,1,blueprint,blueprint:outpost:oak,Blueprint: Oak Outpost,1,3.6000,1.2600
+boss,3,blueprint,35.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,4.2000,1.4700
+boss,3,blueprint,35.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,3.0000,1.0500
+boss,3,blueprint,35.0000,1,blueprint,blueprint:outpost:deepslate_bricks,Blueprint: Deepslate Bricks Outpost,1,1.2000,0.4200
+boss,3,blueprint,35.0000,1,blueprint,blueprint:bastion:oak,Blueprint: Oak Bastion,1,2.4000,0.8400
+boss,3,blueprint,35.0000,1,blueprint,blueprint:bastion:cobblestone,Blueprint: Cobblestone Bastion,1,2.8000,0.9800
+boss,3,blueprint,35.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,2.0000,0.7000
+boss,3,blueprint,35.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,0.8000,0.2800
 boss,3,gate pearl,20.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 3),1,66.6667,13.3333
 boss,3,gate pearl,20.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 3),1,33.3333,6.6667
 boss,3,weapon,20.0000,1,weapon,weapon:slingshot,Slingshot (1× Slingshot + 16× Snowball + 16× Egg),1 kit,14.2857,2.8571
@@ -7023,11 +7151,16 @@ boss,4,blueprint,35.0000,1,blueprint,blueprint:big_wall:cobblestone,Blueprint: C
 boss,4,blueprint,35.0000,1,blueprint,blueprint:big_wall:stone_bricks,Blueprint: Stone Bricks Big Wall,1,2.1600,0.7560
 boss,4,blueprint,35.0000,1,blueprint,blueprint:big_wall:deepslate_bricks,Blueprint: Deepslate Bricks Big Wall,1,1.3600,0.4760
 boss,4,blueprint,35.0000,1,blueprint,blueprint:big_wall:concrete,Blueprint: Concrete Big Wall,1,0.6400,0.2240
-boss,4,blueprint,35.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,6.3158,2.2105
-boss,4,blueprint,35.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,5.6842,1.9895
-boss,4,blueprint,35.0000,1,blueprint,blueprint:bastion:cobblestone,Blueprint: Cobblestone Bastion,1,3.2432,1.1351
-boss,4,blueprint,35.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,2.9189,1.0216
-boss,4,blueprint,35.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,1.8378,0.6432
+boss,4,blueprint,35.0000,1,blueprint,blueprint:outpost:oak,Blueprint: Oak Outpost,1,2.1600,0.7560
+boss,4,blueprint,35.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,3.6000,1.2600
+boss,4,blueprint,35.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,3.2400,1.1340
+boss,4,blueprint,35.0000,1,blueprint,blueprint:outpost:deepslate_bricks,Blueprint: Deepslate Bricks Outpost,1,2.0400,0.7140
+boss,4,blueprint,35.0000,1,blueprint,blueprint:outpost:concrete,Blueprint: Concrete Outpost,1,0.9600,0.3360
+boss,4,blueprint,35.0000,1,blueprint,blueprint:bastion:oak,Blueprint: Oak Bastion,1,1.4400,0.5040
+boss,4,blueprint,35.0000,1,blueprint,blueprint:bastion:cobblestone,Blueprint: Cobblestone Bastion,1,2.4000,0.8400
+boss,4,blueprint,35.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,2.1600,0.7560
+boss,4,blueprint,35.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,1.3600,0.4760
+boss,4,blueprint,35.0000,1,blueprint,blueprint:bastion:concrete,Blueprint: Concrete Bastion,1,0.6400,0.2240
 boss,4,gate pearl,20.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 4),1,66.6667,13.3333
 boss,4,gate pearl,20.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 4),1,33.3333,6.6667
 boss,4,weapon,20.0000,1,weapon,weapon:slingshot,Slingshot (1× Slingshot + 16× Snowball + 16× Egg),1 kit,11.6279,2.3256
@@ -7252,11 +7385,18 @@ boss,5,blueprint,35.0000,1,blueprint,blueprint:big_wall:stone_bricks,Blueprint: 
 boss,5,blueprint,35.0000,1,blueprint,blueprint:big_wall:deepslate_bricks,Blueprint: Deepslate Bricks Big Wall,1,1.9200,0.6720
 boss,5,blueprint,35.0000,1,blueprint,blueprint:big_wall:concrete,Blueprint: Concrete Big Wall,1,1.2000,0.4200
 boss,5,blueprint,35.0000,1,blueprint,blueprint:big_wall:obsidian,Blueprint: Obsidian Big Wall,1,0.4800,0.1680
-boss,5,blueprint,35.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,5.2800,1.8480
-boss,5,blueprint,35.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,6.7200,2.3520
-boss,5,blueprint,35.0000,1,blueprint,blueprint:bastion:cobblestone,Blueprint: Cobblestone Bastion,1,2.3784,0.8324
-boss,5,blueprint,35.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,3.0270,1.0595
-boss,5,blueprint,35.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,2.5946,0.9081
+boss,5,blueprint,35.0000,1,blueprint,blueprint:outpost:oak,Blueprint: Oak Outpost,1,0.6000,0.2100
+boss,5,blueprint,35.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,2.6400,0.9240
+boss,5,blueprint,35.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,3.3600,1.1760
+boss,5,blueprint,35.0000,1,blueprint,blueprint:outpost:deepslate_bricks,Blueprint: Deepslate Bricks Outpost,1,2.8800,1.0080
+boss,5,blueprint,35.0000,1,blueprint,blueprint:outpost:concrete,Blueprint: Concrete Outpost,1,1.8000,0.6300
+boss,5,blueprint,35.0000,1,blueprint,blueprint:outpost:obsidian,Blueprint: Obsidian Outpost,1,0.7200,0.2520
+boss,5,blueprint,35.0000,1,blueprint,blueprint:bastion:oak,Blueprint: Oak Bastion,1,0.4000,0.1400
+boss,5,blueprint,35.0000,1,blueprint,blueprint:bastion:cobblestone,Blueprint: Cobblestone Bastion,1,1.7600,0.6160
+boss,5,blueprint,35.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,2.2400,0.7840
+boss,5,blueprint,35.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,1.9200,0.6720
+boss,5,blueprint,35.0000,1,blueprint,blueprint:bastion:concrete,Blueprint: Concrete Bastion,1,1.2000,0.4200
+boss,5,blueprint,35.0000,1,blueprint,blueprint:bastion:obsidian,Blueprint: Obsidian Bastion,1,0.4800,0.1680
 boss,5,gate pearl,20.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 5),1,66.6667,13.3333
 boss,5,gate pearl,20.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 5),1,33.3333,6.6667
 boss,5,weapon,20.0000,1,weapon,weapon:slingshot,Slingshot (1× Slingshot + 16× Snowball + 16× Egg),1 kit,9.5238,1.9048
@@ -7489,11 +7629,16 @@ boss,6,blueprint,35.0000,1,blueprint,blueprint:big_wall:stone_bricks,Blueprint: 
 boss,6,blueprint,35.0000,1,blueprint,blueprint:big_wall:deepslate_bricks,Blueprint: Deepslate Bricks Big Wall,1,2.2400,0.7840
 boss,6,blueprint,35.0000,1,blueprint,blueprint:big_wall:concrete,Blueprint: Concrete Big Wall,1,1.7600,0.6160
 boss,6,blueprint,35.0000,1,blueprint,blueprint:big_wall:obsidian,Blueprint: Obsidian Big Wall,1,0.8000,0.2800
-boss,6,blueprint,35.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,4.2000,1.4700
-boss,6,blueprint,35.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,7.8000,2.7300
-boss,6,blueprint,35.0000,1,blueprint,blueprint:bastion:cobblestone,Blueprint: Cobblestone Bastion,1,1.6471,0.5765
-boss,6,blueprint,35.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,3.0588,1.0706
-boss,6,blueprint,35.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,3.2941,1.1529
+boss,6,blueprint,35.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,1.6800,0.5880
+boss,6,blueprint,35.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,3.1200,1.0920
+boss,6,blueprint,35.0000,1,blueprint,blueprint:outpost:deepslate_bricks,Blueprint: Deepslate Bricks Outpost,1,3.3600,1.1760
+boss,6,blueprint,35.0000,1,blueprint,blueprint:outpost:concrete,Blueprint: Concrete Outpost,1,2.6400,0.9240
+boss,6,blueprint,35.0000,1,blueprint,blueprint:outpost:obsidian,Blueprint: Obsidian Outpost,1,1.2000,0.4200
+boss,6,blueprint,35.0000,1,blueprint,blueprint:bastion:cobblestone,Blueprint: Cobblestone Bastion,1,1.1200,0.3920
+boss,6,blueprint,35.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,2.0800,0.7280
+boss,6,blueprint,35.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,2.2400,0.7840
+boss,6,blueprint,35.0000,1,blueprint,blueprint:bastion:concrete,Blueprint: Concrete Bastion,1,1.7600,0.6160
+boss,6,blueprint,35.0000,1,blueprint,blueprint:bastion:obsidian,Blueprint: Obsidian Bastion,1,0.8000,0.2800
 boss,6,gate pearl,20.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 6),1,66.6667,13.3333
 boss,6,gate pearl,20.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 6),1,33.3333,6.6667
 boss,6,weapon,20.0000,1,weapon,weapon:slingshot,Slingshot (1× Slingshot + 16× Snowball + 16× Egg),1 kit,8.6957,1.7391
@@ -7736,11 +7881,16 @@ boss,7,blueprint,35.0000,1,blueprint,blueprint:big_wall:stone_bricks,Blueprint: 
 boss,7,blueprint,35.0000,1,blueprint,blueprint:big_wall:deepslate_bricks,Blueprint: Deepslate Bricks Big Wall,1,2.4000,0.8400
 boss,7,blueprint,35.0000,1,blueprint,blueprint:big_wall:concrete,Blueprint: Concrete Big Wall,1,2.3200,0.8120
 boss,7,blueprint,35.0000,1,blueprint,blueprint:big_wall:obsidian,Blueprint: Obsidian Big Wall,1,1.1200,0.3920
-boss,7,blueprint,35.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,2.2222,0.7778
-boss,7,blueprint,35.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,9.7778,3.4222
-boss,7,blueprint,35.0000,1,blueprint,blueprint:bastion:cobblestone,Blueprint: Cobblestone Bastion,1,0.7018,0.2456
-boss,7,blueprint,35.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,3.0877,1.0807
-boss,7,blueprint,35.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,4.2105,1.4737
+boss,7,blueprint,35.0000,1,blueprint,blueprint:outpost:cobblestone,Blueprint: Cobblestone Outpost,1,0.6000,0.2100
+boss,7,blueprint,35.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,2.6400,0.9240
+boss,7,blueprint,35.0000,1,blueprint,blueprint:outpost:deepslate_bricks,Blueprint: Deepslate Bricks Outpost,1,3.6000,1.2600
+boss,7,blueprint,35.0000,1,blueprint,blueprint:outpost:concrete,Blueprint: Concrete Outpost,1,3.4800,1.2180
+boss,7,blueprint,35.0000,1,blueprint,blueprint:outpost:obsidian,Blueprint: Obsidian Outpost,1,1.6800,0.5880
+boss,7,blueprint,35.0000,1,blueprint,blueprint:bastion:cobblestone,Blueprint: Cobblestone Bastion,1,0.4000,0.1400
+boss,7,blueprint,35.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,1.7600,0.6160
+boss,7,blueprint,35.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,2.4000,0.8400
+boss,7,blueprint,35.0000,1,blueprint,blueprint:bastion:concrete,Blueprint: Concrete Bastion,1,2.3200,0.8120
+boss,7,blueprint,35.0000,1,blueprint,blueprint:bastion:obsidian,Blueprint: Obsidian Bastion,1,1.1200,0.3920
 boss,7,gate pearl,20.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 7),1,66.6667,13.3333
 boss,7,gate pearl,20.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 7),1,33.3333,6.6667
 boss,7,weapon,20.0000,1,weapon,weapon:slingshot,Slingshot (1× Slingshot + 16× Snowball + 16× Egg),1 kit,8.5470,1.7094
@@ -7983,9 +8133,14 @@ boss,8,blueprint,35.0000,1,blueprint,blueprint:big_wall:stone_bricks,Blueprint: 
 boss,8,blueprint,35.0000,1,blueprint,blueprint:big_wall:deepslate_bricks,Blueprint: Deepslate Bricks Big Wall,1,2.4000,0.8400
 boss,8,blueprint,35.0000,1,blueprint,blueprint:big_wall:concrete,Blueprint: Concrete Big Wall,1,3.0400,1.0640
 boss,8,blueprint,35.0000,1,blueprint,blueprint:big_wall:obsidian,Blueprint: Obsidian Big Wall,1,1.4400,0.5040
-boss,8,blueprint,35.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,12.0000,4.2000
-boss,8,blueprint,35.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,2.5455,0.8909
-boss,8,blueprint,35.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,5.4545,1.9091
+boss,8,blueprint,35.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,1.6800,0.5880
+boss,8,blueprint,35.0000,1,blueprint,blueprint:outpost:deepslate_bricks,Blueprint: Deepslate Bricks Outpost,1,3.6000,1.2600
+boss,8,blueprint,35.0000,1,blueprint,blueprint:outpost:concrete,Blueprint: Concrete Outpost,1,4.5600,1.5960
+boss,8,blueprint,35.0000,1,blueprint,blueprint:outpost:obsidian,Blueprint: Obsidian Outpost,1,2.1600,0.7560
+boss,8,blueprint,35.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,1.1200,0.3920
+boss,8,blueprint,35.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,2.4000,0.8400
+boss,8,blueprint,35.0000,1,blueprint,blueprint:bastion:concrete,Blueprint: Concrete Bastion,1,3.0400,1.0640
+boss,8,blueprint,35.0000,1,blueprint,blueprint:bastion:obsidian,Blueprint: Obsidian Bastion,1,1.4400,0.5040
 boss,8,gate pearl,20.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 8),1,66.6667,13.3333
 boss,8,gate pearl,20.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 8),1,33.3333,6.6667
 boss,8,weapon,20.0000,1,weapon,weapon:slingshot,Slingshot (1× Slingshot + 16× Snowball + 16× Egg),1 kit,8.4034,1.6807
@@ -8232,9 +8387,14 @@ boss,9,blueprint,35.0000,1,blueprint,blueprint:big_wall:stone_bricks,Blueprint: 
 boss,9,blueprint,35.0000,1,blueprint,blueprint:big_wall:deepslate_bricks,Blueprint: Deepslate Bricks Big Wall,1,2.2400,0.7840
 boss,9,blueprint,35.0000,1,blueprint,blueprint:big_wall:concrete,Blueprint: Concrete Big Wall,1,3.4400,1.2040
 boss,9,blueprint,35.0000,1,blueprint,blueprint:big_wall:obsidian,Blueprint: Obsidian Big Wall,1,1.9200,0.6720
-boss,9,blueprint,35.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,12.0000,4.2000
-boss,9,blueprint,35.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,1.2121,0.4242
-boss,9,blueprint,35.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,6.7879,2.3758
+boss,9,blueprint,35.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,0.6000,0.2100
+boss,9,blueprint,35.0000,1,blueprint,blueprint:outpost:deepslate_bricks,Blueprint: Deepslate Bricks Outpost,1,3.3600,1.1760
+boss,9,blueprint,35.0000,1,blueprint,blueprint:outpost:concrete,Blueprint: Concrete Outpost,1,5.1600,1.8060
+boss,9,blueprint,35.0000,1,blueprint,blueprint:outpost:obsidian,Blueprint: Obsidian Outpost,1,2.8800,1.0080
+boss,9,blueprint,35.0000,1,blueprint,blueprint:bastion:stone_bricks,Blueprint: Stone Bricks Bastion,1,0.4000,0.1400
+boss,9,blueprint,35.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,2.2400,0.7840
+boss,9,blueprint,35.0000,1,blueprint,blueprint:bastion:concrete,Blueprint: Concrete Bastion,1,3.4400,1.2040
+boss,9,blueprint,35.0000,1,blueprint,blueprint:bastion:obsidian,Blueprint: Obsidian Bastion,1,1.9200,0.6720
 boss,9,gate pearl,20.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 9),1,66.6667,13.3333
 boss,9,gate pearl,20.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 9),1,33.3333,6.6667
 boss,9,weapon,20.0000,1,weapon,weapon:slingshot,Slingshot (1× Slingshot + 16× Snowball + 16× Egg),1 kit,8.3333,1.6667
@@ -8462,23 +8622,27 @@ boss,10,fill ball,50.0000,1,fill ball,fillball:stone_bricks,Stone Bricks Fill Ba
 boss,10,fill ball,50.0000,1,fill ball,fillball:deepslate_bricks,Deepslate Bricks Fill Ball,8-16,13.3333,6.6667
 boss,10,fill ball,50.0000,1,fill ball,fillball:concrete,Concrete Fill Ball,4-8,10.0000,5.0000
 boss,10,fill ball,50.0000,1,fill ball,fillball:obsidian,Obsidian Fill Ball,4-8,6.6667,3.3333
-boss,10,blueprint,35.0000,1,blueprint,blueprint:wall:deepslate_bricks,Blueprint: Deepslate Bricks Wall,1,6.1600,2.1560
-boss,10,blueprint,35.0000,1,blueprint,blueprint:wall:concrete,Blueprint: Concrete Wall,1,11.7600,4.1160
-boss,10,blueprint,35.0000,1,blueprint,blueprint:wall:obsidian,Blueprint: Obsidian Wall,1,10.0800,3.5280
-boss,10,blueprint,35.0000,1,blueprint,blueprint:floor:deepslate_bricks,Blueprint: Deepslate Bricks Floor/Roof,1,4.4000,1.5400
-boss,10,blueprint,35.0000,1,blueprint,blueprint:floor:concrete,Blueprint: Concrete Floor/Roof,1,8.4000,2.9400
-boss,10,blueprint,35.0000,1,blueprint,blueprint:floor:obsidian,Blueprint: Obsidian Floor/Roof,1,7.2000,2.5200
-boss,10,blueprint,35.0000,1,blueprint,blueprint:pillbox:deepslate_bricks,Blueprint: Deepslate Bricks Pillbox,1,3.0800,1.0780
-boss,10,blueprint,35.0000,1,blueprint,blueprint:pillbox:concrete,Blueprint: Concrete Pillbox,1,5.8800,2.0580
-boss,10,blueprint,35.0000,1,blueprint,blueprint:pillbox:obsidian,Blueprint: Obsidian Pillbox,1,5.0400,1.7640
-boss,10,blueprint,35.0000,1,blueprint,blueprint:tower:deepslate_bricks,Blueprint: Deepslate Bricks Tower,1,2.2000,0.7700
-boss,10,blueprint,35.0000,1,blueprint,blueprint:tower:concrete,Blueprint: Concrete Tower,1,4.2000,1.4700
-boss,10,blueprint,35.0000,1,blueprint,blueprint:tower:obsidian,Blueprint: Obsidian Tower,1,3.6000,1.2600
-boss,10,blueprint,35.0000,1,blueprint,blueprint:big_wall:deepslate_bricks,Blueprint: Deepslate Bricks Big Wall,1,1.7600,0.6160
-boss,10,blueprint,35.0000,1,blueprint,blueprint:big_wall:concrete,Blueprint: Concrete Big Wall,1,3.3600,1.1760
-boss,10,blueprint,35.0000,1,blueprint,blueprint:big_wall:obsidian,Blueprint: Obsidian Big Wall,1,2.8800,1.0080
-boss,10,blueprint,35.0000,1,blueprint,blueprint:outpost:stone_bricks,Blueprint: Stone Bricks Outpost,1,12.0000,4.2000
-boss,10,blueprint,35.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,8.0000,2.8000
+boss,10,blueprint,35.0000,1,blueprint,blueprint:wall:deepslate_bricks,Blueprint: Deepslate Bricks Wall,1,7.0000,2.4500
+boss,10,blueprint,35.0000,1,blueprint,blueprint:wall:concrete,Blueprint: Concrete Wall,1,12.6000,4.4100
+boss,10,blueprint,35.0000,1,blueprint,blueprint:wall:obsidian,Blueprint: Obsidian Wall,1,8.4000,2.9400
+boss,10,blueprint,35.0000,1,blueprint,blueprint:floor:deepslate_bricks,Blueprint: Deepslate Bricks Floor/Roof,1,5.0000,1.7500
+boss,10,blueprint,35.0000,1,blueprint,blueprint:floor:concrete,Blueprint: Concrete Floor/Roof,1,9.0000,3.1500
+boss,10,blueprint,35.0000,1,blueprint,blueprint:floor:obsidian,Blueprint: Obsidian Floor/Roof,1,6.0000,2.1000
+boss,10,blueprint,35.0000,1,blueprint,blueprint:pillbox:deepslate_bricks,Blueprint: Deepslate Bricks Pillbox,1,3.5000,1.2250
+boss,10,blueprint,35.0000,1,blueprint,blueprint:pillbox:concrete,Blueprint: Concrete Pillbox,1,6.3000,2.2050
+boss,10,blueprint,35.0000,1,blueprint,blueprint:pillbox:obsidian,Blueprint: Obsidian Pillbox,1,4.2000,1.4700
+boss,10,blueprint,35.0000,1,blueprint,blueprint:tower:deepslate_bricks,Blueprint: Deepslate Bricks Tower,1,2.5000,0.8750
+boss,10,blueprint,35.0000,1,blueprint,blueprint:tower:concrete,Blueprint: Concrete Tower,1,4.5000,1.5750
+boss,10,blueprint,35.0000,1,blueprint,blueprint:tower:obsidian,Blueprint: Obsidian Tower,1,3.0000,1.0500
+boss,10,blueprint,35.0000,1,blueprint,blueprint:big_wall:deepslate_bricks,Blueprint: Deepslate Bricks Big Wall,1,2.0000,0.7000
+boss,10,blueprint,35.0000,1,blueprint,blueprint:big_wall:concrete,Blueprint: Concrete Big Wall,1,3.6000,1.2600
+boss,10,blueprint,35.0000,1,blueprint,blueprint:big_wall:obsidian,Blueprint: Obsidian Big Wall,1,2.4000,0.8400
+boss,10,blueprint,35.0000,1,blueprint,blueprint:outpost:deepslate_bricks,Blueprint: Deepslate Bricks Outpost,1,3.0000,1.0500
+boss,10,blueprint,35.0000,1,blueprint,blueprint:outpost:concrete,Blueprint: Concrete Outpost,1,5.4000,1.8900
+boss,10,blueprint,35.0000,1,blueprint,blueprint:outpost:obsidian,Blueprint: Obsidian Outpost,1,3.6000,1.2600
+boss,10,blueprint,35.0000,1,blueprint,blueprint:bastion:deepslate_bricks,Blueprint: Deepslate Bricks Bastion,1,2.0000,0.7000
+boss,10,blueprint,35.0000,1,blueprint,blueprint:bastion:concrete,Blueprint: Concrete Bastion,1,3.6000,1.2600
+boss,10,blueprint,35.0000,1,blueprint,blueprint:bastion:obsidian,Blueprint: Obsidian Bastion,1,2.4000,0.8400
 boss,10,gate pearl,20.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 10),1,66.6667,13.3333
 boss,10,gate pearl,20.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 10),1,33.3333,6.6667
 boss,10,weapon,20.0000,1,weapon,weapon:slingshot,Slingshot (1× Slingshot + 16× Snowball + 16× Egg),1 kit,8.3333,1.6667
