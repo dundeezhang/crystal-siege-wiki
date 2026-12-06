@@ -42,7 +42,7 @@
         {
           "title": "Other",
           "items": [
-            "**Gate Wall and Keep doors open with a stone button on each side** instead of levers. Press either one; the door closes again by itself.",
+            "**Gate Wall doors open with a stone button on each side** instead of levers. Press either one; the door closes again by itself.",
             "Operators can **pause the game** (`/cs pause`, `/cs resume`): the clock and all countdowns stop, mobs freeze, nothing can damage the crystal, arrows and other projectiles in the air disappear, and towers and turrets stop firing. The sidebar shows PAUSED.",
             "The **Hexer** now only makes Frost Golems' snowballs fizzle (there's no player magic any more), and its wave warnings say so."
           ]
