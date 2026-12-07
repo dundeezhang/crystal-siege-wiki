@@ -2,6 +2,82 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.10.0",
+      "title": "Server build 0.10.0",
+      "date": "2026-12-07",
+      "summary": [
+        "**Not live yet: comes with the next server restart.** SecurityCraft leaves the modpack, so this build comes with a new client pack (see Download when it's out)."
+      ],
+      "sections": [
+        {
+          "title": "Removed",
+          "items": [
+            "**The Outpost, Keep and Bastion blueprints are gone.** Outpost, Bastion or Keep blueprints you already have now build a **Big Wall**. The five designs left (Wall, Floor/Roof, Pillbox, Tower, Big Wall) drop in the same order of rarity as before, each a bit more often.",
+            "**The Arrow Tower and the Frost Golem are gone** from bags. Frost Golems already placed disappear; placed Arrow Towers are plain dispensers now.",
+            "**No more limit on turrets:** every Open Modular Turret between the crystal and the red spawn ring fires. The old limit was 4 machines at once.",
+            "**SecurityCraft is out of the modpack:** no land mines, claymores, Bouncing Betties, Sentries, IMS or Taser any more, in bags or from traders.",
+            "**The Slingshot and every Mowzie's Mobs weapon are gone** from bags (Blowgun, Naga Fang Dagger, Spear, Wrought Axe, Earthrend Gauntlet, Ice Crystal, Sol Visage, Sculptor Staff).",
+            "**The Accumulator Backpack is gone:** it can't be crafted any more (nor its upgrades).",
+            "**Fill Balls are dirt only now.** The oak, cobblestone, stone brick, deepslate, concrete and obsidian balls no longer drop. Ones you already have still work.",
+            "**The Hexer no longer silences anything** (it used to switch off Frost Golems). It's an illager sorcerer that casts its own spells at players from the ring."
+          ]
+        },
+        {
+          "title": "Loot bags",
+          "items": [
+            "**New defense kits replace the removed ones:** TNT trap (tier 1: TNT, tripwire hooks and string), Slowing floor (tier 2: soul sand and cobwebs), Blue bombs (tier 2), Lava trap (tier 3: dispensers, lava buckets and a tripwire), Turret pair (tier 4: two crossbow turrets), Cannon battery (tier 5: two cannons with balls and powder).",
+            "**The Disposable turret now drops from tier 1** (it was tier 2), taking the Arrow Tower's place.",
+            "**Weapons drop a little less often** (Goon 0.8%, Wave 3.3%, Elite 8%, Boss 16%). The weak weapons are gone, so a weapon drop is stronger on average, and the expected weapon value per bag stays about the same. No weapons drop at tier 1 any more (the Slingshot was the only one).",
+            "Traders sell Blue bombs where they used to sell the Sentry."
+          ]
+        },
+        {
+          "title": "Smarter (and dumber) mobs",
+          "items": [
+            "**Every siege mob now has an intelligence level:** dumb, normal or smart. The higher the level, the more smart mobs: 10% smart and half dumb at level 1, 55% smart and 5% dumb at level 10. Elites are always smart; bosses fight as before.",
+            "**Dumb mobs** walk straight at the crystal and deal with the first thing in their way: a dumb creeper blows up on the first wall it reaches, a dumb miner digs straight through.",
+            "**Smart mobs** work out the cheapest way to the crystal: a smart creeper walks around your base to a gap or the weakest spot nearest the crystal (dirt and wood before stone) and blows that.",
+            "**Normal mobs** act as they did before."
+          ]
+        },
+        {
+          "title": "Mob fixes",
+          "items": [
+            "**Creepers only go for walls and the crystal** and never chase players. A creeper stuck on a roof above the crystal blows up on the roof.",
+            "**Bombers are never part of a jockey** (a skeleton riding a creeper looked like a creeper shooting arrows).",
+            "**Zombie goons fight in melee only:** no bows or crossbows. **No mob throws snowballs, eggs, ender pearls or TNT** any more (snowballs did no damage; Sir Pumpkinhead was seen throwing them at the crystal).",
+            "**Mobs drop only XP and their small Goon or Elite Bag chance:** no helmets, shields or other gear, and no mod loot (Sir Pumpkinhead's included). Mobs no longer pick items up off the ground.",
+            "**Mobs that other mobs make** (split skeletons, maggots, summons) now count as part of the night or wave: they're cleared with it and drop nothing.",
+            "**Ghasts and demomen fire at the crystal even behind walls**, to break the blocks in the way (a ghast fireball breaks wood and dirt, not stone).",
+            "**Mob explosions and your explosives always break blocks**, the IE high-explosive cartridge included.",
+            "**Fire goes out like normal fire** instead of burning forever.",
+            "**The Engineer walks in and attacks** (it used to stand at the ring). **The Railgunner's shots now do damage.**",
+            "**Mobs that start up a rope climb to the top** unless they are knocked off.",
+            "**Blocks mobs place stay until you break them:** ropes, ladders, stairs, bridge-egg wool, cover and water no longer vanish after a while or at dawn.",
+            "**Plunderers build a real staircase:** one oak plank per step, and they no longer wall themselves in and suffocate.",
+            "**Riggers are support mobs now:** they hang ladders for the others and don't bridge or pillar up any more."
+          ]
+        },
+        {
+          "title": "Campaign waves",
+          "items": [
+            "**The \"enemies left\" count on campaign waves is right now:** it counts the mobs alive plus the ones still to come.",
+            "**The wave pop-up is shorter** (just \"Campaign Wave N\" and its name), so it no longer runs off the screen. The full description is still in chat."
+          ]
+        },
+        {
+          "title": "For operators",
+          "items": [
+            "**`/wave N` plays Campaign Wave N exactly like `/campaign start`:** 10 s countdown, night, rewards. Test waves are gone. The level only moves on when N is this level's wave.",
+            "**All `/base` commands are gone** (the test bases).",
+            "**Merchants spawn on the creative server again** (with spawn-npcs off, the server deleted them the moment they appeared).",
+            "**\"You are now wanted\" is gone:** Immersive Pillagers' bounties are switched off, so killing an Undead Pillager no longer sends a pillager horde after you.",
+            "Several of the bugs above only happened on the creative server, because of its settings: fire burning forever (fire tick off), blasts not breaking blocks (mob griefing off) and Merchants vanishing (NPCs off). They are fixed in the game itself now, so both servers behave the same."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.9.5",
       "title": "Server build 0.9.5",
       "date": "2026-12-06",
