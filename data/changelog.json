@@ -72,7 +72,7 @@
           "items": [
             "**IE concrete is now vanilla white concrete** everywhere: in bags, Blueprints and Fill Balls. Old concrete Blueprints and Fill Balls still work.",
             "**White concrete is softer than deepslate bricks,** which are now the second-strongest material after obsidian. Concrete you already built gets softer too.",
-            "**In bags, concrete starts at Tier 3 and deepslate bricks at Tier 4.**",
+            "**As building supplies in bags, concrete starts at Tier 3 and deepslate bricks at Tier 4.** Blueprint materials follow their own table (deepslate bricks from level 3, concrete from level 4).",
             "**Fill Balls fill a hole from the bottom up,** at most 32 blocks, and stop at the surface. On flat ground they still place 16 blocks in one layer. They never use blocks from your inventory."
           ]
         },
