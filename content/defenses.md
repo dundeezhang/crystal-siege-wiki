@@ -57,7 +57,7 @@ Defenses that fire on their own (Open Modular Turrets), from bag kits only. They
 
 For comparison, one player with a stone sword does about 4.
 
-**Where they work:** only between the crystal and the red spawn ring, and they only aim at siege mobs there. They never hurt players: a turret shot that hits a player is used up and does no damage.
+**Where they work:** only between the crystal and the red spawn ring, and they only aim at siege mobs there, including mobs that other siege mobs make (split skeletons, summons). They never hurt players: a turret shot that hits a player is used up and does no damage.
 
 **No limit:** every turret between the crystal and the red spawn ring fires, however many you place (the old limit was 4 machines). The limit is what your bags give you.
 

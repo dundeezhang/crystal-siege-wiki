@@ -142,4 +142,4 @@ Wave Bags (gear 60% of the time) by tier; Goon Bags roll like a Wave Bag one tie
 | Uncommon | 16 glass 3, 16 redstone 4, 8 gunpowder 4, 8 XP bottles 6, 6 gold 6, 3 dispensers 6, 4 pistons 5, a shield 6, 32 IE bullets 10 (Tier 2+) |
 | Less common | 2 diamonds 12 (Tier 2+), 4 ender pearls 10 (Tier 2+), a lava bucket 6 (Tier 2+), 8 steel 10 (Tier 3+), an anvil 15 (Tier 2+), a Goon Bag 15 |
 | Rare | an enchanting table 20 (Tier 2+), 2 golden apples 20 (Tier 3+), 8 obsidian 25 (Tier 5+), a backpack 25, a Sigil of Socketing 20 (Tier 3+) |
-| Very rare | a totem 60 (Tier 3+), 4 Blue bombs 30 (Tier 4+), a netherite ingot 90 (Tier 6+), an enchanted golden apple 100 (Tier 7+) |
+| Very rare | a totem 60 (Tier 3+), 4 Blue bombs 30 (Tier 4+; traders placed before 0.10.0 offer these where they had a sentry), a netherite ingot 90 (Tier 6+), an enchanted golden apple 100 (Tier 7+) |
