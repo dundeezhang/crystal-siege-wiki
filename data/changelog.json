@@ -28,7 +28,7 @@
             "**New defense kits replace the removed ones:** TNT trap (tier 1: TNT, tripwire hooks and string), Slowing floor (tier 2: soul sand and cobwebs), Blue bombs (tier 2), Lava trap (tier 3: dispensers, lava buckets and a tripwire), Turret pair (tier 4: two crossbow turrets), Cannon battery (tier 5: two cannons with balls and powder).",
             "**The Disposable turret now drops from tier 1** (it was tier 2), taking the Arrow Tower's place.",
             "**Weapons drop a little less often** (Goon 0.8%, Wave 3.3%, Elite 8%, Boss 16%). The weak weapons are gone, so a weapon drop is stronger on average, and the expected weapon value per bag stays about the same. No weapons drop at tier 1 any more (the Slingshot was the only one).",
-            "Traders sell Blue bombs where they used to sell the Sentry."
+            "Traders sell Blue bombs where they used to sell the Sentry, Traders placed before this update included."
           ]
         },
         {
@@ -47,12 +47,12 @@
             "**Bombers are never part of a jockey** (a skeleton riding a creeper looked like a creeper shooting arrows).",
             "**Zombie goons fight in melee only:** no bows or crossbows. **No mob throws snowballs, eggs, ender pearls or TNT** any more (snowballs did no damage; Sir Pumpkinhead was seen throwing them at the crystal).",
             "**Mobs drop only XP and their small Goon or Elite Bag chance:** no helmets, shields or other gear, and no mod loot (Sir Pumpkinhead's included). Mobs no longer pick items up off the ground.",
-            "**Mobs that other mobs make** (split skeletons, maggots, summons) now count as part of the night or wave: they're cleared with it and drop nothing.",
+            "**Mobs that other mobs make** (split skeletons, maggots, summons) now count as part of the night or wave: they're cleared with it and drop nothing. Turrets now shoot them too (they used to ignore them).",
             "**Ghasts and demomen fire at the crystal even behind walls**, to break the blocks in the way (a ghast fireball breaks wood and dirt, not stone).",
             "**Mob explosions and your explosives always break blocks**, the IE high-explosive cartridge included.",
             "**Fire goes out like normal fire** instead of burning forever.",
             "**The Engineer walks in and attacks** (it used to stand at the ring). **The Railgunner's shots now do damage.**",
-            "**Mobs that start up a rope climb to the top** unless they are knocked off. A mob that can't get over the top (a block in the way) lets go after 20 seconds.",
+            "**Mobs that start up a rope climb to the top** unless they are knocked off or the rope above them is cut. A mob that can't get over the top (a block in the way) lets go after 20 seconds and looks for another way in.",
             "**Blocks mobs place stay until you break them:** ropes, ladders, stairs, bridge-egg wool, cover and water no longer vanish after a while or at dawn.",
             "**Plunderers build a real staircase:** one oak plank per step, and they no longer wall themselves in and suffocate.",
             "**Riggers are support mobs now:** they hang ladders for the others and don't bridge or pillar up any more."
