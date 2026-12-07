@@ -1,8 +1,8 @@
 [Download pack {{clientPack}}]({{mrpack}}){button primary} [All releases]({{repo}}/releases){button}
 
-**Client pack 0.4.0** (**required**; 0.3.0 and 0.3.1 can't join any more): 0.3.1's mods plus **Open Modular Turrets** for the new turrets (see [Defenses](defenses.md#turrets-and-towers)), and it still hides the Improved Mobs "Difficulty" number in the top-left corner. · Minecraft 1.21.1 · NeoForge 21.1.265 · Java 21 · give the game **4 GB** of RAM · server `{{server}}` (whitelisted)
+**Client pack 0.5.0** (**required**; 0.4.0 and older can't join any more): 0.4.0's mods without **SecurityCraft**, which left the game with server build 0.10.0. It includes **Open Modular Turrets** for the turrets (see [Defenses](defenses.md#turrets)), and it still hides the Improved Mobs "Difficulty" number in the top-left corner. · Minecraft 1.21.1 · NeoForge 21.1.265 · Java 21 · give the game **4 GB** of RAM · server `{{server}}` (whitelisted)
 
-The `.mrpack` is a 1.4 MB Modrinth modpack file. Your launcher downloads 48 of the 49 client mods from Modrinth and checks every file's hash, so you always get exactly the versions the server runs. Open Modular Turrets isn't on Modrinth, so it's included in the file itself.
+The `.mrpack` is a 1.4 MB Modrinth modpack file. Your launcher downloads 47 of the 48 client mods from Modrinth and checks every file's hash, so you always get exactly the versions the server runs. Open Modular Turrets isn't on Modrinth, so it's included in the file itself.
 
 **When you join, accept the server resource pack.** It only adds the name of the new Legendary gear rarity.
 
@@ -40,6 +40,8 @@ Each pack version gets a new release. Import the new file as a new instance (or 
 - `create-1.21.1-6.0.10.jar` (Create)
 
 Each release's notes list the mods it removes.
+
+**From 0.4.0 to 0.5.0** one mod is removed (SecurityCraft) and nothing is added, but you **must** update: the server refuses 0.4.0 with *"This channel is missing on the server side, but required on the client!"*. Import 0.5.0 as a new instance, or in your 0.4.0 instance delete `[1.21.1] SecurityCraft v1.10.2.1.jar` from the `mods` folder (that's the only difference). SecurityCraft blocks and items in the world and in your inventory are gone.
 
 **From 0.3.x to 0.4.0** nothing is removed and one mod is added (Open Modular Turrets), but you **must** update: the server refuses 0.3.x clients. **Disconnected while joining, with a message about missing registry entries mentioning `openmodularturrets`?** You launched your old 0.3.x instance: start the 0.4.0 one instead. Import 0.4.0 as a new instance and copy over your `options.txt` for your settings and keybinds.
 

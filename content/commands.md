@@ -27,23 +27,21 @@
 | `/cs status` | Day or night, blood moon, level and Chud Nights this level, difficulty (1-02), bag tier, ring, chuds alive, pot, emeralds, campaign, jammed |
 | `/cs difficulty <1.00–10.15>`, `/cs stage <n>`, `/cs nights <n>` | Set the Chud difficulty (typed as a decimal: 1.02 is shown as 1-02), the level (also bag tier and ring) or the Chud Nights this level |
 | `/cs bloodmoon` | Make the next Chud Night a blood moon |
-| `/wave <n>`, `/wave stop` | Run or stop a test wave (no rewards) |
+| `/wave <n>`, `/wave stop` | Start campaign wave n now, exactly like `/campaign start` at that wave (countdown, night, rewards; the level only moves up when n is this level's wave), or stop it |
 | `/crystal heal`, `sethp <n>`, `setmax <hp>`, `invulnerable <true/false>`, `give`, `here`, `remove` | Crystal tools (`setmax` sets the max HP) |
 | `/skipday force` (or `/ready force`) | Skips the day at once, with no vote |
 | `/cs campaign start` | Same as `/campaign start` |
 | `/vote check` | Prints the vote decision table (who passes with how many accepts and declines) |
 | `/cs odds` | Elite and jockey chances per tier, normal and blood moon |
-| `/cs flicker <seconds>` | Samples the Jammer/Hexer flicker for that long; the result goes to the server log |
+| `/cs flicker <seconds>` | Samples the Jammer flicker for that long; the result goes to the server log |
 | `/cs explosions` | Turns on or off logging of what each blast hits |
 | `/cs selftest all`, `list`, `abort`, `<names>` | Runs the automated game checks (one at a time, in a test area) and logs PASS/FAIL for each |
 | `/emeralds set <n>` | Set the Team Emerald balance |
 | `/bag give <kind> [tier] [count] [players]`, `/bag sim <kind> <tier> <bags>` | Bag items; simulate openings |
-| `/fillball <material> [count]` | Fill Balls, 16 if no count (dirt, oak, cobblestone, stone_bricks, deepslate_bricks, concrete, obsidian) |
-| `/blueprint <design> <material> [count]` | Blueprints (wall, floor, pillbox, tower, big_wall, outpost, bastion, gate_wall; oak, cobblestone, stone_bricks, deepslate_bricks, concrete, obsidian) |
+| `/fillball <material> [count]` | Fill Balls, 16 if no count (dirt, oak, cobblestone, stone_bricks, deepslate_bricks, concrete, obsidian; bags only give dirt) |
+| `/blueprint <design> <material> [count]` | Blueprints (wall, floor, pillbox, tower, big_wall, gate_wall; oak, cobblestone, stone_bricks, deepslate_bricks, concrete, obsidian) |
 | `/gate give <small/big> <tier>`, `/gate open <small/big> <tier>`, `/gate close`, `/gate status` | Gate Pearls and test gates |
-| `/cs pause`, `/cs resume` | Pause the game: the clock, all countdowns and the day cycle stop, siege mobs freeze and can't be hurt, the crystal can't be hurt, projectiles in the air vanish, towers and turrets stop. The sidebar shows PAUSED; it survives a restart |
-| `/base <wave>`, then `/base <wave> confirm` | Pastes the recommended full base for campaign wave 1–10 around the placed crystal, for testing. **It clears everything in its area first, player builds included** (31×31 for wave 1 up to 39×39 from wave 7; only the crystal's own zone is left alone). The first command only says how big the area is and how many blocks would be destroyed; confirm within 60 s. Never use it near real builds |
-| `/base give <wave>`, `/base info <wave>` | A Test Base paper (right-click a block for the warning, again within 60 s to paste; not used up), or that wave's base described in chat. Test bases never come from bags |
+| `/cs pause`, `/cs resume` | Pause the game: the clock, all countdowns and the day cycle stop, siege mobs freeze and can't be hurt, the crystal can't be hurt, projectiles in the air vanish, turrets stop. The sidebar shows PAUSED; it survives a restart |
 | `/kit …`, `/survival`, `/creative`, `/spectate`, `/heal` | Testing kits and game modes |
 
 **Spawning every mob type at a chosen difficulty**, elites included (run where you stand, near the crystal):

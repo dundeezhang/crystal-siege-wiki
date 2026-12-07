@@ -6,7 +6,7 @@
       "title": "Server build 0.10.0",
       "date": "2026-12-07",
       "summary": [
-        "**Not live yet: comes with the next server restart.** SecurityCraft leaves the modpack, so this build comes with a new client pack (see Download when it's out)."
+        "**Not live yet: comes with the next server restart.** SecurityCraft leaves the modpack, so this build comes with **client pack 0.5.0**, required from that restart: 0.4.0 can't join any more (see [Download](download.md))."
       ],
       "sections": [
         {
@@ -19,7 +19,8 @@
             "**The Slingshot and every Mowzie's Mobs weapon are gone** from bags (Blowgun, Naga Fang Dagger, Spear, Wrought Axe, Earthrend Gauntlet, Ice Crystal, Sol Visage, Sculptor Staff).",
             "**The Accumulator Backpack is gone:** it can't be crafted any more (nor its upgrades).",
             "**Fill Balls are dirt only now.** The oak, cobblestone, stone brick, deepslate, concrete and obsidian balls no longer drop. Ones you already have still work.",
-            "**The Hexer no longer silences anything** (it used to switch off Frost Golems). It's an illager sorcerer that casts its own spells at players from the ring."
+            "**The Hexer no longer silences anything** (it used to switch off Frost Golems). It's an illager sorcerer that casts its own spells at players from the ring.",
+            "**Client pack 0.5.0** is 0.4.0 without SecurityCraft; nothing else changes. SecurityCraft blocks and items already in the world or in inventories disappear."
           ]
         },
         {
