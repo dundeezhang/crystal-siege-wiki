@@ -52,7 +52,7 @@
             "**Mob explosions and your explosives always break blocks**, the IE high-explosive cartridge included.",
             "**Fire goes out like normal fire** instead of burning forever.",
             "**The Engineer walks in and attacks** (it used to stand at the ring). **The Railgunner's shots now do damage.**",
-            "**Mobs that start up a rope climb to the top** unless they are knocked off.",
+            "**Mobs that start up a rope climb to the top** unless they are knocked off. A mob that can't get over the top (a block in the way) lets go after 20 seconds.",
             "**Blocks mobs place stay until you break them:** ropes, ladders, stairs, bridge-egg wool, cover and water no longer vanish after a while or at dawn.",
             "**Plunderers build a real staircase:** one oak plank per step, and they no longer wall themselves in and suffocate.",
             "**Riggers are support mobs now:** they hang ladders for the others and don't bridge or pillar up any more."
@@ -70,8 +70,9 @@
           "items": [
             "**`/wave N` plays Campaign Wave N exactly like `/campaign start`:** 10 s countdown, night, rewards. Test waves are gone. The level only moves on when N is this level's wave.",
             "**All `/base` commands are gone** (the test bases).",
-            "**Merchants spawn on the creative server again** (with spawn-npcs off, the server deleted them the moment they appeared).",
-            "**\"You are now wanted\" is gone:** Immersive Pillagers' bounties are switched off, so killing an Undead Pillager no longer sends a pillager horde after you.",
+            "**Merchants spawn again, day or night:** on the creative server (spawn-npcs off) the server deleted them the moment they appeared, and at night a Merchant drank an invisibility potion, so it looked like it never came. It no longer drinks potions.",
+            "**\"You are now wanted\" is gone:** Immersive Pillagers showed it after your first pillager kill (a revolver kill of a goon, say). The message is dropped, and its bounties are switched off, so no pillager horde is sent after you.",
+            "The crystal's \"placed\" message and `/pt help` now point to `/campaign start` and `/wave <n>` instead of the old test waves.",
             "Several of the bugs above only happened on the creative server, because of its settings: fire burning forever (fire tick off), blasts not breaking blocks (mob griefing off) and Merchants vanishing (NPCs off). They are fixed in the game itself now, so both servers behave the same."
           ]
         }
