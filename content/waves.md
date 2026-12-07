@@ -27,7 +27,7 @@ One handcrafted wave per level, each ending with a boss. A wave starts from the 
 | 9 | Curse of the Deep | Maledictus (420 HP, leaps) | 105 | Two Hexers and two Jammers, defusers, medics, Merchants |
 | 10 | The Dead King | The Dead King (1000 HP, flies in phase two) | 163 | Everything: two Jammers and two Hexers again, four Wall Wreckers, the biggest horde |
 
-`/wave list` prints the same list in game. Operators can start any wave with `/wave <n>`: it plays exactly like `/campaign start` at that wave (countdown, night, rewards), and the level only moves up when n is this level's wave.
+`/wave list` prints the same list in game. Operators can start any wave with `/wave <n>`: it plays exactly like `/campaign start` at that wave (countdown, night, rewards), and the level only moves up when n is this level's wave. The rewards are wave n's: Tier n bags and 40 + 40 × n Team Emeralds, while bags from kills during it are your level's tier.
 
 ## Votes
 

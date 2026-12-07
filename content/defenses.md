@@ -85,10 +85,10 @@ Kits from bags with everything to set the trap up. **Defusers** (see [Mobs](mobs
 
 | Kit (first tier) | What's in it | How to set it up |
 |---|---|---|
-| Dispenser trap (1) | 2 dispensers, 48 arrows, 2 tripwire hooks, string, redstone, a lever | Load the arrows into the dispensers; the tripwire (hooks + string) or the lever fires them |
-| TNT trap (1) | 2 TNT, 2 tripwire hooks, string | Put the TNT next to a tripwire hook and string the wire across a path: a mob walking through sets it off. It breaks blocks, yours too |
+| Dispenser trap (1) | 2 dispensers, 48 arrows, 2 tripwire hooks, string, redstone, a lever | Load the arrows into the dispensers. Attach a tripwire hook to the side of each dispenser (a hook powers the block it's on) and run the string between the two hooks across the path; or put the lever on a dispenser, or run redstone from the lever to them |
+| TNT trap (1) | 2 TNT, 2 tripwire hooks, string | Attach a tripwire hook to the TNT (or a block touching it) and run the string to the second hook across a path: a mob walking through sets it off. It breaks blocks, yours too |
 | Slowing floor (2) | 16 soul sand, 6 cobwebs | Soul sand and cobwebs slow anything that walks into them, players too |
-| Lava trap (3) | 2 dispensers, 2 lava buckets, 2 tripwire hooks, string, an empty bucket | Put a lava bucket in each dispenser and the tripwire in front: a mob walking through pours the lava. Pick it back up with the empty bucket |
+| Lava trap (3) | 2 dispensers, 2 lava buckets, 2 tripwire hooks, string, an empty bucket | Put a lava bucket in each dispenser. There's no redstone, so attach the tripwire hooks straight onto the dispensers' sides and run the string between them in front: a mob walking through pours the lava. Pick it back up with the empty bucket |
 
 Your own traps never damage the crystal (see [Crystal](crystal.md)). SecurityCraft (land mines, claymores, Bouncing Betties, Sentries, the IMS) is no longer in the game.
 

@@ -16,7 +16,7 @@ Failing a night or wave voids its pot (Wave Bags and the pot's Goon Bags; after 
 
 ## Tiers
 
-Every bag has a **tier**, the number of your **level** (the next campaign wave): level 1 gives Tier 1 bags; after the first campaign wave, Chud Nights give Tier 2. A campaign wave's Boss Bags are that wave's tier (wave 1 = Tier 1). **All bags of a tier share one loot pool**; a better kind or a higher tier only shifts the odds toward stronger entries. Each entry has a first tier (obsidian from Tier 5, netherite ingots from 8) and a power; entries above the bag's luck (tier + 0 Goon, +1 Wave, +3 Elite or Boss) get 55% rarer per step.
+Every bag has a **tier**, the number of your **level** (the next campaign wave): level 1 gives Tier 1 bags; after the first campaign wave, Chud Nights give Tier 2. A campaign wave's reward bags (Boss Bags, Wave Bags and the pot's Goon Bags) are that wave's tier (wave 1 = Tier 1), even when an operator starts another level's wave with `/wave`; bags that drop from kills during it use your level's tier. **All bags of a tier share one loot pool**; a better kind or a higher tier only shifts the odds toward stronger entries. Each entry has a first tier (obsidian from Tier 5, netherite ingots from 8) and a power; entries above the bag's luck (tier + 0 Goon, +1 Wave, +3 Elite or Boss) get 55% rarer per step.
 
 ## What's inside
 
