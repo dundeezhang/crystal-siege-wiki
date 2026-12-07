@@ -3,6 +3,8 @@ One handcrafted wave per level, each ending with a boss. A wave starts from the 
 - **Groups** arrive on a schedule. Five seconds before each, a raid horn and a portal cloud mark where in the ring it will appear, and the Commander names notable groups and their compass direction.
 - **Difficulty:** campaign wave n plays at **n-05** (wave 1 at 1-05, wave 10 at 10-05) on the same curve as Chud Nights (see [Chud Nights](chud-nights.md)). Elite and jockey chances follow the wave's tier: 1% per tier (10% at wave 10).
 - **Cap:** at most 100 wave mobs alive; the rest queue.
+- **Enemies left** on the sidebar counts the mobs alive plus the ones still to come.
+- **The title** shows "Campaign Wave N" and the wave's name; the full brief is in chat.
 - **Stragglers** glow two minutes after the last group spawns.
 - **Bosses** show a health bar under the crystal's.
 
@@ -25,7 +27,7 @@ One handcrafted wave per level, each ending with a boss. A wave starts from the 
 | 9 | Curse of the Deep | Maledictus (420 HP, leaps) | 105 | Two Hexers and two Jammers, defusers, medics, Merchants |
 | 10 | The Dead King | The Dead King (1000 HP, flies in phase two) | 163 | Everything: two Jammers and two Hexers again, four Wall Wreckers, the biggest horde |
 
-`/wave list` prints the same list in game. Operators can run any wave as a **test wave** (`/wave <n>`): no rewards, no level change.
+`/wave list` prints the same list in game. Operators can start any wave with `/wave <n>`, **with no vote**: it goes straight to the 10-second countdown and then plays like a normal campaign wave at that number (night, rewards). It's refused in the same cases as a normal start (the crystal was hit in the last 10 seconds, or a wave is already starting or running). The level only moves up when n is this level's wave. The rewards are wave n's: Tier n bags and 40 + 40 × n Team Emeralds, while bags from kills during it are your level's tier.
 
 ## Votes
 
@@ -35,4 +37,4 @@ One handcrafted wave per level, each ending with a boss. A wave starts from the 
 - **Voters** are the players online and not spectating when the vote starts.
 - **Skip day** passes with at least half the voters accepting **and** at least 2 accepts. Alone on the server, your own vote is enough.
 - **Campaign wave** needs **every** voter to accept.
-- The vote ends as soon as the result is certain, or fails after **30 seconds**. One vote at a time. The campaign wave forced after 15 Chud Nights needs no vote.
+- The vote ends as soon as the result is certain, or fails after **30 seconds**. One vote at a time. The campaign wave forced after 15 Chud Nights, and an operator's `/wave <n>`, need no vote.

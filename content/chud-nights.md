@@ -6,11 +6,11 @@ Difficulty drives the mobs directly, on one curve from 1-00 to 10-15. **The firs
 
 | Shown | Spawn budget | Mob health | Mob damage | Wave Bags per participant | Gear the level assumes |
 |---|---|---|---|---|---|
-| 1-00 | ×1.00 | ×1.000 | ×1.000 | 1 | stone sword, leather/chain, bamboo spikes, land mines |
+| 1-00 | ×1.00 | ×1.000 | ×1.000 | 1 | stone sword, leather/chain, bamboo spikes, TNT traps, Disposable turrets |
 | 1-15 | ×1.30 | ×1.075 | ×1.060 | 4 | |
-| 2-00 | ×1.25 | ×1.100 | ×1.080 | 2 | iron sword, chainmail, claymores, cannon |
+| 2-00 | ×1.25 | ×1.100 | ×1.080 | 2 | iron sword, chainmail, Slowing floors, Blue bombs, cannon |
 | 2-15 | ×1.63 | ×1.175 | ×1.140 | 5 | |
-| 5-00 | ×2.00 | ×1.400 | ×1.320 | 5 | diamond, Rare/Epic affixes, sentries, gun turret, IMS |
+| 5-00 | ×2.00 | ×1.400 | ×1.320 | 5 | diamond, Rare/Epic affixes, crossbow turrets, gun turret, Cannon battery |
 | 5-15 | ×2.60 | ×1.475 | ×1.380 | 8 | |
 | 10-00 | ×3.25 | ×1.900 | ×1.720 | 10 | netherite, Legendary/Mythic, chemical turret |
 | 10-15 | ×4.23 | ×1.975 | ×1.780 | 13 | |
@@ -23,7 +23,7 @@ Difficulty drives the mobs directly, on one curve from 1-00 to 10-15. **The firs
 | Alive cap | 30 on the first night of a level, +10 per night, up to 80 |
 | Stats | Health × (1 + 0.10 × (tier − 1) + 0.005 × night steps); damage × (1 + 0.08 × (tier − 1) + 0.004 × night steps) |
 | Elites | **1% per tier** (1% at tier 1, 10% at tier 10); ×4 on a blood moon (40% at tier 10). You hear an ominous trial-spawner sound where an elite appears, up to about 48 blocks away (once per group). |
-| Jockeys | Same chance, rolled separately: a second mob from anything this level has unlocked (never a boss or lurker, whatever the night) rides the spawned one (each rolls its own elite chance). The rider costs no budget but counts toward the alive cap. Killing one leaves the other. Snipers and lurkers never pair. |
+| Jockeys | Same chance, rolled separately: a second mob from anything this level has unlocked (never a boss, lurker or bomber, whatever the night) rides the spawned one (each rolls its own elite chance). The rider costs no budget but counts toward the alive cap. Killing one leaves the other. Snipers, lurkers and bombers never pair. |
 | Roster | Level 1 opens with zombies, skeletons and spiders; miners and creepers join on its 2nd Chud Night; maggots, husks and strays on the 3rd; builders on the 4th, witches on the 5th, snipers on the 6th, merchants on the 8th. Every later level adds its own mobs from the first night (see [Mobs](mobs.md#every-mob)). **Fewer exploding mobs early:** on level 1, creepers and other bombers are about 2–3% of the mobs (from its 2nd night) and regular goons make up most of the rest; level 2 is in between; from level 3 the mix is the full roster. |
 | Empty server | The clock stops while nobody is online, so nights don't pass unattended. |
 

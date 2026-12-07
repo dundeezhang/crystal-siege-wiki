@@ -5,11 +5,12 @@
 - Gear tiers across many bags and the Legendary/Mythic announcements, Trader Eggs and purchases.
 - Elite visuals (size, gold names), the red ring particles, boss health bars, the crystal bar colours.
 - Bridge-egg ramps and aquifer water columns on real walls; defusers on real traps; jammers against real turrets.
-- The 0.8.0 to 0.9.4 additions with a real client (tested on a test server only): Outpost and Bastion previews, bamboo spikes, the rope Support, reworked Gate Pearls, the pause, the kill-point split of the pot, the operator test bases.
+- The 0.8.0 to 0.9.4 additions with a real client (tested on a test server only): bamboo spikes, the rope Support, reworked Gate Pearls, the pause, the kill-point split of the pot.
 - The 0.5.0 additions with a real client: votes, the Crystal Keeper shop, Fill Balls, Blueprints and their preview, Gate Pearls, the new builders and the tunneler on real walls, jockeys.
 - The grave accessory re-equip (0.6.2, refined in 0.6.3) hasn't been tested with a real client.
 - Open Modular Turrets hasn't been tested with a real client.
-- Turrets and towers (Arrow Tower, Frost Golem, Open Modular Turrets) haven't been tested in a real night with players.
+- Open Modular Turrets haven't been tested in a real night with players, nor with no limit on how many fire.
+- The 0.10.0 changes with a real client: mob intelligence (dumb and smart creepers on real bases), mobs climbing ropes to the top, rigger ladders, ghasts and demomen firing at the crystal behind walls, the new trap kits.
 
 **Known limits of this build:**
 
@@ -17,7 +18,7 @@
 - **The spawn ring is marked with red dust**, visible within 48 blocks, not a ground tint. Explosions and mob building still change blocks inside it; only players are stopped.
 - **"Legendary" needs the server resource pack** (accept it when you join). Without it the rarity shows as `rarity.crystalsiege:legendary`. Gear rolled before 0.4.0 keeps its old colours.
 - **Taunting tanks can't force turrets to target them**; they soak half the damage aimed at mobs near them instead.
-- **Jammers** stop IE turrets and tesla coils, SecurityCraft sentries, Arrow Towers, Open Modular Turrets, pistons, dispensers and droppers anywhere in the world; other redstone (lamps, doors, TNT) still works. **Hexers** only make Frost Golems' snowballs fizzle; they don't touch Apotheosis or Relics abilities.
+- **Jammers** stop IE turrets and tesla coils, Open Modular Turrets, pistons, dispensers and droppers anywhere in the world; other redstone (lamps, doors, TNT) still works. **Hexers** don't switch anything off any more; they cast their own spells at players.
 - **Bosses use their own mod's AI** (only the Netherite Monstrosity has our fair version). Cataclysm bosses keep their built-in damage caps and drift back toward where they spawned.
 - **Elite brutes** walk through wood and other soft blocks, break soul sand, cobwebs, honey, slime and weak traps in their way and cross water and lava, but sturdier blocks and everything else still stop them.
 - **Merchants** that survive until dawn or the end of the wave keep what they drained and vanish. The balance never goes below 0.
@@ -26,7 +27,7 @@
 - **The crystal starts at 500 max HP** and later levels hit it up to ×10.6 harder (bosses ×5 more). Without Crystal Keeper upgrades, late waves will break it fast.
 - **Blueprint previews are particle outlines,** not a full hologram of the blocks like Litematica; that needs a client mod.
 - **Siege hardness is for mobs and explosions only.** Your own mining speed is vanilla, so deepslate bricks and IE concrete don't take longer for you to break.
-- **Jammers and Hexers have no markers.** Their effect flickers on and off at random; find them in the spawn ring.
+- **Jammers have no markers.** Their effect flickers on and off at random; find them in the spawn ring.
 - **Open Modular Turrets bundles omlib, an alpha library.** It ran without errors on the test server, but it's less proven than the rest of the pack.
 - **Mob names** show when you look at a mob (and in Jade), not above every mob all the time (bosses always show their name).
-- **Client pack 0.4.0 is required** (it adds Open Modular Turrets); 0.3.x clients can't join.
+- **Client pack 0.5.0 is required** (SecurityCraft removed); 0.4.0 and older clients can't join.

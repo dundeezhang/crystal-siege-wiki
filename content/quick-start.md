@@ -1,4 +1,4 @@
-- **Join** `mc.dhz.app:28173` (type the port) with **client pack 0.4.0** (required; older packs can't join). It's survival: no structures, no natural hostile mobs (only Chud Nights and campaign waves spawn them), and you drop your items on death (they wait in a grave). When you take them back, accessories you were wearing (rings, gloves, necklaces, your worn backpack…) go straight back into their slot, even if your inventory is full. If that slot is already taken, the accessory goes to your inventory instead, or stays in your grave if your inventory is full. Items you were only carrying are never equipped, and Curse of Binding items are never equipped automatically.
+- **Join** `mc.dhz.app:28173` (type the port) with **client pack {{clientPack}}** (required; older packs can't join). It's survival: no structures, no natural hostile mobs (only Chud Nights and campaign waves spawn them), and you drop your items on death (they wait in a grave). When you take them back, accessories you were wearing (rings, gloves, necklaces, your worn backpack…) go straight back into their slot, even if your inventory is full. If that slot is already taken, the accessory goes to your inventory instead, or stays in your grave if your inventory is full. Items you were only carrying are never equipped, and Curse of Binding items are never equipped automatically.
 - **Before the start** everyone is in **adventure mode** and the clock is frozen at morning.
 - **Start:** a server operator runs `/start game`. The Siege Crystal appears at **0, 0** on a bedrock pyramid, trees and plants around it are cleared, it becomes **everyone's spawn point** (beds can't change it, and they don't skip the night), everyone switches to survival, and **Level 1** begins. **The first Chud Night comes 5 minutes later.**
 - **The loop:**
@@ -10,7 +10,7 @@
 - **Team Emeralds** are one shared balance for the whole team, spent at Traders and Crystal Keepers.
 - **Sidebar**, top to bottom:
   - **Level N**.
-  - One timer line: **Next night** with the time to dusk by day, **Chud Night** with the time to dawn at night; after the 15th Chud Night, **Next night: Campaign Wave N (forced)** and **Starts in** a countdown; during a wave, **Campaign N** (or Test wave N) with what's left.
+  - One timer line: **Next night** with the time to dusk by day, **Chud Night** with the time to dawn at night; after the 15th Chud Night, **Next night: Campaign Wave N (forced)** and **Starts in** a countdown; during a wave, **Campaign N** with what's left.
   - **Chud Nights left** 3, 2, 1 when the forced wave is close.
   - **Difficulty** (level-steps, e.g. 1-02), **BLOOD MOON** when there is one, **Crystal** HP (green, yellow under attack, red under attack below 30%), **Team Emeralds**, and **PAUSED** while an operator has paused the game.
   - Chud Nights aren't numbered anywhere; bags are always your level's tier.
@@ -21,6 +21,6 @@
 - The 5×5×3 space around the crystal must stay empty; the level just below it (where the 3×3 bedrock pad is) is free, so you can floor the area.
 - Don't build in the **red ring**: mobs spawn there and nobody can place or break blocks inside it (a refused block stays in your hand; Blueprints skip it and Fill Balls never fill it). Build inside it (your base) or beyond it.
 - Mobs head for the crystal but turn on you if you hit them close up or walk right next to them (see [Mobs](mobs.md)).
-- Kill **Merchants**, **Jammers** and **Hexers** fast: they drain emeralds, make your machines and Frost Golems cut out, and hide in the ring behind other lurkers.
+- Kill **Merchants**, **Jammers** and **Hexers** fast: they drain emeralds, make your turrets cut out or cast spells at you, and hide in the ring behind other lurkers.
 - Keep **Traders and Keepers** away from the walls, and kill **Vexes** first: they fly through walls to reach them.
-- Patch holes during the day with **Fill Balls**, and use **Blueprints** for instant walls and towers.
+- Patch holes during the day with **Fill Balls**, and use **Blueprints** for instant walls, floors, pillboxes and towers.

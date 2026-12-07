@@ -20,21 +20,19 @@ Six rarities. **Legendary** sits between Epic and Mythic: its affix values are h
 - **Salvage → reforge → augment:** the **Salvaging Table** breaks gear into rarity materials; the **Reforging Table** rerolls all affixes for a Sigil of Rebirth plus materials; the **Augmenting Table** upgrades or rerolls one affix for a Sigil of Enhancement plus XP. Sigil of Malice overcharges one affix and resets another; Supremacy overcharges all. Workstations (anvil, smithing table, gem cutting, salvaging, reforging, augmenting tables) drop from bags now and then.
 ## Everything else
 
-**From bags (from server build 0.9.5):** the mod weapons below come as ready kits in loot bags, with their ammo, fuel or charge included. A bag holds one with a chance of **1% (Goon), 4% (Wave), 10% (Elite) or 20% (Boss)**. Each weapon has a first tier, and like gear, the strong ones are rarer above your bag's luck:
+**From bags:** the mod weapons below come as ready kits in loot bags, with their ammo, fuel or charge included. A bag holds one with a chance of **0.8% (Goon), 3.3% (Wave), 8% (Elite) or 16% (Boss)**; Tier 1 bags hold none. Each weapon has a first tier, and like gear, the strong ones are rarer above your bag's luck:
 
-- **Tier 1–2:** Slingshot (from Tier 1), Taser, Blowgun, Naga Fang Dagger, Mowzie's Spear, Black Steel Sword and Axe, Coral Spear.
-- **Tier 3–4:** Revolver (with 48 Casull cartridges), Wrought Axe, Athame, Khopesh, Coral Bardiche (Tier 3); Chemical Thrower (full of biodiesel), Earthrend Gauntlet, Ice Crystal, Tidal Claws, Cursed Bow (Tier 4).
-- **Tier 5–7:** Sol Visage, Sculptor Staff, Astrape, Soul Render, Gauntlet of Guard, Bulwark of the Flame, Gauntlet of Bulwark (Tier 5); Ceraunus, Annihilator, Meat Shredder, Gauntlet of Maelstrom, Void Forge (Tier 6); Wither Assault Shoulder Weapon (Tier 7).
+- **Tier 2:** Black Steel Sword and Axe, Coral Spear.
+- **Tier 3–4:** Revolver (with 48 Casull cartridges), Athame, Khopesh, Coral Bardiche (Tier 3); Chemical Thrower (full of biodiesel), Tidal Claws, Cursed Bow (Tier 4).
+- **Tier 5–7:** Astrape, Soul Render, Gauntlet of Guard, Bulwark of the Flame, Gauntlet of Bulwark (Tier 5); Ceraunus, Annihilator, Meat Shredder, Gauntlet of Maelstrom, Void Forge (Tier 6); Wither Assault Shoulder Weapon (Tier 7).
 - **Tier 8–9, the strongest and rarest:** Railgun (comes charged) and The Incinerator (Tier 8), Laser Gatling (Tier 9).
 
-A weapon's first tier is where its damage is about that of the tier's best bag gear. The exact chance of each one, per bag kind and tier, is in the [loot sheet](loot-bags.md#whats-inside).
+A weapon's first tier is where its damage is about that of the tier's best bag gear. The Slingshot, the Taser and every Mowzie's Mobs weapon are gone. The exact chance of each one, per bag kind and tier, is in the [loot sheet](loot-bags.md#whats-inside).
 
 - **Iron's Spells:** not in the game since 0.9.0. The mod stays in the pack (only the Dead King boss uses it), but no spell books, scrolls, inks, orbs or spell weapons come from bags, traders or mobs. Magic is [planned, not built](planned.md).
 - **Better Combat + Combat Roll:** arc swings hit several mobs; movesets for vanilla, Cataclysm and Born in Chaos weapons (other modded weapons unverified). The **Roll** keybind dodges.
-- **IE:** Revolver (sneak-right-click to load cartridges; bayonet, magazine, electro and scope upgrades); Railgun (charge to 99, release; needs the Accumulator Backpack); Chemical Thrower (sneak-right-click for pilot flame); Heavy Plated Shield (Shock Emitters vaporize projectiles).
-- **Mowzie's:** Axe of a Thousand Metals (arc swing, ground slam, unbreakable); Earthrend Gauntlet (boulders); Ice Crystal (frost whirlwind); Sol Visage (summons Umvuthana).
+- **IE:** Revolver (sneak-right-click to load cartridges; bayonet, magazine, electro and scope upgrades); Railgun (comes charged with a Charging Station, a Creative Accumulator and a hammer to recharge it; hold right-click to charge a shot, release to fire); Chemical Thrower (sneak-right-click for pilot flame); Heavy Plated Shield (Shock Emitters vaporize projectiles). The Accumulator Backpack can't be crafted any more.
 - **Cataclysm:** The Incinerator (3 s charge, flame strike); Wither Assault Shoulder Weapon (missiles); Laser Gatling (redstone ammo); Meat Shredder (ignores hurt-immunity); Cursed Bow (3 phantom arrows); Cursium chestplate (revive at 5 HP).
-- **Supplementaries:** Bomb, Blue Bomb (fire scatter), Slingshot (throws blocks, bombs, potions).
-- **SecurityCraft:** Taser (Nausea, Slowness, Weakness II for 10 s; redstone doubles the next shot).
+- **Supplementaries:** Bomb, Blue Bomb (fire scatter).
 - **Artifacts** (ability mapping unverified): Power Glove, Feral Claws, Vampiric Glove, Crystal Heart, Steadfast Spikes, Cloud in a Bottle, Kitty Slippers (creepers avoid you).
 - **Relics** (level up with use): Rage Glove (stacking rage, dash), Shadow Glaive (bouncing projectile), Reflecting Necklace (stores and releases damage).
