@@ -27,7 +27,7 @@
 | `/cs status` | Day or night, blood moon, level and Chud Nights this level, difficulty (1-02), bag tier, ring, chuds alive, pot, emeralds, campaign, jammed |
 | `/cs difficulty <1.00–10.15>`, `/cs stage <n>`, `/cs nights <n>` | Set the Chud difficulty (typed as a decimal: 1.02 is shown as 1-02), the level (also bag tier and ring) or the Chud Nights this level |
 | `/cs bloodmoon` | Make the next Chud Night a blood moon |
-| `/wave <n>`, `/wave stop` | Start campaign wave n now, exactly like `/campaign start` at that wave (countdown, night, rewards; the level only moves up when n is this level's wave), or stop it |
+| `/wave <n>`, `/wave stop` | Start campaign wave n with **no vote**: the 10-second countdown, then a normal campaign wave at that number (night, rewards; the level only moves up when n is this level's wave). Refused while the crystal is under attack or a wave is starting or running. `/wave stop` stops it |
 | `/crystal heal`, `sethp <n>`, `setmax <hp>`, `invulnerable <true/false>`, `give`, `here`, `remove` | Crystal tools (`setmax` sets the max HP) |
 | `/skipday force` (or `/ready force`) | Skips the day at once, with no vote |
 | `/cs campaign start` | Same as `/campaign start` |
