@@ -68,7 +68,7 @@
         {
           "title": "For operators",
           "items": [
-            "**`/wave N` plays Campaign Wave N exactly like `/campaign start`:** 10 s countdown, night, rewards. Test waves are gone. The level only moves on when N is this level's wave.",
+            "**`/wave N` now plays a real Campaign Wave N:** the same 10 s countdown, night and rewards as `/campaign start`, but it's operator-only and starts with **no vote** (`/campaign start` still needs everyone to accept). Test waves are gone. The level only moves on when N is this level's wave.",
             "**All `/base` commands are gone** (the test bases).",
             "**Merchants spawn again, day or night:** on the creative server (spawn-npcs off) the server deleted them the moment they appeared, and at night a Merchant drank an invisibility potion, so it looked like it never came. It no longer drinks potions.",
             "**\"You are now wanted\" is gone:** Immersive Pillagers showed it after your first pillager kill (a revolver kill of a goon, say). The message is dropped, and its bounties are switched off, so no pillager horde is sent after you.",
