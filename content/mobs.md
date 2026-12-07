@@ -22,7 +22,7 @@ Every siege mob is **dumb**, **normal** or **smart**, rolled when it spawns. The
 
 - **Dumb:** walks straight at the crystal and deals with the first thing in its way. A dumb creeper blows up on the first wall it reaches; dumb miners and wreckers dig straight ahead with no plan; spiders still climb.
 - **Normal:** works as described on this page.
-- **Smart:** works out the cheapest way in. A smart creeper walks around your base to a gap, or to the weakest spot nearest the crystal (dirt and wood before stone), and blows up there; it won't waste itself on obsidian.
+- **Smart:** works out the cheapest way in. A smart creeper walks around your base to a gap, or to the weakest spot nearest the crystal (dirt and wood before stone), and blows up there. It won't waste itself on obsidian, except an elite creeper (always smart), whose bigger blast breaks obsidian, so it blows that open too.
 
 | Level | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 |---|---|---|---|---|---|---|---|---|---|---|
