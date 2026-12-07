@@ -2,7 +2,7 @@
 
 **Gear follows the bag's tier** (see [Loot bags](loot-bags.md#tiers)). The base material comes from the tier: chainmail armor with a stone sword or iron axe at Tier 1 (Common: leather and stone), iron at Tiers 2–3, diamond at 4–6, netherite at 7–10. Common gear is one material step lower and Mythic gear one step higher. The affix rolls scale with the tier too, so a Tier 1 Mythic is excellent early and outclassed by the late campaign, while a Tier 9 Mythic still holds up in wave 10. Bows can roll at any tier; crossbows and shields at any tier except as Tier 1 Common gear.
 
-Gear drops as **affix items** with a rarity, rolling random stats, effects, abilities and sockets. Loot bags are the only source (see [Loot bags](loot-bags.md)): siege mobs drop nothing.
+Gear drops as **affix items** with a rarity, rolling random stats, effects, abilities and sockets. Loot bags are the only source (see [Loot bags](loot-bags.md)): siege mobs drop nothing. **Bag gear is vanilla weapons and armour only**; modded gear (Cataclysm, Born in Chaos) no longer drops.
 
 Six rarities. **Legendary** sits between Epic and Mythic: its affix values are halfway between theirs. Legendary and Mythic pulls are announced to the whole server.
 
@@ -16,23 +16,27 @@ Six rarities. **Legendary** sits between Epic and Mythic: its affix values are h
 | Mythic (red) | 4 stat, 2 effect, **1 ability** | 1–3 (5% chance of 4) | Godforged Pearl |
 
 - **Abilities worth chasing:** Executing, Cleaving, Thunderstruck (melee); Spectral, Magical (ranged); Psychic (shield reflects projectiles); Durable.
-- **Gems:** socket at a **Smithing Table** (item left, gem right). Purity runs Cracked → Chipped → Flawed → Normal → Flawless → Perfect; raise it at the **Gem Cutting Table** with Gem Dust (first dust: drop a gem and land a falling anvil on it). Vial of Extraction keeps gems but destroys the item; Vial of Expulsion the reverse; Sigil of Withdrawal pulls all gems; Sigil of Socketing adds a socket.
-- **Salvage → reforge → augment:** the **Salvaging Table** breaks gear into rarity materials; the **Reforging Table** rerolls all affixes for a Sigil of Rebirth plus materials; the **Augmenting Table** upgrades or rerolls one affix for a Sigil of Enhancement plus XP. Sigil of Malice overcharges one affix and resets another; Supremacy overcharges all. Workstations (anvil, smithing table, gem cutting, salvaging, reforging, augmenting tables) drop from bags now and then.
+- **No gems, sigils or Apotheosis tables from bags:** since 0.11.0, bags give no gems, sigils, gem dust, salvage materials (mysterious scrap, timeworn fabric, luminous shards, arcane sands, echo shards, godforged pearls) and no Apotheosis or Apothic tables. Gear keeps the affixes, rarity and sockets it rolled.
+- **Vanilla enchanting** is how you improve gear now: from Tier 3, bags give bottles o' enchanting, enchanted books, lapis, bookshelves and enchanting tables.
+
 ## Everything else
 
-**From bags:** the mod weapons below come as ready kits in loot bags, with their ammo, fuel or charge included. A bag holds one with a chance of **0.8% (Goon), 3.3% (Wave), 8% (Elite) or 16% (Boss)**; Tier 1 bags hold none. Each weapon has a first tier, and like gear, the strong ones are rarer above your bag's luck:
+**From bags:** only **four weapon kits** drop, each ready to use with its ammo, fuel or charge. Like gear, the strong ones are rarer above your bag's luck:
 
-- **Tier 2:** Black Steel Sword and Axe, Coral Spear.
-- **Tier 3–4:** Revolver (with 48 Casull cartridges), Athame, Khopesh, Coral Bardiche (Tier 3); Chemical Thrower (full of biodiesel), Tidal Claws, Cursed Bow (Tier 4).
-- **Tier 5–7:** Astrape, Soul Render, Gauntlet of Guard, Bulwark of the Flame, Gauntlet of Bulwark (Tier 5); Ceraunus, Annihilator, Meat Shredder, Gauntlet of Maelstrom, Void Forge (Tier 6); Wither Assault Shoulder Weapon (Tier 7).
-- **Tier 8–9, the strongest and rarest:** Railgun (comes charged) and The Incinerator (Tier 8), Laser Gatling (Tier 9).
+| Weapon | From | Comes with |
+|---|---|---|
+| **Revolver** | Tier 5 | Casull rounds |
+| **Heavy Plated Shield** | Tier 6 | |
+| **Chemical Thrower** | Tier 7 | full of ethanol, plus a barrel of ethanol |
+| **Railgun** | Tier 8 | charged, with 10 iron rods, a Charging Station and a generator |
 
-A weapon's first tier is where its damage is about that of the tier's best bag gear. The Slingshot, the Taser and every Mowzie's Mobs weapon are gone. The exact chance of each one, per bag kind and tier, is in the [loot sheet](loot-bags.md#whats-inside).
+Every Cataclysm weapon is gone from bags, as are the Slingshot, the Taser and every Mowzie's Mobs weapon. The [loot sheet](loot-bags.md#whats-inside) is still the 0.10.0 sheet, so it doesn't show this yet.
+
+**Spent cartridges are deleted automatically:** empty casings and shells from the revolver and gun turrets disappear from inventories, from the ground, and from gun turrets near players or the crystal.
 
 - **Iron's Spells:** not in the game since 0.9.0. The mod stays in the pack (only the Dead King boss uses it), but no spell books, scrolls, inks, orbs or spell weapons come from bags, traders or mobs. Magic is [planned, not built](planned.md).
 - **Better Combat + Combat Roll:** arc swings hit several mobs; movesets for vanilla, Cataclysm and Born in Chaos weapons (other modded weapons unverified). The **Roll** keybind dodges.
-- **IE:** Revolver (sneak-right-click to load cartridges; bayonet, magazine, electro and scope upgrades); Railgun (comes charged with a Charging Station, a Creative Accumulator and a hammer to recharge it; hold right-click to charge a shot, release to fire); Chemical Thrower (sneak-right-click for pilot flame); Heavy Plated Shield (Shock Emitters vaporize projectiles). The Accumulator Backpack can't be crafted any more.
-- **Cataclysm:** The Incinerator (3 s charge, flame strike); Wither Assault Shoulder Weapon (missiles); Laser Gatling (redstone ammo); Meat Shredder (ignores hurt-immunity); Cursed Bow (3 phantom arrows); Cursium chestplate (revive at 5 HP).
-- **Supplementaries:** Bomb, Blue Bomb (fire scatter).
+- **IE:** Revolver (sneak-right-click to load cartridges; bayonet, magazine, electro and scope upgrades); Railgun (comes charged with a Charging Station and a generator to recharge it; the Charging Station takes power only from its back; hold right-click to charge a shot, release to fire; graphite electrodes drop as railgun ammo from Tier 9); Chemical Thrower (sneak-right-click for pilot flame); Heavy Plated Shield (Shock Emitters vaporize projectiles). The Accumulator Backpack can't be crafted any more.
+- **Supplementaries:** Bomb, Blue Bomb (fire scatter). They drop as ammo from Tier 4, not as kits.
 - **Artifacts** (ability mapping unverified): Power Glove, Feral Claws, Vampiric Glove, Crystal Heart, Steadfast Spikes, Cloud in a Bottle, Kitty Slippers (creepers avoid you).
 - **Relics** (level up with use): Rage Glove (stacking rage, dash), Shadow Glaive (bouncing projectile), Reflecting Necklace (stores and releases damage).

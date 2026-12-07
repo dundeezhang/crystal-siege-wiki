@@ -11,6 +11,8 @@
 - Open Modular Turrets hasn't been tested with a real client.
 - Open Modular Turrets haven't been tested in a real night with players, nor with no limit on how many fire.
 - The 0.10.0 changes with a real client: mob intelligence (dumb and smart creepers on real bases), mobs climbing ropes to the top, rigger ladders, ghasts and demomen firing at the crystal behind walls, the new trap kits.
+- The 0.11.0 changes with a real client: the new defense kits and generators, IE turrets on a lever, traders and keepers on beds, the new Fill Ball fill, spent cartridges being cleared.
+- **The loot sheet is still the 0.10.0 sheet,** so it doesn't show the 0.11.0 bag changes.
 
 **Known limits of this build:**
 
@@ -26,7 +28,7 @@
 - **The bedrock pyramid** fills everything under the crystal down to the bottom of the world, 269 blocks wide at the bottom; ores and caves there are gone.
 - **The crystal starts at 500 max HP** and later levels hit it up to ×10.6 harder (bosses ×5 more). Without Crystal Keeper upgrades, late waves will break it fast.
 - **Blueprint previews are particle outlines,** not a full hologram of the blocks like Litematica; that needs a client mod.
-- **Siege hardness is for mobs and explosions only.** Your own mining speed is vanilla, so deepslate bricks and IE concrete don't take longer for you to break.
+- **Siege hardness is for mobs and explosions only.** Your own mining speed is vanilla, so deepslate bricks and concrete don't take longer for you to break.
 - **Jammers have no markers.** Their effect flickers on and off at random; find them in the spawn ring.
 - **Open Modular Turrets bundles omlib, an alpha library.** It ran without errors on the test server, but it's less proven than the rest of the pack.
 - **Mob names** show when you look at a mob (and in Jade), not above every mob all the time (bosses always show their name).

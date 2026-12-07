@@ -6,13 +6,13 @@ Difficulty drives the mobs directly, on one curve from 1-00 to 10-15. **The firs
 
 | Shown | Spawn budget | Mob health | Mob damage | Wave Bags per participant | Gear the level assumes |
 |---|---|---|---|---|---|
-| 1-00 | ×1.00 | ×1.000 | ×1.000 | 1 | stone sword, leather/chain, bamboo spikes, TNT traps, Disposable turrets |
+| 1-00 | ×1.00 | ×1.000 | ×1.000 | 1 | stone sword, leather/chain, bamboo spikes, cactus, potato cannons |
 | 1-15 | ×1.30 | ×1.075 | ×1.060 | 4 | |
-| 2-00 | ×1.25 | ×1.100 | ×1.080 | 2 | iron sword, chainmail, Slowing floors, Blue bombs, cannon |
+| 2-00 | ×1.25 | ×1.100 | ×1.080 | 2 | iron sword, chainmail, poison spikes, potato cannons |
 | 2-15 | ×1.63 | ×1.175 | ×1.140 | 5 | |
-| 5-00 | ×2.00 | ×1.400 | ×1.320 | 5 | diamond, Rare/Epic affixes, crossbow turrets, gun turret, Cannon battery |
+| 5-00 | ×2.00 | ×1.400 | ×1.320 | 5 | diamond, Rare/Epic affixes, crossbow turrets, cannons, a revolver |
 | 5-15 | ×2.60 | ×1.475 | ×1.380 | 8 | |
-| 10-00 | ×3.25 | ×1.900 | ×1.720 | 10 | netherite, Legendary/Mythic, chemical turret |
+| 10-00 | ×3.25 | ×1.900 | ×1.720 | 10 | netherite, Legendary/Mythic, gun and chemical turrets |
 | 10-15 | ×4.23 | ×1.975 | ×1.780 | 13 | |
 
 | | |
