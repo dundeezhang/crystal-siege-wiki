@@ -38,7 +38,7 @@ Boss: the Siege Ram.
 
 Boss: Krampus.
 
-- **Threats:** hounds that hunt players rather than the crystal, defusers that disarm traps and mines, phantoms, bruisers, Door Knights that soak half the damage aimed at mobs near them, termites.
+- **Threats:** hounds that hunt players rather than the crystal, defusers that disarm traps and spikes, phantoms, bruisers, Door Knights that soak half the damage aimed at mobs near them, termites.
 - **Crystal HP:** about 1,000.
 - **Gear:** iron, now 40% Rare with a few Epic pieces. Shields help against the hounds.
 - **Kits by now:** your Tier 1–2 spikes, cactus and Potato cannons. Possibly a Crossbow turret, a cannon or Harming spikes (from Tier 3).

@@ -97,7 +97,7 @@ In a test with the crystal inside an obsidian ring with one weak spot on the far
 | witch | minecraft:witch | Support (ranged) | 1 (5) | 4 | Every 8 s gives mobs within 8 blocks Strength and Speed for 10 s |
 | aquifer | minecraft:drowned | Support | 2 | 3 | Puts out fire within 8, turns lava within 5 into cobblestone, unlits campfires; when stuck at a wall, a water column to swim up |
 | door_knight | born_in_chaos_v1:door_knight (2× HP) | Support | 3 | 5 | **Taunt**: takes half the damage aimed at any non-Support mob within 6 blocks (witches, medics and other taunters aren't covered) |
-| defuser | born_in_chaos_v1:zombie_fisherman | Support | 3 | 4 | Removes **2** traps, mines, spikes, cobwebs, cactus, magma or TNT within **8** blocks every **1 s** (an Elite removes 4) |
+| defuser | born_in_chaos_v1:zombie_fisherman | Support | 3 | 4 | Removes **2** traps, spikes, spring launchers, cobwebs, cactus, magma or TNT within **8** blocks every **1 s** (an Elite removes 4) |
 | roper | minecraft:pillager | Support (ranged) | 3 | 4 | **Rope**: once, when a wall 4–20 blocks ahead stands between it and the crystal, fires a rope to the top; mobs within 12 blocks still outside walk to it and climb over (a mob on the rope climbs to the top unless it's knocked off or the rope above it is cut; one stuck under the top lets go after 20 s and looks for another way in; the rope stays until broken), then it shoots ordinary bolts. Not in campaign waves (except as a jockey rider); Chud Nights and Gate Pearl waves |
 | provoker | illagerinvasion:provoker | Support (ranged) | 4 | 5 | Buffs like the witch |
 | medic | raided:necromancer | Support (ranged) | 4 | 5 | Every 5 s heals mobs within 8 for 4 + 5% |
