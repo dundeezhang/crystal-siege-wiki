@@ -2,6 +2,109 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.11.0",
+      "title": "Server build 0.11.0",
+      "date": "2026-12-07",
+      "summary": [
+        "**Loot bag update, part 1.** Server-only update: **client pack 0.5.0** is still the right pack, so there's nothing to download. Bags are simpler now: vanilla gear with Apotheosis rarities, four weapon kits, new defense kits by tier, one food per bag and more basic blocks."
+      ],
+      "sections": [
+        {
+          "title": "Loot bags",
+          "items": [
+            "**No more Apotheosis items in bags:** no gems, sigils, gem dust, mysterious scrap, timeworn fabric, luminous shards, arcane sands, godforged pearls, echo shards, and no Apotheosis or Apothic tables.",
+            "**Bag gear is vanilla weapons and armour only,** still with Apotheosis affixes and rarities. Modded gear (Cataclysm, Born in Chaos) no longer drops.",
+            "**Vanilla enchanting from Tier 3:** bottles o' enchanting, enchanted books, lapis, bookshelves and enchanting tables.",
+            "**More basics:** more iron, coal, cobblestone and oak logs per bag, and **sand** is new.",
+            "**Tier gates:** Tiers 1–2 have no lapis, bottles, books, accessories or waystones. Gate Pearls and Fill Balls start at Tier 2; ender pearls, enchanting tables and bookshelves at Tier 3. Soul sand now starts at Tier 2 (it was Tier 3).",
+            "**Spring launchers** are a separate small chance in every bag, at every tier. Defusers can take them apart.",
+            {
+              "text": "**Ammo, by tier:**",
+              "items": [
+                "Arrows Tier 1–5. From Tier 6, arrows come only from traders or crafting.",
+                "TNT Tier 2–10; gunpowder and cannonballs Tier 3–8.",
+                "Bombs and blue bombs Tier 4–10 (they're ammo drops now, not kits).",
+                "Casull and armor-piercing rounds Tier 5–10, buckshot Tier 6–10, high-explosive rounds Tier 7–10.",
+                "Barrels of ethanol Tier 7–10, barrels of biodiesel Tier 8–10, graphite electrodes (railgun ammo) Tier 9–10.",
+                "Fireworks, fire charges and spectral arrows are out."
+              ]
+            },
+            "The loot sheet on [Loot bags](loot-bags.md#whats-inside) is still the 0.10.0 sheet, so it doesn't show these changes yet."
+          ]
+        },
+        {
+          "title": "Weapons",
+          "items": [
+            "**Only four weapon kits now:** the **Revolver** from Tier 5 (with Casull rounds), the **Heavy Plated Shield** from Tier 6, the **Chemical Thrower** from Tier 7 (full of ethanol, plus a barrel of ethanol) and the **Railgun** from Tier 8 (charged, with 10 iron rods, a Charging Station and a generator).",
+            "**Every Cataclysm weapon is gone from bags.**",
+            "**Spent cartridges are deleted automatically:** empty casings and shells from the revolver and gun turrets disappear from inventories, from the ground, and from gun turrets near players or the crystal."
+          ]
+        },
+        {
+          "title": "Defense kits",
+          "items": [
+            {
+              "text": "**The kits and the tiers they drop at:**",
+              "items": [
+                "**Cactus**, Tier 1–2: cactus and sand.",
+                "**Potato cannon**, Tier 1–2: turret base, turret, potatoes and a generator.",
+                "**Crossbow turret**, Tier 3–4: base, turret, bolts and a generator.",
+                "**Spikes**, 8 spikes and 8 big dripleaf each: **bamboo spikes** at every tier, **poison spikes** from Tier 2, **harming spikes** from Tier 3.",
+                "**Cannon**, Tier 3–7: a cannon, 16 cannonballs and 16 gunpowder.",
+                "**Gun turret**, Tier 6–10: an IE gun turret, Casull rounds, a generator and a lever.",
+                "**Chemical turret**, Tier 7–10: an IE chemical turret, a barrel of ethanol, a fluid pipe, a generator and a lever."
+              ]
+            },
+            "**IE turrets fire only while they get a redstone signal**, which is why their kits come with a lever. A chemical turret you place has **ignite already switched on**.",
+            "**The generator** (Open Modular Turrets) burns furnace fuel and powers the turret bases and IE turrets next to it. It only comes from bags; it can't be crafted. The Railgun's Charging Station takes power only from its back.",
+            "**These kits are gone:** Dispenser trap, Disposable turret, TNT trap, Slowing floor, Bombs, Blue bombs, Lava trap, Turret pair and Cannon battery. Bombs and blue bombs now drop as ammo."
+          ]
+        },
+        {
+          "title": "Food",
+          "items": [
+            "**Every bag has exactly one food:** bread at Tiers 1–3, cooked steak at Tiers 4–6, golden carrots at Tiers 7–10.",
+            "**Golden apples** are an extra chance from Tier 4, better at higher tiers and in better bags. **Enchanted golden apples** are a small extra chance from Tier 7."
+          ]
+        },
+        {
+          "title": "Building and blocks",
+          "items": [
+            "**IE concrete is now vanilla white concrete** everywhere: in bags, Blueprints and Fill Balls. Old concrete Blueprints and Fill Balls still work.",
+            "**White concrete is softer than deepslate bricks,** which are now the second-strongest material after obsidian. Concrete you already built gets softer too.",
+            "**In bags, concrete starts at Tier 3 and deepslate bricks at Tier 4.**",
+            "**Fill Balls fill a hole from the bottom up,** at most 32 blocks, and stop at the surface. On flat ground they still place 16 blocks in one layer. They never use blocks from your inventory."
+          ]
+        },
+        {
+          "title": "Traders",
+          "items": [
+            "**Trader and Keeper Eggs come with a bed** of a random colour.",
+            "**A trader claims the nearest free bed within 8 blocks** and stays within 4 blocks of it. It sometimes tries to slip away, but never strays far from its bed.",
+            "**It sleeps during Chud Nights and campaign waves,** and wakes for 10 s if a mob hits it. Breaking its bed frees it.",
+            "**Traders without a bed** keep the old rule (they walk back if they stray more than 16 blocks) and also try to slip away now and then."
+          ]
+        },
+        {
+          "title": "Removed",
+          "items": [
+            {
+              "text": "**Gone from bags at every tier:**",
+              "items": [
+                "Oak planks, ladders, chests, torches, oak fences, oak doors, iron bars, iron doors, blocks of iron.",
+                "Copper, aluminium, silver, nickel, steel, constantan, electrum and netherite ingots; coal coke, hemp fiber, treated wood, wire coils, mechanical components.",
+                "Lead, rope, flax, feathers, spider eyes, ink sacs, glowstone dust, blaze powder, phantom membranes, ghast tears.",
+                "Pistons, sticky pistons, repeaters, tripwire hooks, hoppers, dispensers, observers, campfires, water buckets.",
+                "Furnaces, stonecutters, grindstones, smithing tables, anvils, crafting tables.",
+                "Every Traveler's Backpack item and upgrade, every Apotheosis item and table, and the enchantment library."
+              ]
+            },
+            "**The turret limit stays off:** every turret between the crystal and the red spawn ring fires."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.10.0",
       "title": "Server build 0.10.0",
       "date": "2026-12-07",

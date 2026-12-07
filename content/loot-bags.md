@@ -16,48 +16,83 @@ Failing a night or wave voids its pot (Wave Bags and the pot's Goon Bags; after 
 
 ## Tiers
 
-Every bag has a **tier**, the number of your **level** (the next campaign wave): level 1 gives Tier 1 bags; after the first campaign wave, Chud Nights give Tier 2. A campaign wave's reward bags (Boss Bags, Wave Bags and the pot's Goon Bags) are that wave's tier (wave 1 = Tier 1), even when an operator starts another level's wave with `/wave`; bags that drop from kills during it use your level's tier. **All bags of a tier share one loot pool**; a better kind or a higher tier only shifts the odds toward stronger entries. Each entry has a first tier (obsidian from Tier 5, netherite ingots from 8) and a power; entries above the bag's luck (tier + 0 Goon, +1 Wave, +3 Elite or Boss) get 55% rarer per step.
+Every bag has a **tier**, the number of your **level** (the next campaign wave): level 1 gives Tier 1 bags; after the first campaign wave, Chud Nights give Tier 2. A campaign wave's reward bags (Boss Bags, Wave Bags and the pot's Goon Bags) are that wave's tier (wave 1 = Tier 1), even when an operator starts another level's wave with `/wave`; bags that drop from kills during it use your level's tier. **All bags of a tier share one loot pool**; a better kind or a higher tier only shifts the odds toward stronger entries. Each entry has a first tier (obsidian from Tier 5, the Railgun from 8) and a power; entries above the bag's luck (tier + 0 Goon, +1 Wave, +3 Elite or Boss) get 55% rarer per step.
 
 ## What's inside
 
-**Download every drop:** the full loot sheet lists every item each bag kind can give at every tier, with its chance per bag opened: [spreadsheet (.xlsx)](/downloads/crystalsiege-loot-0.10.0.xlsx), one sheet per bag kind with filters, or [CSV](/downloads/crystalsiege-loot-0.10.0.csv). It's generated from the game code for server build 0.10.0.
+**Download every drop:** the loot sheet lists every item each bag kind can give at every tier, with its chance per bag opened: [spreadsheet (.xlsx)](/downloads/crystalsiege-loot-0.10.0.xlsx), one sheet per bag kind with filters, or [CSV](/downloads/crystalsiege-loot-0.10.0.csv). This is still the **0.10.0 sheet**: it was generated for server build 0.10.0 and doesn't show the 0.11.0 bag changes below yet.
 
 | | Goon | Wave | Elite | Boss |
 |---|---|---|---|---|
-| Food | 1 roll | 1 | 1 | 1 |
+| Food | exactly 1 | 1 | 1 | 1 |
 | Supply rolls | 3 | 5 | 7 | 9 |
 | Amounts | ×1 | ×1.5 | ×2 | ×3 (all +6% per tier above 1) |
-| Gear | 15%: 1 piece | 60%: 1 piece | 1 piece: **5% Mythic, 50% Legendary**, else up to Epic; 30% a 2nd piece | **1 Legendary**, **20% a Mythic**, + 1 piece up to Epic |
+| Gear (vanilla weapons and armour) | 15%: 1 piece | 60%: 1 piece | 1 piece: **5% Mythic, 50% Legendary**, else up to Epic; 30% a 2nd piece | **1 Legendary**, **20% a Mythic**, + 1 piece up to Epic |
 | Defense kit | 10% | 25% | 50% | 80% |
-| Apotheosis gem | 3% | 12% | 35% | 70% |
-| Extra enchanting roll | 5% | 15% | 30% | 50% |
-| Accessory (Artifacts, Relics) | 2% | 8% | 25% | 50% |
-| **Egg** (Trader Egg 65%, Keeper Egg 35%) | 1.5% | 4% | 8% | 15% |
-| **Fill Balls** (dirt, 8–16) | 15% | 30% | 40% | 50% |
+| Extra enchanting roll (from Tier 3) | 5% | 15% | 30% | 50% |
+| Accessory (Artifacts, Relics; from Tier 3) | 2% | 8% | 25% | 50% |
+| **Egg** (Trader Egg 65%, Keeper Egg 35%; comes with a bed) | 1.5% | 4% | 8% | 15% |
+| **Fill Balls** (dirt, 8–16; from Tier 2) | 15% | 30% | 40% | 50% |
 | **Blueprint** | 5% | 15% | 25% | 35% |
-| **Gate Pearl** | 3% | 8% | 15% | 20% |
-| Waystone | 2% | 6% | 12% | 15% |
+| **Gate Pearl** (from Tier 2) | 3% | 8% | 15% | 20% |
+| Waystone (from Tier 3) | 2% | 6% | 12% | 15% |
 
-**Supply categories** (each roll picks one): building 27% (wall blocks: dirt, oak logs and planks, cobblestone, stone bricks from Tier 2, deepslate bricks from 3, IE concrete from 4, obsidian from 5; plus glass, torches, ladders, chests, oak doors and fences, and from Tier 2 iron bars and iron doors; stone, sand, gravel, blackstone bricks, crying obsidian and leaded concrete are gone), metals 18%, mod parts 10%, mob drops 9%, ammo 10%, enchanting 10% (books, lapis, XP bottles and the like; no Iron's Spells items), **traps** 11% (dispensers, pistons, sticky pistons, observers, redstone, repeaters, tripwire hooks, pointed dripstone, cactus (with a little more sand than cactus, so you can place it), big dripleaf, campfires, cobwebs, magma, soul sand, lava and water buckets, hoppers, TNT), **workstations** 2% (crafting table, furnace, stonecutter, grindstone, smithing table, anvil, enchanting table, bookshelves, Apotheosis gem cutting, salvaging, reforging and augmenting tables, library, netherite upgrade template), **backpacks** 2% (the leather Traveler's Backpack, and its upgrades, the better ones rarer: crafting, furnace, smoker, stonecutter, tanks, anvil, pickup, refill, void, feeding, magnet, then iron, gold, diamond and netherite tier upgrades). No farming: seeds and animals are gone.
+**Food:** every bag has exactly one food: **bread** at Tiers 1–3, **cooked steak** at 4–6, **golden carrots** at 7–10. On top of that, **golden apples** are an extra chance from Tier 4 (better at higher tiers and in better bags), and **enchanted golden apples** a small extra chance from Tier 7.
 
-**Defense kits** contain everything to use them at once (the first tier each can appear at is in brackets):
+**Supplies** (each roll picks one):
 
-- **Tier 1:** **bamboo spikes** ×8, **poison spikes** ×6, a **dispenser trap** (2 dispensers, 48 arrows, tripwire hooks, string, redstone, a lever), a **TNT trap** (2 TNT, 2 tripwire hooks, string), 6 **bombs**, a **Disposable turret** with 64 cobblestone.
-- **Tier 2:** **harming spikes** ×4, a **Slowing floor** (16 soul sand, 6 cobwebs), 4 **Blue bombs**, a **cannon** with 16 cannonballs and 16 gunpowder.
-- **Tier 3:** a **Potato cannon** with 64 potatoes, a **Lava trap** (2 dispensers, 2 lava buckets, tripwire hooks, string and an empty bucket to take the lava back).
-- **Tier 4:** a **Crossbow turret** with 48 bolts, a **Turret pair** (2 crossbow turrets, 96 bolts).
-- **Tier 5:** an **IE gun turret** with a Creative Accumulator, Engineer's Hammer, screwdriver, lever and 48 bullets, a **Cannon battery** (2 cannons, 32 cannonballs, 32 gunpowder).
-- **Tier 7:** a **chemical turret** with power kit and 3 buckets of biodiesel.
+- **Building:** dirt, oak logs, cobblestone, sand, glass, stone bricks from Tier 2, **white concrete** from Tier 3, deepslate bricks from Tier 4, obsidian from Tier 5. Bags give more iron, coal, cobblestone and oak logs than before.
+- **Metals and mob drops:** more iron and coal than before. No modded ingots or parts (see the list below).
+- **Enchanting**, from Tier 3 only: bottles o' enchanting, enchanted books, lapis, bookshelves and enchanting tables. Ender pearls also start at Tier 3. No Iron's Spells items.
+- **Traps:** redstone, pointed dripstone, cactus (with sand to place it on), big dripleaf, cobwebs, magma, soul sand (from Tier 2), lava buckets, TNT (from Tier 2).
+- **Ammo** (see below).
+- **Spring launchers** are a separate small chance in every bag, at every tier. Defusers can take them apart.
+- No farming: seeds and animals are gone.
 
-Turrets are explained in [Turrets](defenses.md#turrets), spikes and traps in [Defenses](defenses.md#bamboo-spikes). The chat explains the setup when you get one.
+**No longer in bags at any tier:** oak planks, ladders, chests, torches, oak fences and doors, iron bars and doors, blocks of iron; copper, aluminium, silver, nickel, steel, constantan, electrum and netherite ingots; coal coke, hemp fiber, treated wood, wire coils, mechanical components; lead, rope, flax, feathers, spider eyes, ink sacs, glowstone dust, blaze powder, phantom membranes, ghast tears; pistons, sticky pistons, repeaters, tripwire hooks, hoppers, dispensers, observers, campfires, water buckets; furnaces, stonecutters, grindstones, smithing tables, anvils, crafting tables; every Traveler's Backpack item and upgrade; every Apotheosis item and table (gems, sigils, gem dust, salvage materials) and the enchantment library. Modded gear (Cataclysm, Born in Chaos) no longer drops either.
+
+**Ammo, by tier:**
+
+| Ammo | Tiers |
+|---|---|
+| Arrows | 1–5 (from Tier 6, only from traders or crafting) |
+| TNT | 2–10 |
+| Gunpowder, cannonballs | 3–8 |
+| Bombs, blue bombs | 4–10 |
+| Casull and armor-piercing rounds | 5–10 |
+| Buckshot | 6–10 |
+| High-explosive rounds | 7–10 |
+| Barrels of ethanol | 7–10 |
+| Barrels of biodiesel | 8–10 |
+| Graphite electrodes (railgun ammo) | 9–10 |
+
+Fireworks, fire charges and spectral arrows don't drop.
+
+**Defense kits** contain everything to use them at once. Each drops only in its tier range:
+
+| Kit | Tiers | What's in it |
+|---|---|---|
+| **Cactus** | 1–2 | cactus and sand |
+| **Potato cannon** | 1–2 | turret base, turret, potatoes, a generator |
+| **Bamboo spikes** | every tier | 8 spikes, 8 big dripleaf |
+| **Poison spikes** | 2–10 | 8 spikes, 8 big dripleaf |
+| **Harming spikes** | 3–10 | 8 spikes, 8 big dripleaf |
+| **Crossbow turret** | 3–4 | turret base, turret, bolts, a generator |
+| **Cannon** | 3–7 | a cannon, 16 cannonballs, 16 gunpowder |
+| **Gun turret** | 6–10 | an IE gun turret, Casull rounds, a generator, a lever |
+| **Chemical turret** | 7–10 | an IE chemical turret, a barrel of ethanol, a fluid pipe, a generator, a lever |
+
+The Dispenser trap, Disposable turret, TNT trap, Slowing floor, Bombs, Blue bombs, Lava trap, Turret pair and Cannon battery kits are gone; bombs and blue bombs now drop as ammo instead.
+
+Turrets and the generator are explained in [Turrets](defenses.md#turrets), spikes and traps in [Defenses](defenses.md#bamboo-spikes). The chat explains the setup when you get one.
 
 ## Building items
 
-**Fill Balls** are throwable snowballs filled with **dirt**. Throw one into a crater, miner hole or tunnel and it fills up to **16** open spots where it lands (air, plants, snow, water or lava), lowest first, within 3 blocks sideways and never above the impact. It never replaces your blocks or touches the crystal zone or the red spawn ring. A ball that finds nothing to fill drops back as an item.
+**Fill Balls** are throwable snowballs filled with **dirt**. Throw one into a crater, miner hole or tunnel and it fills the hole **from the bottom up**, at most **32** blocks, and stops at the surface. On flat ground it places 16 blocks in one layer. It fills open spots (air, plants, snow, water or lava), never replaces your blocks, never uses blocks from your inventory, and never touches the crystal zone or the red spawn ring. A ball that finds nothing to fill drops back as an item.
 
 - **Daytime only:** at night the throw is refused and you keep the ball (one that lands after dark drops back).
-- They come 8–16 per pack.
-- Bags only give dirt balls. Balls of other materials (oak, cobblestone, stone bricks, deepslate bricks, concrete, obsidian) no longer drop, but ones you already have still work.
+- They come 8–16 per pack, from Tier 2.
+- Bags only give dirt balls. Balls of other materials (oak, cobblestone, stone bricks, deepslate bricks, concrete, obsidian) no longer drop, but ones you already have still work. Concrete balls now place white concrete.
 
 **Blueprints** place a whole prebuilt in one click, with every block included. Hold one to see a particle outline of the build where you're looking (white = placed, red = blocked); right-click a block to build it **in front of you, facing the way you're looking**. It works any time, day or night, even on top of mobs. It only fills air, plants, snow and fluids, never your blocks, bedrock or the crystal zone, and skips any blocks that fall in the red spawn ring. It needs **at least half its blocks to fit**, otherwise it refuses and you keep it.
 
@@ -71,7 +106,7 @@ Turrets are explained in [Turrets](defenses.md#turrets), spikes and traps in [De
 
 The **Outpost, Bastion and Keep** are gone: those blueprints, and old **Thick Wall** ones, now build a **Big Wall**. The **Gate Wall** no longer drops; ones you already have still build it.
 
-**Materials follow the level.** Every design comes in every material, built from that material's main block. A material gets rarer as it nears its last level; obsidian starts rare at level 5. The same odds apply to every bag kind (share of blueprints, %):
+**Materials follow the level.** Every design comes in every material, built from that material's main block (concrete Blueprints build **white concrete**, old ones included). A material gets rarer as it nears its last level; obsidian starts rare at level 5. The same odds apply to every bag kind (share of blueprints, %):
 
 | Level | Oak | Cobblestone | Stone bricks | Deepslate bricks | Concrete | Obsidian |
 |---|---|---|---|---|---|---|
@@ -133,7 +168,8 @@ Wave Bags (gear 60% of the time) by tier; Goon Bags roll like a Wave Bag one tie
 
 - **Team Emeralds** are shared by everyone (sidebar). Earned: surviving a Chud Night (10 + 4 × level, doubled on a blood moon), winning a campaign wave (40 + 40 × wave), killing a Merchant (a fixed 10 + 4 × level). Any emerald that lands in your inventory (an emerald block counts 9) is removed and added to the balance 1:1.
 - **Trader Eggs** all look the same. Right-click a block to place a trader: a villager with **1 to 8 random trades** from the pool of the tier when you place it (its trades never change), rarer goods less often, prices ±20%. Trades cost Team Emeralds; every purchase is announced ("X exchanged 12 Team Emeralds for 12× Iron Ingot"). Stock refills every morning after a Chud Night (survived or failed) and after every campaign wave you win.
-- Traders get a **random name** and **wander** like villagers near where you placed them (one that strays more than 16 blocks walks back). They can't be picked up or hurt by players, but **mobs can kill them**: siege mobs turn on them when close, like they do on players, Hunters go after them within 32 blocks, and **Vexes hunt them through walls**.
+- **Beds:** every Trader and Keeper Egg comes with a **bed** of a random colour. A trader claims the **nearest free bed within 8 blocks** and stays within **4 blocks** of it. It sometimes tries to slip away, but never strays far from its bed. It **sleeps during Chud Nights and campaign waves**, and wakes for 10 s if a mob hits it. Breaking its bed frees it. A trader without a bed keeps the old rule (one that strays more than 16 blocks walks back) and also tries to slip away now and then.
+- Traders get a **random name** and wander like villagers near their bed. They can't be picked up or hurt by players, but **mobs can kill them**: siege mobs turn on them when close, like they do on players, Hunters go after them within 32 blocks, and **Vexes hunt them through walls**.
 - **Keeper Eggs** place a **Crystal Keeper**, who sells crystal max HP (see [Crystal](crystal.md#crystal-keeper)).
 
 | Every trade (price in Team Emeralds), grouped by how often it shows up | |

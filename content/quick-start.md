@@ -5,7 +5,7 @@
   1. **Day:** build your base and open loot bags. When you're ready, right-click the crystal and press **Skip day** to start a vote (at least half the players and at least 2 accepts; alone, your vote is enough): chuds arrive 5 seconds later.
   2. **Night:** a **Chud Night**. Mobs stream from the red spawn ring at the crystal until dawn. Survive it for the pot (bags by kills) and Team Emeralds; difficulty rises one step (it reads level-steps, e.g. 3-07). Fail and it's morning at once, the crystal loses 20% of its max HP and comes back at 30%, and difficulty drops a step. One night in twenty is a **blood moon**.
   3. **Campaign wave:** start it from the crystal menu whenever the crystal isn't under attack (everyone must vote yes), or it's forced after 15 Chud Nights (chat warns you when 3 are left). Ten handcrafted waves, each with a boss. A **level** is one campaign wave and the Chud Nights before it; winning moves you to the next level: better bags, a wider spawn ring.
-- **Loot bags are the only viable source of materials after the start:** blocks, metals, mod parts, mob drops, ammo, traps, workstations, backpacks, defenses, gear, Fill Balls, Blueprints and Gate Pearls (see Loot bags). Mobs drop nothing.
+- **Loot bags are the only viable source of materials after the start:** blocks, metals, food (one per bag), ammo, traps, defense kits, a few weapons, vanilla gear with Apotheosis rarities, enchanting (from Tier 3), Fill Balls, Blueprints and Gate Pearls (from Tier 2) (see [Loot bags](loot-bags.md)). Mobs drop nothing.
 - **Grow the crystal:** a **Crystal Keeper** (from a Keeper Egg) sells max HP for Team Emeralds. Later levels hit much harder, so aim for about 10,000 max HP by wave 10.
 - **Team Emeralds** are one shared balance for the whole team, spent at Traders and Crystal Keepers.
 - **Sidebar**, top to bottom:
@@ -22,5 +22,5 @@
 - Don't build in the **red ring**: mobs spawn there and nobody can place or break blocks inside it (a refused block stays in your hand; Blueprints skip it and Fill Balls never fill it). Build inside it (your base) or beyond it.
 - Mobs head for the crystal but turn on you if you hit them close up or walk right next to them (see [Mobs](mobs.md)).
 - Kill **Merchants**, **Jammers** and **Hexers** fast: they drain emeralds, make your turrets cut out or cast spells at you, and hide in the ring behind other lurkers.
-- Keep **Traders and Keepers** away from the walls, and kill **Vexes** first: they fly through walls to reach them.
+- Keep **Traders and Keepers** away from the walls, and kill **Vexes** first: they fly through walls to reach them. Their eggs come with a bed: place it where you want them, since a trader stays within 4 blocks of its bed and sleeps through Chud Nights and campaign waves.
 - Patch holes during the day with **Fill Balls**, and use **Blueprints** for instant walls, floors, pillboxes and towers.
