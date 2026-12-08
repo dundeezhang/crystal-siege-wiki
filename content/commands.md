@@ -19,7 +19,7 @@
 |---|---|
 | `/start game [again]` (old name: `/startgame`) | Start (or restart) the game: crystal at 0,0 on the bedrock pyramid, clears trees in the zone, survival for everyone, Level 1 (first Chud Night in 5 minutes), emeralds 0. On Peaceful it warns you: Peaceful removes every siege mob |
 | `/start game reset`, then `/start game reset confirm` | A new game on a fresh world: the first command lists what goes (every build, chest, inventory, ender chest and advancement, the crystal, Team Emeralds and all progress) and what stays (whitelist, operators, settings, mods, seed and gamerules); confirm within 60 s. Everyone is disconnected, the old world is archived on the server (never deleted), and the server is back in about 2 minutes with the game started at Level 1 on the same seed |
-| `/cs spawn <mob> [count] [elite]` | Test mobs with the real AI, aggro rules and abilities. Use the names from the [mob list](mobs.md#every-mob); add `elite` for an Elite. Test mobs earn nothing. There's no difficulty argument: mobs have fixed stats |
+| `/cs spawn <mob> [count] [elite]` | Test mobs with the real AI, aggro rules and abilities. Use the names from the [mob list](mobs.md#every-mob); add `elite` for an Elite. Test mobs earn nothing. There's no difficulty argument: non-boss mobs have fixed stats (whether bosses do too is unverified, see [Bosses](mobs.md#bosses)) |
 | `/cs mobs [class]` | Lists every mob name by class |
 | `/cs book` | The debug book: a page per class, each mob with links to spawn one, five, or one Elite (`/cs spawn <mob> 1`, `5` or `1 elite`); tools on the last page |
 | `/cs clear` | Removes chud and test mobs |
@@ -59,4 +59,4 @@
 /cs spawn dead_king 1
 ```
 
-Replace the name with any mob from the [Mobs](mobs.md#every-mob) tables and the count with up to 30. Mobs have fixed stats, so there's no difficulty to pick. The debug book (`/cs book`) gives clickable links for every mob at once. Bosses have no Elite form.
+Replace the name with any mob from the [Mobs](mobs.md#every-mob) tables and the count with up to 30. There's no difficulty to pick: non-boss mobs have fixed stats (whether bosses do too is unverified). The debug book (`/cs book`) gives clickable links for every mob at once. Bosses have no Elite form.

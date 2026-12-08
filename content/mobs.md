@@ -163,7 +163,7 @@ From the level shown, the new mob takes the old one's place in the roster: the o
 - **Miners no longer in the pool:** `termite` and `kobolediator`.
 - **Bridge egg:** removed in 0.12.1. Builders only pillar and bridge now.
 
-The pool is what Chud Nights, gates and campaign waves send at each level.
+The pool is what Chud Nights and gates send at each level. Campaign waves are handcrafted, and whether their lineups follow the same pool is unverified ([Waves](waves.md) still lists a Kobolediator in wave 7).
 
 ## Bosses
 

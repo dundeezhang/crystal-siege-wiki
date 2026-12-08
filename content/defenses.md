@@ -2,7 +2,7 @@
 
 In the real game these come from loot bags (see [Loot bags](loot-bags.md)). **Defense kits** in bags contain everything needed to use the defense at once, except fuel for the generator (use coal from bags or other furnace fuel): a gun turret comes with Casull rounds, a generator and a lever; a cannon with cannonballs and gunpowder. Open Modular Turret kit bases come charged for about one night, so they shoot before you fuel anything. The full list of kits and their tiers is on [Loot bags](loot-bags.md#whats-inside). Operators can still use `/kit defenses` to test (Open Modular Turrets aren't in it). Creative players are immune to damage, so test in survival.
 
-**Watch for Jammers** (see [Mobs](mobs.md)): while one is alive, IE turrets, Open Modular Turrets, pistons, dispensers and droppers cut out at random (25% of the time with one, more with several). **Defusers** head for the crystal and take apart any trap or input device that comes within 2 blocks of them on the way (one a second), and **Aquifers** put out fire and turn lava into cobblestone.
+**Watch for Jammers** (see [Mobs](mobs.md)): while one is alive, IE turrets, Open Modular Turrets, pistons, dispensers and droppers cut out at random (25% of the time with one, more with several). **Defusers** head for the crystal and take apart any trap or input device that comes within 2 blocks of them on the way (one a second; they give up on one they can't reach in 5 s), and **Aquifers** put out fire and turn lava into cobblestone.
 
 ## Siege hardness
 
@@ -29,7 +29,7 @@ Other blocks:
 
 **Explosions** work like vanilla mob explosions for ordinary blocks: most are deleted and some drop as items. Mob blasts and your own explosives (TNT, bombs, cannons, IE high-explosive cartridges) **always break blocks**, whatever the server's mob griefing setting. **Fire goes out like normal fire** after a few seconds (it never burns forever). **Defense blocks from bag kits always drop** when a blast destroys them: IE gun and chemical turrets, Supplementaries cannons, bamboo spikes, and Open Modular Turrets bases and turrets. Pick them up quickly: items on the ground are destroyed by the next explosion, fire or lava. **Loot bags on the ground can't be destroyed and never despawn.**
 
-**Builders cover your hazards:** builders, plunderers and engineers drop cobblestone over lava, fire, lit campfires and 3+ block drops on their path, so a lava moat or pit stops them only until their 32 blocks (64 for an Elite) run out.
+**Builders cover your hazards:** builders, plunderers and engineers drop cobblestone over lava, fire, lit campfires and 3+ block drops on their path while their 32 blocks (64 for an Elite) last, so a lava moat or pit only stops a builder that has used up its blocks.
 
 **Repairs:** Fill Balls patch craters and tunnels during the day, and Blueprints drop a finished wall or tower in one click (see [Loot bags](loot-bags.md#building-items)).
 
