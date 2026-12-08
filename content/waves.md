@@ -3,7 +3,7 @@ One handcrafted wave per level, each ending with a boss. A wave starts from the 
 - **Groups** arrive on a schedule. Five seconds before each, a raid horn and a portal cloud mark where in the ring it will appear, and the Commander names notable groups and their compass direction.
 - **Difficulty:** campaign wave n plays at **n-05** (wave 1 at 1-05, wave 10 at 10-05) on the same curve as Chud Nights (see [Chud Nights](chud-nights.md)). Since 0.12.0 every non-boss mob has fixed health and damage, so the difficulty no longer makes wave mobs stronger (whether boss stats are fixed too is unverified, see [Bosses](mobs.md#bosses)); later waves are harder through their mobs and numbers. Elite and jockey chances follow the wave's tier: 1% per tier (10% at wave 10).
 - **Cap:** at most 100 wave mobs alive; the rest queue.
-- **Enemies left** on the sidebar counts the mobs alive plus the ones still to come.
+- **Enemies left** on the sidebar counts the mobs alive plus the ones still to come. Summons (maggots a mob leaves behind, split skeletons, Elite Goon copies) don't count.
 - **The title** shows "Campaign Wave N" and the wave's name; the full brief is in chat.
 - **Stragglers** glow two minutes after the last group spawns.
 - **Bosses** show a health bar under the crystal's.
@@ -17,7 +17,7 @@ One handcrafted wave per level, each ending with a boss. A wave starts from the 
 | # | Wave | Boss | Enemies | What's new |
 |---|---|---|---|---|
 | 1 | First Contact | Sir Pumpkinhead (160 HP, teleports) | 74 | Miners, creepers, maggot swarm, two snipers, witches |
-| 2 | Diggers and Rams | The Siege Ram (300 HP ravager that wrecks walls) | 94 | Builders with bridge eggs, aquifers, a Merchant, a Wall Wrecker |
+| 2 | Diggers and Rams | The Siege Ram (300 HP ravager that wrecks walls) | 94 | Builders that pillar and bridge, aquifers, a Merchant, a Wall Wrecker |
 | 3 | Frost and Fang | Krampus (250 HP) | 92 | Hunters (hounds, endermen), phantoms, defusers, Door Knight taunters |
 | 4 | Iron Tide | The Invoker (250 HP, magic-immune, projectile shield) | 91 | The first **Jammer**, medics, provokers, demomen, savagers |
 | 5 | The Monstrosity | Netherite Monstrosity (600 HP, fair telegraphed slam) | 128 | Ghasts, inquisitors, engineers |

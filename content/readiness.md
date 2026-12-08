@@ -27,7 +27,7 @@ Boss: Sir Pumpkinhead.
 
 Boss: the Siege Ram.
 
-- **Threats:** 6 miners, builders that throw bridges, aquifers that put out fire and lava, vindicators, a Wall Wrecker and the Siege Ram. A Merchant drains your Team Emeralds.
+- **Threats:** 6 miners, builders that pillar up walls and bridge gaps, aquifers that put out fire and lava, vindicators, a Wall Wrecker and the Siege Ram. A Merchant drains your Team Emeralds.
 - **Crystal HP:** about 700.
 - **Gear:** iron sword, chainmail to iron armour, mostly Uncommon with a quarter Rare.
 - **Kits by now:** more bamboo spikes, cactus and Potato cannons, maybe Poison spikes (from Tier 2).

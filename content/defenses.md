@@ -2,7 +2,7 @@
 
 In the real game these come from loot bags (see [Loot bags](loot-bags.md)). **Defense kits** in bags contain everything needed to use the defense at once, except fuel for the generator (use coal from bags or other furnace fuel): a gun turret comes with Casull rounds, a generator and a lever; a cannon with cannonballs and gunpowder. Open Modular Turret kit bases come charged for about one night, so they shoot before you fuel anything. The full list of kits and their tiers is on [Loot bags](loot-bags.md#whats-inside). Operators can still use `/kit defenses` to test (Open Modular Turrets aren't in it). Creative players are immune to damage, so test in survival.
 
-**Watch for Jammers** (see [Mobs](mobs.md)): while one is alive, IE turrets, Open Modular Turrets, pistons, dispensers and droppers cut out at random (25% of the time with one, more with several). **Defusers** walk to the nearest trap or input device within 8 blocks and take one apart every second once they're right next to it, and **Aquifers** put out fire and turn lava into cobblestone.
+**Watch for Jammers** (see [Mobs](mobs.md)): while one is alive, IE turrets, Open Modular Turrets, pistons, dispensers and droppers cut out at random (25% of the time with one, more with several). **Defusers** head for the crystal and take apart any trap or input device that comes within 2 blocks of them on the way (one a second), and **Aquifers** put out fire and turn lava into cobblestone.
 
 ## Siege hardness
 
@@ -16,7 +16,7 @@ Each wall material has a **siege hardness**: how long miners take to dig it and 
 | 4 | Stone bricks | 4.5 | ≈ 7 s | 20% |
 | 5 | **White concrete** | lower than deepslate bricks | faster than deepslate bricks | less often than deepslate bricks |
 | 6 | **Deepslate bricks** | 7 | ≈ 10.5 s | 50% |
-| 7 | Obsidian | 50 | Elite miners only | always, except the 2-block core of an elite bomber's blast |
+| 7 | Obsidian | 50 | Elite miners only | always, except the 2-block core of an elite bomber's blast (3 blocks for the elite phantom creeper, whose blast also breaks every tiered block it reaches) |
 
 Since 0.11.0, IE concrete is plain **white concrete** everywhere (bags, Blueprints, Fill Balls), and it's **softer than deepslate bricks**, which are now the second-strongest material. Concrete you already built got softer too.
 
@@ -28,6 +28,8 @@ Other blocks:
 - Any other block uses its normal hardness.
 
 **Explosions** work like vanilla mob explosions for ordinary blocks: most are deleted and some drop as items. Mob blasts and your own explosives (TNT, bombs, cannons, IE high-explosive cartridges) **always break blocks**, whatever the server's mob griefing setting. **Fire goes out like normal fire** after a few seconds (it never burns forever). **Defense blocks from bag kits always drop** when a blast destroys them: IE gun and chemical turrets, Supplementaries cannons, bamboo spikes, and Open Modular Turrets bases and turrets. Pick them up quickly: items on the ground are destroyed by the next explosion, fire or lava. **Loot bags on the ground can't be destroyed and never despawn.**
+
+**Builders cover your hazards:** builders, plunderers and engineers drop cobblestone over lava, fire, lit campfires and 3+ block drops on their path, so a lava moat or pit stops them only until their 32 blocks (64 for an Elite) run out.
 
 **Repairs:** Fill Balls patch craters and tunnels during the day, and Blueprints drop a finished wall or tower in one click (see [Loot bags](loot-bags.md#building-items)).
 
@@ -85,7 +87,7 @@ For comparison, one player with a stone sword does about 4. The Disposable turre
 
 ## Trap kits
 
-Kits from bags with everything to set the trap up. **Defusers** (see [Mobs](mobs.md)) walk up to traps within 8 blocks and take them apart one at a time.
+Kits from bags with everything to set the trap up. **Defusers** (see [Mobs](mobs.md)) take apart traps within 2 blocks of their path to the crystal, one at a time, so traps set away from the mobs' route last longer.
 
 | Kit (tiers) | What's in it | How to set it up |
 |---|---|---|

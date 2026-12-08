@@ -136,7 +136,8 @@ A **Gate Pearl** is a low-risk way to **test your defenses by day**. Right-click
 - **At most 25 gate mobs are alive at once.** Since 0.12.0 a wave bigger than that isn't cut short: the rest arrive as slots free up.
 - **Not on Peaceful:** Peaceful removes every siege mob, so a pearl says so instead of opening.
 - Gate kills still drop bags as usual: a Goon Bag 2.5% per kill and an Elite Bag 20% per elite, at the pearl's tier. They don't add to the night's pot.
-- Gate mobs **don't burn in daylight** (your fire, lava, fire blocks and campfires still work on them).
+- Gate mobs **don't burn in daylight**, like every siege mob (your fire, lava, fire blocks and campfires still work on them).
+- Summons (maggots a mob leaves behind, split skeletons, Elite Goon copies) don't count toward a gate's mobs.
 - Chat says who used which pearl. Only one gate runs at a time.
 - **Refused** (red message) without a placed crystal, during a Chud Night or campaign wave, while another gate is running, or while the game is paused.
 - **How risky:** a few simple Walls keep crystal damage near zero; with no defense at all it's usually small, but an unlucky pearl can hurt the crystal badly, so build something first.
