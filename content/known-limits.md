@@ -4,14 +4,15 @@
 - Aggro rules against real players: hit ranges, proximity, leash, the locked-on halving.
 - Gear tiers across many bags and the Legendary/Mythic announcements, Trader Eggs and purchases.
 - Elite visuals (size, gold names), the red ring particles, boss health bars, the crystal bar colours.
-- Bridge-egg ramps and aquifer water columns on real walls; defusers on real traps; jammers against real turrets.
+- Aquifer water columns on real walls; defusers on real traps; jammers against real turrets.
 - The 0.8.0 to 0.9.4 additions with a real client (tested on a test server only): bamboo spikes, the rope Support, reworked Gate Pearls, the pause, the kill-point split of the pot.
 - The 0.5.0 additions with a real client: votes, the Crystal Keeper shop, Fill Balls, Blueprints and their preview, Gate Pearls, the new builders and the tunneler on real walls, jockeys.
 - The grave accessory re-equip (0.6.2, refined in 0.6.3) hasn't been tested with a real client.
 - Open Modular Turrets haven't been tested with a real client, in a real night with players, nor with no limit on how many fire.
 - The 0.10.0 changes with a real client: mob intelligence (dumb and smart creepers on real bases), mobs climbing ropes to the top, rigger ladders, ghasts and demomen firing at the crystal behind walls.
 - The 0.11.0 changes with a real client: the new defense kits and generators, IE turrets on a lever, traders and keepers on beds, the new Fill Ball fill, spent cartridges being cleared.
-- The 0.12.0 changes with a real client: the new mob looks, late-game replacements, the shulker and alchemist, reworked defusers, elite brutes breaking doors and gates, the elite guarantees in Chud Nights, `/cs areareset`.
+- The 0.12.0 changes with a real client: the new mob looks, late-game replacements, the shulker and alchemist, elite brutes breaking doors and gates, the elite guarantees in Chud Nights, `/cs areareset`.
+- The 0.12.1 changes with a real client: summons attacking the crystal, the reworked tunnelers, plunderer staircases, rigger ladders and roper ropes on real walls, builders covering lava and pits, defusers on real traps, sniper and railgunner aim against moving players.
 - **The loot sheet is still the 0.10.0 sheet,** so it doesn't show the 0.11.0 bag changes.
 
 **Known limits of this build:**

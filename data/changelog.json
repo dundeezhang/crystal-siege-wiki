@@ -2,6 +2,65 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.12.1",
+      "title": "Server build 0.12.1",
+      "date": "2026-12-08",
+      "summary": [
+        "**Mob update, part 2: bug fixes and balance.** Server-only update: **client pack 0.5.0** is still the right pack, so there's nothing to download. 0.12.0 never went live on its own, so this build also brings everything in the **0.12.0 mob update** (below): fixed mob stats, one look per role, late-game replacements, the shulker and the alchemist."
+      ],
+      "sections": [
+        {
+          "title": "Bug fixes",
+          "items": [
+            "**Mobs left behind by a dying siege mob now attack.** Maggots from zombies, the two skeletons a siamese splits into and the like used to stand frozen; now they're real siege mobs that go for the crystal. They're summons: no armour, nothing held, no drops, no experience, no emeralds, and they don't count toward a wave's or gate's enemy count.",
+            "**Summons drop no mod items** (like the maggot item) and no experience. Vanilla items, block drops, player drops and loot bags are never touched.",
+            "**Elite Goon summons have no armour and no weapon at all:** summoned skeletons and strays have no bow and fight in melee. Mob gear is re-checked every second, so other mods can't hand mobs helmets or weapons later.",
+            {
+              "text": "**Bomber blasts fixed:**",
+              "items": [
+                "Creeper blast 3 (elite 5), phantom creeper 5, elite phantom creeper 7.",
+                "The elite phantom creeper breaks obsidian-class blocks within 3 blocks (other elite bombers 2) and every tiered block in its blast.",
+                "Damage to players grows with blast power."
+              ]
+            },
+            "**Mining cracks clear** as soon as a miner stops digging, the block changes or the miner dies.",
+            "**Every miner-class mob holds a pickaxe** (miner, inquisitor, tunneler: iron, elites diamond). No melee mob holds a bow.",
+            "**Tunnelers reworked:** each picks a spot between the spawn ring and the crystal, digs 4 blocks down and tunnels toward the crystal (1×2, elites 1×3). At the bedrock pyramid, within 5 blocks of the crystal or at a block it can't dig, it digs up and pillars to the surface; after 2 minutes underground it pillars up where it is. Once up, it walks and fights normally and only tunnels again if a wall stops it (30 s later).",
+            "**The bridge egg is gone.** Builders only pillar and bridge, and no siege mob throws snowballs any more (the only snowballs are your Fill Balls).",
+            "**Builders cover hazards:** builders, plunderers and engineers cover lava, fire, lit campfires and drops of 3+ blocks on their path with cobblestone, using their 32 blocks (elites 64).",
+            "**Riggers** place ladders on any wall next to them (the side facing the crystal first), at most 2 ladder columns; stuck again, they walk to another wall within 6 blocks for the second.",
+            "**Plunderers** at a wall h blocks high step back h+1 blocks and build a 45° staircase of oak planks, 1 wide, to the top (if they can't step back within 5 s they build from where they are).",
+            "**Ropers** hang ropes properly from overhangs (up to 3 blocks above the wall top, the rope hanging from the furthest-out block), and the second rope goes 2 columns to the side instead of on top of the first.",
+            "**Elite sizes:** ground elites are 25% bigger but at most 2.9 blocks tall, so the elite wither skeleton (×1.21) fits 3-high gaps; the elite enderman isn't bigger. Flyers and other elites stay 1.25×.",
+            "**Provokers and witches hold nothing.**",
+            "**Defusers** walk to the crystal; any trap or input device within 2 blocks makes them go over and take it apart (one a second, including the block over their head), then carry on. They give up on one they can't reach in 5 s.",
+            "**Ghast fireballs that hit the crystal directly now damage it** (large fireball 6, small 5, other 4, times the level multiplier)."
+          ]
+        },
+        {
+          "title": "Balance",
+          "items": [
+            "**Elite Goon summons drop nothing and give no experience.**",
+            "**No siege mob burns in daylight** (before, only gate mobs were sun-proof).",
+            "**The alchemist** moves at witch speed.",
+            "**Witches throw and drink no potions.** Their aura (on themselves and mobs within 8 blocks, 10 s every 8 s) is Strength I, Speed I and Fire Resistance. **Provokers** give the same plus Resistance I.",
+            "**Snipers and railgunners aim properly:** they allow for arrow drop, lead moving targets and correct their aim after each miss. Range 128 blocks (was 96). Railgun shot: 20 damage (elite 40), enough to one-shot an unarmoured player at full health on any difficulty; armour reduces it. Sniper bolt: 7 damage (elite 14). Both raise their weapon while they have a target.",
+            "**The inquisitor** is noticeably faster on its feet than the miner.",
+            "**Vex:** 8.4 health and 5.4 damage (was 14 and 9).",
+            "**Loot bags:** no table changed."
+          ]
+        },
+        {
+          "title": "Commands",
+          "items": [
+            "**`/cs spawn <mob> [count] [elite]`**: the difficulty argument is gone. **`/cs book`** has no difficulty argument either; its links spawn 1 or 5, or an Elite.",
+            "**`/wave stop` also ends a running Chud Night:** its mobs and projectiles go, no bags, no Team Emeralds, no penalty, and it becomes morning (the night still counts).",
+            "**`/blueprint <design>`** gives one blueprint of that design in each of the 6 materials. `/blueprint <design> <material> [count]` is unchanged."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.12.0",
       "title": "Server build 0.12.0",
       "date": "2026-12-07",
