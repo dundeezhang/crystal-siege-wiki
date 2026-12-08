@@ -57,6 +57,12 @@
             "**`/wave stop` also ends a running Chud Night:** its mobs and projectiles go, no bags, no Team Emeralds, no penalty, and it becomes morning (the night still counts).",
             "**`/blueprint <design>`** gives one blueprint of that design in each of the 6 materials. `/blueprint <design> <material> [count]` is unchanged."
           ]
+        },
+        {
+          "title": "Loot bags",
+          "items": [
+            "**The loot sheet is up to date.** The [spreadsheet and CSV](loot-bags.md#whats-inside) now show every drop as it is today: bag loot hasn't changed since 0.11.0, so the 0.11.0 sheet is current. It replaces the old 0.10.0 sheet, which didn't have the 0.11.0 bag changes."
+          ]
         }
       ]
     },

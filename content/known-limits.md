@@ -13,7 +13,6 @@
 - The 0.11.0 changes with a real client: the new defense kits and generators, IE turrets on a lever, traders and keepers on beds, the new Fill Ball fill, spent cartridges being cleared.
 - The 0.12.0 changes with a real client: the new mob looks, late-game replacements, the shulker and alchemist, elite brutes breaking doors and gates, the elite guarantees in Chud Nights, `/cs areareset`.
 - The 0.12.1 changes with a real client: summons attacking the crystal, the reworked tunnelers, plunderer staircases, rigger ladders and roper ropes on real walls, builders covering lava and pits, defusers on real traps, sniper and railgunner aim against moving players.
-- **The loot sheet is still the 0.10.0 sheet,** so it doesn't show the 0.11.0 bag changes.
 
 **Known limits of this build:**
 

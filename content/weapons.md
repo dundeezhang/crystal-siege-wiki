@@ -30,7 +30,7 @@ Six rarities. **Legendary** sits between Epic and Mythic: its affix values are h
 | **Chemical Thrower** | Tier 7 | full of ethanol, plus a barrel of ethanol |
 | **Railgun** | Tier 8 | charged, with 10 iron rods, a Charging Station and a generator |
 
-Every Cataclysm weapon is gone from bags, as are the Slingshot, the Taser and every Mowzie's Mobs weapon. The [loot sheet](loot-bags.md#whats-inside) is still the 0.10.0 sheet, so it doesn't show this yet.
+Every Cataclysm weapon is gone from bags, as are the Slingshot, the Taser and every Mowzie's Mobs weapon. The [loot sheet](loot-bags.md#whats-inside) lists every weapon each bag can give, with its chance.
 
 **Spent cartridges are deleted automatically:** empty casings and shells from the revolver and gun turrets disappear from inventories, from the ground, and from gun turrets near players or the crystal.
 
