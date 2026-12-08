@@ -2,6 +2,101 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.12.0",
+      "title": "Server build 0.12.0",
+      "date": "2026-12-07",
+      "summary": [
+        "**Mob update, part 1.** Server-only update: **client pack 0.5.0** is still the right pack, so there's nothing to download. Every mob has fixed stats now, and a higher difficulty brings **more** mobs instead of stronger ones. Each role has one look, late levels swap in tougher mobs, and two mobs are new: the shulker and the alchemist."
+      ],
+      "sections": [
+        {
+          "title": "Difficulty",
+          "items": [
+            "**Every mob has fixed health and damage.** They no longer grow with the level or the Chud Night steps.",
+            "**Difficulty adds more mobs instead of stronger ones:** a higher level or more steps means more mobs in the night.",
+            "**The chance that mob gear is enchanted rises with the level.**",
+            "**Gate waves bigger than the 25-alive cap** no longer lose their extra mobs: the rest arrive as slots free up.",
+            {
+              "text": "**Elites are guaranteed in Chud Nights:**",
+              "items": [
+                "From **level 2**, at least one Elite by 7:00.",
+                "From **level 7**, an **Elite Miner** and an **Elite Bomber** every night."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "How mobs look",
+          "items": [
+            "**One look per role**, so you can tell what a mob does at a glance.",
+            {
+              "text": "**New looks:**",
+              "items": [
+                "Miner: a zombie villager.",
+                "Tunneler: a zombified piglin.",
+                "Builder: a zombie lumberjack.",
+                "Rigger: a piglin.",
+                "Sniper: an undead pillager."
+              ]
+            },
+            "**Armour only on mobs that can visibly wear it.**",
+            "**No more random mob sizes.** Elites are 1.25× bigger, and zombies are the only babies."
+          ]
+        },
+        {
+          "title": "Late-game replacements",
+          "notes": "From the level shown, the new mob takes the old one's place.",
+          "items": [
+            "Zombie → **husk** from level 7.",
+            "Skeleton → **stray** from level 7.",
+            "Spider → **cave spider** from level 6.",
+            "Miner → **inquisitor** from level 7.",
+            "Creeper → **phantom creeper** from level 7.",
+            "Builder → **plunderer** from level 5.",
+            "Vindicator → **wither skeleton** from level 7.",
+            "Witch → **provoker** from level 6.",
+            "Door Knight → **bulwark** from level 7.",
+            "Rigger → **roper** from level 6.",
+            "Dread hound → **savager** from level 6.",
+            "Sniper → **railgunner** from level 7.",
+            "**Every mob has a level range** now: the level it joins and the level it leaves (see [Mobs](mobs.md#every-mob))."
+          ]
+        },
+        {
+          "title": "Elites and mob changes",
+          "items": [
+            "**Elites get only their class's elite trait** (see [Mobs](mobs.md#classes)).",
+            "**Elite Goons** summon on a new timing, and the copies they summon have plain gear.",
+            "**Elite Brutes break doors, gates and anything weaker than stone bricks** in their path.",
+            "**Defusers reworked:** a defuser walks to the nearest trap or input device within 8 blocks and takes one apart every second while it's right next to it.",
+            "**The phantom is a Goon** now.",
+            "**The ravager is only the Wall Wrecker** now."
+          ]
+        },
+        {
+          "title": "New mobs",
+          "items": [
+            "**Shulker** (Lurker, levels 5–10): never leaves the spawn ring.",
+            "**Alchemist** (Hunter, levels 3–10): throws harmful splash potions."
+          ]
+        },
+        {
+          "title": "Out of the roster",
+          "items": [
+            "**The Hexer is gone.**",
+            "**The ravager Brute is gone** (ravagers are only Wall Wreckers now).",
+            "`/cs mobs` lists the current roster."
+          ]
+        },
+        {
+          "title": "Commands",
+          "items": [
+            "**`/cs areareset [radius] confirm`** (operators): resets the area within the radius (48 blocks by default, 4 to 128). Refused during a Chud Night, a campaign wave or a gate (see [Commands](commands.md))."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.11.0",
       "title": "Server build 0.11.0",
       "date": "2026-12-07",

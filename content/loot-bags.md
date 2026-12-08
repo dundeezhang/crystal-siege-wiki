@@ -133,6 +133,7 @@ A **Gate Pearl** is a low-risk way to **test your defenses by day**. Right-click
 | **Big** (aqua, bold) | 3 waves × 8 (24) | a bit harder, N-05 |
 
 - Mobs are picked like a Chud Night's at the pearl's tier, but never lurkers or bosses.
+- **At most 25 gate mobs are alive at once.** Since 0.12.0 a wave bigger than that isn't cut short: the rest arrive as slots free up.
 - **Not on Peaceful:** Peaceful removes every siege mob, so a pearl says so instead of opening.
 - Gate kills still drop bags as usual: a Goon Bag 2.5% per kill and an Elite Bag 20% per elite, at the pearl's tier. They don't add to the night's pot.
 - Gate mobs **don't burn in daylight** (your fire, lava, fire blocks and campfires still work on them).

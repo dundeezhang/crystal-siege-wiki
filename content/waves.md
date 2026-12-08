@@ -1,7 +1,7 @@
 One handcrafted wave per level, each ending with a boss. A wave starts from the crystal menu after **every** player online votes yes (when the crystal hasn't been hit for 10 seconds; the wave starts after a 10-second countdown), or by itself, with no vote, on the night after the 15th Chud Night of the level (chat warns you when 3 are left, and the sidebar counts them down). It stays night until the wave is won or lost; the crystal menu is closed meanwhile.
 
 - **Groups** arrive on a schedule. Five seconds before each, a raid horn and a portal cloud mark where in the ring it will appear, and the Commander names notable groups and their compass direction.
-- **Difficulty:** campaign wave n plays at **n-05** (wave 1 at 1-05, wave 10 at 10-05) on the same curve as Chud Nights (see [Chud Nights](chud-nights.md)). Elite and jockey chances follow the wave's tier: 1% per tier (10% at wave 10).
+- **Difficulty:** campaign wave n plays at **n-05** (wave 1 at 1-05, wave 10 at 10-05) on the same curve as Chud Nights (see [Chud Nights](chud-nights.md)). Since 0.12.0 every mob has fixed health and damage, so the difficulty no longer makes wave mobs stronger; later waves are harder through their mobs and numbers. Elite and jockey chances follow the wave's tier: 1% per tier (10% at wave 10).
 - **Cap:** at most 100 wave mobs alive; the rest queue.
 - **Enemies left** on the sidebar counts the mobs alive plus the ones still to come.
 - **The title** shows "Campaign Wave N" and the wave's name; the full brief is in chat.
@@ -18,14 +18,14 @@ One handcrafted wave per level, each ending with a boss. A wave starts from the 
 |---|---|---|---|---|
 | 1 | First Contact | Sir Pumpkinhead (160 HP, teleports) | 74 | Miners, creepers, maggot swarm, two snipers, witches |
 | 2 | Diggers and Rams | The Siege Ram (300 HP ravager that wrecks walls) | 94 | Builders with bridge eggs, aquifers, a Merchant, a Wall Wrecker |
-| 3 | Frost and Fang | Krampus (250 HP) | 92 | Hunters (hounds, endermen, phantoms), defusers, Door Knight taunters |
+| 3 | Frost and Fang | Krampus (250 HP) | 92 | Hunters (hounds, endermen), phantoms, defusers, Door Knight taunters |
 | 4 | Iron Tide | The Invoker (250 HP, magic-immune, projectile shield) | 91 | The first **Jammer**, medics, provokers, demomen, savagers |
-| 5 | The Monstrosity | Netherite Monstrosity (600 HP, fair telegraphed slam) | 128 | Ghasts, the first **Hexer**, inquisitors, engineers |
+| 5 | The Monstrosity | Netherite Monstrosity (600 HP, fair telegraphed slam) | 128 | Ghasts, inquisitors, engineers |
 | 6 | Harvest of Heads | Lord Pumpkinhead (666 HP; horse, lord, head) | 110 | Deeplings, wither skeletons, bulwarks, railgunners |
 | 7 | Ignition | Ignis (450 HP, fire phases) | 98 | Berserkers, firecallers, a Kobolediator |
 | 8 | Steel Rain | The Harbinger (390 HP, flies, missiles and lasers) | 115 | Two Jammers, three Wall Wreckers, sniper ring |
-| 9 | Curse of the Deep | Maledictus (420 HP, leaps) | 105 | Two Hexers and two Jammers, defusers, medics, Merchants |
-| 10 | The Dead King | The Dead King (1000 HP, flies in phase two) | 163 | Everything: two Jammers and two Hexers again, four Wall Wreckers, the biggest horde |
+| 9 | Curse of the Deep | Maledictus (420 HP, leaps) | 105 | Two Jammers, defusers, medics, Merchants |
+| 10 | The Dead King | The Dead King (1000 HP, flies in phase two) | 163 | Everything: two Jammers again, four Wall Wreckers, the biggest horde |
 
 `/wave list` prints the same list in game. Operators can start any wave with `/wave <n>`, **with no vote**: it goes straight to the 10-second countdown and then plays like a normal campaign wave at that number (night, rewards). It's refused in the same cases as a normal start (the crystal was hit in the last 10 seconds, or a wave is already starting or running). The level only moves up when n is this level's wave. The rewards are wave n's: Tier n bags and 40 + 40 × n Team Emeralds, while bags from kills during it are your level's tier.
 

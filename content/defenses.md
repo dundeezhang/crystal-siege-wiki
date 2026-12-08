@@ -2,7 +2,7 @@
 
 In the real game these come from loot bags (see [Loot bags](loot-bags.md)). **Defense kits** in bags contain everything needed to use the defense at once, except fuel for the generator (use coal from bags or other furnace fuel): a gun turret comes with Casull rounds, a generator and a lever; a cannon with cannonballs and gunpowder. Open Modular Turret kit bases come charged for about one night, so they shoot before you fuel anything. The full list of kits and their tiers is on [Loot bags](loot-bags.md#whats-inside). Operators can still use `/kit defenses` to test (Open Modular Turrets aren't in it). Creative players are immune to damage, so test in survival.
 
-**Watch for Jammers** (see [Mobs](mobs.md)): while one is alive, IE turrets, Open Modular Turrets, pistons, dispensers and droppers cut out at random (25% of the time with one, more with several). **Defusers** remove traps, spikes, spring launchers, cobwebs, cactus, magma and TNT near them, and **Aquifers** put out fire and turn lava into cobblestone.
+**Watch for Jammers** (see [Mobs](mobs.md)): while one is alive, IE turrets, Open Modular Turrets, pistons, dispensers and droppers cut out at random (25% of the time with one, more with several). **Defusers** walk to the nearest trap or input device within 8 blocks and take one apart every second once they're right next to it, and **Aquifers** put out fire and turn lava into cobblestone.
 
 ## Siege hardness
 
@@ -85,7 +85,7 @@ For comparison, one player with a stone sword does about 4. The Disposable turre
 
 ## Trap kits
 
-Kits from bags with everything to set the trap up. **Defusers** (see [Mobs](mobs.md)) remove traps near them.
+Kits from bags with everything to set the trap up. **Defusers** (see [Mobs](mobs.md)) walk up to traps within 8 blocks and take them apart one at a time.
 
 | Kit (tiers) | What's in it | How to set it up |
 |---|---|---|
