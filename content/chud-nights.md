@@ -4,7 +4,7 @@ Every night (13000 to 23000, about 8 minutes) is a Chud Night once the game has 
 
 Difficulty drives the mobs directly, on one curve from 1-00 to 10-15. **The first night (1-00)** is built so four players with stone swords can clear it comfortably: about 90 mobs over the night, 1–2 alive at a time if you keep up, 0–3 elites, vanilla Hard damage and no mob gear. Each tier is matched to the gear and defenses that tier's bags give. Improved Mobs' own difficulty (which used to give mobs gear as days passed) is held at 0, so this curve is the only scaling.
 
-**Since 0.12.0, difficulty adds more mobs instead of stronger ones.** Every mob has fixed health and damage (see [Mobs](mobs.md)); a higher level or more steps means a bigger spawn budget, so more mobs come. What still rises with the level is the mix: tougher mobs replace early ones from level 5 to 7 ([Late-game replacements](mobs.md#late-game-replacements)), mob gear is enchanted more often, and more mobs are smart.
+**Since 0.12.0, difficulty adds more mobs instead of stronger ones.** Every non-boss mob has fixed health and damage (see [Mobs](mobs.md)); a higher level or more steps means a bigger spawn budget, so more mobs come. What still rises with the level is the mix: tougher mobs replace early ones from level 5 to 7 ([Late-game replacements](mobs.md#late-game-replacements)), mob gear is enchanted more often, and more mobs are smart.
 
 | Shown | Spawn budget | Wave Bags per participant | Gear the level assumes |
 |---|---|---|---|

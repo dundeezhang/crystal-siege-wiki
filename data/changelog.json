@@ -45,7 +45,7 @@
         },
         {
           "title": "Late-game replacements",
-          "notes": "From the level shown, the new mob takes the old one's place.",
+          "notes": ["From the level shown, the new mob takes the old one's place."],
           "items": [
             "Zombie → **husk** from level 7.",
             "Skeleton → **stray** from level 7.",

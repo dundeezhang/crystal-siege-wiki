@@ -1,7 +1,7 @@
 One handcrafted wave per level, each ending with a boss. A wave starts from the crystal menu after **every** player online votes yes (when the crystal hasn't been hit for 10 seconds; the wave starts after a 10-second countdown), or by itself, with no vote, on the night after the 15th Chud Night of the level (chat warns you when 3 are left, and the sidebar counts them down). It stays night until the wave is won or lost; the crystal menu is closed meanwhile.
 
 - **Groups** arrive on a schedule. Five seconds before each, a raid horn and a portal cloud mark where in the ring it will appear, and the Commander names notable groups and their compass direction.
-- **Difficulty:** campaign wave n plays at **n-05** (wave 1 at 1-05, wave 10 at 10-05) on the same curve as Chud Nights (see [Chud Nights](chud-nights.md)). Since 0.12.0 every mob has fixed health and damage, so the difficulty no longer makes wave mobs stronger; later waves are harder through their mobs and numbers. Elite and jockey chances follow the wave's tier: 1% per tier (10% at wave 10).
+- **Difficulty:** campaign wave n plays at **n-05** (wave 1 at 1-05, wave 10 at 10-05) on the same curve as Chud Nights (see [Chud Nights](chud-nights.md)). Since 0.12.0 every non-boss mob has fixed health and damage, so the difficulty no longer makes wave mobs stronger (whether boss stats are fixed too is unverified, see [Bosses](mobs.md#bosses)); later waves are harder through their mobs and numbers. Elite and jockey chances follow the wave's tier: 1% per tier (10% at wave 10).
 - **Cap:** at most 100 wave mobs alive; the rest queue.
 - **Enemies left** on the sidebar counts the mobs alive plus the ones still to come.
 - **The title** shows "Campaign Wave N" and the wave's name; the full brief is in chat.

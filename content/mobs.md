@@ -14,7 +14,7 @@
 
 Every siege mob shows only its class as its name when you look at it: "Goon", "Elite Miner", "Lurker" (Merchants and Jammers too), "Miner" (Wall Wreckers too). Bosses keep their names. Elites are 25% bigger (1.25×), have **4× health and 2× damage**, and a gold name. Since 0.12.0 an Elite gets **only its class's elite ability** from the table above.
 
-**Fixed stats:** every mob has its own fixed health and damage. They don't change with the level or the Chud Night steps; a higher difficulty sends **more** mobs instead (see [Chud Nights](chud-nights.md)).
+**Fixed stats:** every non-boss mob has its own fixed health and damage. They don't change with the level or the Chud Night steps; a higher difficulty sends **more** mobs instead (see [Chud Nights](chud-nights.md)). Whether bosses have fixed stats too is unverified (see [Bosses](#bosses)).
 
 **One look per role:** each role has a single model, so you can tell what a mob does from how it looks. Mobs have no random sizes: only Elites (1.25×) and baby zombies (zombies are the only babies) differ. Mobs wear armour only if their model can visibly show it.
 
@@ -40,7 +40,7 @@ In a test with the crystal inside an obsidian ring with one weak spot on the far
 
 **Aggro rules** (melee / ranged mobs): a mob turns on you if you hit it from within **5 / 16** blocks, or walk within **2 / 6** blocks. It stays on you until **5 seconds** pass without either of you hitting the other, or you get **8 / 24** blocks away. Hitting it again, or it hitting you, refreshes the 5 seconds. A mob that has hit the crystal in the last 3 seconds is **locked on**: every one of those numbers is halved (2.5 / 8 hit range, 1 / 3 proximity, 2.5 s, 4 / 12 leash). **Bosses** stay on you 3× longer, follow you twice as far, and are never halved by locking on. Mobs treat **Traders and Crystal Keepers** like players for the proximity rule (they never hit back, so the hit rule doesn't apply). Wall Wreckers, Merchants and Jammers ignore players entirely, and creepers never go for players. Siege mobs never hurt each other.
 
-**Jockeys:** some mobs arrive with a rider: a second mob from anything this level has unlocked, even mobs tonight's roster hasn't reached yet (neither the mount nor the rider is ever a boss, lurker or bomber, so no snipers either). Each rolls its own elite chance, and killing one leaves the other fighting. The chance is the same as the elite chance (1% per tier, so 10% at tier 10; ×4 on a blood moon).
+**Jockeys:** some mobs arrive with a rider: a second mob from anything this level has unlocked, even mobs tonight's roster hasn't reached yet (neither the mount nor the rider is ever a boss, lurker or bomber, so no snipers either). Each rolls its own elite chance, and killing one leaves the other fighting. The chance is the same as the elite chance (1% per tier, so 10% at tier 10; ×4 on a blood moon). These jockey rules and chances are as of 0.11.0; that they're unchanged in 0.12.0 is unverified.
 
 **Lurkers stay in the ring:** a lurker that strays more than 2 blocks outside the ring band drops its target and walks back, and one more than 8 blocks out is moved back. Shulkers never leave the ring. Lurkers that deal damage (snipers, blazes, firecallers, railgunners) first go for players within 16 blocks of a Jammer or Merchant, which deal no damage themselves.
 
@@ -52,7 +52,7 @@ In a test with the crystal inside an obsidian ring with one weak spot on the far
 
 ## Every mob
 
-Every mob has a **level range**: the level it joins the Chud Night roster and the last level it appears (level 1 entries show which of its Chud Nights, in brackets). From level 5 to 7, twelve early mobs hand over to a tougher one (see [Late-game replacements](#late-game-replacements)). Each mob's health and damage are fixed; an Elite has 4× health and 2× damage. `/cs mobs` lists the exact spawn names.
+Every mob has a **level range**: the level it joins the Chud Night roster and the last level it appears (level 1 entries show which of its Chud Nights, in brackets). From level 5 to 7, twelve early mobs hand over to a tougher one (see [Late-game replacements](#late-game-replacements)). Each of these mobs has fixed health and damage; an Elite has 4× health and 2× damage. `/cs mobs` lists the exact spawn names.
 
 | Mob | Looks like | Class | Levels | Notes |
 |---|---|---|---|---|
@@ -62,7 +62,7 @@ Every mob has a **level range**: the level it joins the Chud Night roster and th
 | `stray` | Stray | Goon (ranged) | 7–10 | Replaces the skeleton. Slowing arrows |
 | `spider` | Spider | Goon | 1 (1)–5 | Climbs walls |
 | cave spider | Cave spider | Goon | 6–10 | Replaces the spider |
-| `phantom` | Phantom | Goon (flying) | from 3 | A Goon since 0.12.0 (it was a Hunter) |
+| `phantom` | Phantom | Goon (flying) | from 3 (as in 0.11.0; unverified for 0.12.0) | A Goon since 0.12.0 (it was a Hunter) |
 | `miner` | Zombie villager | Miner | 1 (2)–6 | Digs toward the crystal |
 | `inquisitor` | Inquisitor | Miner | 7–10 | Replaces the miner. Shield |
 | `tunneler` | Zombified piglin | Miner | from 2 | Digs down 3 blocks before a wall, tunnels under it (a covered tunnel, not an open trench) and pillars up beside the crystal: an attack from below |
@@ -87,7 +87,7 @@ Every mob has a **level range**: the level it joins the Chud Night roster and th
 | `railgunner` | Fusilier | Lurker | 7–10 | Replaces the sniper. Pillar railgun sniper |
 | shulker | Shulker | Lurker | 5–10 | **New in 0.12.0.** Never leaves the spawn ring |
 
-"From N" is the level where the mob joins; it stays to level 10 unless a replacement is listed.
+"From N" is the level where the mob joins; it stays to level 10 unless a replacement is listed. Mobs without a name in backticks (cave spider, alchemist, shulker) have a spawn name that isn't on this page yet; `/cs mobs` lists it.
 
 ### Other mobs
 
