@@ -4,27 +4,31 @@ Every night (13000 to 23000, about 8 minutes) is a Chud Night once the game has 
 
 Difficulty drives the mobs directly, on one curve from 1-00 to 10-15. **The first night (1-00)** is built so four players with stone swords can clear it comfortably: about 90 mobs over the night, 1–2 alive at a time if you keep up, 0–3 elites, vanilla Hard damage and no mob gear. Each tier is matched to the gear and defenses that tier's bags give. Improved Mobs' own difficulty (which used to give mobs gear as days passed) is held at 0, so this curve is the only scaling.
 
-| Shown | Spawn budget | Mob health | Mob damage | Wave Bags per participant | Gear the level assumes |
-|---|---|---|---|---|---|
-| 1-00 | ×1.00 | ×1.000 | ×1.000 | 1 | stone sword, leather/chain, bamboo spikes, cactus, potato cannons |
-| 1-15 | ×1.30 | ×1.075 | ×1.060 | 4 | |
-| 2-00 | ×1.25 | ×1.100 | ×1.080 | 2 | iron sword, chainmail, poison spikes, potato cannons |
-| 2-15 | ×1.63 | ×1.175 | ×1.140 | 5 | |
-| 5-00 | ×2.00 | ×1.400 | ×1.320 | 5 | diamond, Rare/Epic affixes, crossbow turrets, cannons, a revolver |
-| 5-15 | ×2.60 | ×1.475 | ×1.380 | 8 | |
-| 10-00 | ×3.25 | ×1.900 | ×1.720 | 10 | netherite, Legendary/Mythic, gun and chemical turrets |
-| 10-15 | ×4.23 | ×1.975 | ×1.780 | 13 | |
+**Since 0.12.0, difficulty adds more mobs instead of stronger ones.** Every non-boss mob has fixed health and damage (see [Mobs](mobs.md)); a higher level or more steps means a bigger spawn budget, so more mobs come. What still rises with the level is the mix: tougher mobs replace early ones from level 5 to 7 ([Late-game replacements](mobs.md#late-game-replacements)), mob gear is enchanted more often, and more mobs are smart.
+
+| Shown | Spawn budget | Wave Bags per participant | Gear the level assumes |
+|---|---|---|---|
+| 1-00 | ×1.00 | 1 | stone sword, leather/chain, bamboo spikes, cactus, potato cannons |
+| 1-15 | ×1.30 | 4 | |
+| 2-00 | ×1.25 | 2 | iron sword, chainmail, poison spikes, potato cannons |
+| 2-15 | ×1.63 | 5 | |
+| 5-00 | ×2.00 | 5 | diamond, Rare/Epic affixes, crossbow turrets, cannons, a revolver |
+| 5-15 | ×2.60 | 8 | |
+| 10-00 | ×3.25 | 10 | netherite, Legendary/Mythic, gun and chemical turrets |
+| 10-15 | ×4.23 | 13 | |
 
 | | |
 |---|---|
 | Spawn budget | Base budget × (1 + 0.25 × (tier − 1)) × (1 + 0.02 × night steps), scaled by players and by the warm-up (first night of a level ×0.5, second ×0.65, third ×0.8) |
-| Mob costs | 0.5 (maggot) to 18 (giant brutes); see the roster |
+| Mob costs | 0.5 (maggot) to 18 (giant brutes) |
 | Spawn ring | 28–36 blocks from the crystal on level 1, moving 8 blocks out per level (100–108 at level 10) |
 | Alive cap | 30 on the first night of a level, +10 per night, up to 80 |
-| Stats | Health × (1 + 0.10 × (tier − 1) + 0.005 × night steps); damage × (1 + 0.08 × (tier − 1) + 0.004 × night steps) |
+| Stats | Fixed per mob (since 0.12.0): health and damage don't change with the level or steps. Elites have 4× health and 2× damage |
+| Mob gear | The chance that a mob's gear is enchanted rises with the level |
 | Elites | **1% per tier** (1% at tier 1, 10% at tier 10); ×4 on a blood moon (40% at tier 10). You hear an ominous trial-spawner sound where an elite appears, up to about 48 blocks away (once per group). |
+| Elite guarantees | From **level 2**, every Chud Night has at least one Elite by 7:00. From **level 7**, every Chud Night has an **Elite Miner** and an **Elite Bomber** |
 | Jockeys | Same chance, rolled separately: a second mob from anything this level has unlocked (never a boss, lurker or bomber, whatever the night) rides the spawned one (each rolls its own elite chance). The rider costs no budget but counts toward the alive cap. Killing one leaves the other. Snipers, lurkers and bombers never pair. |
-| Roster | Level 1 opens with zombies, skeletons and spiders; miners and creepers join on its 2nd Chud Night; maggots, husks and strays on the 3rd; builders on the 4th, witches on the 5th, snipers on the 6th, merchants on the 8th. Every later level adds its own mobs from the first night (see [Mobs](mobs.md#every-mob)). **Fewer exploding mobs early:** on level 1, creepers and other bombers are about 2–3% of the mobs (from its 2nd night) and regular goons make up most of the rest; level 2 is in between; from level 3 the mix is the full roster. |
+| Roster | Level 1 opens with zombies, skeletons and spiders; miners and creepers join on its 2nd Chud Night; maggots on the 3rd; builders on the 4th, witches on the 5th, snipers on the 6th, merchants on the 8th. Every later level adds its own mobs from the first night, and from level 5 to 7 twelve early mobs hand over to tougher ones (see [Mobs](mobs.md#every-mob)). **Fewer exploding mobs early:** on level 1, creepers and other bombers are about 2–3% of the mobs (from its 2nd night) and regular goons make up most of the rest; level 2 is in between; from level 3 the mix is the full roster. |
 | Empty server | The clock stops while nobody is online, so nights don't pass unattended. |
 
 **Dawn, if the crystal survived:**

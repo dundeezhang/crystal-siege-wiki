@@ -43,7 +43,7 @@ Boss: Krampus.
 - **Gear:** iron, now 40% Rare with a few Epic pieces. Shields help against the hounds.
 - **Kits by now:** your Tier 1–2 spikes, cactus and Potato cannons. Possibly a Crossbow turret, a cannon or Harming spikes (from Tier 3).
 - **Blueprints:** about 22: 9 oak, 8 cobblestone, 4 stone brick, 1 deepslate.
-- **Plan:** defusers make traps unreliable, so lean on swords and turrets. Kill the Door Knights first or every other mob takes half damage. Stick together when the hounds arrive.
+- **Plan:** defusers walk up to your traps and take them apart, so kill them on the way in and lean on swords and turrets. Kill the Door Knights first or every other mob takes half damage. Stick together when the hounds arrive.
 
 ## Wave 4: Iron Tide
 
@@ -60,7 +60,7 @@ Boss: the Invoker.
 
 Boss: the Netherite Monstrosity.
 
-- **Threats:** a Hexer casting spells at players from the ring, ghasts whose fireballs blow holes in walls, blazes, ravagers, siamese skeletons that split in two, 3 engineers. 30 zombies come at 90 s.
+- **Threats:** ghasts whose fireballs blow holes in walls, blazes, siamese skeletons that split in two, 3 engineers. 30 zombies come at 90 s.
 - **Crystal HP:** about 1,900.
 - **Gear:** diamond, about half Rare and a quarter Epic, the first Legendaries.
 - **Kits by now:** a few Crossbow turrets and cannons. Gun turrets start at Tier 6, and the Revolver at Tier 5.
@@ -81,7 +81,7 @@ Boss: Lord Pumpkinhead, in three stages.
 
 Boss: Ignis.
 
-- **Threats:** berserkers, firecallers, chaos knights, a Kobolediator that wrecks walls, a Hexer, ravagers, 6 demomen. Fire everywhere.
+- **Threats:** berserkers, firecallers, chaos knights, a Kobolediator that wrecks walls, 6 demomen. Fire everywhere.
 - **Crystal HP:** about 3,700.
 - **Gear:** netherite starts here. More than half your gear is Epic, 6% Legendary. Fire resistance helps.
 - **Kits by now:** your first Chemical turret is possible.
@@ -101,16 +101,16 @@ Boss: the Harbinger, which flies. **Untested in real play; very dangerous to the
 
 Boss: Maledictus, which leaps. **Untested in real play; very dangerous to the crystal.**
 
-- **Threats:** **two Hexers**, defusers, medics that heal mobs, 2 Kobolediators, 2 Jammers, 10 phantoms, 20 siamese.
+- **Threats:** defusers, medics that heal mobs, 2 Kobolediators, 2 Jammers, 10 phantoms, 20 siamese.
 - **Crystal HP:** about 7,200.
 - **Gear:** netherite, two thirds Epic and a fifth Legendary.
-- **Plan:** kill the Hexers early (their spells hit players), and traps are weak near defusers. Kill medics before you work on the brutes. Maledictus leaps over walls to the crystal, so meet it there and spread out for the leap.
+- **Plan:** kill the Jammers early, and kill defusers before they reach your traps. Kill medics before you work on the brutes. Maledictus leaps over walls to the crystal, so meet it there and spread out for the leap.
 
 ## Wave 10: The Dead King
 
 Boss: the Dead King, who flies in phase two. **Untested in real play; very dangerous to the crystal.**
 
-- **Threats:** everything: 2 Jammers, 2 Hexers, 4 Wall Wreckers, 4 aptrgangr, 8 persecutors, 4 railgunners, 6 chaos knights, 40 catacomb zombies, 40 koboletons, 15 creepers.
+- **Threats:** everything: 2 Jammers, 4 Wall Wreckers, 4 aptrgangr, 8 persecutors, 4 railgunners, 6 chaos knights, 40 catacomb zombies, 40 koboletons, 15 creepers.
 - **Crystal HP:** 10,000.
 - **Gear:** netherite, more Legendary than Rare (36% Legendary, 57% Epic).
 - **Plan:** this wave has about twice the HP of wave 9, so it is the longest fight. Use every turret you have, the best walls you have, and stockpile kits during the nights before. Walls won't stop the Dead King once he flies, so keep ranged weapons ready for phase two.
