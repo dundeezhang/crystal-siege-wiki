@@ -20,7 +20,7 @@ Difficulty drives the mobs directly, on one curve from 1-00 to 10-15. **The firs
 | | |
 |---|---|
 | Spawn budget | Base budget × (1 + 0.25 × (tier − 1)) × (1 + 0.02 × night steps), scaled by players and by the warm-up (first night of a level ×0.5, second ×0.65, third ×0.8) |
-| Mob costs | 0.5 (maggot) to 18 (giant brutes); see the roster |
+| Mob costs | 0.5 (maggot) to 18 (giant brutes) |
 | Spawn ring | 28–36 blocks from the crystal on level 1, moving 8 blocks out per level (100–108 at level 10) |
 | Alive cap | 30 on the first night of a level, +10 per night, up to 80 |
 | Stats | Fixed per mob (since 0.12.0): health and damage don't change with the level or steps. Elites have 4× health and 2× damage |
