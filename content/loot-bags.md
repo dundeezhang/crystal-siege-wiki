@@ -48,8 +48,8 @@ Every bag has a **tier**, the number of your **level** (the next campaign wave):
 **Supplies** (each roll picks one):
 
 - **Building:** cobblestone, oak logs, glass, sand (Tiers 1–2 only), dirt (Tiers 1–4 only), **bricks** (the red ones) from Tier 2, **white concrete** from Tier 3, deepslate bricks from Tier 4, obsidian from Tier 5. Stone bricks no longer drop.
-- **Metals:** iron, coal, redstone dust, gold and nether quartz from Tier 2, diamonds from Tier 3. No modded ingots or parts (see the list below).
-- **Mob drops:** string, bones, leather, slimeballs, ender pearls and blaze rods from Tier 3.
+- **Metals:** iron, coal and redstone dust; gold and nether quartz from Tier 2, diamonds from Tier 3. No modded ingots or parts (see the list below).
+- **Mob drops:** string, bones, leather and slimeballs; ender pearls and blaze rods from Tier 3.
 - **Traps:** bamboo spikes, pointed dripstone, cactus (with sand to place it on), big dripleaf (Tiers 1–3 only), and from Tier 2 cobwebs, magma, soul sand and lava buckets. **Bamboo spikes** come 4–8 at Tiers 1–2, 5–10 at 3–4, 6–12 at 5–6, 7–14 at 7–8 and 8–16 at 9–10, the same in every bag kind.
 - No farming: seeds and animals are gone. No amethyst shards.
 
