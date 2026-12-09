@@ -3,10 +3,10 @@
 | Class | Goes for | Role | Elite ability |
 |---|---|---|---|
 | **Goon** | Crystal | Standard grunt | Summons up to 8 normal copies of itself around it, 5 s after it appears and then every 10 s. The copies have no armour and no weapon, and give no drops and no experience |
-| **Miner** | Crystal | Holds a pickaxe and digs through walls toward the crystal, about 1.5 s per point of **siege hardness** (cobblestone ≈ 4.5 s, stone bricks ≈ 7 s, deepslate bricks ≈ 10.5 s, white concrete less than that; see [Defenses](defenses.md#siege-hardness)); never obsidian. **Tunnelers** go under walls instead | Digs twice as fast and **can dig obsidian** |
+| **Miner** | Crystal | Holds a pickaxe and digs through walls toward the crystal, about 1.5 s per point of **siege hardness** (cobblestone ≈ 4.5 s, bricks ≈ 7 s, deepslate bricks ≈ 10.5 s, white concrete less than that; see [Defenses](defenses.md#siege-hardness)); never obsidian. **Tunnelers** go under walls instead | Digs twice as fast and **can dig obsidian** |
 | **Bomber** | Crystal | Explosions that break blocks: creepers go only for walls and the crystal (never players) and blow up on the wall that blocks them; ghasts and demomen fire at the crystal even when a wall is in the way. Creeper blast 3, phantom creeper 5; damage to players grows with blast power | Bigger blasts (creeper 5, phantom creeper 7) that **break obsidian** within 2 blocks (the elite phantom creeper within 3, and every tiered block in its blast) |
 | **Builder** | Crystal | Every builder bridges gaps and pillars up walls (32 cobblestone each), covers lava, fire, lit campfires and drops of 3+ blocks on its path with cobblestone, and each type has one extra trick (below) | Starts building almost as soon as it's stuck (normal builders wait 0.5 s), up to 64 blocks, and digs through any non-obsidian block |
-| **Brute** | Crystal | Stronger, faster, tougher goons: the stat check | No knockback or slowness, fire immune, full speed in water, and **breaks doors, gates and any block weaker than stone bricks** in its path (stone bricks and anything harder by [siege hardness](defenses.md#siege-hardness) stop it) |
+| **Brute** | Crystal | Stronger, faster, tougher goons: the stat check | No knockback or slowness, fire immune, full speed in water, and **breaks doors, gates and any block weaker than bricks** in its path (bricks and anything harder by [siege hardness](defenses.md#siege-hardness) stop it; since 0.12.2 stone bricks are an ordinary block it breaks) |
 | **Support** | Crystal | Buffs, heals, taunts, water, trap clearing (by mob, below) | Strong thorns: hitting it in melee hurts you for 2 + 40% of your hit |
 | **Hunter** | Players, Traders and Crystal Keepers within 32 blocks, else the crystal (Vexes: see below) | Fast or flying attackers that pick off players | Hunts the nearest player at any distance, 60% faster, hits slow (II) and weaken you |
 | **Lurker** | Never the crystal | Backline: snipers, casters, disablers, shulkers and Merchants **stay in the spawn ring** | Cloaked: invisible 3 s, visible 2 s, and **dashes 4–6 blocks along the ring** every 1–2 s while invisible (straggler glow still shows them) |
@@ -56,6 +56,8 @@ In a test with the crystal inside an obsidian ring with one weak spot on the far
 
 **Mining cracks** on your blocks clear as soon as a miner stops digging, the block changes or the miner dies.
 
+**You can hear mobs digging** (since 0.12.2): every mob that digs (miners, inquisitors, tunnelers, Wall Wreckers, Elite Builders) plays the block's normal hit sound while it works, heard up to about 16 blocks away. An **Elite Miner breaking obsidian-class blocks** is much louder and lower, heard up to about 64 blocks away.
+
 ## Every mob
 
 Every mob has a **level range**: the level it joins the Chud Night roster and the last level it appears (level 1 entries show which of its Chud Nights, in brackets). From level 5 to 7, twelve early mobs hand over to a tougher one (see [Late-game replacements](#late-game-replacements)). Each of these mobs has fixed health and damage; an Elite has 4× health and 2× damage. `/cs mobs` lists the exact spawn names.
@@ -90,7 +92,7 @@ Every mob has a **level range**: the level it joins the Chud Night roster and th
 | `provoker` | Provoker | Support (ranged) | 6–10 | | | Replaces the witch. Holds nothing. Aura like the witch's, plus Resistance I |
 | `door_knight` | Door Knight | Support | 3–6 | | | **Taunt**: takes half the damage aimed at any non-Support mob within 6 blocks (witches, medics and other taunters aren't covered) |
 | `bulwark` | Bulwark | Support | 7–10 | | | Replaces the Door Knight. Taunt |
-| `defuser` | Zombie fisherman | Support | from 3 | | | Walks to the crystal; any **trap or input device within 2 blocks** of it makes it walk over and take it apart (one a second, including the block over its head), then carry on. It gives up on one it can't reach in 5 s |
+| `defuser` | Zombie fisherman | Support | from 3 | | | Walks to the crystal; any **trap or input device within 2 blocks** of it makes it walk over and take it apart (one a second, including the block over its head), then carry on. It gives up on one it can't reach in 5 s. It also breaks any **redstone dust** it walks over (since 0.12.2; it doesn't go looking for it) |
 | `dread_hound` | Dread hound | Hunter | 2–5 | | | Fast |
 | `savager` | Savager | Hunter | 6–10 | | | Replaces the dread hound. Leaps |
 | alchemist | Alchemist | Hunter (ranged) | 3–10 | | | **New in 0.12.0.** Throws harmful splash potions; moves at witch speed |

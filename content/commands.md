@@ -10,7 +10,7 @@
 | `/crystal menu` | Opens the crystal menu |
 | `/crystal tp` | Teleports you to the crystal |
 | `/emeralds` | Team Emerald balance |
-| `/bag odds <kind> [tier]` | What a bag can give (kinds: goon, wave, elite, boss; Trader Egg and Keeper Egg chances listed separately). `/bag` on its own shows help |
+| `/bag odds <kind> [tier]` | What a bag can give (kinds: goon, wave, elite, boss; Trader Egg and Keeper Egg chances listed separately; `/bag odds boss 10` shows the Tier 10 Boss Bag's single book). `/bag` on its own shows help |
 | `/wave list`, `/wave status` | The ten campaign waves; progress of the running one |
 
 **Operators only:**
@@ -39,9 +39,9 @@
 | `/cs selftest all`, `list`, `abort`, `<names>` | Runs the automated game checks (one at a time, in a test area) and logs PASS/FAIL for each |
 | `/emeralds set <n>` | Set the Team Emerald balance |
 | `/bag give <kind> [tier] [count] [players]`, `/bag sim <kind> <tier> <bags>` | Bag items; simulate openings |
-| `/fillball <material> [count]` | Fill Balls, 16 if no count (dirt, oak, cobblestone, stone_bricks, deepslate_bricks, concrete, obsidian; bags only give dirt) |
-| `/blueprint <design> [<material> [count]]` | Blueprints (wall, floor, pillbox, tower, big_wall, gate_wall; oak, cobblestone, stone_bricks, deepslate_bricks, concrete, obsidian). With no material, one of that design in each of the 6 materials |
-| `/gate give <small/big> <tier>`, `/gate open <small/big> <tier>`, `/gate close`, `/gate status` | Gate Pearls and test gates |
+| `/fillball <material> [count]` | Fill Balls, 16 if no count (dirt, oak, cobblestone, bricks, deepslate_bricks, concrete, obsidian; bags only give dirt) |
+| `/blueprint <design> [<material> [count]]` | Blueprints (wall, floor, pillbox, tower, big_wall, gate_wall; oak, cobblestone, bricks, deepslate_bricks, concrete, obsidian). With no material, one of that design in each of the 6 materials |
+| `/gate give <small/big> <tier>`, `/gate open <small/big> <tier>`, `/gate close`, `/gate status` | Gate Pearls and test gates. A pearl opens on the block you click; `/gate open` still sends its waves from the spawn ring |
 | `/cs pause`, `/cs resume` | Pause the game: the clock, all countdowns and the day cycle stop, siege mobs freeze and can't be hurt, the crystal can't be hurt, projectiles in the air vanish, turrets stop. The sidebar shows PAUSED; it survives a restart |
 | `/kit …`, `/survival`, `/creative`, `/spectate`, `/heal` | Testing kits and game modes |
 

@@ -2,6 +2,99 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.12.2",
+      "title": "Server build 0.12.2",
+      "date": "2026-12-08",
+      "summary": [
+        "**Not live yet: goes live with the next server update.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
+        "**Loot bag update, part 2.** Ammo and enchanting get their own parts of every bag, defense kits follow a fixed table per tier (the gun turret now starts at Tier 5), bottles o' enchanting become experience, red bricks replace stone bricks, every Crystal Keeper has its own prices, and Gate Pearls open where you click. The [loot sheet](loot-bags.md#whats-inside) is updated for 0.12.2."
+      ],
+      "sections": [
+        {
+          "title": "Ammo",
+          "items": [
+            "**Ammo has its own part in every loot bag:** 2 rolls in a Goon Bag, 3 in a Wave Bag, 4 in an Elite Bag, 5 in a Boss Bag. Each roll is one stack, picked by the tier (see [Loot bags](loot-bags.md#whats-inside) for the odds).",
+            "**What drops follows the tier:** arrows (Tiers 1–4), potatoes (1–2), crossbow bolts (3–4), TNT (2–6), gunpowder and cannonballs (3–6), bombs and blue bombs (4–7), IE cartridges from Tier 5 (Casull and armor-piercing from 5, buckshot from 6, high-explosive from 7, dragon's breath from 9), barrels of ethanol (from 7) and biodiesel (from 8) holding 2,000–6,000 mB, and netherite rods for the railgun (9–10).",
+            "**Graphite electrodes are gone:** netherite rods are the railgun ammo now. Arrows stop at Tier 4, TNT, gunpowder and cannonballs at Tier 6, bombs at Tier 7."
+          ]
+        },
+        {
+          "title": "Enchanting and experience",
+          "items": [
+            "**Enchanting has its own part of the bag** from Tier 3: books, lapis, bookshelves or an enchanting table (25% of Goon Bags, 40% of Wave Bags, 60% of Elite Bags, 80% of Boss Bags). It's no longer a supply, and the extra enchanting roll is gone.",
+            "**Bottles o' enchanting are gone.** Instead, Tier 3+ bags give you **experience** when you open them, more at higher tiers and in better bags (chat shows \"+N experience\")."
+          ]
+        },
+        {
+          "title": "Defense kits and traps",
+          "items": [
+            "**No more Cactus kit and no more bamboo, poison or harming spike kits.** Poison and harming spikes no longer drop at all.",
+            "**Boss Bags hold a defense kit 90% of the time** (was 80%). Goon, Wave and Elite Bags stay at 10%, 25% and 50%.",
+            "**The kit depends only on the tier now,** the same in every bag kind: potato cannon (Tiers 1–2), crossbow turret or cannon (3–4), cannon or IE gun turret (5–6), cannon, gun turret or chemical turret (7), gun or chemical turret (8–10). **The gun turret now starts at Tier 5** (was 6).",
+            "**IE gun and chemical turrets come without a lever.** They need a redstone signal: a lever (cobblestone + stick), a redstone torch or a block of redstone next to them. The bag tells you in chat when one drops.",
+            "**IE turrets can't be blown up by IE cartridges:** a gun turret's own high-explosive rounds (or your HE revolver shots) no longer destroy it. Siege mobs' blasts still do.",
+            "**Bamboo spikes are a trap supply now:** 4–8 at Tier 1, rising to 8–16 at Tier 10. **Big dripleaf** only drops at Tiers 1–3."
+          ]
+        },
+        {
+          "title": "Supplies",
+          "items": [
+            "**Fewer supply rolls** (2, 4, 5 and 7 for Goon, Wave, Elite and Boss Bags; were 3, 5, 7 and 9), because ammo and enchanting have their own parts now. You get about as many building blocks, metals, mob drops and traps as before.",
+            "**Sand** only drops at Tiers 1–2 and **dirt** at Tiers 1–4 (cactus still comes with its sand at every tier).",
+            "**No more amethyst shards.** Less coal, nether quartz and string per stack.",
+            "**Redstone dust** is a metal now, no longer a trap supply."
+          ]
+        },
+        {
+          "title": "Bricks replace stone bricks",
+          "items": [
+            "**Red bricks replace stone bricks** in bags (Tier 2+), in every Blueprint and at the trader (32 bricks for 5 Team Emeralds). Bricks are as tough as stone bricks were: same dig time for miners, 20% blast survival, and they stop Elite Brutes. Brick stairs, slabs and walls count too.",
+            "**Stone bricks are an ordinary block again:** mobs dig them quickly, blasts destroy them, and Elite Brutes break through them. That includes **stone bricks you already built**, so swap them for bricks or better where it matters.",
+            "**Your stone brick Blueprints and Fill Balls build bricks now,** and the Blueprints rename themselves (a name you gave one with an anvil stays). Traders that sold stone bricks sell bricks at the same count, price and stock.",
+            "**The Floor/Roof Blueprint is called Floor** (still lay it on the ground or on top of walls)."
+          ]
+        },
+        {
+          "title": "Eggs, Fill Balls, waystones and the last bag",
+          "items": [
+            "**Eggs:** 2% of Goon Bags, 5% of Wave Bags, 20% of Elite Bags and 50% of Boss Bags hold one (were 1.5%, 4%, 8% and 15%), half Trader Eggs and half Keeper Eggs (was 65:35).",
+            "**Fill Balls** come in every Wave Bag (8) and every Boss Bag (16) from Tier 2, always that many. Goon and Elite Bags no longer give them.",
+            "**Waystones** from Tier 3: 1% of Goon Bags, 5% of Wave and Elite Bags, 10% of Boss Bags (were 2%, 6%, 12% and 15%).",
+            "**The Tier 10 Boss Bag** holds a single book that reads \"Thanks for playing\", and nothing else."
+          ]
+        },
+        {
+          "title": "Crystal Keeper",
+          "items": [
+            "**Every Crystal Keeper has its own prices.** Each one rolls a Reinforce deal and a separate Amplify deal the first time it's used: from half the usual max HP per emerald to twice it, with most keepers close to the old rate. The shop shows how good each deal is (very greedy to very generous). Keepers you already placed roll theirs the next time you use them. See [Crystal](crystal.md#crystal-keeper)."
+          ]
+        },
+        {
+          "title": "Gate Pearls",
+          "items": [
+            "**Use a Gate Pearl on a block in the Overworld:** the waves come out on that block. Used on the side of a wall up to 3 blocks above the floor, they come out on the floor below.",
+            "**Using one at the air, in another dimension, inside the crystal's zone or where mobs have no room to stand** (no solid ground, or not 2 blocks of air above it) does nothing, and you keep the pearl.",
+            "**If the spot gets built over or dug out,** every mob still to come (the rest of the current wave too) comes from the spawn ring. Chat says so.",
+            "**Gate mobs that wander out of loaded chunks still count,** so the next wave waits for them (up to a minute)."
+          ]
+        },
+        {
+          "title": "Weapons and mobs",
+          "items": [
+            "**The railgun comes uncharged and the chemical thrower empty** (fill it from the barrel of ethanol in its kit).",
+            "**You can hear mobs digging:** miners and every other digger play the block's hit sound while they work (heard up to about 16 blocks away). An Elite Miner breaking obsidian is much louder and lower (about 64 blocks).",
+            "**Defusers break redstone dust** they walk over."
+          ]
+        },
+        {
+          "title": "Loot sheet",
+          "items": [
+            "**The [loot sheet](loot-bags.md#whats-inside) is updated for 0.12.2** as a CSV. The 0.11.0 sheets stay up for comparison; they were right from 0.11.0 to 0.12.1."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.12.1",
       "title": "Server build 0.12.1",
       "date": "2026-12-08",

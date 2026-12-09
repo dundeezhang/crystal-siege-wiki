@@ -20,15 +20,17 @@
 
 ## Crystal Keeper
 
-The Crystal Keeper is a villager who sells the crystal **max HP** for Team Emeralds. Place one with a **Keeper Egg** (right-click a block). Keeper Eggs come from loot bags (an egg in a bag is a Keeper Egg 35% of the time, otherwise a Trader Egg), and every campaign-wave win gives one to the player with the most kills.
+The Crystal Keeper is a villager who sells the crystal **max HP** for Team Emeralds. Place one with a **Keeper Egg** (right-click a block). Keeper Eggs come from loot bags (an egg in a bag is a Keeper Egg or a Trader Egg, half and half), and every campaign-wave win gives one to the player with the most kills.
 
 Its shop shows End Crystal icons; hover over one to see what it gives and costs. Prices and amounts use the current bag tier, and both offers restock at dawn, after a failed Chud Night and after a won campaign wave.
 
-| Offer | What it gives | Price | Stock |
-|---|---|---|---|
-| **Reinforce** | +45 max HP at Tier 1, growing ×1.19 per tier (+215 at Tier 10) | 30 Team Emeralds | 3 |
-| **Amplify** | +5% of the current max HP | Same HP per emerald as Reinforce (1.5 HP per emerald at Tier 1, 7.2 at Tier 10), at least 10 | 2 |
+**Every keeper has its own deals** (since 0.12.2). The first time you use a keeper it rolls one deal for Reinforce and a separate one for Amplify, and keeps them. A deal multiplies the max HP you get per emerald, from **×0.5** (very greedy) to **×2** (very generous): most keepers are close to the usual rate (×1, "fair"), and the most generous keeper gives four times the HP per emerald of the greediest. A keeper can have a generous Reinforce deal and a greedy Amplify deal. The shop shows how good each deal is (very greedy, greedy, fair, generous or very generous) and its HP per emerald. Keepers placed before 0.12.2 roll their deals the next time they're used.
 
-Buying max HP also heals the crystal by the same amount. **Recommended max HP** for each campaign wave, if the team puts about a third of its emeralds into the crystal (half gets you to about 15,000 by wave 10): 500, 700, 975, 1,360, 1,900, 2,650, 3,700, 5,150, 7,200 and **10,000** for wave 10.
+| Offer | What it gives (a fair deal) | Price | Stock |
+|---|---|---|---|
+| **Reinforce** | +45 max HP at Tier 1, growing ×1.19 per tier (+215 at Tier 10), times the keeper's deal (23 to 90 at Tier 1) | 30 Team Emeralds | 3 |
+| **Amplify** | +5% of the current max HP | Priced at a fair Reinforce's HP per emerald (1.5 at Tier 1, 7.2 at Tier 10) times the keeper's deal, so a ×2 deal halves the price and a ×0.5 deal doubles it; at least 10 for a fair deal (5 to 20 depending on the deal) | 2 |
+
+Buying max HP also heals the crystal by the same amount. With two or more keepers, compare the offer you're buying: one keeper can have the better Reinforce deal and another the better Amplify deal. **Recommended max HP** for each campaign wave, if the team puts about a third of its emeralds into the crystal (half gets you to about 15,000 by wave 10): 500, 700, 975, 1,360, 1,900, 2,650, 3,700, 5,150, 7,200 and **10,000** for wave 10.
 
 A Keeper Egg comes with a **bed** of a random colour. Like Traders, a Keeper claims the nearest free bed within 8 blocks and stays within 4 blocks of it (it sometimes tries to slip away, but never strays far), sleeps during Chud Nights and campaign waves (a mob hitting it wakes it for 10 s), and is freed if its bed breaks; without a bed it keeps the old rule (one that strays more than 16 blocks from where it was placed walks back). The bed behaviour hasn't been tested with a real client yet (see [Known limits](known-limits.md)). It has a random name, can't be hurt by players and **can be killed by mobs**: Vexes hunt it through walls.

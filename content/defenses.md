@@ -1,8 +1,8 @@
 **Defenses last until something breaks them.** Spikes and traps no longer wear out, and turrets have no upkeep: only a mob or a nearby explosion destroys them (see [Explosions and defenses](#explosions-and-defenses)). **Defusers** (see [Mobs](mobs.md)) are stronger to make up for it.
 
-In the real game these come from loot bags (see [Loot bags](loot-bags.md)). **Defense kits** in bags contain everything needed to use the defense at once, except fuel for the generator (use coal from bags or other furnace fuel): a gun turret comes with Casull rounds, a generator and a lever; a cannon with cannonballs and gunpowder. Open Modular Turret kit bases come charged for about one night, so they shoot before you fuel anything. The full list of kits and their tiers is on [Loot bags](loot-bags.md#whats-inside). Operators can still use `/kit defenses` to test (Open Modular Turrets aren't in it). Creative players are immune to damage, so test in survival.
+In the real game these come from loot bags (see [Loot bags](loot-bags.md)). **Defense kits** in bags contain everything needed to use the defense at once, except fuel for the generator (use coal from bags or other furnace fuel): a gun turret comes with Casull rounds and a generator; a cannon with cannonballs and gunpowder. **IE turret kits have no lever**: give the turret a redstone signal yourself (see [Immersive Engineering](#immersive-engineering)). Open Modular Turret kit bases come charged for about one night, so they shoot before you fuel anything. The full list of kits and their tiers is on [Loot bags](loot-bags.md#whats-inside). Operators can still use `/kit defenses` to test (Open Modular Turrets aren't in it). Creative players are immune to damage, so test in survival.
 
-**Watch for Jammers** (see [Mobs](mobs.md)): while one is alive, IE turrets, Open Modular Turrets, pistons, dispensers and droppers cut out at random (25% of the time with one, more with several). **Defusers** head for the crystal and take apart any trap or input device that comes within 2 blocks of them on the way (one a second; they give up on one they can't reach in 5 s), and **Aquifers** put out fire and turn lava into cobblestone.
+**Watch for Jammers** (see [Mobs](mobs.md)): while one is alive, IE turrets, Open Modular Turrets, pistons, dispensers and droppers cut out at random (25% of the time with one, more with several). **Defusers** head for the crystal and take apart any trap or input device that comes within 2 blocks of them on the way (one a second; they give up on one they can't reach in 5 s), Defusers also break any **redstone dust** they walk over. **Aquifers** put out fire and turn lava into cobblestone.
 
 ## Siege hardness
 
@@ -13,21 +13,23 @@ Each wall material has a **siege hardness**: how long miners take to dig it and 
 | 1 | Dirt | 0.5 | under 1 s | never |
 | 2 | Oak (planks and logs) | 2 | ≈ 3 s | never |
 | 3 | Cobblestone | 3 | ≈ 4.5 s | never |
-| 4 | Stone bricks | 4.5 | ≈ 7 s | 20% |
+| 4 | **Bricks** (the red ones) | 4.5 | ≈ 7 s | 20% |
 | 5 | **White concrete** | lower than deepslate bricks | faster than deepslate bricks | less often than deepslate bricks |
 | 6 | **Deepslate bricks** | 7 | ≈ 10.5 s | 50% |
 | 7 | Obsidian | 50 | Elite miners only | always, except the 2-block core of an elite bomber's blast (3 blocks for the elite phantom creeper, whose blast also breaks every tiered block it reaches) |
 
 Since 0.11.0, IE concrete is plain **white concrete** everywhere (bags, Blueprints, Fill Balls), and it's **softer than deepslate bricks**, which are now the second-strongest material. Concrete you already built got softer too.
 
+**Since 0.12.2, bricks replace stone bricks** in bags, Blueprints and trades, with the numbers stone bricks had. **Stone bricks are an ordinary block again:** their normal hardness (1.5, about 2 s for a miner), no blast survival, and Elite Brutes walk through them. That includes stone bricks you already built, so swap them for bricks or better where it matters.
+
 Other blocks:
 
-- Stairs, slabs and walls count as their material wherever they're placed.
+- Stairs, slabs and walls count as their material wherever they're placed (brick stairs, slabs and walls count as bricks).
 - Oak doors, fences, logs and ladders count as oak.
-- Natural stone counts as stone bricks.
-- Any other block uses its normal hardness.
+- Natural stone counts as tier 4, like bricks.
+- Any other block, stone bricks included, uses its normal hardness.
 
-**Explosions** work like vanilla mob explosions for ordinary blocks: most are deleted and some drop as items. Mob blasts and your own explosives (TNT, bombs, cannons, IE high-explosive cartridges) **always break blocks**, whatever the server's mob griefing setting. **Fire goes out like normal fire** after a few seconds (it never burns forever). **Defense blocks from bag kits always drop** when a blast destroys them: IE gun and chemical turrets, Supplementaries cannons, bamboo spikes, and Open Modular Turrets bases and turrets. Pick them up quickly: items on the ground are destroyed by the next explosion, fire or lava. **Loot bags on the ground can't be destroyed and never despawn.**
+**Explosions** work like vanilla mob explosions for ordinary blocks: most are deleted and some drop as items. Mob blasts and your own explosives (TNT, bombs, cannons, IE high-explosive cartridges) **always break blocks**, whatever the server's mob griefing setting. **Fire goes out like normal fire** after a few seconds (it never burns forever). **Defense blocks always drop** when a blast destroys them: IE gun and chemical turrets, Supplementaries cannons, bamboo spikes, cactus, big dripleaf, and Open Modular Turrets bases and turrets. **IE turrets are safe from IE cartridge blasts** (since 0.12.2): a gun turret's own high-explosive rounds, or your high-explosive revolver shots, never destroy or knock loose an IE turret. Siege mobs' blasts still do. Pick them up quickly: items on the ground are destroyed by the next explosion, fire or lava. **Loot bags on the ground can't be destroyed and never despawn.**
 
 **Builders cover your hazards:** builders, plunderers and engineers drop cobblestone over lava, fire, lit campfires and 3+ block drops on their path while their 32 blocks (64 for an Elite) last, so a lava moat or pit only stops a builder that has used up its blocks.
 
@@ -76,25 +78,28 @@ For comparison, one player with a stone sword does about 4. The Disposable turre
 **Power basics:**
 
 - **Power:** the gun and chemical turret kits come with a **generator**: place it next to the turret and give it furnace fuel. Bags no longer give wire coils or other IE parts.
-- **Redstone:** IE turrets fire **only while they get a redstone signal**, which is why their kits include a lever.
+- **Redstone:** IE turrets fire **only while they get a redstone signal**. Since 0.12.2 their kits have **no lever**: put a lever (cobblestone + stick), a redstone torch or a block of redstone next to the turret. The bag says so in chat when one drops. Keep redstone dust away from the mobs' path: Defusers break dust they walk over.
+- **Safe from their own shots:** blasts from IE cartridges (the gun turret's high-explosive rounds, your HE revolver shots) never destroy an IE turret. Siege mobs' blasts still do.
 - **Chemical turret:** one you place comes with **ignite already switched on**. Its kit has a barrel of ethanol and a fluid pipe for the fuel.
 - **Spent cartridges:** empty casings from gun turrets near players or the crystal are deleted automatically.
 
 | Item (id) | What it does | Needs | Setup steps | Gotchas | Vanilla combo idea |
 |---|---|---|---|---|---|
-| Gun Turret (`immersiveengineering:turret_gun`) | Fires any IE cartridge at hostile mobs it can see within 16 blocks | 64 IF/t idle, +32 firing; redstone; cartridges | Place (2 tall, you own it) → generator with fuel next to it → lever on → load ammo → targets in GUI | Animals, Players and Neutrals off: turn on **Neutrals** if a modded mob is ignored. HE ammo breaks terrain. Hits players in the line of fire (unverified). Fire rate (unverified). | Soul sand or cobwebs 8–16 blocks out |
+| Gun Turret (`immersiveengineering:turret_gun`) | Fires any IE cartridge at hostile mobs it can see within 16 blocks | 64 IF/t idle, +32 firing; redstone; cartridges | Place (2 tall, you own it) → generator with fuel next to it → redstone signal (lever, redstone torch or block of redstone) → load ammo → targets in GUI | Animals, Players and Neutrals off: turn on **Neutrals** if a modded mob is ignored. HE ammo breaks terrain (but not the turret). Hits players in the line of fire (unverified). Fire rate (unverified). | Soul sand or cobwebs 8–16 blocks out |
 | Chemthrower Turret (`turret_chem`) | Sprays its fluid within 8 blocks; Ignite button lights flammables | As gun turret; 4,000 mB tank | As gun turret, fill with ethanol (the kit's barrel), biodiesel or creosote; Ignite is already on | Short range; fire spreads to wood; blazes, ghasts and bosses are fire-immune; fluid per shot (unverified) | Magma floor; water moat for cleanup |
 
-## Trap kits
+## Traps
 
-Kits from bags with everything to set the trap up. **Defusers** (see [Mobs](mobs.md)) take apart traps within 2 blocks of their path to the crystal, one at a time, so traps set away from the mobs' route last longer.
+**There are no trap kits any more** (since 0.12.2): traps come as loose **trap supplies** in bags (see [Loot bags](loot-bags.md#whats-inside)). **Defusers** (see [Mobs](mobs.md)) take apart traps within 2 blocks of their path to the crystal, one at a time, so traps set away from the mobs' route last longer.
 
-| Kit (tiers) | What's in it | How to set it up |
-|---|---|---|
-| Cactus (1–2) | cactus and sand | Place the sand, then the cactus on it: it hurts anything that walks into it |
-| Spikes (bamboo every tier, poison from 2, harming from 3) | 8 spikes, 8 big dripleaf | See [Bamboo spikes](#bamboo-spikes) |
+| Trap supply | How to use it |
+|---|---|
+| Bamboo spikes (4–8 at Tier 1, up to 8–16 at Tier 10) | See [Bamboo spikes](#bamboo-spikes) |
+| Cactus (comes with sand) | Place the sand, then the cactus on it: it hurts anything that walks into it |
+| Big dripleaf (Tiers 1–3) | Tilts and drops whatever stands on it |
+| Pointed dripstone, cobwebs, magma, soul sand, lava buckets | As in vanilla |
 
-The Dispenser trap, TNT trap, Slowing floor and Lava trap kits are gone (0.11.0). Soul sand, cobwebs, TNT and lava still drop as loose supplies.
+The Cactus and spike kits went in 0.12.2; the Dispenser trap, TNT trap, Slowing floor and Lava trap kits in 0.11.0. TNT now drops as ammo (Tiers 2–6).
 
 Your own traps never damage the crystal (see [Crystal](crystal.md)). SecurityCraft (land mines, claymores, Bouncing Betties, Sentries, the IMS) is no longer in the game.
 
@@ -102,10 +107,10 @@ Your own traps never damage the crystal (see [Crystal](crystal.md)). SecurityCra
 
 ### Bamboo spikes
 
-Spike kits from bags, each with 8 spikes and 8 big dripleaf: **Bamboo spikes** (every tier), **Poison spikes** (Poison for 9 s, from Tier 2) and **Harming spikes** (Harming II, from Tier 3).
+**Bamboo spikes** are a trap supply in bags at every tier: 4–8 at Tiers 1–2, 5–10 at 3–4, 6–12 at 5–6, 7–14 at 7–8 and 8–16 at 9–10. **Poison and harming spikes no longer drop** (since 0.12.2); ones you already have still work.
 
 - They **slow and hurt anything that walks on them, players too**, unless you sneak (or are in creative).
-- Tipped spikes (poison, harming) **never run out**.
+- Tipped spikes (poison, harming) you still have **never run out**.
 - **Undead siege mobs** (zombies, skeletons…) take Poison and Harming damage like living mobs, from spikes, potions or arrows. Other undead (and players) work as in vanilla.
 - **Measured** on a caged siege zombie: plain spikes about 5 damage per second, poison spikes 5 plus the poison, harming spikes about 10.
 - **Defusers** can remove them.
