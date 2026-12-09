@@ -6,7 +6,7 @@
       "title": "Server build 0.12.2",
       "date": "2026-12-08",
       "summary": [
-        "**Not live yet: goes live with the next server update.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
+        "**Live since December 8, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
         "**Loot bag update, part 2.** Ammo and enchanting get their own parts of every bag, defense kits follow a fixed table per tier (the gun turret now starts at Tier 5), bottles o' enchanting become experience, red bricks replace stone bricks, every Crystal Keeper has its own prices, and Gate Pearls open where you click. The [loot sheet](loot-bags.md#whats-inside) is updated for 0.12.2."
       ],
       "sections": [
