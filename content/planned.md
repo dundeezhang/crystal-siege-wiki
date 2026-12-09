@@ -1,4 +1,5 @@
 - **Magic (Iron's Spells):** spells, spell books and spell weapons were taken out of the game in 0.9.0. The mod is still in the client pack, so magic can come back later as a designed part of the game.
+- **Apotheosis rollout:** bringing Apotheosis back into the game a step per tier from Tier 4, so a team can work toward it. Ideas: gems and the gem-cutting table, salvaging gear into materials, reforging, augmenting, and the enchantment library at the top tiers. Today bags give Apotheosis gear (affixes and rarities) but none of its gems, materials or tables (see [Weapons](weapons.md)).
 - **Repair villagers** for walls and defenses (from the original design).
 - **Turret ownership and upkeep** (dropped for now: defenses last until a mob or explosion breaks them).
 - **A real red moon** needs a small client-side mod or resource pack switch (see Known limits).

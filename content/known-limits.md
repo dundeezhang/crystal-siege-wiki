@@ -13,6 +13,7 @@
 - The 0.11.0 changes with a real client: the new defense kits and generators, IE turrets on a lever, traders and keepers on beds, the new Fill Ball fill, spent cartridges being cleared.
 - The 0.12.0 changes with a real client: the new mob looks, late-game replacements, the shulker and alchemist, elite brutes breaking doors and gates, the elite guarantees in Chud Nights, `/cs areareset`.
 - The 0.12.1 changes with a real client: summons attacking the crystal, the reworked tunnelers, plunderer staircases, rigger ladders and roper ropes on real walls, builders covering lava and pits, defusers on real traps, sniper and railgunner aim against moving players.
+- The 0.12.2 changes with a real client (tested on a test server only): gate pearls used on a block, the mining sounds and how far they carry, the experience from opening bags, the "Thanks for playing" book, the redstone reminder in chat and the Crystal Keeper's deal lines, an IE gun turret firing high-explosive rounds next to itself, old stone brick and Floor/Roof Blueprints renaming themselves.
 
 **Known limits of this build:**
 
@@ -22,7 +23,7 @@
 - **Taunting tanks can't force turrets to target them**; they soak half the damage aimed at mobs near them instead.
 - **Jammers** stop IE turrets and tesla coils, Open Modular Turrets, pistons, dispensers and droppers anywhere in the world; other redstone (lamps, doors, TNT) still works.
 - **Bosses use their own mod's AI** (only the Netherite Monstrosity has our fair version). Cataclysm bosses keep their built-in damage caps and drift back toward where they spawned.
-- **Elite brutes** break doors, gates and anything weaker than stone bricks in their path; stone bricks and harder blocks still stop them.
+- **Elite brutes** break doors, gates and anything weaker than bricks in their path (stone bricks included since 0.12.2); bricks and harder blocks still stop them.
 - **Merchants** that survive until dawn or the end of the wave keep what they drained and vanish. The balance never goes below 0.
 - **Kill credit** goes to the player who landed the killing blow. Turret, trap and lava kills still add to the team pot (more Goon Bags at payout), but not to anyone's share weight.
 - **The bedrock pyramid** fills everything under the crystal down to the bottom of the world, 269 blocks wide at the bottom; ores and caves there are gone.

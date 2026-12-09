@@ -10,7 +10,7 @@ Difficulty drives the mobs directly, on one curve from 1-00 to 10-15. **The firs
 |---|---|---|---|
 | 1-00 | ×1.00 | 1 | stone sword, leather/chain, bamboo spikes, cactus, potato cannons |
 | 1-15 | ×1.30 | 4 | |
-| 2-00 | ×1.25 | 2 | iron sword, chainmail, poison spikes, potato cannons |
+| 2-00 | ×1.25 | 2 | iron sword, chainmail, bamboo spikes, potato cannons |
 | 2-15 | ×1.63 | 5 | |
 | 5-00 | ×2.00 | 5 | diamond, Rare/Epic affixes, crossbow turrets, cannons, a revolver |
 | 5-15 | ×2.60 | 8 | |

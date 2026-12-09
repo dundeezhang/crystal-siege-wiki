@@ -19,7 +19,7 @@ Boss: Sir Pumpkinhead.
 - **Threats:** grunts from two sides, 4 miners, 4 creepers, 2 snipers on pillars, 2 witches. Sir Pumpkinhead teleports.
 - **Crystal HP:** 500 or more.
 - **Gear:** stone sword or axe, leather to chainmail, a bow for the snipers. Mostly Common and Uncommon, the odd Rare.
-- **Kits by now:** a few bamboo spikes, cactus or a Potato cannon (the Tier 1–2 kits).
+- **Kits by now:** a Potato cannon (the Tier 1–2 kit), plus bamboo spikes and cactus from trap supplies.
 - **Blueprints:** 3–4, about half oak and half cobblestone. Two Walls or a Big Wall on the side the miners come from is plenty.
 - **Plan:** fight at the crystal. One player goes out to the snipers. Keep the creepers off the walls. Witches buff the mobs around them, so kill them first when they arrive.
 
@@ -30,8 +30,8 @@ Boss: the Siege Ram.
 - **Threats:** 6 miners, builders that pillar up walls and bridge gaps, aquifers that put out fire and lava, vindicators, a Wall Wrecker and the Siege Ram. A Merchant drains your Team Emeralds.
 - **Crystal HP:** about 700.
 - **Gear:** iron sword, chainmail to iron armour, mostly Uncommon with a quarter Rare.
-- **Kits by now:** more bamboo spikes, cactus and Potato cannons, maybe Poison spikes (from Tier 2).
-- **Blueprints:** about 12: 6 oak, 5 cobblestone, 1 stone brick. Put the cobblestone ones where the Ram and the Wrecker come.
+- **Kits by now:** more Potato cannons, plus bamboo spikes and cactus from trap supplies.
+- **Blueprints:** about 12: 6 oak, 5 cobblestone, 1 brick. Put the cobblestone ones where the Ram and the Wrecker come.
 - **Plan:** don't trust a single wall. The Ram and the Wrecker smash straight through it. Put walls a few blocks out so mobs stop at them while you hit them. Kill the Merchant fast. Focus the Ram when it shows up at 70 s.
 
 ## Wave 3: Frost and Fang
@@ -41,8 +41,8 @@ Boss: Krampus.
 - **Threats:** hounds that hunt players rather than the crystal, defusers that disarm traps and spikes, phantoms, bruisers, Door Knights that soak half the damage aimed at mobs near them, termites.
 - **Crystal HP:** about 1,000.
 - **Gear:** iron, now 40% Rare with a few Epic pieces. Shields help against the hounds.
-- **Kits by now:** your Tier 1–2 spikes, cactus and Potato cannons. Possibly a Crossbow turret, a cannon or Harming spikes (from Tier 3).
-- **Blueprints:** about 22: 9 oak, 8 cobblestone, 4 stone brick, 1 deepslate.
+- **Kits by now:** your Potato cannons, possibly a Crossbow turret or a cannon (from Tier 3). Spikes and cactus from trap supplies.
+- **Blueprints:** about 22: 9 oak, 8 cobblestone, 4 brick, 1 concrete.
 - **Plan:** defusers walk up to your traps and take them apart, so kill them on the way in and lean on swords and turrets. Kill the Door Knights first or every other mob takes half damage. Stick together when the hounds arrive.
 
 ## Wave 4: Iron Tide
@@ -53,7 +53,7 @@ Boss: the Invoker.
 - **Crystal HP:** about 1,400.
 - **Gear:** diamond starts here. Half your gear is Rare, 14% Epic.
 - **Kits by now:** plenty of spikes, your Potato cannons, a Crossbow turret or two and maybe a cannon.
-- **Blueprints:** about 36: 11 oak, 12 cobblestone, 8 stone brick, 3–4 deepslate, maybe a concrete one.
+- **Blueprints:** about 36: 11 oak, 12 cobblestone, 8 brick, 3–4 concrete, maybe a deepslate one.
 - **Plan:** kill the Jammer at 10 s and your machines stay on. Use deepslate for walls that face demomen, because it survives half of each blast. Bring melee or explosives for the Invoker.
 
 ## Wave 5: The Monstrosity
@@ -63,8 +63,8 @@ Boss: the Netherite Monstrosity.
 - **Threats:** ghasts whose fireballs blow holes in walls, blazes, siamese skeletons that split in two, 3 engineers. 30 zombies come at 90 s.
 - **Crystal HP:** about 1,900.
 - **Gear:** diamond, about half Rare and a quarter Epic, the first Legendaries.
-- **Kits by now:** a few Crossbow turrets and cannons. Gun turrets start at Tier 6, and the Revolver at Tier 5.
-- **Blueprints:** deepslate and stone brick are common now, with some concrete and your first obsidian (from level 5).
+- **Kits by now:** a few Crossbow turrets and cannons. Gun turrets and the Revolver start at Tier 5, so your first Gun turret is possible (it needs a redstone signal: bring a lever).
+- **Blueprints:** brick and concrete are common now, with some deepslate and your first obsidian (from level 5).
 - **Plan:** this wave has the most mobs before wave 10. Shoot the ghasts down early. Leave the Monstrosity's flame ring before it slams, then punish the recovery.
 
 ## Wave 6: Harvest of Heads
@@ -74,7 +74,7 @@ Boss: Lord Pumpkinhead, in three stages.
 - **Threats:** a Jammer, deepling brutes, bulwarks, 2 railgunners, 10 phantom creepers, 2 Merchants, ghasts.
 - **Crystal HP:** about 2,650.
 - **Gear:** diamond with 40% Epic, a few Legendary.
-- **Kits by now:** 4 or more turrets are realistic: Crossbow turrets and your first Gun turret (from Tier 6).
+- **Kits by now:** 4 or more turrets are realistic: Crossbow turrets, cannons and Gun turrets (from Tier 5).
 - **Plan:** Lord Pumpkinhead has more HP than any wave-5 group, and he can jump a wall. Kill the horse, then the lord, then the head. Kill the Jammer early again.
 
 ## Wave 7: Ignition

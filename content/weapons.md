@@ -17,7 +17,8 @@ Six rarities. **Legendary** sits between Epic and Mythic: its affix values are h
 
 - **Abilities worth chasing:** Executing, Cleaving, Thunderstruck (melee); Spectral, Magical (ranged); Psychic (shield reflects projectiles); Durable.
 - **No gems, sigils or Apotheosis tables from bags:** since 0.11.0, bags give no gems, sigils, gem dust, salvage materials (mysterious scrap, timeworn fabric, luminous shards, arcane sands, echo shards, godforged pearls) and no Apotheosis or Apothic tables. Gear keeps the affixes, rarity and sockets it rolled.
-- **Vanilla enchanting** is how you improve gear now: from Tier 3, bags give bottles o' enchanting, enchanted books, lapis, bookshelves and enchanting tables.
+- **Vanilla enchanting** is how you improve gear now: from Tier 3, bags give books, lapis, bookshelves and enchanting tables, and experience when you open them (bottles o' enchanting no longer drop).
+- **More of Apotheosis** (gems, salvaging, reforging and the rest) is [planned, not built](planned.md).
 
 ## Everything else
 
@@ -27,8 +28,8 @@ Six rarities. **Legendary** sits between Epic and Mythic: its affix values are h
 |---|---|---|
 | **Revolver** | Tier 5 | Casull rounds |
 | **Heavy Plated Shield** | Tier 6 | |
-| **Chemical Thrower** | Tier 7 | full of ethanol, plus a barrel of ethanol |
-| **Railgun** | Tier 8 | charged, with 10 iron rods, a Charging Station and a generator |
+| **Chemical Thrower** | Tier 7 | **empty**, with a barrel of ethanol to fill it from |
+| **Railgun** | Tier 8 | **uncharged**, with 10 iron rods, a Charging Station and a generator to charge it |
 
 Every Cataclysm weapon is gone from bags, as are the Slingshot, the Taser and every Mowzie's Mobs weapon. The [loot sheet](loot-bags.md#whats-inside) lists every weapon each bag can give, with its chance.
 
@@ -36,7 +37,7 @@ Every Cataclysm weapon is gone from bags, as are the Slingshot, the Taser and ev
 
 - **Iron's Spells:** not in the game since 0.9.0. The mod stays in the pack (only the Dead King boss uses it), but no spell books, scrolls, inks, orbs or spell weapons come from bags, traders or mobs. Magic is [planned, not built](planned.md).
 - **Better Combat + Combat Roll:** arc swings hit several mobs; movesets for vanilla, Cataclysm and Born in Chaos weapons (other modded weapons unverified). The **Roll** keybind dodges.
-- **IE:** Revolver (sneak-right-click to load cartridges; bayonet, magazine, electro and scope upgrades); Railgun (comes charged with a Charging Station and a generator to recharge it; the Charging Station takes power only from its back; hold right-click to charge a shot, release to fire; graphite electrodes drop as railgun ammo from Tier 9); Chemical Thrower (sneak-right-click for pilot flame); Heavy Plated Shield (Shock Emitters vaporize projectiles). The Accumulator Backpack can't be crafted any more.
+- **IE:** Revolver (sneak-right-click to load cartridges; bayonet, magazine, electro and scope upgrades); Railgun (comes uncharged, with a Charging Station and a generator to charge it; the Charging Station takes power only from its back; hold right-click to charge a shot, release to fire; **netherite rods** drop as railgun ammo from Tier 9, replacing graphite electrodes); Chemical Thrower (comes empty: fill it from its barrel of ethanol; sneak-right-click for pilot flame); Heavy Plated Shield (Shock Emitters vaporize projectiles). The Accumulator Backpack can't be crafted any more.
 - **Supplementaries:** Bomb, Blue Bomb (fire scatter). They drop as ammo from Tier 4, not as kits.
 - **Artifacts** (ability mapping unverified): Power Glove, Feral Claws, Vampiric Glove, Crystal Heart, Steadfast Spikes, Cloud in a Bottle, Kitty Slippers (creepers avoid you).
 - **Relics** (level up with use): Rage Glove (stacking rage, dash), Shadow Glaive (bouncing projectile), Reflecting Necklace (stores and releases damage).
