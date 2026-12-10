@@ -50,7 +50,7 @@ Bag experience stays Wave 75 and Elite 150 at Tier 3. Goon and Boss Bags are unc
 | 9 | – | 5 | 5 | – | 10 | 50 | 25 |
 | 10 | – | – | – | – | – | 65 | 30 |
 
-A Goon Bag has a 50% chance of blocks (2 rolls), a Wave Bag always has them (3 rolls), an Elite Bag always has them (4 rolls) and a Boss Bag always has them (5 rolls). The Elite Bag's number may still change.
+A Goon Bag has a 50% chance of blocks (2 rolls), a Wave Bag always has them (3 rolls) and a Boss Bag always has them (5 rolls). **Elite Bags give no blocks at all** (plan updated December 10, 2026; an earlier version gave them 4 rolls). So blocks are the second exception to "Elite Bags always beat Wave Bags", after fill balls; in every other part of the bag an Elite Bag still gives at least as much as a Wave Bag. Obsidian, which is now only in the blocks part, doesn't come from Elite Bags either.
 
 **New enchanting shelves and tomes (Apothic Enchanting).**
 
@@ -65,6 +65,16 @@ A Goon Bag has a 50% chance of blocks (2 rolls), a Wave Bag always has them (3 r
 - **Magma blocks and soul sand** drop at Tiers 2–5, **cobwebs** at Tiers 4–10.
 
 **Other loot:** amethyst shards come back from Tier 5 (rare, the same chance at every tier), and the top chance gems at Tiers 9–10 are half Flawless and half Perfect (the 0.13.0 plan made them all Perfect).
+
+**Traders and keepers keep today's rules** (plan updated December 10, 2026). The spreadsheet's Traders tab prices the 0.13.1 loot with the [trader rules that are live now](loot-bags.md#team-emeralds-and-traders): 4 to 8 trades, a building block first and ammo second, rarer goods less often and dearer, +15% per tier. Blocks come from the new blocks part of the bag. Example prices (Team Emeralds, before a trader's ±20%):
+
+| Tier | Examples |
+|---|---|
+| 1 | 48 cobblestone 3, 24 oak logs 2, 9 arrows 3, Potato cannon kit 40 |
+| 5 | a golden apple 24, Gun turret kit 64, a sigil of socketing 14, 3 diamonds 17, a revolver 112 |
+| 10 | 56 deepslate 5, 6 obsidian 7, an enchanted golden apple 188, a railgun 184, Gun turret kit 79 |
+
+An earlier version of the plan had its own trader prices (a Tier 10 railgun 300, an enchanted golden apple 50); those are gone. The Keepers tab has the [self-defense](crystal.md#crystal-self-defense) prices as they are in the game today: 60 Team Emeralds to buy, 2,050 for everything maxed, for the whole team at any keeper. Crystal HP stays as it is, at the keeper's own tier.
 
 **Already in the game:** the plan's trader and keeper changes (tiered eggs, 4 to 8 trades from the trader's tier, traders and keepers that can be hurt, no Keeper Egg for the top killer, the crystal's self-defense blast) came early, in server build 0.12.4, along with the plan's mob changes and the removal of the Gate Wall Blueprint. See [Loot bags](loot-bags.md#team-emeralds-and-traders), [Crystal](crystal.md#crystal-self-defense) and the [changelog](changelog.md). The bag changes above are still only a plan.
 

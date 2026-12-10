@@ -2021,10 +2021,6 @@ elite,1,supplies,100.0000,6,traps,minecraft:cactus,Cactus + Sand,4-8,5.0000,26.4
 elite,1,supplies,100.0000,6,traps,minecraft:big_dripleaf,Big Dripleaf,4-8,5.0000,26.4908
 elite,1,supplies,100.0000,6,traps,supplementaries:bamboo_spikes,Bamboo Spikes,4-8,5.0000,26.4908
 elite,1,supplies,100.0000,6,traps,supplementaries:spring_launcher,Spring Launcher,2,1.0000,5.8520
-elite,1,blocks,100.0000,4,blocks,minecraft:dirt,Dirt,16-32,30.0000,75.9900
-elite,1,blocks,100.0000,4,blocks,minecraft:oak_log,Oak Log,16-32,40.0000,87.0400
-elite,1,blocks,100.0000,4,blocks,minecraft:cobblestone,Cobblestone,32-64,25.0000,68.3594
-elite,1,blocks,100.0000,4,blocks,minecraft:glass,Glass,16-32,5.0000,18.5494
 elite,1,ammo,100.0000,4,ammo,minecraft:arrow,Arrow,6-12,70.0000,99.1900
 elite,1,ammo,100.0000,4,ammo,minecraft:potato,Potato,8-16,30.0000,75.9900
 elite,1,gear standard,100.0000,1,gear,gear:common,Common gear (one of: stone_sword / stone_axe / bow / leather_helmet / leather_chestplate / leather_leggings / leather_boots),1,50.0000,50.0000
@@ -2069,11 +2065,6 @@ elite,2,supplies,100.0000,6,traps,minecraft:soul_sand,Soul Sand,8-17,2.5000,14.0
 elite,2,supplies,100.0000,6,traps,supplementaries:bamboo_spikes,Bamboo Spikes,4-8,1.5000,8.6692
 elite,2,supplies,100.0000,6,traps,supplementaries:bamboo_spikes_tipped@minecraft:long_poison,Poison Bamboo Spikes,4-8,1.5000,8.6692
 elite,2,supplies,100.0000,6,traps,supplementaries:spring_launcher,Spring Launcher,2,1.0000,5.8520
-elite,2,blocks,100.0000,4,blocks,minecraft:dirt,Dirt,17-34,20.0000,59.0400
-elite,2,blocks,100.0000,4,blocks,minecraft:oak_log,Oak Log,17-34,40.0000,87.0400
-elite,2,blocks,100.0000,4,blocks,minecraft:cobblestone,Cobblestone,34-68,30.0000,75.9900
-elite,2,blocks,100.0000,4,blocks,minecraft:bricks,Bricks,25-51,5.0000,18.5494
-elite,2,blocks,100.0000,4,blocks,minecraft:glass,Glass,17-34,5.0000,18.5494
 elite,2,ammo,100.0000,4,ammo,minecraft:arrow,Arrow,6-12,50.0000,93.7500
 elite,2,ammo,100.0000,4,ammo,minecraft:potato,Potato,8-16,40.0000,87.0400
 elite,2,ammo,100.0000,4,ammo,minecraft:tnt,TNT,1-2,10.0000,34.3900
@@ -2140,11 +2131,6 @@ elite,3,supplies,100.0000,6,traps,supplementaries:bamboo_spikes,Bamboo Spikes,5-
 elite,3,supplies,100.0000,6,traps,supplementaries:bamboo_spikes_tipped@minecraft:long_poison,Poison Bamboo Spikes,5-10,1.2000,6.9874
 elite,3,supplies,100.0000,6,traps,supplementaries:bamboo_spikes_tipped@minecraft:strong_harming,Harming Bamboo Spikes (Harming II),3-5,1.1000,6.4211
 elite,3,supplies,100.0000,6,traps,supplementaries:spring_launcher,Spring Launcher,2,1.0000,5.8520
-elite,3,blocks,100.0000,4,blocks,minecraft:oak_log,Oak Log,18-36,20.0000,59.0400
-elite,3,blocks,100.0000,4,blocks,minecraft:cobblestone,Cobblestone,36-72,50.0000,93.7500
-elite,3,blocks,100.0000,4,blocks,minecraft:bricks,Bricks,27-54,20.0000,59.0400
-elite,3,blocks,100.0000,4,blocks,minecraft:white_concrete,White Concrete,27-54,5.0000,18.5494
-elite,3,blocks,100.0000,4,blocks,minecraft:glass,Glass,18-36,5.0000,18.5494
 elite,3,ammo,100.0000,4,ammo,minecraft:arrow,Arrow,6-12,50.0000,93.7500
 elite,3,ammo,100.0000,4,ammo,openmodularturrets:ammo_bolt,Crossbow Bolt,6-12,20.0000,59.0400
 elite,3,ammo,100.0000,4,ammo,minecraft:tnt,TNT,1-2,10.0000,34.3900
@@ -2228,12 +2214,6 @@ elite,4,supplies,100.0000,6,traps,supplementaries:bamboo_spikes,Bamboo Spikes,5-
 elite,4,supplies,100.0000,6,traps,supplementaries:bamboo_spikes_tipped@minecraft:long_poison,Poison Bamboo Spikes,5-10,1.3000,7.5509
 elite,4,supplies,100.0000,6,traps,supplementaries:bamboo_spikes_tipped@minecraft:strong_harming,Harming Bamboo Spikes (Harming II),3-5,1.3000,7.5509
 elite,4,supplies,100.0000,6,traps,supplementaries:spring_launcher,Spring Launcher,2,1.0000,5.8520
-elite,4,blocks,100.0000,4,blocks,minecraft:oak_log,Oak Log,19-38,20.0000,59.0400
-elite,4,blocks,100.0000,4,blocks,minecraft:cobblestone,Cobblestone,38-76,20.0000,59.0400
-elite,4,blocks,100.0000,4,blocks,minecraft:bricks,Bricks,28-57,30.0000,75.9900
-elite,4,blocks,100.0000,4,blocks,minecraft:white_concrete,White Concrete,28-57,20.0000,59.0400
-elite,4,blocks,100.0000,4,blocks,minecraft:deepslate,Deepslate,28-57,5.0000,18.5494
-elite,4,blocks,100.0000,4,blocks,minecraft:glass,Glass,19-38,5.0000,18.5494
 elite,4,ammo,100.0000,4,ammo,minecraft:arrow,Arrow,6-12,35.0000,82.1494
 elite,4,ammo,100.0000,4,ammo,openmodularturrets:ammo_bolt,Crossbow Bolt,6-12,25.0000,68.3594
 elite,4,ammo,100.0000,4,ammo,minecraft:tnt,TNT,1-2,10.0000,34.3900
@@ -2332,13 +2312,6 @@ elite,5,supplies,100.0000,6,traps,supplementaries:bamboo_spikes,Bamboo Spikes,6-
 elite,5,supplies,100.0000,6,traps,supplementaries:bamboo_spikes_tipped@minecraft:long_poison,Poison Bamboo Spikes,6-12,1.3000,7.5509
 elite,5,supplies,100.0000,6,traps,supplementaries:bamboo_spikes_tipped@minecraft:strong_harming,Harming Bamboo Spikes (Harming II),3-6,1.3000,7.5509
 elite,5,supplies,100.0000,6,traps,supplementaries:spring_launcher,Spring Launcher,2,1.0000,5.8520
-elite,5,blocks,100.0000,4,blocks,minecraft:oak_log,Oak Log,20-40,15.0000,47.7994
-elite,5,blocks,100.0000,4,blocks,minecraft:cobblestone,Cobblestone,40-79,15.0000,47.7994
-elite,5,blocks,100.0000,4,blocks,minecraft:bricks,Bricks,30-60,20.0000,59.0400
-elite,5,blocks,100.0000,4,blocks,minecraft:white_concrete,White Concrete,30-60,30.0000,75.9900
-elite,5,blocks,100.0000,4,blocks,minecraft:deepslate,Deepslate,30-60,10.0000,34.3900
-elite,5,blocks,100.0000,4,blocks,minecraft:obsidian,Obsidian,4-8,5.0000,18.5494
-elite,5,blocks,100.0000,4,blocks,minecraft:glass,Glass,20-40,5.0000,18.5494
 elite,5,ammo,100.0000,4,ammo,minecraft:tnt,TNT,1-2,10.0000,34.3900
 elite,5,ammo,100.0000,4,ammo,minecraft:gunpowder,Gunpowder,4-8,10.0000,34.3900
 elite,5,ammo,100.0000,4,ammo,supplementaries:cannonball,Cannonball,3-6,10.0000,34.3900
@@ -2456,13 +2429,6 @@ elite,6,supplies,100.0000,6,traps,supplementaries:bamboo_spikes,Bamboo Spikes,6-
 elite,6,supplies,100.0000,6,traps,supplementaries:bamboo_spikes_tipped@minecraft:long_poison,Poison Bamboo Spikes,6-12,1.3000,7.5509
 elite,6,supplies,100.0000,6,traps,supplementaries:bamboo_spikes_tipped@minecraft:strong_harming,Harming Bamboo Spikes (Harming II),3-6,1.3000,7.5509
 elite,6,supplies,100.0000,6,traps,supplementaries:spring_launcher,Spring Launcher,2,1.0000,5.8520
-elite,6,blocks,100.0000,4,blocks,minecraft:oak_log,Oak Log,21-42,10.0000,34.3900
-elite,6,blocks,100.0000,4,blocks,minecraft:cobblestone,Cobblestone,42-83,10.0000,34.3900
-elite,6,blocks,100.0000,4,blocks,minecraft:bricks,Bricks,31-62,10.0000,34.3900
-elite,6,blocks,100.0000,4,blocks,minecraft:white_concrete,White Concrete,31-62,30.0000,75.9900
-elite,6,blocks,100.0000,4,blocks,minecraft:deepslate,Deepslate,31-62,25.0000,68.3594
-elite,6,blocks,100.0000,4,blocks,minecraft:obsidian,Obsidian,4-8,10.0000,34.3900
-elite,6,blocks,100.0000,4,blocks,minecraft:glass,Glass,21-42,5.0000,18.5494
 elite,6,ammo,100.0000,4,ammo,minecraft:tnt,TNT,1-2,10.0000,34.3900
 elite,6,ammo,100.0000,4,ammo,minecraft:gunpowder,Gunpowder,4-8,10.0000,34.3900
 elite,6,ammo,100.0000,4,ammo,supplementaries:cannonball,Cannonball,3-6,10.0000,34.3900
@@ -2582,12 +2548,6 @@ elite,7,supplies,100.0000,6,traps,supplementaries:bamboo_spikes,Bamboo Spikes,7-
 elite,7,supplies,100.0000,6,traps,supplementaries:bamboo_spikes_tipped@minecraft:long_poison,Poison Bamboo Spikes,7-14,1.3000,7.5509
 elite,7,supplies,100.0000,6,traps,supplementaries:bamboo_spikes_tipped@minecraft:strong_harming,Harming Bamboo Spikes (Harming II),4-7,1.3000,7.5509
 elite,7,supplies,100.0000,6,traps,supplementaries:spring_launcher,Spring Launcher,2,1.0000,5.8520
-elite,7,blocks,100.0000,4,blocks,minecraft:oak_log,Oak Log,22-44,5.0000,18.5494
-elite,7,blocks,100.0000,4,blocks,minecraft:cobblestone,Cobblestone,44-87,10.0000,34.3900
-elite,7,blocks,100.0000,4,blocks,minecraft:white_concrete,White Concrete,33-65,30.0000,75.9900
-elite,7,blocks,100.0000,4,blocks,minecraft:deepslate,Deepslate,33-65,35.0000,82.1494
-elite,7,blocks,100.0000,4,blocks,minecraft:obsidian,Obsidian,4-8,15.0000,47.7994
-elite,7,blocks,100.0000,4,blocks,minecraft:glass,Glass,22-44,5.0000,18.5494
 elite,7,ammo,100.0000,4,ammo,supplementaries:bomb,Bomb,1-3,5.0000,18.5494
 elite,7,ammo,100.0000,4,ammo,supplementaries:bomb_blue,Bomb Blue,1-2,5.0000,18.5494
 elite,7,ammo,100.0000,4,ammo,immersiveengineering:bullet_casull,Casull Cartridge,4-8,40.0000,87.0400
@@ -2711,12 +2671,6 @@ elite,8,supplies,100.0000,6,traps,supplementaries:bamboo_spikes,Bamboo Spikes,7-
 elite,8,supplies,100.0000,6,traps,supplementaries:bamboo_spikes_tipped@minecraft:long_poison,Poison Bamboo Spikes,7-14,1.3000,7.5509
 elite,8,supplies,100.0000,6,traps,supplementaries:bamboo_spikes_tipped@minecraft:strong_harming,Harming Bamboo Spikes (Harming II),4-7,1.3000,7.5509
 elite,8,supplies,100.0000,6,traps,supplementaries:spring_launcher,Spring Launcher,2,1.0000,5.8520
-elite,8,blocks,100.0000,4,blocks,minecraft:oak_log,Oak Log,23-45,5.0000,18.5494
-elite,8,blocks,100.0000,4,blocks,minecraft:cobblestone,Cobblestone,45-91,5.0000,18.5494
-elite,8,blocks,100.0000,4,blocks,minecraft:white_concrete,White Concrete,34-68,25.0000,68.3594
-elite,8,blocks,100.0000,4,blocks,minecraft:deepslate,Deepslate,34-68,40.0000,87.0400
-elite,8,blocks,100.0000,4,blocks,minecraft:obsidian,Obsidian,4-8,20.0000,59.0400
-elite,8,blocks,100.0000,4,blocks,minecraft:glass,Glass,23-45,5.0000,18.5494
 elite,8,ammo,100.0000,4,ammo,immersiveengineering:bullet_casull,Casull Cartridge,4-8,30.0000,75.9900
 elite,8,ammo,100.0000,4,ammo,immersiveengineering:bullet_armor_piercing,Armor-Piercing Cartridge,3-6,20.0000,59.0400
 elite,8,ammo,100.0000,4,ammo,immersiveengineering:bullet_buckshot,Buckshot Cartridge,3-6,20.0000,59.0400
@@ -2839,12 +2793,6 @@ elite,9,supplies,100.0000,6,traps,supplementaries:bamboo_spikes,Bamboo Spikes,8-
 elite,9,supplies,100.0000,6,traps,supplementaries:bamboo_spikes_tipped@minecraft:long_poison,Poison Bamboo Spikes,8-16,1.3000,7.5509
 elite,9,supplies,100.0000,6,traps,supplementaries:bamboo_spikes_tipped@minecraft:strong_harming,Harming Bamboo Spikes (Harming II),4-8,1.3000,7.5509
 elite,9,supplies,100.0000,6,traps,supplementaries:spring_launcher,Spring Launcher,2,1.0000,5.8520
-elite,9,blocks,100.0000,4,blocks,minecraft:oak_log,Oak Log,24-47,5.0000,18.5494
-elite,9,blocks,100.0000,4,blocks,minecraft:cobblestone,Cobblestone,47-95,5.0000,18.5494
-elite,9,blocks,100.0000,4,blocks,minecraft:white_concrete,White Concrete,36-71,10.0000,34.3900
-elite,9,blocks,100.0000,4,blocks,minecraft:deepslate,Deepslate,36-71,50.0000,93.7500
-elite,9,blocks,100.0000,4,blocks,minecraft:obsidian,Obsidian,4-8,25.0000,68.3594
-elite,9,blocks,100.0000,4,blocks,minecraft:glass,Glass,24-47,5.0000,18.5494
 elite,9,ammo,100.0000,4,ammo,immersiveengineering:bullet_casull,Casull Cartridge,4-8,15.0000,47.7994
 elite,9,ammo,100.0000,4,ammo,immersiveengineering:bullet_armor_piercing,Armor-Piercing Cartridge,3-6,20.0000,59.0400
 elite,9,ammo,100.0000,4,ammo,immersiveengineering:bullet_buckshot,Buckshot Cartridge,3-6,20.0000,59.0400
@@ -2962,9 +2910,6 @@ elite,10,supplies,100.0000,6,traps,supplementaries:bamboo_spikes,Bamboo Spikes,8
 elite,10,supplies,100.0000,6,traps,supplementaries:bamboo_spikes_tipped@minecraft:long_poison,Poison Bamboo Spikes,8-16,1.3000,7.5509
 elite,10,supplies,100.0000,6,traps,supplementaries:bamboo_spikes_tipped@minecraft:strong_harming,Harming Bamboo Spikes (Harming II),4-8,1.3000,7.5509
 elite,10,supplies,100.0000,6,traps,supplementaries:spring_launcher,Spring Launcher,2,1.0000,5.8520
-elite,10,blocks,100.0000,4,blocks,minecraft:deepslate,Deepslate,37-74,65.0000,98.4994
-elite,10,blocks,100.0000,4,blocks,minecraft:obsidian,Obsidian,4-8,30.0000,75.9900
-elite,10,blocks,100.0000,4,blocks,minecraft:glass,Glass,25-49,5.0000,18.5494
 elite,10,ammo,100.0000,4,ammo,immersiveengineering:bullet_casull,Casull Cartridge,4-8,10.0000,34.3900
 elite,10,ammo,100.0000,4,ammo,immersiveengineering:bullet_armor_piercing,Armor-Piercing Cartridge,3-6,10.0000,34.3900
 elite,10,ammo,100.0000,4,ammo,immersiveengineering:bullet_buckshot,Buckshot Cartridge,3-6,10.0000,34.3900
