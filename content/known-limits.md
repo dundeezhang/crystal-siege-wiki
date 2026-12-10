@@ -14,6 +14,7 @@
 - The 0.12.0 changes with a real client: the new mob looks, late-game replacements, the shulker and alchemist, elite brutes breaking doors and gates, the elite guarantees in Chud Nights, `/cs areareset`.
 - The 0.12.1 changes with a real client: summons attacking the crystal, the reworked tunnelers, plunderer staircases, rigger ladders and roper ropes on real walls, builders covering lava and pits, defusers on real traps, sniper and railgunner aim against moving players.
 - The 0.12.2 changes with a real client (tested on a test server only): gate pearls used on a block, the mining sounds and how far they carry, the experience from opening bags, the "Thanks for playing" book, the redstone reminder in chat and the Crystal Keeper's deal lines, an IE gun turret firing high-explosive rounds next to itself, old stone brick and Floor/Roof Blueprints renaming themselves.
+- The 0.12.3 changes with a real client (tested on a test server only): phantom creeper copies and siamese halves (their names, sizes and blasts as you see them), inquisitors in 1×2 holes and Elite Wall Wreckers on real walls, boxed-in creepers, rigger swords, ropers on grooved walls, ranged mobs stepping aside, tunnelers digging out, the illusioner's blindness, and how fast dread hounds and savagers really are. Whether a phantom creeper also splits when a turret, trap or fire hurts it (not only a player) is unconfirmed.
 
 **Known limits of this build:**
 

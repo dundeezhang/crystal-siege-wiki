@@ -27,29 +27,29 @@ Boss: Sir Pumpkinhead.
 
 Boss: the Siege Ram.
 
-- **Threats:** 6 miners, builders that pillar up walls and bridge gaps, aquifers that put out fire and lava, vindicators, a Wall Wrecker and the Siege Ram. A Merchant drains your Team Emeralds.
+- **Threats:** miners, tunnelers that come up from below, builders that pillar up walls and bridge gaps, riggers that put ladders on your walls and then hit the crystal with their swords, aquifers that put out fire and lava, and the Siege Ram. A Merchant drains your Team Emeralds.
 - **Crystal HP:** about 700.
 - **Gear:** iron sword, chainmail to iron armour, mostly Uncommon with a quarter Rare.
 - **Kits by now:** more Potato cannons, plus bamboo spikes and cactus from trap supplies.
-- **Blueprints:** about 12: 6 oak, 5 cobblestone, 1 brick. Put the cobblestone ones where the Ram and the Wrecker come.
-- **Plan:** don't trust a single wall. The Ram and the Wrecker smash straight through it. Put walls a few blocks out so mobs stop at them while you hit them. Kill the Merchant fast. Focus the Ram when it shows up at 70 s.
+- **Blueprints:** about 12: 6 oak, 5 cobblestone, 1 brick. Put the cobblestone ones where the Ram comes.
+- **Plan:** don't trust a single wall. The Ram smashes straight through it, and miners and tunnelers get through or under it. Put walls a few blocks out so mobs stop at them while you hit them. Kill the Merchant fast. Focus the Ram when it shows up at 70 s.
 
 ## Wave 3: Frost and Fang
 
 Boss: Krampus.
 
-- **Threats:** hounds that hunt players rather than the crystal, defusers that disarm traps and spikes, phantoms, bruisers, Door Knights that soak half the damage aimed at mobs near them, termites.
+- **Threats:** savagers that leap at players and traders within 32 blocks before they go for the crystal, endermen and alchemists, defusers that disarm traps and spikes, phantoms, tunnelers, Door Knights that soak half the damage aimed at mobs near them.
 - **Crystal HP:** about 1,000.
-- **Gear:** iron, now 40% Rare with a few Epic pieces. Shields help against the hounds.
+- **Gear:** iron, now 40% Rare with a few Epic pieces. Shields help against the savagers.
 - **Kits by now:** your Potato cannons, possibly a Crossbow turret or a cannon (from Tier 3). Spikes and cactus from trap supplies.
 - **Blueprints:** about 22: 9 oak, 8 cobblestone, 4 brick, 1 concrete.
-- **Plan:** defusers walk up to your traps and take them apart, so kill them on the way in and lean on swords and turrets. Kill the Door Knights first or every other mob takes half damage. Stick together when the hounds arrive.
+- **Plan:** defusers walk up to your traps and take them apart, so kill them on the way in and lean on swords and turrets. Kill the Door Knights first or every other mob takes half damage. Stick together when the savagers arrive.
 
 ## Wave 4: Iron Tide
 
 Boss: the Invoker.
 
-- **Threats:** a **Jammer** (your machines cut out about a quarter of the time while it lives), 8 miners, 6 snipers, piglin brutes, 4 demomen that blast walls, savagers, 2 Wall Wreckers. The Invoker is immune to magic and blocks projectiles while it is shielded.
+- **Threats:** a **Jammer** (your machines cut out about a quarter of the time while it lives), miners, snipers, vindicators, demomen that blast walls, savagers, vexes that go for your traders, the first Wall Wrecker. The Invoker is immune to magic and blocks projectiles while it is shielded.
 - **Crystal HP:** about 1,400.
 - **Gear:** diamond starts here. Half your gear is Rare, 14% Epic.
 - **Kits by now:** plenty of spikes, your Potato cannons, a Crossbow turret or two and maybe a cannon.
@@ -60,7 +60,7 @@ Boss: the Invoker.
 
 Boss: the Netherite Monstrosity.
 
-- **Threats:** ghasts whose fireballs blow holes in walls, blazes, siamese skeletons that split in two, 3 engineers. 30 zombies come at 90 s.
+- **Threats:** ghasts whose fireballs blow holes in walls, blazes, siamese skeletons that split into two halves that keep coming, engineers, illusioners that blind you, shulkers, a Wall Wrecker. A big group of zombies comes at 90 s.
 - **Crystal HP:** about 1,900.
 - **Gear:** diamond, about half Rare and a quarter Epic, the first Legendaries.
 - **Kits by now:** a few Crossbow turrets and cannons. Gun turrets and the Revolver start at Tier 5, so your first Gun turret is possible (it needs a redstone signal: bring a lever).
@@ -71,7 +71,7 @@ Boss: the Netherite Monstrosity.
 
 Boss: Lord Pumpkinhead, in three stages.
 
-- **Threats:** a Jammer, deepling brutes, bulwarks, 2 railgunners, 10 phantom creepers, 2 Merchants, ghasts.
+- **Threats:** dread hounds (fast, 40 HP), a Jammer, ropers that rope your walls and climb them, persecutors, archivists, vindicators, ghasts, Door Knights, Merchants.
 - **Crystal HP:** about 2,650.
 - **Gear:** diamond with 40% Epic, a few Legendary.
 - **Kits by now:** 4 or more turrets are realistic: Crossbow turrets, cannons and Gun turrets (from Tier 5).
@@ -81,18 +81,18 @@ Boss: Lord Pumpkinhead, in three stages.
 
 Boss: Ignis.
 
-- **Threats:** berserkers, firecallers, chaos knights, a Kobolediator that wrecks walls, 6 demomen. Fire everywhere.
+- **Threats:** wither skeletons (as fast as vindicators since 0.12.3), inquisitors, Wall Wreckers, firecallers, blazes, railgunners, demomen. Fire everywhere.
 - **Crystal HP:** about 3,700.
 - **Gear:** netherite starts here. More than half your gear is Epic, 6% Legendary. Fire resistance helps.
 - **Kits by now:** your first Chemical turret is possible.
 - **Blueprints:** deepslate brick walls are now stronger than concrete ones (concrete got softer in 0.11.0). That matters against the demomen.
-- **Plan:** this wave has the most brute HP so far. Walls slow it, but the Kobolediator and the blasts will open them. Ignis has three phases and can break through a wall. Watch the shield.
+- **Plan:** this wave has the most brute HP so far. Walls slow it, but the Wall Wreckers, inquisitors and blasts will open them. Ignis has three phases and can break through a wall. Watch the shield.
 
 ## Wave 8: Steel Rain
 
 Boss: the Harbinger, which flies. **Untested in real play; very dangerous to the crystal.**
 
-- **Threats:** **two Jammers** (machines off about 40% of the time until both die), 5 engineers, 3 Wall Wreckers, 6 inquisitors, 4 snipers, 2 aptrgangr, 35 deeplings, 12 creepers.
+- **Threats:** **two Jammers** (machines off about 40% of the time until both die), engineers, Wall Wreckers, inquisitors, railgunners, phantom creepers (hitting one splits it into two creepers), bulwarks, vexes, persecutors, ghasts.
 - **Crystal HP:** about 5,100.
 - **Gear:** netherite, about two thirds Epic and 12% Legendary. Bows or guns for the Harbinger.
 - **Plan:** hunt both Jammers. The Harbinger flies, so walls don't stop it: in test runs it did almost all of the crystal's damage. Bring ranged weapons, stand under cover from its missiles, and put the whole team on it as soon as it arrives.
@@ -101,16 +101,16 @@ Boss: the Harbinger, which flies. **Untested in real play; very dangerous to the
 
 Boss: Maledictus, which leaps. **Untested in real play; very dangerous to the crystal.**
 
-- **Threats:** defusers, medics that heal mobs, 2 Kobolediators, 2 Jammers, 10 phantoms, 20 siamese.
+- **Threats:** Jammers, a big siamese horde (each one leaves two halves), dread hounds, defusers, medics that heal mobs, illusioners, Wall Wreckers, phantoms, ghasts.
 - **Crystal HP:** about 7,200.
 - **Gear:** netherite, two thirds Epic and a fifth Legendary.
-- **Plan:** kill the Jammers early, and kill defusers before they reach your traps. Kill medics before you work on the brutes. Maledictus leaps over walls to the crystal, so meet it there and spread out for the leap.
+- **Plan:** kill the Jammers early, and kill defusers before they reach your traps. Kill medics before you work on the big mobs. Maledictus leaps over walls to the crystal, so meet it there and spread out for the leap.
 
 ## Wave 10: The Dead King
 
 Boss: the Dead King, who flies in phase two. **Untested in real play; very dangerous to the crystal.**
 
-- **Threats:** everything: 2 Jammers, 4 Wall Wreckers, 4 aptrgangr, 8 persecutors, 4 railgunners, 6 chaos knights, 40 catacomb zombies, 40 koboletons, 15 creepers.
+- **Threats:** everything: Jammers, Wall Wreckers, phantom creepers, dread hounds, ropers, persecutors, railgunners, shulkers, bulwarks, wither skeletons, a husk and koboleton horde.
 - **Crystal HP:** 10,000.
 - **Gear:** netherite, more Legendary than Rare (36% Legendary, 57% Epic).
 - **Plan:** this wave has about twice the HP of wave 9, so it is the longest fight. Use every turret you have, the best walls you have, and stockpile kits during the nights before. Walls won't stop the Dead King once he flies, so keep ranged weapons ready for phase two.
