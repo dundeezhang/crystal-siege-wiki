@@ -28,3 +28,48 @@ The next big update, 0.13.0, is planned to bring Apotheosis gems, sigils, rarity
 Bag experience stays Wave 75 and Elite 150 at Tier 3. Goon and Boss Bags are unchanged, and so is everything else in Wave and Elite Bags. Wave Bags now hold fewer gems, so a player who opens only Wave and Boss Bags would have about 40% fewer gems by each wave than in the earlier plan.
 
 > **Warning:** This is a draft plan under review, not what the game drops today. None of it is in the game yet, and the numbers can still change before 0.13.0 comes out. For the live loot, go by what the game shows and the [current loot sheet](loot-bags.md).
+
+## 0.13.1 loot plan (draft)
+
+0.13.1 is planned to follow 0.13.0 with more changes to bags and traders (plan written December 10, 2026). It builds on the 0.13.0 plan above; anything not listed here stays as in that plan.
+
+**Same stack size in every bag.** An item gives the same amount per roll whatever bag it comes from (a Tier 1 Boss Bag gives the same bread per roll as a Tier 1 Goon Bag); bigger bags roll more times instead. A Boss Bag will hold small amounts of many different things, and about half the blocks it gives today.
+
+**Blocks get their own part of the bag.** Glass is 5% of every block roll at every tier; the rest by tier (% of a block roll):
+
+| Tier | Dirt | Oak log | Cobblestone | Bricks | Concrete | Deepslate | Obsidian |
+|---|---|---|---|---|---|---|---|
+| 1 | 30 | 40 | 25 | – | – | – | – |
+| 2 | 20 | 40 | 30 | 5 | – | – | – |
+| 3 | – | 20 | 50 | 20 | 5 | – | – |
+| 4 | – | 20 | 20 | 30 | 20 | 5 | – |
+| 5 | – | 15 | 15 | 20 | 30 | 10 | 5 |
+| 6 | – | 10 | 10 | 10 | 30 | 25 | 10 |
+| 7 | – | 5 | 10 | – | 30 | 35 | 15 |
+| 8 | – | 5 | 5 | – | 25 | 40 | 20 |
+| 9 | – | 5 | 5 | – | 10 | 50 | 25 |
+| 10 | – | – | – | – | – | 65 | 30 |
+
+A Goon Bag has a 50% chance of blocks (2 rolls), a Wave Bag always has them (3 rolls), an Elite Bag always has them (4 rolls) and a Boss Bag always has them (5 rolls). The Elite Bag's number may still change.
+
+**New enchanting shelves and tomes (Apothic Enchanting).**
+
+- **Tiers 4–8:** glowing hellshelf, blazing hellshelf, crystalline seashelf and heart-forged seashelf, one at a time, each as likely as the others and half as likely as the plain hellshelf or seashelf.
+- **Tiers 5–10:** geode-encased bookshelf of stability, deepshelf of arcane treasures, seashelf of aquatic filtration, hellshelf of sight, hellshelf of masterful sight, tome of superior scrapping, tome of extraction and prismatic cobweb, one at a time, each 1% of the enchanting part's picks.
+- **Tiers 9–10:** the enchanting table of the Raven replaces the enchanting table as a workstation.
+
+**Traps:**
+
+- **Bamboo spikes come in three kinds again:** plain, **poison** (from Tier 2) and **harming** (from Tier 3). The chance of getting spikes at all stays the same, split between the kinds. Harming spikes do twice the damage, so they come in half the amount.
+- **Spring launchers get rare:** they move into the trap supplies, at 1% of a supplies pick at every tier, instead of their own chance in every bag.
+- **Magma blocks and soul sand** drop at Tiers 2–5, **cobwebs** at Tiers 4–10.
+
+**Other loot:** amethyst shards come back from Tier 5 (rare, the same chance at every tier), and the top chance gems at Tiers 9–10 are half Flawless and half Perfect (the 0.13.0 plan made them all Perfect).
+
+**Traders and Keepers:**
+
+- Eggs are named for the tier they came from, like "Tier 3 Trader Egg".
+- A trader offers **4 to 8 trades** from its tier: the first is always a block and the second always ammo, the rest at random from the other goods. Traders never sell gear, eggs, gems, plain food (golden apples are fine), experience, fill balls or rarity materials. A kit bought from a trader comes complete. Rarer goods show up less often and cost more, and prices go up with the tier.
+- Keepers keep selling crystal upgrades, and are planned to sell a self-defense blast for the crystal too (its prices aren't set yet).
+
+> **Warning:** This is a draft plan under review, not what the game drops or sells today. None of it is in the game yet, and the numbers can still change before 0.13.1 comes out.
