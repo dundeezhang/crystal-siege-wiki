@@ -10,4 +10,17 @@
 
 The next big update, 0.13.0, is planned to bring Apotheosis gems, sigils, rarity materials and workstations into the bags. The draft loot plan lists every item each bag kind would give at every tier, with its chance: [spreadsheet (.xlsx)](/downloads/crystalsiege-loot-0.13.0-plan.xlsx) or [CSV](/downloads/crystalsiege-loot-0.13.0-plan.csv). The spreadsheet also has tabs on gems, gear affixes, the open choices and what changed from today's loot.
 
+**Elite Bags always beat Wave Bags (plan updated December 10, 2026).** In the plan, an Elite Bag gives at least as much as a Wave Bag in every part of the bag and at every tier. The one exception is fill balls, which only Wave Bags give. An earlier version of the plan gave Wave Bags the bigger numbers in these parts:
+
+| Part of the bag | Wave Bag | Elite Bag |
+|---|---|---|
+| Gems (from Tier 2) | 2 | 3 |
+| Bonus gems (one purity higher) | 2 tries at 10% | 3 tries at 25% |
+| Each workstation | 10% | 20% |
+| Sigils | 10% | 20% |
+| Enchanting materials (from Tier 3) | 3 tries at 30% | 4 tries at 50% |
+| Reforging materials (from Tier 5) | 2 tries at 20% | 3 tries at 50% |
+
+Bag experience stays Wave 75 and Elite 150 at Tier 3. Goon and Boss Bags are unchanged, and so is everything else in Wave and Elite Bags. Wave Bags now hold fewer gems, so a player who opens only Wave and Boss Bags would have about 40% fewer gems by each wave than in the earlier plan.
+
 > **Warning:** This is a draft plan under review, not what the game drops today. None of it is in the game yet, and the numbers can still change before 0.13.0 comes out. For the live loot, go by what the game shows and the [current loot sheet](loot-bags.md).

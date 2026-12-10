@@ -989,17 +989,17 @@ wave,2,gear standard,50.0000,1,gear,gear:rare,Rare gear (one of: iron_sword / ir
 wave,2,gear standard,50.0000,1,gear,gear:epic,Epic gear (one of: iron_sword / iron_axe / bow / crossbow / shield / iron_helmet / iron_chestplate / iron_leggings / iron_boots),1,4.0000,2.0000
 wave,2,gear standard,50.0000,1,gear,gear:legendary,Legendary gear (one of: iron_sword / iron_axe / bow / crossbow / shield / iron_helmet / iron_chestplate / iron_leggings / iron_boots),1,0.9000,0.4500
 wave,2,gear standard,50.0000,1,gear,gear:mythic,Mythic gear (one of: diamond_sword / diamond_axe / bow / crossbow / shield / diamond_helmet / diamond_chestplate / diamond_leggings / diamond_boots),1,0.1000,0.0500
-wave,2,gem,100.0000,3,gem,gem:cracked,"Cracked gem, random type: one of 13",1,55.0000,90.8875
-wave,2,gem,100.0000,3,gem,gem:chipped,"Chipped gem, random type: one of 13",1,41.0000,79.4621
-wave,2,gem,100.0000,3,gem,gem:flawed,"Flawed gem, random type: one of 19",1,4.0000,11.5264
-wave,2,chance gem,25.0000,3,gem,gem:cracked,"Cracked gem, random type: one of 13",1,23.0000,16.2771
-wave,2,chance gem,25.0000,3,gem,gem:chipped,"Chipped gem, random type: one of 13",1,54.0000,35.2785
-wave,2,chance gem,25.0000,3,gem,gem:flawed,"Flawed gem, random type: one of 19",1,18.0000,12.9016
-wave,2,chance gem,25.0000,3,gem,gem:normal,"Normal gem, random type: one of 20",1,5.0000,3.7033
-wave,2,sigil,20.0000,1,sigil,apotheosis:sigil_of_socketing,Sigil of Socketing,1,60.0000,12.0000
-wave,2,sigil,20.0000,1,sigil,apotheosis:sigil_of_withdrawal,Sigil of Withdrawal,1,40.0000,8.0000
-wave,2,workstation: Salvaging Table,20.0000,1,workstation,apotheosis:salvaging_table,Salvaging Table,1,100.0000,20.0000
-wave,2,workstation: Gem Case,20.0000,1,workstation,apotheosis:gem_case,Gem Case,1,100.0000,20.0000
+wave,2,gem,100.0000,2,gem,gem:cracked,"Cracked gem, random type: one of 13",1,55.0000,79.7500
+wave,2,gem,100.0000,2,gem,gem:chipped,"Chipped gem, random type: one of 13",1,41.0000,65.1900
+wave,2,gem,100.0000,2,gem,gem:flawed,"Flawed gem, random type: one of 19",1,4.0000,7.8400
+wave,2,chance gem,10.0000,2,gem,gem:cracked,"Cracked gem, random type: one of 13",1,23.0000,4.5471
+wave,2,chance gem,10.0000,2,gem,gem:chipped,"Chipped gem, random type: one of 13",1,54.0000,10.5084
+wave,2,chance gem,10.0000,2,gem,gem:flawed,"Flawed gem, random type: one of 19",1,18.0000,3.5676
+wave,2,chance gem,10.0000,2,gem,gem:normal,"Normal gem, random type: one of 20",1,5.0000,0.9975
+wave,2,sigil,10.0000,1,sigil,apotheosis:sigil_of_socketing,Sigil of Socketing,1,60.0000,6.0000
+wave,2,sigil,10.0000,1,sigil,apotheosis:sigil_of_withdrawal,Sigil of Withdrawal,1,40.0000,4.0000
+wave,2,workstation: Salvaging Table,10.0000,1,workstation,apotheosis:salvaging_table,Salvaging Table,1,100.0000,10.0000
+wave,2,workstation: Gem Case,10.0000,1,workstation,apotheosis:gem_case,Gem Case,1,100.0000,10.0000
 wave,2,defense kit,25.0000,1,defense kit,kit:Potato cannon,Potato cannon (1× Turret Base Tier One + 1× Potato Cannon Turret + 64× Potato + 1× Generator),1 kit,100.0000,25.0000
 wave,2,egg,5.0000,1,egg,crystalsiege:trader_egg,Trader Egg (Tier 2) + a bed (random colour),1,50.0000,2.5000
 wave,2,egg,5.0000,1,egg,crystalsiege:keeper_egg,Crystal Keeper Egg + a bed (random colour),1,50.0000,2.5000
@@ -1060,21 +1060,21 @@ wave,3,gear standard,50.0000,1,gear,gear:rare,Rare gear (one of: iron_sword / ir
 wave,3,gear standard,50.0000,1,gear,gear:epic,Epic gear (one of: iron_sword / iron_axe / bow / crossbow / shield / iron_helmet / iron_chestplate / iron_leggings / iron_boots),1,4.0000,2.0000
 wave,3,gear standard,50.0000,1,gear,gear:legendary,Legendary gear (one of: iron_sword / iron_axe / bow / crossbow / shield / iron_helmet / iron_chestplate / iron_leggings / iron_boots),1,0.9000,0.4500
 wave,3,gear standard,50.0000,1,gear,gear:mythic,Mythic gear (one of: diamond_sword / diamond_axe / bow / crossbow / shield / diamond_helmet / diamond_chestplate / diamond_leggings / diamond_boots),1,0.1000,0.0500
-wave,3,gem,100.0000,3,gem,gem:cracked,"Cracked gem, random type: one of 13",1,23.0000,54.3467
-wave,3,gem,100.0000,3,gem,gem:chipped,"Chipped gem, random type: one of 13",1,54.0000,90.2664
-wave,3,gem,100.0000,3,gem,gem:flawed,"Flawed gem, random type: one of 19",1,18.0000,44.8632
-wave,3,gem,100.0000,3,gem,gem:normal,"Normal gem, random type: one of 20",1,5.0000,14.2625
-wave,3,chance gem,25.0000,3,gem,gem:cracked,"Cracked gem, random type: one of 13",1,2.0000,1.4925
-wave,3,chance gem,25.0000,3,gem,gem:chipped,"Chipped gem, random type: one of 13",1,25.0000,17.6025
-wave,3,chance gem,25.0000,3,gem,gem:flawed,"Flawed gem, random type: one of 19",1,56.0000,36.3944
-wave,3,chance gem,25.0000,3,gem,gem:normal,"Normal gem, random type: one of 20",1,16.0000,11.5264
-wave,3,chance gem,25.0000,3,gem,gem:flawless,"Flawless gem (yellow, as Legendary), random type: one of 21",1,1.0000,0.7481
-wave,3,enchanting,50.0000,4,enchanting,minecraft:lapis_lazuli,Lapis Lazuli,5-10,50.0000,68.3594
-wave,3,enchanting,50.0000,4,enchanting,minecraft:bookshelf,Bookshelf,3-7,50.0000,68.3594
-wave,3,sigil,20.0000,1,sigil,apotheosis:sigil_of_socketing,Sigil of Socketing,1,60.0000,12.0000
-wave,3,sigil,20.0000,1,sigil,apotheosis:sigil_of_withdrawal,Sigil of Withdrawal,1,40.0000,8.0000
-wave,3,workstation: Salvaging Table,20.0000,1,workstation,apotheosis:salvaging_table,Salvaging Table,1,100.0000,20.0000
-wave,3,workstation: Gem Case,20.0000,1,workstation,apotheosis:gem_case,Gem Case,1,100.0000,20.0000
+wave,3,gem,100.0000,2,gem,gem:cracked,"Cracked gem, random type: one of 13",1,23.0000,40.7100
+wave,3,gem,100.0000,2,gem,gem:chipped,"Chipped gem, random type: one of 13",1,54.0000,78.8400
+wave,3,gem,100.0000,2,gem,gem:flawed,"Flawed gem, random type: one of 19",1,18.0000,32.7600
+wave,3,gem,100.0000,2,gem,gem:normal,"Normal gem, random type: one of 20",1,5.0000,9.7500
+wave,3,chance gem,10.0000,2,gem,gem:cracked,"Cracked gem, random type: one of 13",1,2.0000,0.3996
+wave,3,chance gem,10.0000,2,gem,gem:chipped,"Chipped gem, random type: one of 13",1,25.0000,4.9375
+wave,3,chance gem,10.0000,2,gem,gem:flawed,"Flawed gem, random type: one of 19",1,56.0000,10.8864
+wave,3,chance gem,10.0000,2,gem,gem:normal,"Normal gem, random type: one of 20",1,16.0000,3.1744
+wave,3,chance gem,10.0000,2,gem,gem:flawless,"Flawless gem (yellow, as Legendary), random type: one of 21",1,1.0000,0.1999
+wave,3,enchanting,30.0000,3,enchanting,minecraft:lapis_lazuli,Lapis Lazuli,5-10,50.0000,38.5875
+wave,3,enchanting,30.0000,3,enchanting,minecraft:bookshelf,Bookshelf,3-7,50.0000,38.5875
+wave,3,sigil,10.0000,1,sigil,apotheosis:sigil_of_socketing,Sigil of Socketing,1,60.0000,6.0000
+wave,3,sigil,10.0000,1,sigil,apotheosis:sigil_of_withdrawal,Sigil of Withdrawal,1,40.0000,4.0000
+wave,3,workstation: Salvaging Table,10.0000,1,workstation,apotheosis:salvaging_table,Salvaging Table,1,100.0000,10.0000
+wave,3,workstation: Gem Case,10.0000,1,workstation,apotheosis:gem_case,Gem Case,1,100.0000,10.0000
 wave,3,accessory,8.0000,1,accessory,artifacts|relics,Accessory (random Artifacts or Relics item),1,100.0000,8.0000
 wave,3,defense kit,25.0000,1,defense kit,kit:Crossbow turret,Crossbow turret (1× Turret Base Tier One + 1× Crossbow Turret + 64× Crossbow Bolt + 1× Generator),1 kit,80.0000,20.0000
 wave,3,defense kit,25.0000,1,defense kit,kit:Cannon,Cannon (1× Cannon + 16× Cannonball + 16× Gunpowder),1 kit,20.0000,5.0000
@@ -1146,24 +1146,24 @@ wave,4,gear standard,50.0000,1,gear,gear:rare,Rare gear (one of: diamond_sword /
 wave,4,gear standard,50.0000,1,gear,gear:epic,Epic gear (one of: diamond_sword / diamond_axe / bow / crossbow / shield / diamond_helmet / diamond_chestplate / diamond_leggings / diamond_boots),1,4.0000,2.0000
 wave,4,gear standard,50.0000,1,gear,gear:legendary,Legendary gear (one of: diamond_sword / diamond_axe / bow / crossbow / shield / diamond_helmet / diamond_chestplate / diamond_leggings / diamond_boots),1,0.9000,0.4500
 wave,4,gear standard,50.0000,1,gear,gear:mythic,Mythic gear (one of: netherite_sword / netherite_axe / bow / crossbow / shield / netherite_helmet / netherite_chestplate / netherite_leggings / netherite_boots),1,0.1000,0.0500
-wave,4,gem,100.0000,3,gem,gem:cracked,"Cracked gem, random type: one of 13",1,23.0000,54.3467
-wave,4,gem,100.0000,3,gem,gem:chipped,"Chipped gem, random type: one of 13",1,54.0000,90.2664
-wave,4,gem,100.0000,3,gem,gem:flawed,"Flawed gem, random type: one of 19",1,18.0000,44.8632
-wave,4,gem,100.0000,3,gem,gem:normal,"Normal gem, random type: one of 20",1,5.0000,14.2625
-wave,4,chance gem,25.0000,3,gem,gem:cracked,"Cracked gem, random type: one of 13",1,2.0000,1.4925
-wave,4,chance gem,25.0000,3,gem,gem:chipped,"Chipped gem, random type: one of 13",1,25.0000,17.6025
-wave,4,chance gem,25.0000,3,gem,gem:flawed,"Flawed gem, random type: one of 19",1,56.0000,36.3944
-wave,4,chance gem,25.0000,3,gem,gem:normal,"Normal gem, random type: one of 20",1,16.0000,11.5264
-wave,4,chance gem,25.0000,3,gem,gem:flawless,"Flawless gem (yellow, as Legendary), random type: one of 21",1,1.0000,0.7481
-wave,4,enchanting,50.0000,4,enchanting,minecraft:lapis_lazuli,Lapis Lazuli,5-11,44.0000,62.9849
-wave,4,enchanting,50.0000,4,enchanting,minecraft:bookshelf,Bookshelf,4-7,44.0000,62.9849
-wave,4,enchanting,50.0000,4,enchanting,apothic_enchanting:hellshelf,Hellshelf,1-2,6.0000,11.4707
-wave,4,enchanting,50.0000,4,enchanting,apothic_enchanting:seashelf,Seashelf,1-2,6.0000,11.4707
-wave,4,sigil,20.0000,1,sigil,apotheosis:sigil_of_socketing,Sigil of Socketing,1,60.0000,12.0000
-wave,4,sigil,20.0000,1,sigil,apotheosis:sigil_of_withdrawal,Sigil of Withdrawal,1,40.0000,8.0000
-wave,4,workstation: Salvaging Table,20.0000,1,workstation,apotheosis:salvaging_table,Salvaging Table,1,100.0000,20.0000
-wave,4,workstation: Gem Case,20.0000,1,workstation,apotheosis:gem_case,Gem Case,1,100.0000,20.0000
-wave,4,workstation: Gem Cutting Table,20.0000,1,workstation,apotheosis:gem_cutting_table,Gem Cutting Table,1,100.0000,20.0000
+wave,4,gem,100.0000,2,gem,gem:cracked,"Cracked gem, random type: one of 13",1,23.0000,40.7100
+wave,4,gem,100.0000,2,gem,gem:chipped,"Chipped gem, random type: one of 13",1,54.0000,78.8400
+wave,4,gem,100.0000,2,gem,gem:flawed,"Flawed gem, random type: one of 19",1,18.0000,32.7600
+wave,4,gem,100.0000,2,gem,gem:normal,"Normal gem, random type: one of 20",1,5.0000,9.7500
+wave,4,chance gem,10.0000,2,gem,gem:cracked,"Cracked gem, random type: one of 13",1,2.0000,0.3996
+wave,4,chance gem,10.0000,2,gem,gem:chipped,"Chipped gem, random type: one of 13",1,25.0000,4.9375
+wave,4,chance gem,10.0000,2,gem,gem:flawed,"Flawed gem, random type: one of 19",1,56.0000,10.8864
+wave,4,chance gem,10.0000,2,gem,gem:normal,"Normal gem, random type: one of 20",1,16.0000,3.1744
+wave,4,chance gem,10.0000,2,gem,gem:flawless,"Flawless gem (yellow, as Legendary), random type: one of 21",1,1.0000,0.1999
+wave,4,enchanting,30.0000,3,enchanting,minecraft:lapis_lazuli,Lapis Lazuli,5-11,44.0000,34.6028
+wave,4,enchanting,30.0000,3,enchanting,minecraft:bookshelf,Bookshelf,4-7,44.0000,34.6028
+wave,4,enchanting,30.0000,3,enchanting,apothic_enchanting:hellshelf,Hellshelf,1-2,6.0000,5.3034
+wave,4,enchanting,30.0000,3,enchanting,apothic_enchanting:seashelf,Seashelf,1-2,6.0000,5.3034
+wave,4,sigil,10.0000,1,sigil,apotheosis:sigil_of_socketing,Sigil of Socketing,1,60.0000,6.0000
+wave,4,sigil,10.0000,1,sigil,apotheosis:sigil_of_withdrawal,Sigil of Withdrawal,1,40.0000,4.0000
+wave,4,workstation: Salvaging Table,10.0000,1,workstation,apotheosis:salvaging_table,Salvaging Table,1,100.0000,10.0000
+wave,4,workstation: Gem Case,10.0000,1,workstation,apotheosis:gem_case,Gem Case,1,100.0000,10.0000
+wave,4,workstation: Gem Cutting Table,10.0000,1,workstation,apotheosis:gem_cutting_table,Gem Cutting Table,1,100.0000,10.0000
 wave,4,accessory,8.0000,1,accessory,artifacts|relics,Accessory (random Artifacts or Relics item),1,100.0000,8.0000
 wave,4,defense kit,25.0000,1,defense kit,kit:Crossbow turret,Crossbow turret (1× Turret Base Tier One + 1× Crossbow Turret + 64× Crossbow Bolt + 1× Generator),1 kit,70.0000,17.5000
 wave,4,defense kit,25.0000,1,defense kit,kit:Cannon,Cannon (1× Cannon + 16× Cannonball + 16× Gunpowder),1 kit,30.0000,7.5000
@@ -1240,30 +1240,30 @@ wave,5,gear standard,50.0000,1,gear,gear:rare,Rare gear (one of: diamond_sword /
 wave,5,gear standard,50.0000,1,gear,gear:epic,Epic gear (one of: diamond_sword / diamond_axe / bow / crossbow / shield / diamond_helmet / diamond_chestplate / diamond_leggings / diamond_boots),1,4.0000,2.0000
 wave,5,gear standard,50.0000,1,gear,gear:legendary,Legendary gear (one of: diamond_sword / diamond_axe / bow / crossbow / shield / diamond_helmet / diamond_chestplate / diamond_leggings / diamond_boots),1,0.9000,0.4500
 wave,5,gear standard,50.0000,1,gear,gear:mythic,Mythic gear (one of: netherite_sword / netherite_axe / bow / crossbow / shield / netherite_helmet / netherite_chestplate / netherite_leggings / netherite_boots),1,0.1000,0.0500
-wave,5,gem,100.0000,3,gem,gem:cracked,"Cracked gem, random type: one of 13",1,2.0000,5.8808
-wave,5,gem,100.0000,3,gem,gem:chipped,"Chipped gem, random type: one of 13",1,25.0000,57.8125
-wave,5,gem,100.0000,3,gem,gem:flawed,"Flawed gem, random type: one of 19",1,56.0000,91.4816
-wave,5,gem,100.0000,3,gem,gem:normal,"Normal gem, random type: one of 20",1,16.0000,40.7296
-wave,5,gem,100.0000,3,gem,gem:flawless,"Flawless gem (yellow, as Legendary), random type: one of 21",1,1.0000,2.9701
-wave,5,chance gem,25.0000,3,gem,gem:chipped,"Chipped gem, random type: one of 13",1,8.0000,5.8808
-wave,5,chance gem,25.0000,3,gem,gem:flawed,"Flawed gem, random type: one of 19",1,31.0000,21.4947
-wave,5,chance gem,25.0000,3,gem,gem:normal,"Normal gem, random type: one of 20",1,58.0000,37.4974
-wave,5,chance gem,25.0000,3,gem,gem:flawless,"Flawless gem (yellow, as Legendary), random type: one of 21",1,2.0000,1.4925
-wave,5,chance gem,25.0000,3,gem,gem:perfect,"Perfect gem (red, as Mythic), random type: one of 21",1,1.0000,0.7481
-wave,5,enchanting,50.0000,4,enchanting,minecraft:lapis_lazuli,Lapis Lazuli,6-11,35.0000,53.6750
-wave,5,enchanting,50.0000,4,enchanting,minecraft:bookshelf,Bookshelf,4-7,35.0000,53.6750
-wave,5,enchanting,50.0000,4,enchanting,apothic_enchanting:hellshelf,Hellshelf,1-2,15.0000,26.7906
-wave,5,enchanting,50.0000,4,enchanting,apothic_enchanting:seashelf,Seashelf,1-2,15.0000,26.7906
-wave,5,rarity material,50.0000,3,rarity material,apotheosis:luminous_crystal_shard,Luminous Crystal Shard,2-4,80.0000,78.4000
-wave,5,rarity material,50.0000,3,rarity material,apotheosis:arcane_sands,Arcane Sands,1-2,15.0000,20.8547
-wave,5,rarity material,50.0000,3,rarity material,apotheosis:godforged_pearl,Godforged Pearl,1,5.0000,7.3141
-wave,5,sigil,20.0000,1,sigil,apotheosis:sigil_of_socketing,Sigil of Socketing,1,45.0000,9.0000
-wave,5,sigil,20.0000,1,sigil,apotheosis:sigil_of_withdrawal,Sigil of Withdrawal,1,30.0000,6.0000
-wave,5,sigil,20.0000,1,sigil,apotheosis:sigil_of_rebirth,Sigil of Rebirth,1,25.0000,5.0000
-wave,5,workstation: Salvaging Table,20.0000,1,workstation,apotheosis:salvaging_table,Salvaging Table,1,100.0000,20.0000
-wave,5,workstation: Gem Case,20.0000,1,workstation,apotheosis:gem_case,Gem Case,1,100.0000,20.0000
-wave,5,workstation: Gem Cutting Table,20.0000,1,workstation,apotheosis:gem_cutting_table,Gem Cutting Table,1,100.0000,20.0000
-wave,5,workstation: Reforging Table,20.0000,1,workstation,apotheosis:reforging_table,Reforging Table,1,100.0000,20.0000
+wave,5,gem,100.0000,2,gem,gem:cracked,"Cracked gem, random type: one of 13",1,2.0000,3.9600
+wave,5,gem,100.0000,2,gem,gem:chipped,"Chipped gem, random type: one of 13",1,25.0000,43.7500
+wave,5,gem,100.0000,2,gem,gem:flawed,"Flawed gem, random type: one of 19",1,56.0000,80.6400
+wave,5,gem,100.0000,2,gem,gem:normal,"Normal gem, random type: one of 20",1,16.0000,29.4400
+wave,5,gem,100.0000,2,gem,gem:flawless,"Flawless gem (yellow, as Legendary), random type: one of 21",1,1.0000,1.9900
+wave,5,chance gem,10.0000,2,gem,gem:chipped,"Chipped gem, random type: one of 13",1,8.0000,1.5936
+wave,5,chance gem,10.0000,2,gem,gem:flawed,"Flawed gem, random type: one of 19",1,31.0000,6.1039
+wave,5,chance gem,10.0000,2,gem,gem:normal,"Normal gem, random type: one of 20",1,58.0000,11.2636
+wave,5,chance gem,10.0000,2,gem,gem:flawless,"Flawless gem (yellow, as Legendary), random type: one of 21",1,2.0000,0.3996
+wave,5,chance gem,10.0000,2,gem,gem:perfect,"Perfect gem (red, as Mythic), random type: one of 21",1,1.0000,0.1999
+wave,5,enchanting,30.0000,3,enchanting,minecraft:lapis_lazuli,Lapis Lazuli,6-11,35.0000,28.3083
+wave,5,enchanting,30.0000,3,enchanting,minecraft:bookshelf,Bookshelf,4-7,35.0000,28.3083
+wave,5,enchanting,30.0000,3,enchanting,apothic_enchanting:hellshelf,Hellshelf,1-2,15.0000,12.9016
+wave,5,enchanting,30.0000,3,enchanting,apothic_enchanting:seashelf,Seashelf,1-2,15.0000,12.9016
+wave,5,rarity material,20.0000,2,rarity material,apotheosis:luminous_crystal_shard,Luminous Crystal Shard,2-4,80.0000,29.4400
+wave,5,rarity material,20.0000,2,rarity material,apotheosis:arcane_sands,Arcane Sands,1-2,15.0000,5.9100
+wave,5,rarity material,20.0000,2,rarity material,apotheosis:godforged_pearl,Godforged Pearl,1,5.0000,1.9900
+wave,5,sigil,10.0000,1,sigil,apotheosis:sigil_of_socketing,Sigil of Socketing,1,45.0000,4.5000
+wave,5,sigil,10.0000,1,sigil,apotheosis:sigil_of_withdrawal,Sigil of Withdrawal,1,30.0000,3.0000
+wave,5,sigil,10.0000,1,sigil,apotheosis:sigil_of_rebirth,Sigil of Rebirth,1,25.0000,2.5000
+wave,5,workstation: Salvaging Table,10.0000,1,workstation,apotheosis:salvaging_table,Salvaging Table,1,100.0000,10.0000
+wave,5,workstation: Gem Case,10.0000,1,workstation,apotheosis:gem_case,Gem Case,1,100.0000,10.0000
+wave,5,workstation: Gem Cutting Table,10.0000,1,workstation,apotheosis:gem_cutting_table,Gem Cutting Table,1,100.0000,10.0000
+wave,5,workstation: Reforging Table,10.0000,1,workstation,apotheosis:reforging_table,Reforging Table,1,100.0000,10.0000
 wave,5,accessory,8.0000,1,accessory,artifacts|relics,Accessory (random Artifacts or Relics item),1,100.0000,8.0000
 wave,5,defense kit,25.0000,1,defense kit,kit:Cannon,Cannon (1× Cannon + 16× Cannonball + 16× Gunpowder),1 kit,50.0000,12.5000
 wave,5,defense kit,25.0000,1,defense kit,kit:Gun turret,"Gun turret (1× Turret Gun + 64× Casull Cartridge + 1× Generator), needs a redstone signal (no lever)",1 kit,50.0000,12.5000
@@ -1348,33 +1348,33 @@ wave,6,gear standard,50.0000,1,gear,gear:rare,Rare gear (one of: diamond_sword /
 wave,6,gear standard,50.0000,1,gear,gear:epic,Epic gear (one of: diamond_sword / diamond_axe / bow / crossbow / shield / diamond_helmet / diamond_chestplate / diamond_leggings / diamond_boots),1,4.0000,2.0000
 wave,6,gear standard,50.0000,1,gear,gear:legendary,Legendary gear (one of: diamond_sword / diamond_axe / bow / crossbow / shield / diamond_helmet / diamond_chestplate / diamond_leggings / diamond_boots),1,0.9000,0.4500
 wave,6,gear standard,50.0000,1,gear,gear:mythic,Mythic gear (one of: netherite_sword / netherite_axe / bow / crossbow / shield / netherite_helmet / netherite_chestplate / netherite_leggings / netherite_boots),1,0.1000,0.0500
-wave,6,gem,100.0000,3,gem,gem:cracked,"Cracked gem, random type: one of 13",1,2.0000,5.8808
-wave,6,gem,100.0000,3,gem,gem:chipped,"Chipped gem, random type: one of 13",1,25.0000,57.8125
-wave,6,gem,100.0000,3,gem,gem:flawed,"Flawed gem, random type: one of 19",1,56.0000,91.4816
-wave,6,gem,100.0000,3,gem,gem:normal,"Normal gem, random type: one of 20",1,16.0000,40.7296
-wave,6,gem,100.0000,3,gem,gem:flawless,"Flawless gem (yellow, as Legendary), random type: one of 21",1,1.0000,2.9701
-wave,6,chance gem,25.0000,3,gem,gem:chipped,"Chipped gem, random type: one of 13",1,8.0000,5.8808
-wave,6,chance gem,25.0000,3,gem,gem:flawed,"Flawed gem, random type: one of 19",1,31.0000,21.4947
-wave,6,chance gem,25.0000,3,gem,gem:normal,"Normal gem, random type: one of 20",1,58.0000,37.4974
-wave,6,chance gem,25.0000,3,gem,gem:flawless,"Flawless gem (yellow, as Legendary), random type: one of 21",1,2.0000,1.4925
-wave,6,chance gem,25.0000,3,gem,gem:perfect,"Perfect gem (red, as Mythic), random type: one of 21",1,1.0000,0.7481
-wave,6,enchanting,50.0000,4,enchanting,minecraft:lapis_lazuli,Lapis Lazuli,6-12,32.0000,50.2129
-wave,6,enchanting,50.0000,4,enchanting,minecraft:bookshelf,Bookshelf,4-8,32.0000,50.2129
-wave,6,enchanting,50.0000,4,enchanting,apothic_enchanting:hellshelf,Hellshelf,1-2,12.0000,21.9251
-wave,6,enchanting,50.0000,4,enchanting,apothic_enchanting:seashelf,Seashelf,1-2,12.0000,21.9251
-wave,6,enchanting,50.0000,4,enchanting,apothic_enchanting:deepshelf,Deepshelf,1-2,4.0000,7.7632
-wave,6,enchanting,50.0000,4,enchanting,apothic_enchanting:echoing_deepshelf,Echoing Deepshelf,1-2,4.0000,7.7632
-wave,6,enchanting,50.0000,4,enchanting,apothic_enchanting:soul_touched_deepshelf,Soul-Touched Deepshelf,1-2,4.0000,7.7632
-wave,6,rarity material,50.0000,3,rarity material,apotheosis:luminous_crystal_shard,Luminous Crystal Shard,2-4,70.0000,72.5375
-wave,6,rarity material,50.0000,3,rarity material,apotheosis:arcane_sands,Arcane Sands,1-2,20.0000,27.1000
-wave,6,rarity material,50.0000,3,rarity material,apotheosis:godforged_pearl,Godforged Pearl,1,10.0000,14.2625
-wave,6,sigil,20.0000,1,sigil,apotheosis:sigil_of_socketing,Sigil of Socketing,1,45.0000,9.0000
-wave,6,sigil,20.0000,1,sigil,apotheosis:sigil_of_withdrawal,Sigil of Withdrawal,1,30.0000,6.0000
-wave,6,sigil,20.0000,1,sigil,apotheosis:sigil_of_rebirth,Sigil of Rebirth,1,25.0000,5.0000
-wave,6,workstation: Salvaging Table,20.0000,1,workstation,apotheosis:salvaging_table,Salvaging Table,1,100.0000,20.0000
-wave,6,workstation: Gem Case,20.0000,1,workstation,apotheosis:gem_case,Gem Case,1,100.0000,20.0000
-wave,6,workstation: Gem Cutting Table,20.0000,1,workstation,apotheosis:gem_cutting_table,Gem Cutting Table,1,100.0000,20.0000
-wave,6,workstation: Reforging Table,20.0000,1,workstation,apotheosis:reforging_table,Reforging Table,1,100.0000,20.0000
+wave,6,gem,100.0000,2,gem,gem:cracked,"Cracked gem, random type: one of 13",1,2.0000,3.9600
+wave,6,gem,100.0000,2,gem,gem:chipped,"Chipped gem, random type: one of 13",1,25.0000,43.7500
+wave,6,gem,100.0000,2,gem,gem:flawed,"Flawed gem, random type: one of 19",1,56.0000,80.6400
+wave,6,gem,100.0000,2,gem,gem:normal,"Normal gem, random type: one of 20",1,16.0000,29.4400
+wave,6,gem,100.0000,2,gem,gem:flawless,"Flawless gem (yellow, as Legendary), random type: one of 21",1,1.0000,1.9900
+wave,6,chance gem,10.0000,2,gem,gem:chipped,"Chipped gem, random type: one of 13",1,8.0000,1.5936
+wave,6,chance gem,10.0000,2,gem,gem:flawed,"Flawed gem, random type: one of 19",1,31.0000,6.1039
+wave,6,chance gem,10.0000,2,gem,gem:normal,"Normal gem, random type: one of 20",1,58.0000,11.2636
+wave,6,chance gem,10.0000,2,gem,gem:flawless,"Flawless gem (yellow, as Legendary), random type: one of 21",1,2.0000,0.3996
+wave,6,chance gem,10.0000,2,gem,gem:perfect,"Perfect gem (red, as Mythic), random type: one of 21",1,1.0000,0.1999
+wave,6,enchanting,30.0000,3,enchanting,minecraft:lapis_lazuli,Lapis Lazuli,6-12,32.0000,26.1237
+wave,6,enchanting,30.0000,3,enchanting,minecraft:bookshelf,Bookshelf,4-8,32.0000,26.1237
+wave,6,enchanting,30.0000,3,enchanting,apothic_enchanting:hellshelf,Hellshelf,1-2,12.0000,10.4159
+wave,6,enchanting,30.0000,3,enchanting,apothic_enchanting:seashelf,Seashelf,1-2,12.0000,10.4159
+wave,6,enchanting,30.0000,3,enchanting,apothic_enchanting:deepshelf,Deepshelf,1-2,4.0000,3.5570
+wave,6,enchanting,30.0000,3,enchanting,apothic_enchanting:echoing_deepshelf,Echoing Deepshelf,1-2,4.0000,3.5570
+wave,6,enchanting,30.0000,3,enchanting,apothic_enchanting:soul_touched_deepshelf,Soul-Touched Deepshelf,1-2,4.0000,3.5570
+wave,6,rarity material,20.0000,2,rarity material,apotheosis:luminous_crystal_shard,Luminous Crystal Shard,2-4,70.0000,26.0400
+wave,6,rarity material,20.0000,2,rarity material,apotheosis:arcane_sands,Arcane Sands,1-2,20.0000,7.8400
+wave,6,rarity material,20.0000,2,rarity material,apotheosis:godforged_pearl,Godforged Pearl,1,10.0000,3.9600
+wave,6,sigil,10.0000,1,sigil,apotheosis:sigil_of_socketing,Sigil of Socketing,1,45.0000,4.5000
+wave,6,sigil,10.0000,1,sigil,apotheosis:sigil_of_withdrawal,Sigil of Withdrawal,1,30.0000,3.0000
+wave,6,sigil,10.0000,1,sigil,apotheosis:sigil_of_rebirth,Sigil of Rebirth,1,25.0000,2.5000
+wave,6,workstation: Salvaging Table,10.0000,1,workstation,apotheosis:salvaging_table,Salvaging Table,1,100.0000,10.0000
+wave,6,workstation: Gem Case,10.0000,1,workstation,apotheosis:gem_case,Gem Case,1,100.0000,10.0000
+wave,6,workstation: Gem Cutting Table,10.0000,1,workstation,apotheosis:gem_cutting_table,Gem Cutting Table,1,100.0000,10.0000
+wave,6,workstation: Reforging Table,10.0000,1,workstation,apotheosis:reforging_table,Reforging Table,1,100.0000,10.0000
 wave,6,accessory,8.0000,1,accessory,artifacts|relics,Accessory (random Artifacts or Relics item),1,100.0000,8.0000
 wave,6,defense kit,25.0000,1,defense kit,kit:Cannon,Cannon (1× Cannon + 16× Cannonball + 16× Gunpowder),1 kit,30.0000,7.5000
 wave,6,defense kit,25.0000,1,defense kit,kit:Gun turret,"Gun turret (1× Turret Gun + 64× Casull Cartridge + 1× Generator), needs a redstone signal (no lever)",1 kit,70.0000,17.5000
@@ -1456,35 +1456,35 @@ wave,7,gear standard,50.0000,1,gear,gear:rare,Rare gear (one of: netherite_sword
 wave,7,gear standard,50.0000,1,gear,gear:epic,Epic gear (one of: netherite_sword / netherite_axe / bow / crossbow / shield / netherite_helmet / netherite_chestplate / netherite_leggings / netherite_boots),1,4.0000,2.0000
 wave,7,gear standard,50.0000,1,gear,gear:legendary,Legendary gear (one of: netherite_sword / netherite_axe / bow / crossbow / shield / netherite_helmet / netherite_chestplate / netherite_leggings / netherite_boots),1,0.9000,0.4500
 wave,7,gear standard,50.0000,1,gear,gear:mythic,Mythic gear (one of: netherite_sword / netherite_axe / bow / crossbow / shield / netherite_helmet / netherite_chestplate / netherite_leggings / netherite_boots),1,0.1000,0.0500
-wave,7,gem,100.0000,3,gem,gem:chipped,"Chipped gem, random type: one of 13",1,8.0000,22.1312
-wave,7,gem,100.0000,3,gem,gem:flawed,"Flawed gem, random type: one of 19",1,31.0000,67.1491
-wave,7,gem,100.0000,3,gem,gem:normal,"Normal gem, random type: one of 20",1,58.0000,92.5912
-wave,7,gem,100.0000,3,gem,gem:flawless,"Flawless gem (yellow, as Legendary), random type: one of 21",1,2.0000,5.8808
-wave,7,gem,100.0000,3,gem,gem:perfect,"Perfect gem (red, as Mythic), random type: one of 21",1,1.0000,2.9701
-wave,7,chance gem,25.0000,3,gem,gem:flawed,"Flawed gem, random type: one of 19",1,10.0000,7.3141
-wave,7,chance gem,25.0000,3,gem,gem:normal,"Normal gem, random type: one of 20",1,33.0000,22.7643
-wave,7,chance gem,25.0000,3,gem,gem:flawless,"Flawless gem (yellow, as Legendary), random type: one of 21",1,47.0000,31.2703
-wave,7,chance gem,25.0000,3,gem,gem:perfect,"Perfect gem (red, as Mythic), random type: one of 21",1,10.0000,7.3141
-wave,7,enchanting,50.0000,4,enchanting,minecraft:lapis_lazuli,Lapis Lazuli,6-12,24.0000,40.0305
-wave,7,enchanting,50.0000,4,enchanting,minecraft:bookshelf,Bookshelf,4-8,24.0000,40.0305
-wave,7,enchanting,50.0000,4,enchanting,apothic_enchanting:hellshelf,Hellshelf,1-2,10.0000,18.5494
-wave,7,enchanting,50.0000,4,enchanting,apothic_enchanting:seashelf,Seashelf,1-2,9.0000,16.8210
-wave,7,enchanting,50.0000,4,enchanting,apothic_enchanting:deepshelf,Deepshelf,1-2,9.0000,16.8210
-wave,7,enchanting,50.0000,4,enchanting,apothic_enchanting:echoing_deepshelf,Echoing Deepshelf,1-2,9.0000,16.8210
-wave,7,enchanting,50.0000,4,enchanting,apothic_enchanting:soul_touched_deepshelf,Soul-Touched Deepshelf,1-2,9.0000,16.8210
-wave,7,enchanting,50.0000,4,enchanting,apothic_enchanting:echoing_sculkshelf,Echoing Sculkshelf,1-2,3.0000,5.8663
-wave,7,enchanting,50.0000,4,enchanting,apothic_enchanting:soul_touched_sculkshelf,Soul-Touched Sculkshelf,1-2,3.0000,5.8663
-wave,7,rarity material,50.0000,3,rarity material,apotheosis:luminous_crystal_shard,Luminous Crystal Shard,2-4,60.0000,65.7000
-wave,7,rarity material,50.0000,3,rarity material,apotheosis:arcane_sands,Arcane Sands,1-2,30.0000,38.5875
-wave,7,rarity material,50.0000,3,rarity material,apotheosis:godforged_pearl,Godforged Pearl,1,10.0000,14.2625
-wave,7,sigil,20.0000,1,sigil,apotheosis:sigil_of_socketing,Sigil of Socketing,1,45.0000,9.0000
-wave,7,sigil,20.0000,1,sigil,apotheosis:sigil_of_withdrawal,Sigil of Withdrawal,1,30.0000,6.0000
-wave,7,sigil,20.0000,1,sigil,apotheosis:sigil_of_rebirth,Sigil of Rebirth,1,25.0000,5.0000
-wave,7,workstation: Salvaging Table,20.0000,1,workstation,apotheosis:salvaging_table,Salvaging Table,1,100.0000,20.0000
-wave,7,workstation: Gem Case,20.0000,1,workstation,apotheosis:gem_case,Gem Case,1,100.0000,20.0000
-wave,7,workstation: Gem Cutting Table,20.0000,1,workstation,apotheosis:gem_cutting_table,Gem Cutting Table,1,100.0000,20.0000
-wave,7,workstation: Reforging Table,20.0000,1,workstation,apotheosis:reforging_table,Reforging Table,1,100.0000,20.0000
-wave,7,workstation: Enchantment Library,20.0000,1,workstation,apothic_enchanting:library,Enchantment Library,1,100.0000,20.0000
+wave,7,gem,100.0000,2,gem,gem:chipped,"Chipped gem, random type: one of 13",1,8.0000,15.3600
+wave,7,gem,100.0000,2,gem,gem:flawed,"Flawed gem, random type: one of 19",1,31.0000,52.3900
+wave,7,gem,100.0000,2,gem,gem:normal,"Normal gem, random type: one of 20",1,58.0000,82.3600
+wave,7,gem,100.0000,2,gem,gem:flawless,"Flawless gem (yellow, as Legendary), random type: one of 21",1,2.0000,3.9600
+wave,7,gem,100.0000,2,gem,gem:perfect,"Perfect gem (red, as Mythic), random type: one of 21",1,1.0000,1.9900
+wave,7,chance gem,10.0000,2,gem,gem:flawed,"Flawed gem, random type: one of 19",1,10.0000,1.9900
+wave,7,chance gem,10.0000,2,gem,gem:normal,"Normal gem, random type: one of 20",1,33.0000,6.4911
+wave,7,chance gem,10.0000,2,gem,gem:flawless,"Flawless gem (yellow, as Legendary), random type: one of 21",1,47.0000,9.1791
+wave,7,chance gem,10.0000,2,gem,gem:perfect,"Perfect gem (red, as Mythic), random type: one of 21",1,10.0000,1.9900
+wave,7,enchanting,30.0000,3,enchanting,minecraft:lapis_lazuli,Lapis Lazuli,6-12,24.0000,20.0821
+wave,7,enchanting,30.0000,3,enchanting,minecraft:bookshelf,Bookshelf,4-8,24.0000,20.0821
+wave,7,enchanting,30.0000,3,enchanting,apothic_enchanting:hellshelf,Hellshelf,1-2,10.0000,8.7327
+wave,7,enchanting,30.0000,3,enchanting,apothic_enchanting:seashelf,Seashelf,1-2,9.0000,7.8833
+wave,7,enchanting,30.0000,3,enchanting,apothic_enchanting:deepshelf,Deepshelf,1-2,9.0000,7.8833
+wave,7,enchanting,30.0000,3,enchanting,apothic_enchanting:echoing_deepshelf,Echoing Deepshelf,1-2,9.0000,7.8833
+wave,7,enchanting,30.0000,3,enchanting,apothic_enchanting:soul_touched_deepshelf,Soul-Touched Deepshelf,1-2,9.0000,7.8833
+wave,7,enchanting,30.0000,3,enchanting,apothic_enchanting:echoing_sculkshelf,Echoing Sculkshelf,1-2,3.0000,2.6758
+wave,7,enchanting,30.0000,3,enchanting,apothic_enchanting:soul_touched_sculkshelf,Soul-Touched Sculkshelf,1-2,3.0000,2.6758
+wave,7,rarity material,20.0000,2,rarity material,apotheosis:luminous_crystal_shard,Luminous Crystal Shard,2-4,60.0000,22.5600
+wave,7,rarity material,20.0000,2,rarity material,apotheosis:arcane_sands,Arcane Sands,1-2,30.0000,11.6400
+wave,7,rarity material,20.0000,2,rarity material,apotheosis:godforged_pearl,Godforged Pearl,1,10.0000,3.9600
+wave,7,sigil,10.0000,1,sigil,apotheosis:sigil_of_socketing,Sigil of Socketing,1,45.0000,4.5000
+wave,7,sigil,10.0000,1,sigil,apotheosis:sigil_of_withdrawal,Sigil of Withdrawal,1,30.0000,3.0000
+wave,7,sigil,10.0000,1,sigil,apotheosis:sigil_of_rebirth,Sigil of Rebirth,1,25.0000,2.5000
+wave,7,workstation: Salvaging Table,10.0000,1,workstation,apotheosis:salvaging_table,Salvaging Table,1,100.0000,10.0000
+wave,7,workstation: Gem Case,10.0000,1,workstation,apotheosis:gem_case,Gem Case,1,100.0000,10.0000
+wave,7,workstation: Gem Cutting Table,10.0000,1,workstation,apotheosis:gem_cutting_table,Gem Cutting Table,1,100.0000,10.0000
+wave,7,workstation: Reforging Table,10.0000,1,workstation,apotheosis:reforging_table,Reforging Table,1,100.0000,10.0000
+wave,7,workstation: Enchantment Library,10.0000,1,workstation,apothic_enchanting:library,Enchantment Library,1,100.0000,10.0000
 wave,7,accessory,8.0000,1,accessory,artifacts|relics,Accessory (random Artifacts or Relics item),1,100.0000,8.0000
 wave,7,defense kit,25.0000,1,defense kit,kit:Cannon,Cannon (1× Cannon + 16× Cannonball + 16× Gunpowder),1 kit,20.0000,5.0000
 wave,7,defense kit,25.0000,1,defense kit,kit:Gun turret,"Gun turret (1× Turret Gun + 64× Casull Cartridge + 1× Generator), needs a redstone signal (no lever)",1 kit,60.0000,15.0000
@@ -1568,40 +1568,40 @@ wave,8,gear standard,50.0000,1,gear,gear:rare,Rare gear (one of: netherite_sword
 wave,8,gear standard,50.0000,1,gear,gear:epic,Epic gear (one of: netherite_sword / netherite_axe / bow / crossbow / shield / netherite_helmet / netherite_chestplate / netherite_leggings / netherite_boots),1,4.0000,2.0000
 wave,8,gear standard,50.0000,1,gear,gear:legendary,Legendary gear (one of: netherite_sword / netherite_axe / bow / crossbow / shield / netherite_helmet / netherite_chestplate / netherite_leggings / netherite_boots),1,0.9000,0.4500
 wave,8,gear standard,50.0000,1,gear,gear:mythic,Mythic gear (one of: netherite_sword / netherite_axe / bow / crossbow / shield / netherite_helmet / netherite_chestplate / netherite_leggings / netherite_boots),1,0.1000,0.0500
-wave,8,gem,100.0000,3,gem,gem:chipped,"Chipped gem, random type: one of 13",1,8.0000,22.1312
-wave,8,gem,100.0000,3,gem,gem:flawed,"Flawed gem, random type: one of 19",1,31.0000,67.1491
-wave,8,gem,100.0000,3,gem,gem:normal,"Normal gem, random type: one of 20",1,58.0000,92.5912
-wave,8,gem,100.0000,3,gem,gem:flawless,"Flawless gem (yellow, as Legendary), random type: one of 21",1,2.0000,5.8808
-wave,8,gem,100.0000,3,gem,gem:perfect,"Perfect gem (red, as Mythic), random type: one of 21",1,1.0000,2.9701
-wave,8,chance gem,25.0000,3,gem,gem:flawed,"Flawed gem, random type: one of 19",1,10.0000,7.3141
-wave,8,chance gem,25.0000,3,gem,gem:normal,"Normal gem, random type: one of 20",1,33.0000,22.7643
-wave,8,chance gem,25.0000,3,gem,gem:flawless,"Flawless gem (yellow, as Legendary), random type: one of 21",1,47.0000,31.2703
-wave,8,chance gem,25.0000,3,gem,gem:perfect,"Perfect gem (red, as Mythic), random type: one of 21",1,10.0000,7.3141
-wave,8,enchanting,50.0000,4,enchanting,minecraft:lapis_lazuli,Lapis Lazuli,6-13,22.0000,37.2578
-wave,8,enchanting,50.0000,4,enchanting,minecraft:bookshelf,Bookshelf,4-9,22.0000,37.2578
-wave,8,enchanting,50.0000,4,enchanting,apothic_enchanting:hellshelf,Hellshelf,1-2,3.0000,5.8663
-wave,8,enchanting,50.0000,4,enchanting,apothic_enchanting:seashelf,Seashelf,1-2,3.0000,5.8663
-wave,8,enchanting,50.0000,4,enchanting,apothic_enchanting:deepshelf,Deepshelf,1-2,8.0000,15.0653
-wave,8,enchanting,50.0000,4,enchanting,apothic_enchanting:echoing_deepshelf,Echoing Deepshelf,1-2,9.0000,16.8210
-wave,8,enchanting,50.0000,4,enchanting,apothic_enchanting:soul_touched_deepshelf,Soul-Touched Deepshelf,1-2,9.0000,16.8210
-wave,8,enchanting,50.0000,4,enchanting,apothic_enchanting:echoing_sculkshelf,Echoing Sculkshelf,1-2,9.0000,16.8210
-wave,8,enchanting,50.0000,4,enchanting,apothic_enchanting:soul_touched_sculkshelf,Soul-Touched Sculkshelf,1-2,9.0000,16.8210
-wave,8,enchanting,50.0000,4,enchanting,apothic_enchanting:endshelf,Endshelf,1-2,3.0000,5.8663
-wave,8,enchanting,50.0000,4,enchanting,apothic_enchanting:pearl_endshelf,Pearlescent Endshelf,1-2,3.0000,5.8663
-wave,8,rarity material,50.0000,3,rarity material,apotheosis:luminous_crystal_shard,Luminous Crystal Shard,2-4,50.0000,57.8125
-wave,8,rarity material,50.0000,3,rarity material,apotheosis:arcane_sands,Arcane Sands,1-2,35.0000,43.8484
-wave,8,rarity material,50.0000,3,rarity material,apotheosis:godforged_pearl,Godforged Pearl,1,15.0000,20.8547
-wave,8,sigil,20.0000,1,sigil,apotheosis:sigil_of_socketing,Sigil of Socketing,1,40.0000,8.0000
-wave,8,sigil,20.0000,1,sigil,apotheosis:sigil_of_withdrawal,Sigil of Withdrawal,1,25.0000,5.0000
-wave,8,sigil,20.0000,1,sigil,apotheosis:sigil_of_rebirth,Sigil of Rebirth,1,20.0000,4.0000
-wave,8,sigil,20.0000,1,sigil,apotheosis:sigil_of_enhancement,Sigil of Enhancement,1,10.0000,2.0000
-wave,8,sigil,20.0000,1,sigil,apotheosis:sigil_of_malice,Sigil of Malice,1,5.0000,1.0000
-wave,8,workstation: Salvaging Table,20.0000,1,workstation,apotheosis:salvaging_table,Salvaging Table,1,100.0000,20.0000
-wave,8,workstation: Gem Case,20.0000,1,workstation,apotheosis:gem_case,Gem Case,1,100.0000,20.0000
-wave,8,workstation: Gem Cutting Table,20.0000,1,workstation,apotheosis:gem_cutting_table,Gem Cutting Table,1,100.0000,20.0000
-wave,8,workstation: Reforging Table,20.0000,1,workstation,apotheosis:reforging_table,Reforging Table,1,100.0000,20.0000
-wave,8,workstation: Enchantment Library,20.0000,1,workstation,apothic_enchanting:library,Enchantment Library,1,100.0000,20.0000
-wave,8,workstation: Augmenting Table,20.0000,1,workstation,apotheosis:augmenting_table,Augmenting Table,1,100.0000,20.0000
+wave,8,gem,100.0000,2,gem,gem:chipped,"Chipped gem, random type: one of 13",1,8.0000,15.3600
+wave,8,gem,100.0000,2,gem,gem:flawed,"Flawed gem, random type: one of 19",1,31.0000,52.3900
+wave,8,gem,100.0000,2,gem,gem:normal,"Normal gem, random type: one of 20",1,58.0000,82.3600
+wave,8,gem,100.0000,2,gem,gem:flawless,"Flawless gem (yellow, as Legendary), random type: one of 21",1,2.0000,3.9600
+wave,8,gem,100.0000,2,gem,gem:perfect,"Perfect gem (red, as Mythic), random type: one of 21",1,1.0000,1.9900
+wave,8,chance gem,10.0000,2,gem,gem:flawed,"Flawed gem, random type: one of 19",1,10.0000,1.9900
+wave,8,chance gem,10.0000,2,gem,gem:normal,"Normal gem, random type: one of 20",1,33.0000,6.4911
+wave,8,chance gem,10.0000,2,gem,gem:flawless,"Flawless gem (yellow, as Legendary), random type: one of 21",1,47.0000,9.1791
+wave,8,chance gem,10.0000,2,gem,gem:perfect,"Perfect gem (red, as Mythic), random type: one of 21",1,10.0000,1.9900
+wave,8,enchanting,30.0000,3,enchanting,minecraft:lapis_lazuli,Lapis Lazuli,6-13,22.0000,18.5219
+wave,8,enchanting,30.0000,3,enchanting,minecraft:bookshelf,Bookshelf,4-9,22.0000,18.5219
+wave,8,enchanting,30.0000,3,enchanting,apothic_enchanting:hellshelf,Hellshelf,1-2,3.0000,2.6758
+wave,8,enchanting,30.0000,3,enchanting,apothic_enchanting:seashelf,Seashelf,1-2,3.0000,2.6758
+wave,8,enchanting,30.0000,3,enchanting,apothic_enchanting:deepshelf,Deepshelf,1-2,8.0000,7.0286
+wave,8,enchanting,30.0000,3,enchanting,apothic_enchanting:echoing_deepshelf,Echoing Deepshelf,1-2,9.0000,7.8833
+wave,8,enchanting,30.0000,3,enchanting,apothic_enchanting:soul_touched_deepshelf,Soul-Touched Deepshelf,1-2,9.0000,7.8833
+wave,8,enchanting,30.0000,3,enchanting,apothic_enchanting:echoing_sculkshelf,Echoing Sculkshelf,1-2,9.0000,7.8833
+wave,8,enchanting,30.0000,3,enchanting,apothic_enchanting:soul_touched_sculkshelf,Soul-Touched Sculkshelf,1-2,9.0000,7.8833
+wave,8,enchanting,30.0000,3,enchanting,apothic_enchanting:endshelf,Endshelf,1-2,3.0000,2.6758
+wave,8,enchanting,30.0000,3,enchanting,apothic_enchanting:pearl_endshelf,Pearlescent Endshelf,1-2,3.0000,2.6758
+wave,8,rarity material,20.0000,2,rarity material,apotheosis:luminous_crystal_shard,Luminous Crystal Shard,2-4,50.0000,19.0000
+wave,8,rarity material,20.0000,2,rarity material,apotheosis:arcane_sands,Arcane Sands,1-2,35.0000,13.5100
+wave,8,rarity material,20.0000,2,rarity material,apotheosis:godforged_pearl,Godforged Pearl,1,15.0000,5.9100
+wave,8,sigil,10.0000,1,sigil,apotheosis:sigil_of_socketing,Sigil of Socketing,1,40.0000,4.0000
+wave,8,sigil,10.0000,1,sigil,apotheosis:sigil_of_withdrawal,Sigil of Withdrawal,1,25.0000,2.5000
+wave,8,sigil,10.0000,1,sigil,apotheosis:sigil_of_rebirth,Sigil of Rebirth,1,20.0000,2.0000
+wave,8,sigil,10.0000,1,sigil,apotheosis:sigil_of_enhancement,Sigil of Enhancement,1,10.0000,1.0000
+wave,8,sigil,10.0000,1,sigil,apotheosis:sigil_of_malice,Sigil of Malice,1,5.0000,0.5000
+wave,8,workstation: Salvaging Table,10.0000,1,workstation,apotheosis:salvaging_table,Salvaging Table,1,100.0000,10.0000
+wave,8,workstation: Gem Case,10.0000,1,workstation,apotheosis:gem_case,Gem Case,1,100.0000,10.0000
+wave,8,workstation: Gem Cutting Table,10.0000,1,workstation,apotheosis:gem_cutting_table,Gem Cutting Table,1,100.0000,10.0000
+wave,8,workstation: Reforging Table,10.0000,1,workstation,apotheosis:reforging_table,Reforging Table,1,100.0000,10.0000
+wave,8,workstation: Enchantment Library,10.0000,1,workstation,apothic_enchanting:library,Enchantment Library,1,100.0000,10.0000
+wave,8,workstation: Augmenting Table,10.0000,1,workstation,apotheosis:augmenting_table,Augmenting Table,1,100.0000,10.0000
 wave,8,accessory,8.0000,1,accessory,artifacts|relics,Accessory (random Artifacts or Relics item),1,100.0000,8.0000
 wave,8,defense kit,25.0000,1,defense kit,kit:Gun turret,"Gun turret (1× Turret Gun + 64× Casull Cartridge + 1× Generator), needs a redstone signal (no lever)",1 kit,70.0000,17.5000
 wave,8,defense kit,25.0000,1,defense kit,kit:Chemical turret,"Chemical turret (1× Turret Chem + 1× Barrel of Ethanol + 1× Fluid Pipe + 1× Generator), needs a redstone signal (no lever)",1 kit,30.0000,7.5000
@@ -1682,36 +1682,36 @@ wave,9,gear standard,50.0000,1,gear,gear:rare,Rare gear (one of: netherite_sword
 wave,9,gear standard,50.0000,1,gear,gear:epic,Epic gear (one of: netherite_sword / netherite_axe / bow / crossbow / shield / netherite_helmet / netherite_chestplate / netherite_leggings / netherite_boots),1,4.0000,2.0000
 wave,9,gear standard,50.0000,1,gear,gear:legendary,Legendary gear (one of: netherite_sword / netherite_axe / bow / crossbow / shield / netherite_helmet / netherite_chestplate / netherite_leggings / netherite_boots),1,0.9000,0.4500
 wave,9,gear standard,50.0000,1,gear,gear:mythic,Mythic gear (one of: netherite_sword / netherite_axe / bow / crossbow / shield / netherite_helmet / netherite_chestplate / netherite_leggings / netherite_boots),1,0.1000,0.0500
-wave,9,gem,100.0000,3,gem,gem:flawed,"Flawed gem, random type: one of 19",1,10.0000,27.1000
-wave,9,gem,100.0000,3,gem,gem:normal,"Normal gem, random type: one of 20",1,33.0000,69.9237
-wave,9,gem,100.0000,3,gem,gem:flawless,"Flawless gem (yellow, as Legendary), random type: one of 21",1,47.0000,85.1123
-wave,9,gem,100.0000,3,gem,gem:perfect,"Perfect gem (red, as Mythic), random type: one of 21",1,10.0000,27.1000
-wave,9,chance gem,25.0000,3,gem,gem:perfect,"Perfect gem (red, as Mythic), random type: one of 21",1,100.0000,57.8125
-wave,9,enchanting,50.0000,4,enchanting,minecraft:lapis_lazuli,Lapis Lazuli,7-13,24.0000,40.0305
-wave,9,enchanting,50.0000,4,enchanting,minecraft:bookshelf,Bookshelf,4-9,24.0000,40.0305
-wave,9,enchanting,50.0000,4,enchanting,apothic_enchanting:deepshelf,Deepshelf,1-2,3.0000,5.8663
-wave,9,enchanting,50.0000,4,enchanting,apothic_enchanting:echoing_deepshelf,Echoing Deepshelf,1-2,3.0000,5.8663
-wave,9,enchanting,50.0000,4,enchanting,apothic_enchanting:soul_touched_deepshelf,Soul-Touched Deepshelf,1-2,3.0000,5.8663
-wave,9,enchanting,50.0000,4,enchanting,apothic_enchanting:echoing_sculkshelf,Echoing Sculkshelf,1-2,10.0000,18.5494
-wave,9,enchanting,50.0000,4,enchanting,apothic_enchanting:soul_touched_sculkshelf,Soul-Touched Sculkshelf,1-2,10.0000,18.5494
-wave,9,enchanting,50.0000,4,enchanting,apothic_enchanting:endshelf,Endshelf,1-2,10.0000,18.5494
-wave,9,enchanting,50.0000,4,enchanting,apothic_enchanting:pearl_endshelf,Pearlescent Endshelf,1-2,10.0000,18.5494
-wave,9,enchanting,50.0000,4,enchanting,apothic_enchanting:draconic_endshelf,Draconic Endshelf,1-2,3.0000,5.8663
-wave,9,rarity material,50.0000,3,rarity material,apotheosis:luminous_crystal_shard,Luminous Crystal Shard,2-4,30.0000,38.5875
-wave,9,rarity material,50.0000,3,rarity material,apotheosis:arcane_sands,Arcane Sands,1-2,50.0000,57.8125
-wave,9,rarity material,50.0000,3,rarity material,apotheosis:godforged_pearl,Godforged Pearl,1,20.0000,27.1000
-wave,9,sigil,20.0000,1,sigil,apotheosis:sigil_of_socketing,Sigil of Socketing,1,35.0000,7.0000
-wave,9,sigil,20.0000,1,sigil,apotheosis:sigil_of_withdrawal,Sigil of Withdrawal,1,20.0000,4.0000
-wave,9,sigil,20.0000,1,sigil,apotheosis:sigil_of_rebirth,Sigil of Rebirth,1,20.0000,4.0000
-wave,9,sigil,20.0000,1,sigil,apotheosis:sigil_of_enhancement,Sigil of Enhancement,1,15.0000,3.0000
-wave,9,sigil,20.0000,1,sigil,apotheosis:sigil_of_malice,Sigil of Malice,1,8.0000,1.6000
-wave,9,sigil,20.0000,1,sigil,apotheosis:sigil_of_supremacy,Sigil of Supremacy,1,2.0000,0.4000
-wave,9,workstation: Salvaging Table,20.0000,1,workstation,apotheosis:salvaging_table,Salvaging Table,1,100.0000,20.0000
-wave,9,workstation: Gem Case,20.0000,1,workstation,apotheosis:gem_case,Gem Case,1,100.0000,20.0000
-wave,9,workstation: Gem Cutting Table,20.0000,1,workstation,apotheosis:gem_cutting_table,Gem Cutting Table,1,100.0000,20.0000
-wave,9,workstation: Reforging Table,20.0000,1,workstation,apotheosis:reforging_table,Reforging Table,1,100.0000,20.0000
-wave,9,workstation: Enchantment Library,20.0000,1,workstation,apothic_enchanting:library,Enchantment Library,1,100.0000,20.0000
-wave,9,workstation: Augmenting Table,20.0000,1,workstation,apotheosis:augmenting_table,Augmenting Table,1,100.0000,20.0000
+wave,9,gem,100.0000,2,gem,gem:flawed,"Flawed gem, random type: one of 19",1,10.0000,19.0000
+wave,9,gem,100.0000,2,gem,gem:normal,"Normal gem, random type: one of 20",1,33.0000,55.1100
+wave,9,gem,100.0000,2,gem,gem:flawless,"Flawless gem (yellow, as Legendary), random type: one of 21",1,47.0000,71.9100
+wave,9,gem,100.0000,2,gem,gem:perfect,"Perfect gem (red, as Mythic), random type: one of 21",1,10.0000,19.0000
+wave,9,chance gem,10.0000,2,gem,gem:perfect,"Perfect gem (red, as Mythic), random type: one of 21",1,100.0000,19.0000
+wave,9,enchanting,30.0000,3,enchanting,minecraft:lapis_lazuli,Lapis Lazuli,7-13,24.0000,20.0821
+wave,9,enchanting,30.0000,3,enchanting,minecraft:bookshelf,Bookshelf,4-9,24.0000,20.0821
+wave,9,enchanting,30.0000,3,enchanting,apothic_enchanting:deepshelf,Deepshelf,1-2,3.0000,2.6758
+wave,9,enchanting,30.0000,3,enchanting,apothic_enchanting:echoing_deepshelf,Echoing Deepshelf,1-2,3.0000,2.6758
+wave,9,enchanting,30.0000,3,enchanting,apothic_enchanting:soul_touched_deepshelf,Soul-Touched Deepshelf,1-2,3.0000,2.6758
+wave,9,enchanting,30.0000,3,enchanting,apothic_enchanting:echoing_sculkshelf,Echoing Sculkshelf,1-2,10.0000,8.7327
+wave,9,enchanting,30.0000,3,enchanting,apothic_enchanting:soul_touched_sculkshelf,Soul-Touched Sculkshelf,1-2,10.0000,8.7327
+wave,9,enchanting,30.0000,3,enchanting,apothic_enchanting:endshelf,Endshelf,1-2,10.0000,8.7327
+wave,9,enchanting,30.0000,3,enchanting,apothic_enchanting:pearl_endshelf,Pearlescent Endshelf,1-2,10.0000,8.7327
+wave,9,enchanting,30.0000,3,enchanting,apothic_enchanting:draconic_endshelf,Draconic Endshelf,1-2,3.0000,2.6758
+wave,9,rarity material,20.0000,2,rarity material,apotheosis:luminous_crystal_shard,Luminous Crystal Shard,2-4,30.0000,11.6400
+wave,9,rarity material,20.0000,2,rarity material,apotheosis:arcane_sands,Arcane Sands,1-2,50.0000,19.0000
+wave,9,rarity material,20.0000,2,rarity material,apotheosis:godforged_pearl,Godforged Pearl,1,20.0000,7.8400
+wave,9,sigil,10.0000,1,sigil,apotheosis:sigil_of_socketing,Sigil of Socketing,1,35.0000,3.5000
+wave,9,sigil,10.0000,1,sigil,apotheosis:sigil_of_withdrawal,Sigil of Withdrawal,1,20.0000,2.0000
+wave,9,sigil,10.0000,1,sigil,apotheosis:sigil_of_rebirth,Sigil of Rebirth,1,20.0000,2.0000
+wave,9,sigil,10.0000,1,sigil,apotheosis:sigil_of_enhancement,Sigil of Enhancement,1,15.0000,1.5000
+wave,9,sigil,10.0000,1,sigil,apotheosis:sigil_of_malice,Sigil of Malice,1,8.0000,0.8000
+wave,9,sigil,10.0000,1,sigil,apotheosis:sigil_of_supremacy,Sigil of Supremacy,1,2.0000,0.2000
+wave,9,workstation: Salvaging Table,10.0000,1,workstation,apotheosis:salvaging_table,Salvaging Table,1,100.0000,10.0000
+wave,9,workstation: Gem Case,10.0000,1,workstation,apotheosis:gem_case,Gem Case,1,100.0000,10.0000
+wave,9,workstation: Gem Cutting Table,10.0000,1,workstation,apotheosis:gem_cutting_table,Gem Cutting Table,1,100.0000,10.0000
+wave,9,workstation: Reforging Table,10.0000,1,workstation,apotheosis:reforging_table,Reforging Table,1,100.0000,10.0000
+wave,9,workstation: Enchantment Library,10.0000,1,workstation,apothic_enchanting:library,Enchantment Library,1,100.0000,10.0000
+wave,9,workstation: Augmenting Table,10.0000,1,workstation,apotheosis:augmenting_table,Augmenting Table,1,100.0000,10.0000
 wave,9,accessory,8.0000,1,accessory,artifacts|relics,Accessory (random Artifacts or Relics item),1,100.0000,8.0000
 wave,9,defense kit,25.0000,1,defense kit,kit:Gun turret,"Gun turret (1× Turret Gun + 64× Casull Cartridge + 1× Generator), needs a redstone signal (no lever)",1 kit,70.0000,17.5000
 wave,9,defense kit,25.0000,1,defense kit,kit:Chemical turret,"Chemical turret (1× Turret Chem + 1× Barrel of Ethanol + 1× Fluid Pipe + 1× Generator), needs a redstone signal (no lever)",1 kit,30.0000,7.5000
@@ -1792,33 +1792,33 @@ wave,10,gear standard,50.0000,1,gear,gear:rare,Rare gear (one of: netherite_swor
 wave,10,gear standard,50.0000,1,gear,gear:epic,Epic gear (one of: netherite_sword / netherite_axe / bow / crossbow / shield / netherite_helmet / netherite_chestplate / netherite_leggings / netherite_boots),1,4.0000,2.0000
 wave,10,gear standard,50.0000,1,gear,gear:legendary,Legendary gear (one of: netherite_sword / netherite_axe / bow / crossbow / shield / netherite_helmet / netherite_chestplate / netherite_leggings / netherite_boots),1,0.9000,0.4500
 wave,10,gear standard,50.0000,1,gear,gear:mythic,Mythic gear (one of: netherite_sword / netherite_axe / bow / crossbow / shield / netherite_helmet / netherite_chestplate / netherite_leggings / netherite_boots),1,0.1000,0.0500
-wave,10,gem,100.0000,3,gem,gem:flawed,"Flawed gem, random type: one of 19",1,10.0000,27.1000
-wave,10,gem,100.0000,3,gem,gem:normal,"Normal gem, random type: one of 20",1,33.0000,69.9237
-wave,10,gem,100.0000,3,gem,gem:flawless,"Flawless gem (yellow, as Legendary), random type: one of 21",1,47.0000,85.1123
-wave,10,gem,100.0000,3,gem,gem:perfect,"Perfect gem (red, as Mythic), random type: one of 21",1,10.0000,27.1000
-wave,10,chance gem,25.0000,3,gem,gem:perfect,"Perfect gem (red, as Mythic), random type: one of 21",1,100.0000,57.8125
-wave,10,enchanting,50.0000,4,enchanting,minecraft:lapis_lazuli,Lapis Lazuli,7-14,28.0000,45.2992
-wave,10,enchanting,50.0000,4,enchanting,minecraft:bookshelf,Bookshelf,5-9,28.0000,45.2992
-wave,10,enchanting,50.0000,4,enchanting,apothic_enchanting:echoing_sculkshelf,Echoing Sculkshelf,1-2,4.0000,7.7632
-wave,10,enchanting,50.0000,4,enchanting,apothic_enchanting:soul_touched_sculkshelf,Soul-Touched Sculkshelf,1-2,4.0000,7.7632
-wave,10,enchanting,50.0000,4,enchanting,apothic_enchanting:endshelf,Endshelf,1-2,12.0000,21.9251
-wave,10,enchanting,50.0000,4,enchanting,apothic_enchanting:pearl_endshelf,Pearlescent Endshelf,1-2,12.0000,21.9251
-wave,10,enchanting,50.0000,4,enchanting,apothic_enchanting:draconic_endshelf,Draconic Endshelf,1-2,12.0000,21.9251
-wave,10,rarity material,50.0000,3,rarity material,apotheosis:luminous_crystal_shard,Luminous Crystal Shard,2-4,10.0000,14.2625
-wave,10,rarity material,50.0000,3,rarity material,apotheosis:arcane_sands,Arcane Sands,1-2,60.0000,65.7000
-wave,10,rarity material,50.0000,3,rarity material,apotheosis:godforged_pearl,Godforged Pearl,1,30.0000,38.5875
-wave,10,sigil,20.0000,1,sigil,apotheosis:sigil_of_socketing,Sigil of Socketing,1,35.0000,7.0000
-wave,10,sigil,20.0000,1,sigil,apotheosis:sigil_of_withdrawal,Sigil of Withdrawal,1,20.0000,4.0000
-wave,10,sigil,20.0000,1,sigil,apotheosis:sigil_of_rebirth,Sigil of Rebirth,1,20.0000,4.0000
-wave,10,sigil,20.0000,1,sigil,apotheosis:sigil_of_enhancement,Sigil of Enhancement,1,15.0000,3.0000
-wave,10,sigil,20.0000,1,sigil,apotheosis:sigil_of_malice,Sigil of Malice,1,8.0000,1.6000
-wave,10,sigil,20.0000,1,sigil,apotheosis:sigil_of_supremacy,Sigil of Supremacy,1,2.0000,0.4000
-wave,10,workstation: Salvaging Table,20.0000,1,workstation,apotheosis:salvaging_table,Salvaging Table,1,100.0000,20.0000
-wave,10,workstation: Gem Case,20.0000,1,workstation,apotheosis:gem_case,Gem Case,1,100.0000,20.0000
-wave,10,workstation: Gem Cutting Table,20.0000,1,workstation,apotheosis:gem_cutting_table,Gem Cutting Table,1,100.0000,20.0000
-wave,10,workstation: Reforging Table,20.0000,1,workstation,apotheosis:reforging_table,Reforging Table,1,100.0000,20.0000
-wave,10,workstation: Enchantment Library,20.0000,1,workstation,apothic_enchanting:library,Enchantment Library,1,100.0000,20.0000
-wave,10,workstation: Augmenting Table,20.0000,1,workstation,apotheosis:augmenting_table,Augmenting Table,1,100.0000,20.0000
+wave,10,gem,100.0000,2,gem,gem:flawed,"Flawed gem, random type: one of 19",1,10.0000,19.0000
+wave,10,gem,100.0000,2,gem,gem:normal,"Normal gem, random type: one of 20",1,33.0000,55.1100
+wave,10,gem,100.0000,2,gem,gem:flawless,"Flawless gem (yellow, as Legendary), random type: one of 21",1,47.0000,71.9100
+wave,10,gem,100.0000,2,gem,gem:perfect,"Perfect gem (red, as Mythic), random type: one of 21",1,10.0000,19.0000
+wave,10,chance gem,10.0000,2,gem,gem:perfect,"Perfect gem (red, as Mythic), random type: one of 21",1,100.0000,19.0000
+wave,10,enchanting,30.0000,3,enchanting,minecraft:lapis_lazuli,Lapis Lazuli,7-14,28.0000,23.1425
+wave,10,enchanting,30.0000,3,enchanting,minecraft:bookshelf,Bookshelf,5-9,28.0000,23.1425
+wave,10,enchanting,30.0000,3,enchanting,apothic_enchanting:echoing_sculkshelf,Echoing Sculkshelf,1-2,4.0000,3.5570
+wave,10,enchanting,30.0000,3,enchanting,apothic_enchanting:soul_touched_sculkshelf,Soul-Touched Sculkshelf,1-2,4.0000,3.5570
+wave,10,enchanting,30.0000,3,enchanting,apothic_enchanting:endshelf,Endshelf,1-2,12.0000,10.4159
+wave,10,enchanting,30.0000,3,enchanting,apothic_enchanting:pearl_endshelf,Pearlescent Endshelf,1-2,12.0000,10.4159
+wave,10,enchanting,30.0000,3,enchanting,apothic_enchanting:draconic_endshelf,Draconic Endshelf,1-2,12.0000,10.4159
+wave,10,rarity material,20.0000,2,rarity material,apotheosis:luminous_crystal_shard,Luminous Crystal Shard,2-4,10.0000,3.9600
+wave,10,rarity material,20.0000,2,rarity material,apotheosis:arcane_sands,Arcane Sands,1-2,60.0000,22.5600
+wave,10,rarity material,20.0000,2,rarity material,apotheosis:godforged_pearl,Godforged Pearl,1,30.0000,11.6400
+wave,10,sigil,10.0000,1,sigil,apotheosis:sigil_of_socketing,Sigil of Socketing,1,35.0000,3.5000
+wave,10,sigil,10.0000,1,sigil,apotheosis:sigil_of_withdrawal,Sigil of Withdrawal,1,20.0000,2.0000
+wave,10,sigil,10.0000,1,sigil,apotheosis:sigil_of_rebirth,Sigil of Rebirth,1,20.0000,2.0000
+wave,10,sigil,10.0000,1,sigil,apotheosis:sigil_of_enhancement,Sigil of Enhancement,1,15.0000,1.5000
+wave,10,sigil,10.0000,1,sigil,apotheosis:sigil_of_malice,Sigil of Malice,1,8.0000,0.8000
+wave,10,sigil,10.0000,1,sigil,apotheosis:sigil_of_supremacy,Sigil of Supremacy,1,2.0000,0.2000
+wave,10,workstation: Salvaging Table,10.0000,1,workstation,apotheosis:salvaging_table,Salvaging Table,1,100.0000,10.0000
+wave,10,workstation: Gem Case,10.0000,1,workstation,apotheosis:gem_case,Gem Case,1,100.0000,10.0000
+wave,10,workstation: Gem Cutting Table,10.0000,1,workstation,apotheosis:gem_cutting_table,Gem Cutting Table,1,100.0000,10.0000
+wave,10,workstation: Reforging Table,10.0000,1,workstation,apotheosis:reforging_table,Reforging Table,1,100.0000,10.0000
+wave,10,workstation: Enchantment Library,10.0000,1,workstation,apothic_enchanting:library,Enchantment Library,1,100.0000,10.0000
+wave,10,workstation: Augmenting Table,10.0000,1,workstation,apotheosis:augmenting_table,Augmenting Table,1,100.0000,10.0000
 wave,10,accessory,8.0000,1,accessory,artifacts|relics,Accessory (random Artifacts or Relics item),1,100.0000,8.0000
 wave,10,defense kit,25.0000,1,defense kit,kit:Gun turret,"Gun turret (1× Turret Gun + 64× Casull Cartridge + 1× Generator), needs a redstone signal (no lever)",1 kit,70.0000,17.5000
 wave,10,defense kit,25.0000,1,defense kit,kit:Chemical turret,"Chemical turret (1× Turret Chem + 1× Barrel of Ethanol + 1× Fluid Pipe + 1× Generator), needs a redstone signal (no lever)",1 kit,30.0000,7.5000
@@ -1926,17 +1926,17 @@ elite,2,gear premium,50.0000,1,gear,gear:rare,Rare gear (one of: iron_sword / ir
 elite,2,gear premium,50.0000,1,gear,gear:epic,Epic gear (one of: iron_sword / iron_axe / bow / crossbow / shield / iron_helmet / iron_chestplate / iron_leggings / iron_boots),1,40.0000,20.0000
 elite,2,gear premium,50.0000,1,gear,gear:legendary,Legendary gear (one of: iron_sword / iron_axe / bow / crossbow / shield / iron_helmet / iron_chestplate / iron_leggings / iron_boots),1,25.0000,12.5000
 elite,2,gear premium,50.0000,1,gear,gear:mythic,Mythic gear (one of: diamond_sword / diamond_axe / bow / crossbow / shield / diamond_helmet / diamond_chestplate / diamond_leggings / diamond_boots),1,5.0000,2.5000
-elite,2,gem,100.0000,2,gem,gem:cracked,"Cracked gem, random type: one of 13",1,55.0000,79.7500
-elite,2,gem,100.0000,2,gem,gem:chipped,"Chipped gem, random type: one of 13",1,41.0000,65.1900
-elite,2,gem,100.0000,2,gem,gem:flawed,"Flawed gem, random type: one of 19",1,4.0000,7.8400
-elite,2,chance gem,10.0000,2,gem,gem:cracked,"Cracked gem, random type: one of 13",1,23.0000,4.5471
-elite,2,chance gem,10.0000,2,gem,gem:chipped,"Chipped gem, random type: one of 13",1,54.0000,10.5084
-elite,2,chance gem,10.0000,2,gem,gem:flawed,"Flawed gem, random type: one of 19",1,18.0000,3.5676
-elite,2,chance gem,10.0000,2,gem,gem:normal,"Normal gem, random type: one of 20",1,5.0000,0.9975
-elite,2,sigil,10.0000,1,sigil,apotheosis:sigil_of_socketing,Sigil of Socketing,1,60.0000,6.0000
-elite,2,sigil,10.0000,1,sigil,apotheosis:sigil_of_withdrawal,Sigil of Withdrawal,1,40.0000,4.0000
-elite,2,workstation: Salvaging Table,10.0000,1,workstation,apotheosis:salvaging_table,Salvaging Table,1,100.0000,10.0000
-elite,2,workstation: Gem Case,10.0000,1,workstation,apotheosis:gem_case,Gem Case,1,100.0000,10.0000
+elite,2,gem,100.0000,3,gem,gem:cracked,"Cracked gem, random type: one of 13",1,55.0000,90.8875
+elite,2,gem,100.0000,3,gem,gem:chipped,"Chipped gem, random type: one of 13",1,41.0000,79.4621
+elite,2,gem,100.0000,3,gem,gem:flawed,"Flawed gem, random type: one of 19",1,4.0000,11.5264
+elite,2,chance gem,25.0000,3,gem,gem:cracked,"Cracked gem, random type: one of 13",1,23.0000,16.2771
+elite,2,chance gem,25.0000,3,gem,gem:chipped,"Chipped gem, random type: one of 13",1,54.0000,35.2785
+elite,2,chance gem,25.0000,3,gem,gem:flawed,"Flawed gem, random type: one of 19",1,18.0000,12.9016
+elite,2,chance gem,25.0000,3,gem,gem:normal,"Normal gem, random type: one of 20",1,5.0000,3.7033
+elite,2,sigil,20.0000,1,sigil,apotheosis:sigil_of_socketing,Sigil of Socketing,1,60.0000,12.0000
+elite,2,sigil,20.0000,1,sigil,apotheosis:sigil_of_withdrawal,Sigil of Withdrawal,1,40.0000,8.0000
+elite,2,workstation: Salvaging Table,20.0000,1,workstation,apotheosis:salvaging_table,Salvaging Table,1,100.0000,20.0000
+elite,2,workstation: Gem Case,20.0000,1,workstation,apotheosis:gem_case,Gem Case,1,100.0000,20.0000
 elite,2,defense kit,50.0000,1,defense kit,kit:Potato cannon,Potato cannon (1× Turret Base Tier One + 1× Potato Cannon Turret + 64× Potato + 1× Generator),1 kit,100.0000,50.0000
 elite,2,egg,20.0000,1,egg,crystalsiege:trader_egg,Trader Egg (Tier 2) + a bed (random colour),1,50.0000,10.0000
 elite,2,egg,20.0000,1,egg,crystalsiege:keeper_egg,Crystal Keeper Egg + a bed (random colour),1,50.0000,10.0000
@@ -2000,21 +2000,21 @@ elite,3,gear premium,50.0000,1,gear,gear:rare,Rare gear (one of: iron_sword / ir
 elite,3,gear premium,50.0000,1,gear,gear:epic,Epic gear (one of: iron_sword / iron_axe / bow / crossbow / shield / iron_helmet / iron_chestplate / iron_leggings / iron_boots),1,40.0000,20.0000
 elite,3,gear premium,50.0000,1,gear,gear:legendary,Legendary gear (one of: iron_sword / iron_axe / bow / crossbow / shield / iron_helmet / iron_chestplate / iron_leggings / iron_boots),1,25.0000,12.5000
 elite,3,gear premium,50.0000,1,gear,gear:mythic,Mythic gear (one of: diamond_sword / diamond_axe / bow / crossbow / shield / diamond_helmet / diamond_chestplate / diamond_leggings / diamond_boots),1,5.0000,2.5000
-elite,3,gem,100.0000,2,gem,gem:cracked,"Cracked gem, random type: one of 13",1,23.0000,40.7100
-elite,3,gem,100.0000,2,gem,gem:chipped,"Chipped gem, random type: one of 13",1,54.0000,78.8400
-elite,3,gem,100.0000,2,gem,gem:flawed,"Flawed gem, random type: one of 19",1,18.0000,32.7600
-elite,3,gem,100.0000,2,gem,gem:normal,"Normal gem, random type: one of 20",1,5.0000,9.7500
-elite,3,chance gem,10.0000,2,gem,gem:cracked,"Cracked gem, random type: one of 13",1,2.0000,0.3996
-elite,3,chance gem,10.0000,2,gem,gem:chipped,"Chipped gem, random type: one of 13",1,25.0000,4.9375
-elite,3,chance gem,10.0000,2,gem,gem:flawed,"Flawed gem, random type: one of 19",1,56.0000,10.8864
-elite,3,chance gem,10.0000,2,gem,gem:normal,"Normal gem, random type: one of 20",1,16.0000,3.1744
-elite,3,chance gem,10.0000,2,gem,gem:flawless,"Flawless gem (yellow, as Legendary), random type: one of 21",1,1.0000,0.1999
-elite,3,enchanting,30.0000,3,enchanting,minecraft:lapis_lazuli,Lapis Lazuli,7-13,50.0000,38.5875
-elite,3,enchanting,30.0000,3,enchanting,minecraft:bookshelf,Bookshelf,4-9,50.0000,38.5875
-elite,3,sigil,10.0000,1,sigil,apotheosis:sigil_of_socketing,Sigil of Socketing,1,60.0000,6.0000
-elite,3,sigil,10.0000,1,sigil,apotheosis:sigil_of_withdrawal,Sigil of Withdrawal,1,40.0000,4.0000
-elite,3,workstation: Salvaging Table,10.0000,1,workstation,apotheosis:salvaging_table,Salvaging Table,1,100.0000,10.0000
-elite,3,workstation: Gem Case,10.0000,1,workstation,apotheosis:gem_case,Gem Case,1,100.0000,10.0000
+elite,3,gem,100.0000,3,gem,gem:cracked,"Cracked gem, random type: one of 13",1,23.0000,54.3467
+elite,3,gem,100.0000,3,gem,gem:chipped,"Chipped gem, random type: one of 13",1,54.0000,90.2664
+elite,3,gem,100.0000,3,gem,gem:flawed,"Flawed gem, random type: one of 19",1,18.0000,44.8632
+elite,3,gem,100.0000,3,gem,gem:normal,"Normal gem, random type: one of 20",1,5.0000,14.2625
+elite,3,chance gem,25.0000,3,gem,gem:cracked,"Cracked gem, random type: one of 13",1,2.0000,1.4925
+elite,3,chance gem,25.0000,3,gem,gem:chipped,"Chipped gem, random type: one of 13",1,25.0000,17.6025
+elite,3,chance gem,25.0000,3,gem,gem:flawed,"Flawed gem, random type: one of 19",1,56.0000,36.3944
+elite,3,chance gem,25.0000,3,gem,gem:normal,"Normal gem, random type: one of 20",1,16.0000,11.5264
+elite,3,chance gem,25.0000,3,gem,gem:flawless,"Flawless gem (yellow, as Legendary), random type: one of 21",1,1.0000,0.7481
+elite,3,enchanting,50.0000,4,enchanting,minecraft:lapis_lazuli,Lapis Lazuli,7-13,50.0000,68.3594
+elite,3,enchanting,50.0000,4,enchanting,minecraft:bookshelf,Bookshelf,4-9,50.0000,68.3594
+elite,3,sigil,20.0000,1,sigil,apotheosis:sigil_of_socketing,Sigil of Socketing,1,60.0000,12.0000
+elite,3,sigil,20.0000,1,sigil,apotheosis:sigil_of_withdrawal,Sigil of Withdrawal,1,40.0000,8.0000
+elite,3,workstation: Salvaging Table,20.0000,1,workstation,apotheosis:salvaging_table,Salvaging Table,1,100.0000,20.0000
+elite,3,workstation: Gem Case,20.0000,1,workstation,apotheosis:gem_case,Gem Case,1,100.0000,20.0000
 elite,3,accessory,25.0000,1,accessory,artifacts|relics,Accessory (random Artifacts or Relics item),1,100.0000,25.0000
 elite,3,defense kit,50.0000,1,defense kit,kit:Crossbow turret,Crossbow turret (1× Turret Base Tier One + 1× Crossbow Turret + 64× Crossbow Bolt + 1× Generator),1 kit,80.0000,40.0000
 elite,3,defense kit,50.0000,1,defense kit,kit:Cannon,Cannon (1× Cannon + 16× Cannonball + 16× Gunpowder),1 kit,20.0000,10.0000
@@ -2089,24 +2089,24 @@ elite,4,gear premium,50.0000,1,gear,gear:rare,Rare gear (one of: diamond_sword /
 elite,4,gear premium,50.0000,1,gear,gear:epic,Epic gear (one of: diamond_sword / diamond_axe / bow / crossbow / shield / diamond_helmet / diamond_chestplate / diamond_leggings / diamond_boots),1,40.0000,20.0000
 elite,4,gear premium,50.0000,1,gear,gear:legendary,Legendary gear (one of: diamond_sword / diamond_axe / bow / crossbow / shield / diamond_helmet / diamond_chestplate / diamond_leggings / diamond_boots),1,25.0000,12.5000
 elite,4,gear premium,50.0000,1,gear,gear:mythic,Mythic gear (one of: netherite_sword / netherite_axe / bow / crossbow / shield / netherite_helmet / netherite_chestplate / netherite_leggings / netherite_boots),1,5.0000,2.5000
-elite,4,gem,100.0000,2,gem,gem:cracked,"Cracked gem, random type: one of 13",1,23.0000,40.7100
-elite,4,gem,100.0000,2,gem,gem:chipped,"Chipped gem, random type: one of 13",1,54.0000,78.8400
-elite,4,gem,100.0000,2,gem,gem:flawed,"Flawed gem, random type: one of 19",1,18.0000,32.7600
-elite,4,gem,100.0000,2,gem,gem:normal,"Normal gem, random type: one of 20",1,5.0000,9.7500
-elite,4,chance gem,10.0000,2,gem,gem:cracked,"Cracked gem, random type: one of 13",1,2.0000,0.3996
-elite,4,chance gem,10.0000,2,gem,gem:chipped,"Chipped gem, random type: one of 13",1,25.0000,4.9375
-elite,4,chance gem,10.0000,2,gem,gem:flawed,"Flawed gem, random type: one of 19",1,56.0000,10.8864
-elite,4,chance gem,10.0000,2,gem,gem:normal,"Normal gem, random type: one of 20",1,16.0000,3.1744
-elite,4,chance gem,10.0000,2,gem,gem:flawless,"Flawless gem (yellow, as Legendary), random type: one of 21",1,1.0000,0.1999
-elite,4,enchanting,30.0000,3,enchanting,minecraft:lapis_lazuli,Lapis Lazuli,7-14,44.0000,34.6028
-elite,4,enchanting,30.0000,3,enchanting,minecraft:bookshelf,Bookshelf,5-9,44.0000,34.6028
-elite,4,enchanting,30.0000,3,enchanting,apothic_enchanting:hellshelf,Hellshelf,1-2,6.0000,5.3034
-elite,4,enchanting,30.0000,3,enchanting,apothic_enchanting:seashelf,Seashelf,1-2,6.0000,5.3034
-elite,4,sigil,10.0000,1,sigil,apotheosis:sigil_of_socketing,Sigil of Socketing,1,60.0000,6.0000
-elite,4,sigil,10.0000,1,sigil,apotheosis:sigil_of_withdrawal,Sigil of Withdrawal,1,40.0000,4.0000
-elite,4,workstation: Salvaging Table,10.0000,1,workstation,apotheosis:salvaging_table,Salvaging Table,1,100.0000,10.0000
-elite,4,workstation: Gem Case,10.0000,1,workstation,apotheosis:gem_case,Gem Case,1,100.0000,10.0000
-elite,4,workstation: Gem Cutting Table,10.0000,1,workstation,apotheosis:gem_cutting_table,Gem Cutting Table,1,100.0000,10.0000
+elite,4,gem,100.0000,3,gem,gem:cracked,"Cracked gem, random type: one of 13",1,23.0000,54.3467
+elite,4,gem,100.0000,3,gem,gem:chipped,"Chipped gem, random type: one of 13",1,54.0000,90.2664
+elite,4,gem,100.0000,3,gem,gem:flawed,"Flawed gem, random type: one of 19",1,18.0000,44.8632
+elite,4,gem,100.0000,3,gem,gem:normal,"Normal gem, random type: one of 20",1,5.0000,14.2625
+elite,4,chance gem,25.0000,3,gem,gem:cracked,"Cracked gem, random type: one of 13",1,2.0000,1.4925
+elite,4,chance gem,25.0000,3,gem,gem:chipped,"Chipped gem, random type: one of 13",1,25.0000,17.6025
+elite,4,chance gem,25.0000,3,gem,gem:flawed,"Flawed gem, random type: one of 19",1,56.0000,36.3944
+elite,4,chance gem,25.0000,3,gem,gem:normal,"Normal gem, random type: one of 20",1,16.0000,11.5264
+elite,4,chance gem,25.0000,3,gem,gem:flawless,"Flawless gem (yellow, as Legendary), random type: one of 21",1,1.0000,0.7481
+elite,4,enchanting,50.0000,4,enchanting,minecraft:lapis_lazuli,Lapis Lazuli,7-14,44.0000,62.9849
+elite,4,enchanting,50.0000,4,enchanting,minecraft:bookshelf,Bookshelf,5-9,44.0000,62.9849
+elite,4,enchanting,50.0000,4,enchanting,apothic_enchanting:hellshelf,Hellshelf,1-2,6.0000,11.4707
+elite,4,enchanting,50.0000,4,enchanting,apothic_enchanting:seashelf,Seashelf,1-2,6.0000,11.4707
+elite,4,sigil,20.0000,1,sigil,apotheosis:sigil_of_socketing,Sigil of Socketing,1,60.0000,12.0000
+elite,4,sigil,20.0000,1,sigil,apotheosis:sigil_of_withdrawal,Sigil of Withdrawal,1,40.0000,8.0000
+elite,4,workstation: Salvaging Table,20.0000,1,workstation,apotheosis:salvaging_table,Salvaging Table,1,100.0000,20.0000
+elite,4,workstation: Gem Case,20.0000,1,workstation,apotheosis:gem_case,Gem Case,1,100.0000,20.0000
+elite,4,workstation: Gem Cutting Table,20.0000,1,workstation,apotheosis:gem_cutting_table,Gem Cutting Table,1,100.0000,20.0000
 elite,4,accessory,25.0000,1,accessory,artifacts|relics,Accessory (random Artifacts or Relics item),1,100.0000,25.0000
 elite,4,defense kit,50.0000,1,defense kit,kit:Crossbow turret,Crossbow turret (1× Turret Base Tier One + 1× Crossbow Turret + 64× Crossbow Bolt + 1× Generator),1 kit,70.0000,35.0000
 elite,4,defense kit,50.0000,1,defense kit,kit:Cannon,Cannon (1× Cannon + 16× Cannonball + 16× Gunpowder),1 kit,30.0000,15.0000
@@ -2186,30 +2186,30 @@ elite,5,gear premium,50.0000,1,gear,gear:rare,Rare gear (one of: diamond_sword /
 elite,5,gear premium,50.0000,1,gear,gear:epic,Epic gear (one of: diamond_sword / diamond_axe / bow / crossbow / shield / diamond_helmet / diamond_chestplate / diamond_leggings / diamond_boots),1,40.0000,20.0000
 elite,5,gear premium,50.0000,1,gear,gear:legendary,Legendary gear (one of: diamond_sword / diamond_axe / bow / crossbow / shield / diamond_helmet / diamond_chestplate / diamond_leggings / diamond_boots),1,25.0000,12.5000
 elite,5,gear premium,50.0000,1,gear,gear:mythic,Mythic gear (one of: netherite_sword / netherite_axe / bow / crossbow / shield / netherite_helmet / netherite_chestplate / netherite_leggings / netherite_boots),1,5.0000,2.5000
-elite,5,gem,100.0000,2,gem,gem:cracked,"Cracked gem, random type: one of 13",1,2.0000,3.9600
-elite,5,gem,100.0000,2,gem,gem:chipped,"Chipped gem, random type: one of 13",1,25.0000,43.7500
-elite,5,gem,100.0000,2,gem,gem:flawed,"Flawed gem, random type: one of 19",1,56.0000,80.6400
-elite,5,gem,100.0000,2,gem,gem:normal,"Normal gem, random type: one of 20",1,16.0000,29.4400
-elite,5,gem,100.0000,2,gem,gem:flawless,"Flawless gem (yellow, as Legendary), random type: one of 21",1,1.0000,1.9900
-elite,5,chance gem,10.0000,2,gem,gem:chipped,"Chipped gem, random type: one of 13",1,8.0000,1.5936
-elite,5,chance gem,10.0000,2,gem,gem:flawed,"Flawed gem, random type: one of 19",1,31.0000,6.1039
-elite,5,chance gem,10.0000,2,gem,gem:normal,"Normal gem, random type: one of 20",1,58.0000,11.2636
-elite,5,chance gem,10.0000,2,gem,gem:flawless,"Flawless gem (yellow, as Legendary), random type: one of 21",1,2.0000,0.3996
-elite,5,chance gem,10.0000,2,gem,gem:perfect,"Perfect gem (red, as Mythic), random type: one of 21",1,1.0000,0.1999
-elite,5,enchanting,30.0000,3,enchanting,minecraft:lapis_lazuli,Lapis Lazuli,7-15,35.0000,28.3083
-elite,5,enchanting,30.0000,3,enchanting,minecraft:bookshelf,Bookshelf,5-10,35.0000,28.3083
-elite,5,enchanting,30.0000,3,enchanting,apothic_enchanting:hellshelf,Hellshelf,1-2,15.0000,12.9016
-elite,5,enchanting,30.0000,3,enchanting,apothic_enchanting:seashelf,Seashelf,1-2,15.0000,12.9016
-elite,5,rarity material,20.0000,2,rarity material,apotheosis:luminous_crystal_shard,Luminous Crystal Shard,2-4,80.0000,29.4400
-elite,5,rarity material,20.0000,2,rarity material,apotheosis:arcane_sands,Arcane Sands,1-2,15.0000,5.9100
-elite,5,rarity material,20.0000,2,rarity material,apotheosis:godforged_pearl,Godforged Pearl,1,5.0000,1.9900
-elite,5,sigil,10.0000,1,sigil,apotheosis:sigil_of_socketing,Sigil of Socketing,1,45.0000,4.5000
-elite,5,sigil,10.0000,1,sigil,apotheosis:sigil_of_withdrawal,Sigil of Withdrawal,1,30.0000,3.0000
-elite,5,sigil,10.0000,1,sigil,apotheosis:sigil_of_rebirth,Sigil of Rebirth,1,25.0000,2.5000
-elite,5,workstation: Salvaging Table,10.0000,1,workstation,apotheosis:salvaging_table,Salvaging Table,1,100.0000,10.0000
-elite,5,workstation: Gem Case,10.0000,1,workstation,apotheosis:gem_case,Gem Case,1,100.0000,10.0000
-elite,5,workstation: Gem Cutting Table,10.0000,1,workstation,apotheosis:gem_cutting_table,Gem Cutting Table,1,100.0000,10.0000
-elite,5,workstation: Reforging Table,10.0000,1,workstation,apotheosis:reforging_table,Reforging Table,1,100.0000,10.0000
+elite,5,gem,100.0000,3,gem,gem:cracked,"Cracked gem, random type: one of 13",1,2.0000,5.8808
+elite,5,gem,100.0000,3,gem,gem:chipped,"Chipped gem, random type: one of 13",1,25.0000,57.8125
+elite,5,gem,100.0000,3,gem,gem:flawed,"Flawed gem, random type: one of 19",1,56.0000,91.4816
+elite,5,gem,100.0000,3,gem,gem:normal,"Normal gem, random type: one of 20",1,16.0000,40.7296
+elite,5,gem,100.0000,3,gem,gem:flawless,"Flawless gem (yellow, as Legendary), random type: one of 21",1,1.0000,2.9701
+elite,5,chance gem,25.0000,3,gem,gem:chipped,"Chipped gem, random type: one of 13",1,8.0000,5.8808
+elite,5,chance gem,25.0000,3,gem,gem:flawed,"Flawed gem, random type: one of 19",1,31.0000,21.4947
+elite,5,chance gem,25.0000,3,gem,gem:normal,"Normal gem, random type: one of 20",1,58.0000,37.4974
+elite,5,chance gem,25.0000,3,gem,gem:flawless,"Flawless gem (yellow, as Legendary), random type: one of 21",1,2.0000,1.4925
+elite,5,chance gem,25.0000,3,gem,gem:perfect,"Perfect gem (red, as Mythic), random type: one of 21",1,1.0000,0.7481
+elite,5,enchanting,50.0000,4,enchanting,minecraft:lapis_lazuli,Lapis Lazuli,7-15,35.0000,53.6750
+elite,5,enchanting,50.0000,4,enchanting,minecraft:bookshelf,Bookshelf,5-10,35.0000,53.6750
+elite,5,enchanting,50.0000,4,enchanting,apothic_enchanting:hellshelf,Hellshelf,1-2,15.0000,26.7906
+elite,5,enchanting,50.0000,4,enchanting,apothic_enchanting:seashelf,Seashelf,1-2,15.0000,26.7906
+elite,5,rarity material,50.0000,3,rarity material,apotheosis:luminous_crystal_shard,Luminous Crystal Shard,2-4,80.0000,78.4000
+elite,5,rarity material,50.0000,3,rarity material,apotheosis:arcane_sands,Arcane Sands,1-2,15.0000,20.8547
+elite,5,rarity material,50.0000,3,rarity material,apotheosis:godforged_pearl,Godforged Pearl,1,5.0000,7.3141
+elite,5,sigil,20.0000,1,sigil,apotheosis:sigil_of_socketing,Sigil of Socketing,1,45.0000,9.0000
+elite,5,sigil,20.0000,1,sigil,apotheosis:sigil_of_withdrawal,Sigil of Withdrawal,1,30.0000,6.0000
+elite,5,sigil,20.0000,1,sigil,apotheosis:sigil_of_rebirth,Sigil of Rebirth,1,25.0000,5.0000
+elite,5,workstation: Salvaging Table,20.0000,1,workstation,apotheosis:salvaging_table,Salvaging Table,1,100.0000,20.0000
+elite,5,workstation: Gem Case,20.0000,1,workstation,apotheosis:gem_case,Gem Case,1,100.0000,20.0000
+elite,5,workstation: Gem Cutting Table,20.0000,1,workstation,apotheosis:gem_cutting_table,Gem Cutting Table,1,100.0000,20.0000
+elite,5,workstation: Reforging Table,20.0000,1,workstation,apotheosis:reforging_table,Reforging Table,1,100.0000,20.0000
 elite,5,accessory,25.0000,1,accessory,artifacts|relics,Accessory (random Artifacts or Relics item),1,100.0000,25.0000
 elite,5,defense kit,50.0000,1,defense kit,kit:Cannon,Cannon (1× Cannon + 16× Cannonball + 16× Gunpowder),1 kit,50.0000,25.0000
 elite,5,defense kit,50.0000,1,defense kit,kit:Gun turret,"Gun turret (1× Turret Gun + 64× Casull Cartridge + 1× Generator), needs a redstone signal (no lever)",1 kit,50.0000,25.0000
@@ -2297,33 +2297,33 @@ elite,6,gear premium,50.0000,1,gear,gear:rare,Rare gear (one of: diamond_sword /
 elite,6,gear premium,50.0000,1,gear,gear:epic,Epic gear (one of: diamond_sword / diamond_axe / bow / crossbow / shield / diamond_helmet / diamond_chestplate / diamond_leggings / diamond_boots),1,40.0000,20.0000
 elite,6,gear premium,50.0000,1,gear,gear:legendary,Legendary gear (one of: diamond_sword / diamond_axe / bow / crossbow / shield / diamond_helmet / diamond_chestplate / diamond_leggings / diamond_boots),1,25.0000,12.5000
 elite,6,gear premium,50.0000,1,gear,gear:mythic,Mythic gear (one of: netherite_sword / netherite_axe / bow / crossbow / shield / netherite_helmet / netherite_chestplate / netherite_leggings / netherite_boots),1,5.0000,2.5000
-elite,6,gem,100.0000,2,gem,gem:cracked,"Cracked gem, random type: one of 13",1,2.0000,3.9600
-elite,6,gem,100.0000,2,gem,gem:chipped,"Chipped gem, random type: one of 13",1,25.0000,43.7500
-elite,6,gem,100.0000,2,gem,gem:flawed,"Flawed gem, random type: one of 19",1,56.0000,80.6400
-elite,6,gem,100.0000,2,gem,gem:normal,"Normal gem, random type: one of 20",1,16.0000,29.4400
-elite,6,gem,100.0000,2,gem,gem:flawless,"Flawless gem (yellow, as Legendary), random type: one of 21",1,1.0000,1.9900
-elite,6,chance gem,10.0000,2,gem,gem:chipped,"Chipped gem, random type: one of 13",1,8.0000,1.5936
-elite,6,chance gem,10.0000,2,gem,gem:flawed,"Flawed gem, random type: one of 19",1,31.0000,6.1039
-elite,6,chance gem,10.0000,2,gem,gem:normal,"Normal gem, random type: one of 20",1,58.0000,11.2636
-elite,6,chance gem,10.0000,2,gem,gem:flawless,"Flawless gem (yellow, as Legendary), random type: one of 21",1,2.0000,0.3996
-elite,6,chance gem,10.0000,2,gem,gem:perfect,"Perfect gem (red, as Mythic), random type: one of 21",1,1.0000,0.1999
-elite,6,enchanting,30.0000,3,enchanting,minecraft:lapis_lazuli,Lapis Lazuli,8-16,32.0000,26.1237
-elite,6,enchanting,30.0000,3,enchanting,minecraft:bookshelf,Bookshelf,5-10,32.0000,26.1237
-elite,6,enchanting,30.0000,3,enchanting,apothic_enchanting:hellshelf,Hellshelf,1-2,12.0000,10.4159
-elite,6,enchanting,30.0000,3,enchanting,apothic_enchanting:seashelf,Seashelf,1-2,12.0000,10.4159
-elite,6,enchanting,30.0000,3,enchanting,apothic_enchanting:deepshelf,Deepshelf,1-2,4.0000,3.5570
-elite,6,enchanting,30.0000,3,enchanting,apothic_enchanting:echoing_deepshelf,Echoing Deepshelf,1-2,4.0000,3.5570
-elite,6,enchanting,30.0000,3,enchanting,apothic_enchanting:soul_touched_deepshelf,Soul-Touched Deepshelf,1-2,4.0000,3.5570
-elite,6,rarity material,20.0000,2,rarity material,apotheosis:luminous_crystal_shard,Luminous Crystal Shard,2-4,70.0000,26.0400
-elite,6,rarity material,20.0000,2,rarity material,apotheosis:arcane_sands,Arcane Sands,1-2,20.0000,7.8400
-elite,6,rarity material,20.0000,2,rarity material,apotheosis:godforged_pearl,Godforged Pearl,1,10.0000,3.9600
-elite,6,sigil,10.0000,1,sigil,apotheosis:sigil_of_socketing,Sigil of Socketing,1,45.0000,4.5000
-elite,6,sigil,10.0000,1,sigil,apotheosis:sigil_of_withdrawal,Sigil of Withdrawal,1,30.0000,3.0000
-elite,6,sigil,10.0000,1,sigil,apotheosis:sigil_of_rebirth,Sigil of Rebirth,1,25.0000,2.5000
-elite,6,workstation: Salvaging Table,10.0000,1,workstation,apotheosis:salvaging_table,Salvaging Table,1,100.0000,10.0000
-elite,6,workstation: Gem Case,10.0000,1,workstation,apotheosis:gem_case,Gem Case,1,100.0000,10.0000
-elite,6,workstation: Gem Cutting Table,10.0000,1,workstation,apotheosis:gem_cutting_table,Gem Cutting Table,1,100.0000,10.0000
-elite,6,workstation: Reforging Table,10.0000,1,workstation,apotheosis:reforging_table,Reforging Table,1,100.0000,10.0000
+elite,6,gem,100.0000,3,gem,gem:cracked,"Cracked gem, random type: one of 13",1,2.0000,5.8808
+elite,6,gem,100.0000,3,gem,gem:chipped,"Chipped gem, random type: one of 13",1,25.0000,57.8125
+elite,6,gem,100.0000,3,gem,gem:flawed,"Flawed gem, random type: one of 19",1,56.0000,91.4816
+elite,6,gem,100.0000,3,gem,gem:normal,"Normal gem, random type: one of 20",1,16.0000,40.7296
+elite,6,gem,100.0000,3,gem,gem:flawless,"Flawless gem (yellow, as Legendary), random type: one of 21",1,1.0000,2.9701
+elite,6,chance gem,25.0000,3,gem,gem:chipped,"Chipped gem, random type: one of 13",1,8.0000,5.8808
+elite,6,chance gem,25.0000,3,gem,gem:flawed,"Flawed gem, random type: one of 19",1,31.0000,21.4947
+elite,6,chance gem,25.0000,3,gem,gem:normal,"Normal gem, random type: one of 20",1,58.0000,37.4974
+elite,6,chance gem,25.0000,3,gem,gem:flawless,"Flawless gem (yellow, as Legendary), random type: one of 21",1,2.0000,1.4925
+elite,6,chance gem,25.0000,3,gem,gem:perfect,"Perfect gem (red, as Mythic), random type: one of 21",1,1.0000,0.7481
+elite,6,enchanting,50.0000,4,enchanting,minecraft:lapis_lazuli,Lapis Lazuli,8-16,32.0000,50.2129
+elite,6,enchanting,50.0000,4,enchanting,minecraft:bookshelf,Bookshelf,5-10,32.0000,50.2129
+elite,6,enchanting,50.0000,4,enchanting,apothic_enchanting:hellshelf,Hellshelf,1-2,12.0000,21.9251
+elite,6,enchanting,50.0000,4,enchanting,apothic_enchanting:seashelf,Seashelf,1-2,12.0000,21.9251
+elite,6,enchanting,50.0000,4,enchanting,apothic_enchanting:deepshelf,Deepshelf,1-2,4.0000,7.7632
+elite,6,enchanting,50.0000,4,enchanting,apothic_enchanting:echoing_deepshelf,Echoing Deepshelf,1-2,4.0000,7.7632
+elite,6,enchanting,50.0000,4,enchanting,apothic_enchanting:soul_touched_deepshelf,Soul-Touched Deepshelf,1-2,4.0000,7.7632
+elite,6,rarity material,50.0000,3,rarity material,apotheosis:luminous_crystal_shard,Luminous Crystal Shard,2-4,70.0000,72.5375
+elite,6,rarity material,50.0000,3,rarity material,apotheosis:arcane_sands,Arcane Sands,1-2,20.0000,27.1000
+elite,6,rarity material,50.0000,3,rarity material,apotheosis:godforged_pearl,Godforged Pearl,1,10.0000,14.2625
+elite,6,sigil,20.0000,1,sigil,apotheosis:sigil_of_socketing,Sigil of Socketing,1,45.0000,9.0000
+elite,6,sigil,20.0000,1,sigil,apotheosis:sigil_of_withdrawal,Sigil of Withdrawal,1,30.0000,6.0000
+elite,6,sigil,20.0000,1,sigil,apotheosis:sigil_of_rebirth,Sigil of Rebirth,1,25.0000,5.0000
+elite,6,workstation: Salvaging Table,20.0000,1,workstation,apotheosis:salvaging_table,Salvaging Table,1,100.0000,20.0000
+elite,6,workstation: Gem Case,20.0000,1,workstation,apotheosis:gem_case,Gem Case,1,100.0000,20.0000
+elite,6,workstation: Gem Cutting Table,20.0000,1,workstation,apotheosis:gem_cutting_table,Gem Cutting Table,1,100.0000,20.0000
+elite,6,workstation: Reforging Table,20.0000,1,workstation,apotheosis:reforging_table,Reforging Table,1,100.0000,20.0000
 elite,6,accessory,25.0000,1,accessory,artifacts|relics,Accessory (random Artifacts or Relics item),1,100.0000,25.0000
 elite,6,defense kit,50.0000,1,defense kit,kit:Cannon,Cannon (1× Cannon + 16× Cannonball + 16× Gunpowder),1 kit,30.0000,15.0000
 elite,6,defense kit,50.0000,1,defense kit,kit:Gun turret,"Gun turret (1× Turret Gun + 64× Casull Cartridge + 1× Generator), needs a redstone signal (no lever)",1 kit,70.0000,35.0000
@@ -2408,35 +2408,35 @@ elite,7,gear premium,50.0000,1,gear,gear:rare,Rare gear (one of: netherite_sword
 elite,7,gear premium,50.0000,1,gear,gear:epic,Epic gear (one of: netherite_sword / netherite_axe / bow / crossbow / shield / netherite_helmet / netherite_chestplate / netherite_leggings / netherite_boots),1,40.0000,20.0000
 elite,7,gear premium,50.0000,1,gear,gear:legendary,Legendary gear (one of: netherite_sword / netherite_axe / bow / crossbow / shield / netherite_helmet / netherite_chestplate / netherite_leggings / netherite_boots),1,25.0000,12.5000
 elite,7,gear premium,50.0000,1,gear,gear:mythic,Mythic gear (one of: netherite_sword / netherite_axe / bow / crossbow / shield / netherite_helmet / netherite_chestplate / netherite_leggings / netherite_boots),1,5.0000,2.5000
-elite,7,gem,100.0000,2,gem,gem:chipped,"Chipped gem, random type: one of 13",1,8.0000,15.3600
-elite,7,gem,100.0000,2,gem,gem:flawed,"Flawed gem, random type: one of 19",1,31.0000,52.3900
-elite,7,gem,100.0000,2,gem,gem:normal,"Normal gem, random type: one of 20",1,58.0000,82.3600
-elite,7,gem,100.0000,2,gem,gem:flawless,"Flawless gem (yellow, as Legendary), random type: one of 21",1,2.0000,3.9600
-elite,7,gem,100.0000,2,gem,gem:perfect,"Perfect gem (red, as Mythic), random type: one of 21",1,1.0000,1.9900
-elite,7,chance gem,10.0000,2,gem,gem:flawed,"Flawed gem, random type: one of 19",1,10.0000,1.9900
-elite,7,chance gem,10.0000,2,gem,gem:normal,"Normal gem, random type: one of 20",1,33.0000,6.4911
-elite,7,chance gem,10.0000,2,gem,gem:flawless,"Flawless gem (yellow, as Legendary), random type: one of 21",1,47.0000,9.1791
-elite,7,chance gem,10.0000,2,gem,gem:perfect,"Perfect gem (red, as Mythic), random type: one of 21",1,10.0000,1.9900
-elite,7,enchanting,30.0000,3,enchanting,minecraft:lapis_lazuli,Lapis Lazuli,8-16,24.0000,20.0821
-elite,7,enchanting,30.0000,3,enchanting,minecraft:bookshelf,Bookshelf,5-11,24.0000,20.0821
-elite,7,enchanting,30.0000,3,enchanting,apothic_enchanting:hellshelf,Hellshelf,1-2,10.0000,8.7327
-elite,7,enchanting,30.0000,3,enchanting,apothic_enchanting:seashelf,Seashelf,1-2,9.0000,7.8833
-elite,7,enchanting,30.0000,3,enchanting,apothic_enchanting:deepshelf,Deepshelf,1-2,9.0000,7.8833
-elite,7,enchanting,30.0000,3,enchanting,apothic_enchanting:echoing_deepshelf,Echoing Deepshelf,1-2,9.0000,7.8833
-elite,7,enchanting,30.0000,3,enchanting,apothic_enchanting:soul_touched_deepshelf,Soul-Touched Deepshelf,1-2,9.0000,7.8833
-elite,7,enchanting,30.0000,3,enchanting,apothic_enchanting:echoing_sculkshelf,Echoing Sculkshelf,1-2,3.0000,2.6758
-elite,7,enchanting,30.0000,3,enchanting,apothic_enchanting:soul_touched_sculkshelf,Soul-Touched Sculkshelf,1-2,3.0000,2.6758
-elite,7,rarity material,20.0000,2,rarity material,apotheosis:luminous_crystal_shard,Luminous Crystal Shard,2-4,60.0000,22.5600
-elite,7,rarity material,20.0000,2,rarity material,apotheosis:arcane_sands,Arcane Sands,1-2,30.0000,11.6400
-elite,7,rarity material,20.0000,2,rarity material,apotheosis:godforged_pearl,Godforged Pearl,1,10.0000,3.9600
-elite,7,sigil,10.0000,1,sigil,apotheosis:sigil_of_socketing,Sigil of Socketing,1,45.0000,4.5000
-elite,7,sigil,10.0000,1,sigil,apotheosis:sigil_of_withdrawal,Sigil of Withdrawal,1,30.0000,3.0000
-elite,7,sigil,10.0000,1,sigil,apotheosis:sigil_of_rebirth,Sigil of Rebirth,1,25.0000,2.5000
-elite,7,workstation: Salvaging Table,10.0000,1,workstation,apotheosis:salvaging_table,Salvaging Table,1,100.0000,10.0000
-elite,7,workstation: Gem Case,10.0000,1,workstation,apotheosis:gem_case,Gem Case,1,100.0000,10.0000
-elite,7,workstation: Gem Cutting Table,10.0000,1,workstation,apotheosis:gem_cutting_table,Gem Cutting Table,1,100.0000,10.0000
-elite,7,workstation: Reforging Table,10.0000,1,workstation,apotheosis:reforging_table,Reforging Table,1,100.0000,10.0000
-elite,7,workstation: Enchantment Library,10.0000,1,workstation,apothic_enchanting:library,Enchantment Library,1,100.0000,10.0000
+elite,7,gem,100.0000,3,gem,gem:chipped,"Chipped gem, random type: one of 13",1,8.0000,22.1312
+elite,7,gem,100.0000,3,gem,gem:flawed,"Flawed gem, random type: one of 19",1,31.0000,67.1491
+elite,7,gem,100.0000,3,gem,gem:normal,"Normal gem, random type: one of 20",1,58.0000,92.5912
+elite,7,gem,100.0000,3,gem,gem:flawless,"Flawless gem (yellow, as Legendary), random type: one of 21",1,2.0000,5.8808
+elite,7,gem,100.0000,3,gem,gem:perfect,"Perfect gem (red, as Mythic), random type: one of 21",1,1.0000,2.9701
+elite,7,chance gem,25.0000,3,gem,gem:flawed,"Flawed gem, random type: one of 19",1,10.0000,7.3141
+elite,7,chance gem,25.0000,3,gem,gem:normal,"Normal gem, random type: one of 20",1,33.0000,22.7643
+elite,7,chance gem,25.0000,3,gem,gem:flawless,"Flawless gem (yellow, as Legendary), random type: one of 21",1,47.0000,31.2703
+elite,7,chance gem,25.0000,3,gem,gem:perfect,"Perfect gem (red, as Mythic), random type: one of 21",1,10.0000,7.3141
+elite,7,enchanting,50.0000,4,enchanting,minecraft:lapis_lazuli,Lapis Lazuli,8-16,24.0000,40.0305
+elite,7,enchanting,50.0000,4,enchanting,minecraft:bookshelf,Bookshelf,5-11,24.0000,40.0305
+elite,7,enchanting,50.0000,4,enchanting,apothic_enchanting:hellshelf,Hellshelf,1-2,10.0000,18.5494
+elite,7,enchanting,50.0000,4,enchanting,apothic_enchanting:seashelf,Seashelf,1-2,9.0000,16.8210
+elite,7,enchanting,50.0000,4,enchanting,apothic_enchanting:deepshelf,Deepshelf,1-2,9.0000,16.8210
+elite,7,enchanting,50.0000,4,enchanting,apothic_enchanting:echoing_deepshelf,Echoing Deepshelf,1-2,9.0000,16.8210
+elite,7,enchanting,50.0000,4,enchanting,apothic_enchanting:soul_touched_deepshelf,Soul-Touched Deepshelf,1-2,9.0000,16.8210
+elite,7,enchanting,50.0000,4,enchanting,apothic_enchanting:echoing_sculkshelf,Echoing Sculkshelf,1-2,3.0000,5.8663
+elite,7,enchanting,50.0000,4,enchanting,apothic_enchanting:soul_touched_sculkshelf,Soul-Touched Sculkshelf,1-2,3.0000,5.8663
+elite,7,rarity material,50.0000,3,rarity material,apotheosis:luminous_crystal_shard,Luminous Crystal Shard,2-4,60.0000,65.7000
+elite,7,rarity material,50.0000,3,rarity material,apotheosis:arcane_sands,Arcane Sands,1-2,30.0000,38.5875
+elite,7,rarity material,50.0000,3,rarity material,apotheosis:godforged_pearl,Godforged Pearl,1,10.0000,14.2625
+elite,7,sigil,20.0000,1,sigil,apotheosis:sigil_of_socketing,Sigil of Socketing,1,45.0000,9.0000
+elite,7,sigil,20.0000,1,sigil,apotheosis:sigil_of_withdrawal,Sigil of Withdrawal,1,30.0000,6.0000
+elite,7,sigil,20.0000,1,sigil,apotheosis:sigil_of_rebirth,Sigil of Rebirth,1,25.0000,5.0000
+elite,7,workstation: Salvaging Table,20.0000,1,workstation,apotheosis:salvaging_table,Salvaging Table,1,100.0000,20.0000
+elite,7,workstation: Gem Case,20.0000,1,workstation,apotheosis:gem_case,Gem Case,1,100.0000,20.0000
+elite,7,workstation: Gem Cutting Table,20.0000,1,workstation,apotheosis:gem_cutting_table,Gem Cutting Table,1,100.0000,20.0000
+elite,7,workstation: Reforging Table,20.0000,1,workstation,apotheosis:reforging_table,Reforging Table,1,100.0000,20.0000
+elite,7,workstation: Enchantment Library,20.0000,1,workstation,apothic_enchanting:library,Enchantment Library,1,100.0000,20.0000
 elite,7,accessory,25.0000,1,accessory,artifacts|relics,Accessory (random Artifacts or Relics item),1,100.0000,25.0000
 elite,7,defense kit,50.0000,1,defense kit,kit:Cannon,Cannon (1× Cannon + 16× Cannonball + 16× Gunpowder),1 kit,20.0000,10.0000
 elite,7,defense kit,50.0000,1,defense kit,kit:Gun turret,"Gun turret (1× Turret Gun + 64× Casull Cartridge + 1× Generator), needs a redstone signal (no lever)",1 kit,60.0000,30.0000
@@ -2523,40 +2523,40 @@ elite,8,gear premium,50.0000,1,gear,gear:rare,Rare gear (one of: netherite_sword
 elite,8,gear premium,50.0000,1,gear,gear:epic,Epic gear (one of: netherite_sword / netherite_axe / bow / crossbow / shield / netherite_helmet / netherite_chestplate / netherite_leggings / netherite_boots),1,40.0000,20.0000
 elite,8,gear premium,50.0000,1,gear,gear:legendary,Legendary gear (one of: netherite_sword / netherite_axe / bow / crossbow / shield / netherite_helmet / netherite_chestplate / netherite_leggings / netherite_boots),1,25.0000,12.5000
 elite,8,gear premium,50.0000,1,gear,gear:mythic,Mythic gear (one of: netherite_sword / netherite_axe / bow / crossbow / shield / netherite_helmet / netherite_chestplate / netherite_leggings / netherite_boots),1,5.0000,2.5000
-elite,8,gem,100.0000,2,gem,gem:chipped,"Chipped gem, random type: one of 13",1,8.0000,15.3600
-elite,8,gem,100.0000,2,gem,gem:flawed,"Flawed gem, random type: one of 19",1,31.0000,52.3900
-elite,8,gem,100.0000,2,gem,gem:normal,"Normal gem, random type: one of 20",1,58.0000,82.3600
-elite,8,gem,100.0000,2,gem,gem:flawless,"Flawless gem (yellow, as Legendary), random type: one of 21",1,2.0000,3.9600
-elite,8,gem,100.0000,2,gem,gem:perfect,"Perfect gem (red, as Mythic), random type: one of 21",1,1.0000,1.9900
-elite,8,chance gem,10.0000,2,gem,gem:flawed,"Flawed gem, random type: one of 19",1,10.0000,1.9900
-elite,8,chance gem,10.0000,2,gem,gem:normal,"Normal gem, random type: one of 20",1,33.0000,6.4911
-elite,8,chance gem,10.0000,2,gem,gem:flawless,"Flawless gem (yellow, as Legendary), random type: one of 21",1,47.0000,9.1791
-elite,8,chance gem,10.0000,2,gem,gem:perfect,"Perfect gem (red, as Mythic), random type: one of 21",1,10.0000,1.9900
-elite,8,enchanting,30.0000,3,enchanting,minecraft:lapis_lazuli,Lapis Lazuli,9-17,22.0000,18.5219
-elite,8,enchanting,30.0000,3,enchanting,minecraft:bookshelf,Bookshelf,6-11,22.0000,18.5219
-elite,8,enchanting,30.0000,3,enchanting,apothic_enchanting:hellshelf,Hellshelf,1-2,3.0000,2.6758
-elite,8,enchanting,30.0000,3,enchanting,apothic_enchanting:seashelf,Seashelf,1-2,3.0000,2.6758
-elite,8,enchanting,30.0000,3,enchanting,apothic_enchanting:deepshelf,Deepshelf,1-2,8.0000,7.0286
-elite,8,enchanting,30.0000,3,enchanting,apothic_enchanting:echoing_deepshelf,Echoing Deepshelf,1-2,9.0000,7.8833
-elite,8,enchanting,30.0000,3,enchanting,apothic_enchanting:soul_touched_deepshelf,Soul-Touched Deepshelf,1-2,9.0000,7.8833
-elite,8,enchanting,30.0000,3,enchanting,apothic_enchanting:echoing_sculkshelf,Echoing Sculkshelf,1-2,9.0000,7.8833
-elite,8,enchanting,30.0000,3,enchanting,apothic_enchanting:soul_touched_sculkshelf,Soul-Touched Sculkshelf,1-2,9.0000,7.8833
-elite,8,enchanting,30.0000,3,enchanting,apothic_enchanting:endshelf,Endshelf,1-2,3.0000,2.6758
-elite,8,enchanting,30.0000,3,enchanting,apothic_enchanting:pearl_endshelf,Pearlescent Endshelf,1-2,3.0000,2.6758
-elite,8,rarity material,20.0000,2,rarity material,apotheosis:luminous_crystal_shard,Luminous Crystal Shard,2-4,50.0000,19.0000
-elite,8,rarity material,20.0000,2,rarity material,apotheosis:arcane_sands,Arcane Sands,1-2,35.0000,13.5100
-elite,8,rarity material,20.0000,2,rarity material,apotheosis:godforged_pearl,Godforged Pearl,1,15.0000,5.9100
-elite,8,sigil,10.0000,1,sigil,apotheosis:sigil_of_socketing,Sigil of Socketing,1,40.0000,4.0000
-elite,8,sigil,10.0000,1,sigil,apotheosis:sigil_of_withdrawal,Sigil of Withdrawal,1,25.0000,2.5000
-elite,8,sigil,10.0000,1,sigil,apotheosis:sigil_of_rebirth,Sigil of Rebirth,1,20.0000,2.0000
-elite,8,sigil,10.0000,1,sigil,apotheosis:sigil_of_enhancement,Sigil of Enhancement,1,10.0000,1.0000
-elite,8,sigil,10.0000,1,sigil,apotheosis:sigil_of_malice,Sigil of Malice,1,5.0000,0.5000
-elite,8,workstation: Salvaging Table,10.0000,1,workstation,apotheosis:salvaging_table,Salvaging Table,1,100.0000,10.0000
-elite,8,workstation: Gem Case,10.0000,1,workstation,apotheosis:gem_case,Gem Case,1,100.0000,10.0000
-elite,8,workstation: Gem Cutting Table,10.0000,1,workstation,apotheosis:gem_cutting_table,Gem Cutting Table,1,100.0000,10.0000
-elite,8,workstation: Reforging Table,10.0000,1,workstation,apotheosis:reforging_table,Reforging Table,1,100.0000,10.0000
-elite,8,workstation: Enchantment Library,10.0000,1,workstation,apothic_enchanting:library,Enchantment Library,1,100.0000,10.0000
-elite,8,workstation: Augmenting Table,10.0000,1,workstation,apotheosis:augmenting_table,Augmenting Table,1,100.0000,10.0000
+elite,8,gem,100.0000,3,gem,gem:chipped,"Chipped gem, random type: one of 13",1,8.0000,22.1312
+elite,8,gem,100.0000,3,gem,gem:flawed,"Flawed gem, random type: one of 19",1,31.0000,67.1491
+elite,8,gem,100.0000,3,gem,gem:normal,"Normal gem, random type: one of 20",1,58.0000,92.5912
+elite,8,gem,100.0000,3,gem,gem:flawless,"Flawless gem (yellow, as Legendary), random type: one of 21",1,2.0000,5.8808
+elite,8,gem,100.0000,3,gem,gem:perfect,"Perfect gem (red, as Mythic), random type: one of 21",1,1.0000,2.9701
+elite,8,chance gem,25.0000,3,gem,gem:flawed,"Flawed gem, random type: one of 19",1,10.0000,7.3141
+elite,8,chance gem,25.0000,3,gem,gem:normal,"Normal gem, random type: one of 20",1,33.0000,22.7643
+elite,8,chance gem,25.0000,3,gem,gem:flawless,"Flawless gem (yellow, as Legendary), random type: one of 21",1,47.0000,31.2703
+elite,8,chance gem,25.0000,3,gem,gem:perfect,"Perfect gem (red, as Mythic), random type: one of 21",1,10.0000,7.3141
+elite,8,enchanting,50.0000,4,enchanting,minecraft:lapis_lazuli,Lapis Lazuli,9-17,22.0000,37.2578
+elite,8,enchanting,50.0000,4,enchanting,minecraft:bookshelf,Bookshelf,6-11,22.0000,37.2578
+elite,8,enchanting,50.0000,4,enchanting,apothic_enchanting:hellshelf,Hellshelf,1-2,3.0000,5.8663
+elite,8,enchanting,50.0000,4,enchanting,apothic_enchanting:seashelf,Seashelf,1-2,3.0000,5.8663
+elite,8,enchanting,50.0000,4,enchanting,apothic_enchanting:deepshelf,Deepshelf,1-2,8.0000,15.0653
+elite,8,enchanting,50.0000,4,enchanting,apothic_enchanting:echoing_deepshelf,Echoing Deepshelf,1-2,9.0000,16.8210
+elite,8,enchanting,50.0000,4,enchanting,apothic_enchanting:soul_touched_deepshelf,Soul-Touched Deepshelf,1-2,9.0000,16.8210
+elite,8,enchanting,50.0000,4,enchanting,apothic_enchanting:echoing_sculkshelf,Echoing Sculkshelf,1-2,9.0000,16.8210
+elite,8,enchanting,50.0000,4,enchanting,apothic_enchanting:soul_touched_sculkshelf,Soul-Touched Sculkshelf,1-2,9.0000,16.8210
+elite,8,enchanting,50.0000,4,enchanting,apothic_enchanting:endshelf,Endshelf,1-2,3.0000,5.8663
+elite,8,enchanting,50.0000,4,enchanting,apothic_enchanting:pearl_endshelf,Pearlescent Endshelf,1-2,3.0000,5.8663
+elite,8,rarity material,50.0000,3,rarity material,apotheosis:luminous_crystal_shard,Luminous Crystal Shard,2-4,50.0000,57.8125
+elite,8,rarity material,50.0000,3,rarity material,apotheosis:arcane_sands,Arcane Sands,1-2,35.0000,43.8484
+elite,8,rarity material,50.0000,3,rarity material,apotheosis:godforged_pearl,Godforged Pearl,1,15.0000,20.8547
+elite,8,sigil,20.0000,1,sigil,apotheosis:sigil_of_socketing,Sigil of Socketing,1,40.0000,8.0000
+elite,8,sigil,20.0000,1,sigil,apotheosis:sigil_of_withdrawal,Sigil of Withdrawal,1,25.0000,5.0000
+elite,8,sigil,20.0000,1,sigil,apotheosis:sigil_of_rebirth,Sigil of Rebirth,1,20.0000,4.0000
+elite,8,sigil,20.0000,1,sigil,apotheosis:sigil_of_enhancement,Sigil of Enhancement,1,10.0000,2.0000
+elite,8,sigil,20.0000,1,sigil,apotheosis:sigil_of_malice,Sigil of Malice,1,5.0000,1.0000
+elite,8,workstation: Salvaging Table,20.0000,1,workstation,apotheosis:salvaging_table,Salvaging Table,1,100.0000,20.0000
+elite,8,workstation: Gem Case,20.0000,1,workstation,apotheosis:gem_case,Gem Case,1,100.0000,20.0000
+elite,8,workstation: Gem Cutting Table,20.0000,1,workstation,apotheosis:gem_cutting_table,Gem Cutting Table,1,100.0000,20.0000
+elite,8,workstation: Reforging Table,20.0000,1,workstation,apotheosis:reforging_table,Reforging Table,1,100.0000,20.0000
+elite,8,workstation: Enchantment Library,20.0000,1,workstation,apothic_enchanting:library,Enchantment Library,1,100.0000,20.0000
+elite,8,workstation: Augmenting Table,20.0000,1,workstation,apotheosis:augmenting_table,Augmenting Table,1,100.0000,20.0000
 elite,8,accessory,25.0000,1,accessory,artifacts|relics,Accessory (random Artifacts or Relics item),1,100.0000,25.0000
 elite,8,defense kit,50.0000,1,defense kit,kit:Gun turret,"Gun turret (1× Turret Gun + 64× Casull Cartridge + 1× Generator), needs a redstone signal (no lever)",1 kit,70.0000,35.0000
 elite,8,defense kit,50.0000,1,defense kit,kit:Chemical turret,"Chemical turret (1× Turret Chem + 1× Barrel of Ethanol + 1× Fluid Pipe + 1× Generator), needs a redstone signal (no lever)",1 kit,30.0000,15.0000
@@ -2640,36 +2640,36 @@ elite,9,gear premium,50.0000,1,gear,gear:rare,Rare gear (one of: netherite_sword
 elite,9,gear premium,50.0000,1,gear,gear:epic,Epic gear (one of: netherite_sword / netherite_axe / bow / crossbow / shield / netherite_helmet / netherite_chestplate / netherite_leggings / netherite_boots),1,40.0000,20.0000
 elite,9,gear premium,50.0000,1,gear,gear:legendary,Legendary gear (one of: netherite_sword / netherite_axe / bow / crossbow / shield / netherite_helmet / netherite_chestplate / netherite_leggings / netherite_boots),1,25.0000,12.5000
 elite,9,gear premium,50.0000,1,gear,gear:mythic,Mythic gear (one of: netherite_sword / netherite_axe / bow / crossbow / shield / netherite_helmet / netherite_chestplate / netherite_leggings / netherite_boots),1,5.0000,2.5000
-elite,9,gem,100.0000,2,gem,gem:flawed,"Flawed gem, random type: one of 19",1,10.0000,19.0000
-elite,9,gem,100.0000,2,gem,gem:normal,"Normal gem, random type: one of 20",1,33.0000,55.1100
-elite,9,gem,100.0000,2,gem,gem:flawless,"Flawless gem (yellow, as Legendary), random type: one of 21",1,47.0000,71.9100
-elite,9,gem,100.0000,2,gem,gem:perfect,"Perfect gem (red, as Mythic), random type: one of 21",1,10.0000,19.0000
-elite,9,chance gem,10.0000,2,gem,gem:perfect,"Perfect gem (red, as Mythic), random type: one of 21",1,100.0000,19.0000
-elite,9,enchanting,30.0000,3,enchanting,minecraft:lapis_lazuli,Lapis Lazuli,9-18,24.0000,20.0821
-elite,9,enchanting,30.0000,3,enchanting,minecraft:bookshelf,Bookshelf,6-12,24.0000,20.0821
-elite,9,enchanting,30.0000,3,enchanting,apothic_enchanting:deepshelf,Deepshelf,1-2,3.0000,2.6758
-elite,9,enchanting,30.0000,3,enchanting,apothic_enchanting:echoing_deepshelf,Echoing Deepshelf,1-2,3.0000,2.6758
-elite,9,enchanting,30.0000,3,enchanting,apothic_enchanting:soul_touched_deepshelf,Soul-Touched Deepshelf,1-2,3.0000,2.6758
-elite,9,enchanting,30.0000,3,enchanting,apothic_enchanting:echoing_sculkshelf,Echoing Sculkshelf,1-2,10.0000,8.7327
-elite,9,enchanting,30.0000,3,enchanting,apothic_enchanting:soul_touched_sculkshelf,Soul-Touched Sculkshelf,1-2,10.0000,8.7327
-elite,9,enchanting,30.0000,3,enchanting,apothic_enchanting:endshelf,Endshelf,1-2,10.0000,8.7327
-elite,9,enchanting,30.0000,3,enchanting,apothic_enchanting:pearl_endshelf,Pearlescent Endshelf,1-2,10.0000,8.7327
-elite,9,enchanting,30.0000,3,enchanting,apothic_enchanting:draconic_endshelf,Draconic Endshelf,1-2,3.0000,2.6758
-elite,9,rarity material,20.0000,2,rarity material,apotheosis:luminous_crystal_shard,Luminous Crystal Shard,2-4,30.0000,11.6400
-elite,9,rarity material,20.0000,2,rarity material,apotheosis:arcane_sands,Arcane Sands,1-2,50.0000,19.0000
-elite,9,rarity material,20.0000,2,rarity material,apotheosis:godforged_pearl,Godforged Pearl,1,20.0000,7.8400
-elite,9,sigil,10.0000,1,sigil,apotheosis:sigil_of_socketing,Sigil of Socketing,1,35.0000,3.5000
-elite,9,sigil,10.0000,1,sigil,apotheosis:sigil_of_withdrawal,Sigil of Withdrawal,1,20.0000,2.0000
-elite,9,sigil,10.0000,1,sigil,apotheosis:sigil_of_rebirth,Sigil of Rebirth,1,20.0000,2.0000
-elite,9,sigil,10.0000,1,sigil,apotheosis:sigil_of_enhancement,Sigil of Enhancement,1,15.0000,1.5000
-elite,9,sigil,10.0000,1,sigil,apotheosis:sigil_of_malice,Sigil of Malice,1,8.0000,0.8000
-elite,9,sigil,10.0000,1,sigil,apotheosis:sigil_of_supremacy,Sigil of Supremacy,1,2.0000,0.2000
-elite,9,workstation: Salvaging Table,10.0000,1,workstation,apotheosis:salvaging_table,Salvaging Table,1,100.0000,10.0000
-elite,9,workstation: Gem Case,10.0000,1,workstation,apotheosis:gem_case,Gem Case,1,100.0000,10.0000
-elite,9,workstation: Gem Cutting Table,10.0000,1,workstation,apotheosis:gem_cutting_table,Gem Cutting Table,1,100.0000,10.0000
-elite,9,workstation: Reforging Table,10.0000,1,workstation,apotheosis:reforging_table,Reforging Table,1,100.0000,10.0000
-elite,9,workstation: Enchantment Library,10.0000,1,workstation,apothic_enchanting:library,Enchantment Library,1,100.0000,10.0000
-elite,9,workstation: Augmenting Table,10.0000,1,workstation,apotheosis:augmenting_table,Augmenting Table,1,100.0000,10.0000
+elite,9,gem,100.0000,3,gem,gem:flawed,"Flawed gem, random type: one of 19",1,10.0000,27.1000
+elite,9,gem,100.0000,3,gem,gem:normal,"Normal gem, random type: one of 20",1,33.0000,69.9237
+elite,9,gem,100.0000,3,gem,gem:flawless,"Flawless gem (yellow, as Legendary), random type: one of 21",1,47.0000,85.1123
+elite,9,gem,100.0000,3,gem,gem:perfect,"Perfect gem (red, as Mythic), random type: one of 21",1,10.0000,27.1000
+elite,9,chance gem,25.0000,3,gem,gem:perfect,"Perfect gem (red, as Mythic), random type: one of 21",1,100.0000,57.8125
+elite,9,enchanting,50.0000,4,enchanting,minecraft:lapis_lazuli,Lapis Lazuli,9-18,24.0000,40.0305
+elite,9,enchanting,50.0000,4,enchanting,minecraft:bookshelf,Bookshelf,6-12,24.0000,40.0305
+elite,9,enchanting,50.0000,4,enchanting,apothic_enchanting:deepshelf,Deepshelf,1-2,3.0000,5.8663
+elite,9,enchanting,50.0000,4,enchanting,apothic_enchanting:echoing_deepshelf,Echoing Deepshelf,1-2,3.0000,5.8663
+elite,9,enchanting,50.0000,4,enchanting,apothic_enchanting:soul_touched_deepshelf,Soul-Touched Deepshelf,1-2,3.0000,5.8663
+elite,9,enchanting,50.0000,4,enchanting,apothic_enchanting:echoing_sculkshelf,Echoing Sculkshelf,1-2,10.0000,18.5494
+elite,9,enchanting,50.0000,4,enchanting,apothic_enchanting:soul_touched_sculkshelf,Soul-Touched Sculkshelf,1-2,10.0000,18.5494
+elite,9,enchanting,50.0000,4,enchanting,apothic_enchanting:endshelf,Endshelf,1-2,10.0000,18.5494
+elite,9,enchanting,50.0000,4,enchanting,apothic_enchanting:pearl_endshelf,Pearlescent Endshelf,1-2,10.0000,18.5494
+elite,9,enchanting,50.0000,4,enchanting,apothic_enchanting:draconic_endshelf,Draconic Endshelf,1-2,3.0000,5.8663
+elite,9,rarity material,50.0000,3,rarity material,apotheosis:luminous_crystal_shard,Luminous Crystal Shard,2-4,30.0000,38.5875
+elite,9,rarity material,50.0000,3,rarity material,apotheosis:arcane_sands,Arcane Sands,1-2,50.0000,57.8125
+elite,9,rarity material,50.0000,3,rarity material,apotheosis:godforged_pearl,Godforged Pearl,1,20.0000,27.1000
+elite,9,sigil,20.0000,1,sigil,apotheosis:sigil_of_socketing,Sigil of Socketing,1,35.0000,7.0000
+elite,9,sigil,20.0000,1,sigil,apotheosis:sigil_of_withdrawal,Sigil of Withdrawal,1,20.0000,4.0000
+elite,9,sigil,20.0000,1,sigil,apotheosis:sigil_of_rebirth,Sigil of Rebirth,1,20.0000,4.0000
+elite,9,sigil,20.0000,1,sigil,apotheosis:sigil_of_enhancement,Sigil of Enhancement,1,15.0000,3.0000
+elite,9,sigil,20.0000,1,sigil,apotheosis:sigil_of_malice,Sigil of Malice,1,8.0000,1.6000
+elite,9,sigil,20.0000,1,sigil,apotheosis:sigil_of_supremacy,Sigil of Supremacy,1,2.0000,0.4000
+elite,9,workstation: Salvaging Table,20.0000,1,workstation,apotheosis:salvaging_table,Salvaging Table,1,100.0000,20.0000
+elite,9,workstation: Gem Case,20.0000,1,workstation,apotheosis:gem_case,Gem Case,1,100.0000,20.0000
+elite,9,workstation: Gem Cutting Table,20.0000,1,workstation,apotheosis:gem_cutting_table,Gem Cutting Table,1,100.0000,20.0000
+elite,9,workstation: Reforging Table,20.0000,1,workstation,apotheosis:reforging_table,Reforging Table,1,100.0000,20.0000
+elite,9,workstation: Enchantment Library,20.0000,1,workstation,apothic_enchanting:library,Enchantment Library,1,100.0000,20.0000
+elite,9,workstation: Augmenting Table,20.0000,1,workstation,apotheosis:augmenting_table,Augmenting Table,1,100.0000,20.0000
 elite,9,accessory,25.0000,1,accessory,artifacts|relics,Accessory (random Artifacts or Relics item),1,100.0000,25.0000
 elite,9,defense kit,50.0000,1,defense kit,kit:Gun turret,"Gun turret (1× Turret Gun + 64× Casull Cartridge + 1× Generator), needs a redstone signal (no lever)",1 kit,70.0000,35.0000
 elite,9,defense kit,50.0000,1,defense kit,kit:Chemical turret,"Chemical turret (1× Turret Chem + 1× Barrel of Ethanol + 1× Fluid Pipe + 1× Generator), needs a redstone signal (no lever)",1 kit,30.0000,15.0000
@@ -2753,33 +2753,33 @@ elite,10,gear premium,50.0000,1,gear,gear:rare,Rare gear (one of: netherite_swor
 elite,10,gear premium,50.0000,1,gear,gear:epic,Epic gear (one of: netherite_sword / netherite_axe / bow / crossbow / shield / netherite_helmet / netherite_chestplate / netherite_leggings / netherite_boots),1,40.0000,20.0000
 elite,10,gear premium,50.0000,1,gear,gear:legendary,Legendary gear (one of: netherite_sword / netherite_axe / bow / crossbow / shield / netherite_helmet / netherite_chestplate / netherite_leggings / netherite_boots),1,25.0000,12.5000
 elite,10,gear premium,50.0000,1,gear,gear:mythic,Mythic gear (one of: netherite_sword / netherite_axe / bow / crossbow / shield / netherite_helmet / netherite_chestplate / netherite_leggings / netherite_boots),1,5.0000,2.5000
-elite,10,gem,100.0000,2,gem,gem:flawed,"Flawed gem, random type: one of 19",1,10.0000,19.0000
-elite,10,gem,100.0000,2,gem,gem:normal,"Normal gem, random type: one of 20",1,33.0000,55.1100
-elite,10,gem,100.0000,2,gem,gem:flawless,"Flawless gem (yellow, as Legendary), random type: one of 21",1,47.0000,71.9100
-elite,10,gem,100.0000,2,gem,gem:perfect,"Perfect gem (red, as Mythic), random type: one of 21",1,10.0000,19.0000
-elite,10,chance gem,10.0000,2,gem,gem:perfect,"Perfect gem (red, as Mythic), random type: one of 21",1,100.0000,19.0000
-elite,10,enchanting,30.0000,3,enchanting,minecraft:lapis_lazuli,Lapis Lazuli,9-18,28.0000,23.1425
-elite,10,enchanting,30.0000,3,enchanting,minecraft:bookshelf,Bookshelf,6-12,28.0000,23.1425
-elite,10,enchanting,30.0000,3,enchanting,apothic_enchanting:echoing_sculkshelf,Echoing Sculkshelf,1-2,4.0000,3.5570
-elite,10,enchanting,30.0000,3,enchanting,apothic_enchanting:soul_touched_sculkshelf,Soul-Touched Sculkshelf,1-2,4.0000,3.5570
-elite,10,enchanting,30.0000,3,enchanting,apothic_enchanting:endshelf,Endshelf,1-2,12.0000,10.4159
-elite,10,enchanting,30.0000,3,enchanting,apothic_enchanting:pearl_endshelf,Pearlescent Endshelf,1-2,12.0000,10.4159
-elite,10,enchanting,30.0000,3,enchanting,apothic_enchanting:draconic_endshelf,Draconic Endshelf,1-2,12.0000,10.4159
-elite,10,rarity material,20.0000,2,rarity material,apotheosis:luminous_crystal_shard,Luminous Crystal Shard,2-4,10.0000,3.9600
-elite,10,rarity material,20.0000,2,rarity material,apotheosis:arcane_sands,Arcane Sands,1-2,60.0000,22.5600
-elite,10,rarity material,20.0000,2,rarity material,apotheosis:godforged_pearl,Godforged Pearl,1,30.0000,11.6400
-elite,10,sigil,10.0000,1,sigil,apotheosis:sigil_of_socketing,Sigil of Socketing,1,35.0000,3.5000
-elite,10,sigil,10.0000,1,sigil,apotheosis:sigil_of_withdrawal,Sigil of Withdrawal,1,20.0000,2.0000
-elite,10,sigil,10.0000,1,sigil,apotheosis:sigil_of_rebirth,Sigil of Rebirth,1,20.0000,2.0000
-elite,10,sigil,10.0000,1,sigil,apotheosis:sigil_of_enhancement,Sigil of Enhancement,1,15.0000,1.5000
-elite,10,sigil,10.0000,1,sigil,apotheosis:sigil_of_malice,Sigil of Malice,1,8.0000,0.8000
-elite,10,sigil,10.0000,1,sigil,apotheosis:sigil_of_supremacy,Sigil of Supremacy,1,2.0000,0.2000
-elite,10,workstation: Salvaging Table,10.0000,1,workstation,apotheosis:salvaging_table,Salvaging Table,1,100.0000,10.0000
-elite,10,workstation: Gem Case,10.0000,1,workstation,apotheosis:gem_case,Gem Case,1,100.0000,10.0000
-elite,10,workstation: Gem Cutting Table,10.0000,1,workstation,apotheosis:gem_cutting_table,Gem Cutting Table,1,100.0000,10.0000
-elite,10,workstation: Reforging Table,10.0000,1,workstation,apotheosis:reforging_table,Reforging Table,1,100.0000,10.0000
-elite,10,workstation: Enchantment Library,10.0000,1,workstation,apothic_enchanting:library,Enchantment Library,1,100.0000,10.0000
-elite,10,workstation: Augmenting Table,10.0000,1,workstation,apotheosis:augmenting_table,Augmenting Table,1,100.0000,10.0000
+elite,10,gem,100.0000,3,gem,gem:flawed,"Flawed gem, random type: one of 19",1,10.0000,27.1000
+elite,10,gem,100.0000,3,gem,gem:normal,"Normal gem, random type: one of 20",1,33.0000,69.9237
+elite,10,gem,100.0000,3,gem,gem:flawless,"Flawless gem (yellow, as Legendary), random type: one of 21",1,47.0000,85.1123
+elite,10,gem,100.0000,3,gem,gem:perfect,"Perfect gem (red, as Mythic), random type: one of 21",1,10.0000,27.1000
+elite,10,chance gem,25.0000,3,gem,gem:perfect,"Perfect gem (red, as Mythic), random type: one of 21",1,100.0000,57.8125
+elite,10,enchanting,50.0000,4,enchanting,minecraft:lapis_lazuli,Lapis Lazuli,9-18,28.0000,45.2992
+elite,10,enchanting,50.0000,4,enchanting,minecraft:bookshelf,Bookshelf,6-12,28.0000,45.2992
+elite,10,enchanting,50.0000,4,enchanting,apothic_enchanting:echoing_sculkshelf,Echoing Sculkshelf,1-2,4.0000,7.7632
+elite,10,enchanting,50.0000,4,enchanting,apothic_enchanting:soul_touched_sculkshelf,Soul-Touched Sculkshelf,1-2,4.0000,7.7632
+elite,10,enchanting,50.0000,4,enchanting,apothic_enchanting:endshelf,Endshelf,1-2,12.0000,21.9251
+elite,10,enchanting,50.0000,4,enchanting,apothic_enchanting:pearl_endshelf,Pearlescent Endshelf,1-2,12.0000,21.9251
+elite,10,enchanting,50.0000,4,enchanting,apothic_enchanting:draconic_endshelf,Draconic Endshelf,1-2,12.0000,21.9251
+elite,10,rarity material,50.0000,3,rarity material,apotheosis:luminous_crystal_shard,Luminous Crystal Shard,2-4,10.0000,14.2625
+elite,10,rarity material,50.0000,3,rarity material,apotheosis:arcane_sands,Arcane Sands,1-2,60.0000,65.7000
+elite,10,rarity material,50.0000,3,rarity material,apotheosis:godforged_pearl,Godforged Pearl,1,30.0000,38.5875
+elite,10,sigil,20.0000,1,sigil,apotheosis:sigil_of_socketing,Sigil of Socketing,1,35.0000,7.0000
+elite,10,sigil,20.0000,1,sigil,apotheosis:sigil_of_withdrawal,Sigil of Withdrawal,1,20.0000,4.0000
+elite,10,sigil,20.0000,1,sigil,apotheosis:sigil_of_rebirth,Sigil of Rebirth,1,20.0000,4.0000
+elite,10,sigil,20.0000,1,sigil,apotheosis:sigil_of_enhancement,Sigil of Enhancement,1,15.0000,3.0000
+elite,10,sigil,20.0000,1,sigil,apotheosis:sigil_of_malice,Sigil of Malice,1,8.0000,1.6000
+elite,10,sigil,20.0000,1,sigil,apotheosis:sigil_of_supremacy,Sigil of Supremacy,1,2.0000,0.4000
+elite,10,workstation: Salvaging Table,20.0000,1,workstation,apotheosis:salvaging_table,Salvaging Table,1,100.0000,20.0000
+elite,10,workstation: Gem Case,20.0000,1,workstation,apotheosis:gem_case,Gem Case,1,100.0000,20.0000
+elite,10,workstation: Gem Cutting Table,20.0000,1,workstation,apotheosis:gem_cutting_table,Gem Cutting Table,1,100.0000,20.0000
+elite,10,workstation: Reforging Table,20.0000,1,workstation,apotheosis:reforging_table,Reforging Table,1,100.0000,20.0000
+elite,10,workstation: Enchantment Library,20.0000,1,workstation,apothic_enchanting:library,Enchantment Library,1,100.0000,20.0000
+elite,10,workstation: Augmenting Table,20.0000,1,workstation,apotheosis:augmenting_table,Augmenting Table,1,100.0000,20.0000
 elite,10,accessory,25.0000,1,accessory,artifacts|relics,Accessory (random Artifacts or Relics item),1,100.0000,25.0000
 elite,10,defense kit,50.0000,1,defense kit,kit:Gun turret,"Gun turret (1× Turret Gun + 64× Casull Cartridge + 1× Generator), needs a redstone signal (no lever)",1 kit,70.0000,35.0000
 elite,10,defense kit,50.0000,1,defense kit,kit:Chemical turret,"Chemical turret (1× Turret Chem + 1× Barrel of Ethanol + 1× Fluid Pipe + 1× Generator), needs a redstone signal (no lever)",1 kit,30.0000,15.0000
