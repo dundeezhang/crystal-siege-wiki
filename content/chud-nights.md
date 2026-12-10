@@ -13,15 +13,15 @@ Difficulty drives the mobs directly, on one curve from 1-00 to 10-15. **The firs
 | 2-00 | ×1.38 | 2 | iron sword, chainmail, bamboo spikes, potato cannons |
 | 2-15 | about ×1.9 | 5 | |
 | 5-00 | ×2.80 | 5 | diamond, Rare/Epic affixes, crossbow turrets, cannons, a revolver |
-| 5-15 | about ×3.9 | 8 | |
+| 5-15 | about ×3.8 | 8 | |
 | 10-00 | ×6.18 | 10 | netherite, Legendary/Mythic, gun and chemical turrets |
-| 10-15 | about ×8.5 | 13 | |
+| 10-15 | about ×8.3 | 13 | |
 
 The other levels at N-00: ×1.80 (3), ×2.28 (4), ×3.38 (6), ×4.00 (7), ×4.68 (8), ×5.40 (9).
 
 | | |
 |---|---|
-| Spawn budget | Base budget × (1 + 0.25 × (tier − 1)) × (1 + 0.02 × night steps) × the **mob count** (since 0.12.0: +10% a level, +0.5% a night step; it replaced the old health scaling), scaled by players and by the warm-up (first night of a level ×0.5, second ×0.65, third ×0.8) |
+| Spawn budget | Base budget × (1 + 0.25 × (tier − 1)) × (1 + 0.02 × night steps) × the **mob count**, 1 + 0.10 × (level − 1) + 0.005 × night steps (the two add, they don't multiply: ×1.00 at 1-00, ×1.90 at 10-00, ×1.975 at 10-15; since 0.12.0, it replaced the old health scaling), scaled by players and by the warm-up (first night of a level ×0.5, second ×0.65, third ×0.8) |
 | Mob costs | 0.5 (maggot) to 12 (Wall Wrecker); each mob's cost is on [Mobs](mobs.md#every-mob) |
 | Spawn ring | 28–36 blocks from the crystal on level 1, moving 8 blocks out per level (100–108 at level 10) |
 | Alive cap | 30 on the first night of a level, +10 per night, up to 80 |

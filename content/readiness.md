@@ -38,7 +38,7 @@ Boss: the Siege Ram.
 
 Boss: Krampus.
 
-- **Threats:** savagers that leap at players and traders within 32 blocks before they go for the crystal, endermen and alchemists, defusers that disarm traps and spikes, phantoms, tunnelers, Door Knights that soak half the damage aimed at mobs near them.
+- **Threats:** savagers that leap at players and traders within 32 blocks before they go for the crystal (since 0.12.3, which isn't live until the next server update: until then this wave has dread hounds in their place), endermen and alchemists, defusers that disarm traps and spikes, phantoms, tunnelers, Door Knights that soak half the damage aimed at mobs near them.
 - **Crystal HP:** about 1,000.
 - **Gear:** iron, now 40% Rare with a few Epic pieces. Shields help against the savagers.
 - **Kits by now:** your Potato cannons, possibly a Crossbow turret or a cannon (from Tier 3). Spikes and cactus from trap supplies.
