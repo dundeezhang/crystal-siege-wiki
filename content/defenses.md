@@ -43,7 +43,10 @@ A creeper, demoman or ghast blast **wrecks every defense within its reach**, and
 |---|---|
 | Creeper | about 2 blocks |
 | Elite creeper | about 4 blocks |
-| Demoman | about 1.5 blocks |
+| Phantom creeper | about 4 blocks |
+| Elite phantom creeper | about 5 blocks |
+| Phantom creeper copy (after a hit) | about 2 blocks (an Elite's copies about 4) |
+| Demoman | about 2 blocks (about 1.5 before 0.12.3) |
 | Elite demoman | about 2.5 blocks |
 | Ghast fireball | under 1 block (a direct hit) |
 | Elite ghast fireball | about 2 blocks |
@@ -65,7 +68,7 @@ For comparison, one player with a stone sword does about 4. The Disposable turre
 
 **The generator** (Open Modular Turrets) burns furnace fuel and powers the turret bases and IE turrets next to it. It only comes from bags, in the turret kits and with the Railgun; it can't be crafted.
 
-**Where they work:** only between the crystal and the red spawn ring, and they only aim at siege mobs there, including mobs that other siege mobs make (split skeletons, summons). They never hurt players: a turret shot that hits a player is used up and does no damage.
+**Where they work:** only between the crystal and the red spawn ring, and they only aim at siege mobs there, including mobs that other siege mobs make (siamese halves, phantom creeper copies, summons). They never hurt players: a turret shot that hits a player is used up and does no damage.
 
 **No limit:** every turret between the crystal and the red spawn ring fires, however many you place (the old limit was 4 machines). The limit is what your bags give you.
 

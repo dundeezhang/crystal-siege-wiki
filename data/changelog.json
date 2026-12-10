@@ -2,6 +2,49 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.12.3",
+      "title": "Server build 0.12.3",
+      "date": "2026-12-09",
+      "summary": [
+        "**Not live yet: goes live with the next server update.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
+        "**Mob bug fixes and a balance patch.** Splitting mobs (phantom creepers and siamese) now send their pieces at the crystal, wall breakers and diggers get through walls the way they should, and a few mobs get stronger. The [Mobs](mobs.md#every-mob) page now lists every mob with its full stats, and mobs no longer in the game under [Inactive mobs](mobs.md#inactive-mobs)."
+      ],
+      "sections": [
+        {
+          "title": "Bug fixes",
+          "items": [
+            "**Inquisitors fit through 1×2 holes:** they're about 2.5 blocks tall, so they now dig the third block they need and walk through (they used to stand at the hole forever).",
+            "**Wall Wreckers break walls again, and Elite Wall Wreckers now do too.** The big ravager couldn't quite reach the spot it smashes from, so the Elite never broke a wall and the normal one only rarely did.",
+            "**Boxed-in creepers explode:** any creeper, Elites included, that's been stuck within 2 blocks of one spot for 3 seconds next to a wall blows up where it is. Penning creepers in no longer keeps them harmless.",
+            "**Phantom creepers split when you hit them:** the hit turns one into **2 creepers** (20 HP each) that walk at the crystal and blow up like a normal creeper (blast 3). An Elite's copies are Elite (blast 5). The copies never split again and drop nothing. Before, the copies just stood around.",
+            "**Killed siamese skeletons leave 2 halves that go for the crystal** (10 HP each, never Elite, no drops). Before, the halves stood around.",
+            "**Miners stop digging as soon as they can walk or step up through the gap,** instead of mining every block of their plan (if a jump up fails 3 times, they mine the block after all).",
+            "**Riggers carry a golden sword** (never a crossbow) and hit the crystal like any melee mob once their ladders are up. Before, they never hit the crystal at all.",
+            "**Ropers rope grooved walls** (two overhangs, one above the other) from the top one down to the ground, instead of into the groove where climbers got stuck, and **climb their own rope** before shooting anything else.",
+            "**Archers and other shooters that hit another mob step aside** about 4 blocks and find a clear shot, instead of shooting into the crowd.",
+            "**Tunnelers stuck under a ceiling dig and pillar their way up until they're out,** and a long climb keeps going as long as it gains height."
+          ]
+        },
+        {
+          "title": "Balance",
+          "items": [
+            "**Demomen's bombs are a little bigger:** blast 2.2 → **2.6** (more damage, a bit more reach, and defenses within about 2 blocks are wrecked, was 1.5). Elite demomen are unchanged at 3.5.",
+            "**Wither skeletons walk as fast as vindicators** (speed 0.25 → 0.35), so they reach your walls sooner from level 7.",
+            "**Dread hounds and savagers swapped places:** savagers are now the early hunters (levels 2–5, 20 HP, 5 damage; waves 3 and 4) and dread hounds the tougher late ones (levels 6–10, 40 HP, 7 damage; waves 6, 9 and 10). Wave 6 is now briefed as \"Dread hounds, jammed machines and the three-stage Lord Pumpkinhead\", and wave 3 warns that savagers go for players and traders within 32 blocks before the crystal.",
+            "**Illusioners blind you for 5 seconds at a time, at most every 10 seconds,** while they can see you within 16 blocks (they used to cast one 20-second blindness when they picked you).",
+            "**Splitting mobs take more killing:** a phantom creeper you hit is one hit plus 40 HP of copies, and a siamese is 30 HP plus two 10 HP halves. Waves 5, 8, 9 and 10 (the ones with siamese or phantom creepers) get a little longer, wave 9 the most."
+          ]
+        },
+        {
+          "title": "Wiki",
+          "items": [
+            "**The [Mobs](mobs.md#every-mob) page lists every mob with its full stats** (health, damage, armour, speed, cost, weight, levels and campaign waves), and the mobs no longer in the game under [Inactive mobs](mobs.md#inactive-mobs). Boss health is the fixed number you fight.",
+            "**[Waves](waves.md) and [Readiness](readiness.md)** list each wave's current mobs (they still named mobs removed in 0.12.0)."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.12.2",
       "title": "Server build 0.12.2",
       "date": "2026-12-08",
