@@ -33,7 +33,7 @@ Bag experience stays Wave 75 and Elite 150 at Tier 3. Goon and Boss Bags are unc
 
 0.13.1 is planned to follow 0.13.0 with more changes to bags (plan written December 10, 2026). It builds on the 0.13.0 plan above; anything not listed here stays as in that plan. The plan lists every item each bag kind would give at every tier, with its chance: [spreadsheet (.xlsx)](/downloads/crystalsiege-loot-0.13.1-plan.xlsx) or [CSV](/downloads/crystalsiege-loot-0.13.1-plan.csv). The spreadsheet also has Traders and Keepers tabs.
 
-**Same stack size in every bag.** An item gives the same amount per roll whatever bag it comes from (a Tier 1 Boss Bag gives the same bread per roll as a Tier 1 Goon Bag); bigger bags roll more times instead. A Boss Bag will hold small amounts of many different things, and about half the blocks it gives today.
+**Same stack size in every bag.** An item gives the same amount per roll whatever bag it comes from (a Tier 1 Boss Bag gives the same bread per roll as a Tier 1 Goon Bag); bigger bags roll more times instead. A Boss Bag will hold small amounts of many different things, and about half the blocks of the 0.13.0 plan.
 
 **Blocks get their own part of the bag.** Glass is 5% of every block roll at every tier; the rest by tier (% of a block roll):
 
