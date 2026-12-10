@@ -6,7 +6,7 @@
       "title": "Server build 0.12.3",
       "date": "2026-12-09",
       "summary": [
-        "**Not live yet: goes live with the next server update.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
+        "**Live since December 9, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
         "**Mob bug fixes and a balance patch.** Splitting mobs (phantom creepers and siamese) now send their pieces at the crystal, wall breakers and diggers get through walls the way they should, and a few mobs get stronger. The [Mobs](mobs.md#every-mob) page now lists every mob with its full stats, and mobs no longer in the game under [Inactive mobs](mobs.md#inactive-mobs)."
       ],
       "sections": [
