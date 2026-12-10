@@ -10,6 +10,10 @@
 
 The next big update, 0.13.0, is planned to bring Apotheosis gems, sigils, rarity materials and workstations into the bags. The draft loot plan lists every item each bag kind would give at every tier, with its chance: [spreadsheet (.xlsx)](/downloads/crystalsiege-loot-0.13.0-plan.xlsx) or [CSV](/downloads/crystalsiege-loot-0.13.0-plan.csv). The spreadsheet also has tabs on gems, gear affixes, the open choices and what changed from today's loot.
 
+**Workstations (from the tier they unlock):** salvaging table and gem case from Tier 2, **enchanting table** from Tier 3, gem cutting table from Tier 4, reforging table from Tier 5, enchantment library from Tier 7 and augmenting table from Tier 8. Each one has its own chance in every bag from its tier on: 5% in a Goon Bag, 10% in a Wave Bag, 20% in an Elite Bag and 50% in a Boss Bag, rolled separately for each workstation, so one bag can hold several. The Tier 10 Boss Bag still holds only its book.
+
+**The enchanting table is a workstation in the plan (plan updated December 10, 2026).** Today it's one of the picks in the enchanting part of the bag from Tier 3. In the plan it gets its own chance instead, like the other tables, and still from Tier 3. The enchanting part keeps lapis and bookshelves and adds the Apothic Enchanting shelves by tier; enchanted books are out of the plan.
+
 **Elite Bags always beat Wave Bags (plan updated December 10, 2026).** In the plan, an Elite Bag gives at least as much as a Wave Bag in every part of the bag and at every tier. The one exception is fill balls, which only Wave Bags give. An earlier version of the plan gave Wave Bags the bigger numbers in these parts:
 
 | Part of the bag | Wave Bag | Elite Bag |
