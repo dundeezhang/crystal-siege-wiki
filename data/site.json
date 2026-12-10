@@ -5,7 +5,7 @@
     "title": "Crystal Siege",
     "description": "A co-op Minecraft base-defense modpack: build around the Siege Crystal, hold it through Chud Nights, and beat ten boss campaign waves. Everything after the start comes from loot bags."
   },
-  "server": "mc.dhz.app:28173",
+  "server": "mc.dhz.app",
   "minecraft": "1.21.1",
   "neoforge": "21.1.265",
   "java": "21",

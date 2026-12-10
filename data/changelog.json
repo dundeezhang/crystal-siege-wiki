@@ -2,6 +2,23 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "New address",
+      "title": "Simpler server address",
+      "date": "2026-12-10",
+      "summary": [
+        "**You can now join with just `mc.dhz.app`.** No port to type any more, and nothing new to download: same server build (**0.12.3**) and client pack (**0.5.0**)."
+      ],
+      "sections": [
+        {
+          "title": "Server address",
+          "items": [
+            "**New address:** `mc.dhz.app`, with no port. It's the same server, with the same world and progress.",
+            "**The old address still works:** `mc.dhz.app:28173` takes you to the same place, so a server already saved in your multiplayer list doesn't need changing."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.12.3",
       "title": "Server build 0.12.3",
       "date": "2026-12-09",

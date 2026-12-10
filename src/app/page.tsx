@@ -9,7 +9,7 @@ export default function Home() {
   const site = getSite()
   const doc = getHome()
   const facts: [string, React.ReactNode][] = [
-    ['Server address', <><code>{site.server}</code> (type the port; whitelisted)</>],
+    ['Server address', <><code>{site.server}</code> (no port needed; whitelisted)</>],
     ['Minecraft', `${site.minecraft} with NeoForge ${site.neoforge}, Java ${site.java}`],
     ['Client pack', <>{site.clientPack} (<a href="/download">download</a>)</>],
     ['Server build', `${site.serverBuild}, live since ${site.liveSince}`],

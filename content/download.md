@@ -25,7 +25,7 @@ The CurseForge app **cannot import `.mrpack` files**, and most of these mods are
 1. In the CurseForge app open **Minecraft → Create Custom Profile → import** (the small link at the top of the dialog).
 2. Choose the ZIP. It creates the profile with the right NeoForge version and all mods.
 3. Profile options (⋮) → **Profile Options**: allocate 4 GB of RAM.
-4. Launch and join `{{server}}` (type the port).
+4. Launch and join `{{server}}` (no port needed).
 
 Prefer not to wait? Install Prism Launcher and use the `.mrpack` above: it works the same for everyone.
 
