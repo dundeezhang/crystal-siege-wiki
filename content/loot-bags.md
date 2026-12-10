@@ -8,11 +8,10 @@
 | **Wave Bag** | From completing a Chud Night or campaign wave (a Chud Night's pot holds tier + night steps ÷ 5 per participant; a campaign wave's holds 1 + wave ÷ 3, rounded up, per participant: 2 each for waves 1–3, 3 for 4–6, 4 for 7–9, 5 for wave 10). One each, the rest by kill points |
 | **Elite Bag** | From killing Elites (20% each; on the ground if a turret or trap got it), in a Chud Night, a campaign wave or a gate. Never from night or wave completion rewards. |
 | **Boss Bag** | From winning a campaign wave (one for every player online) |
-| Goon Bags only | Traders sometimes sell Goon Bags (never Wave, Elite or Boss Bags) |
 
 **Who gets the pot:** only players who stayed within 100 blocks of the crystal for at least half the fight. Everyone gets one Wave Bag first. The extra Wave Bags and all the pot's Goon Bags are split by your **kill points + 2** (last hit only: 1 a mob, 3 an Elite, 10 a boss). You get bags × (your points + 2) ÷ everyone's (points + 2), rounded down; leftover bags go to whoever was closest to the next one (exact ties at random). Turret and trap kills count toward the team's total but not toward anyone's own points.
 
-Failing a night or wave voids its pot (Wave Bags and the pot's Goon Bags; after a lost campaign wave there are no Boss Bags, Keeper Egg or Team Emeralds either), but bags that dropped from kills during the fight are yours.
+Failing a night or wave voids its pot (Wave Bags and the pot's Goon Bags; after a lost campaign wave there are no Boss Bags or Team Emeralds either), but bags that dropped from kills during the fight are yours.
 
 ## Tiers
 
@@ -34,7 +33,7 @@ Every bag has a **tier**, the number of your **level** (the next campaign wave):
 | Defense kit | 10% | 25% | 50% | 90% |
 | **Enchanting** (from Tier 3) | 25% | 40% | 60% | 80% |
 | Accessory (Artifacts, Relics; from Tier 3) | 2% | 8% | 25% | 50% |
-| **Egg** (Trader Egg or Keeper Egg, half and half; comes with a bed) | 2% | 5% | 20% | 50% |
+| **Egg** (Trader Egg or Keeper Egg, half and half, of the bag's tier; comes with a bed) | 2% | 5% | 20% | 50% |
 | **Fill Balls** (dirt, from Tier 2) | none | **8 in every bag** | none | **16 in every bag** |
 | **Blueprint** | 5% | 15% | 25% | 35% |
 | **Gate Pearl** (from Tier 2) | 3% | 8% | 15% | 20% |
@@ -137,7 +136,7 @@ Turrets and the generator are explained in [Turrets](defenses.md#turrets), spike
 | Tower | 3×3, 7 high, ladder inside, 5×5 platform on top | 13% |
 | Big Wall | 7 long × 5 high × 3 thick | 9% |
 
-The **Outpost, Bastion and Keep** are gone: those blueprints, and old **Thick Wall** ones, now build a **Big Wall**. The **Gate Wall** no longer drops; ones you already have still build it.
+The **Outpost, Bastion and Keep** are gone: those blueprints, and old **Thick Wall** ones, now build a **Big Wall**. The **Gate Wall** is gone (since 0.12.4): an old Gate Wall Blueprint turns into a Wall Blueprint of the same material, and gate walls you already built stay as they are.
 
 **Materials follow the level.** Every design comes in every material, built from that material's main block (concrete Blueprints build **white concrete**, old ones included). **Bricks** (the red ones) replaced stone bricks in 0.12.2: stone brick Blueprints you already have build bricks now and rename themselves to "Bricks …" (a name you gave one with an anvil stays). A material gets rarer as it nears its last level; obsidian starts rare at level 5. The same odds apply to every bag kind (share of blueprints, %):
 
@@ -206,15 +205,23 @@ Wave Bags (gear 60% of the time) by tier; Goon Bags roll like a Wave Bag one tie
 ## Team Emeralds and Traders
 
 - **Team Emeralds** are shared by everyone (sidebar). Earned: surviving a Chud Night (10 + 4 × level, doubled on a blood moon), winning a campaign wave (40 + 40 × wave), killing a Merchant (a fixed 10 + 4 × level). Any emerald that lands in your inventory (an emerald block counts 9) is removed and added to the balance 1:1.
-- **Trader Eggs** all look the same. Right-click a block to place a trader: a villager with **1 to 8 random trades** from the pool of the tier when you place it (its trades never change), rarer goods less often, prices ±20%. Trades cost Team Emeralds; every purchase is announced ("X exchanged 12 Team Emeralds for 12× Iron Ingot"). Stock refills every morning after a Chud Night (survived or failed) and after every campaign wave you win.
+- **Trader Eggs** have a tier (since 0.12.4): the tier of the bag they came from, in the egg's name ("Tier 3 trader egg"). An older egg without a tier takes the current bag tier when you place it. Right-click a block to place a trader, named for its tier ("T3 trader: Rook", above its head and as its menu title), with **4 to 8 trades from its tier**. Its trades never change. Trades cost Team Emeralds; every purchase is announced ("X exchanged 12 Team Emeralds for 12× Iron Ingot"). Your balance is on the emerald button at the bottom of the trader menu (point at it). Stock refills every morning after a Chud Night (survived or failed) and after every campaign wave you win.
 - **Beds:** every Trader and Keeper Egg comes with a **bed** of a random colour. A trader claims the **nearest free bed within 8 blocks** and stays within **4 blocks** of it. It sometimes tries to slip away, but never strays far from its bed. It **sleeps during Chud Nights and campaign waves**, and wakes for 10 s if a mob hits it. Breaking its bed frees it. A trader without a bed keeps the old rule (one that strays more than 16 blocks walks back) and also tries to slip away now and then.
-- Traders get a **random name** and wander like villagers near their bed. They can't be picked up or hurt by players, but **mobs can kill them**: siege mobs turn on them when close, like they do on players, Hunters go after them within 32 blocks, and **Vexes hunt them through walls**.
-- **Keeper Eggs** place a **Crystal Keeper**, who sells crystal max HP; every keeper has its own prices (see [Crystal](crystal.md#crystal-keeper)).
+- Traders get a **random name** and wander like villagers near their bed. They can't be picked up. **They can be killed:** by mobs (siege mobs turn on them when close, like they do on players, Hunters go after them within 32 blocks, and **Vexes hunt them through walls**) and, since 0.12.4, by players, traps (cactus, spikes) and explosions, yours included. Falling, suffocating, crowding, drowning and freezing can't hurt them. Turrets never aim at them, but a turret shot can hit one that stands in the way, and an IE turret with **Neutrals** turned on shoots them.
+- **Keeper Eggs** place a **Crystal Keeper**, who sells crystal max HP at its own tier and the crystal's self-defense blast; every keeper has its own prices (see [Crystal](crystal.md#crystal-keeper)).
 
-| Every trade (price in Team Emeralds), grouped by how often it shows up | |
+**What a trader sells** (since 0.12.4):
+
+- **Trade 1** is always a building block and **trade 2** always ammo, both of the trader's tier.
+- **The other 2 to 6** are different goods that loot bags of that tier can give: metals, traps, mob drops, defense kits, enchanting, Blueprints, golden and enchanted golden apples, Gate Pearls, travel items and weapon kits. Each is picked about as often as bags of that tier give it, so metals and traps are common and weapons rare.
+- **Never sold:** gear and accessories, Trader and Keeper Eggs, gems, plain food, experience, Fill Balls, rarity materials and loot bags.
+- **One purchase** is what one roll in a bag gives. Weapon and defense kits come complete (the Cannon kit: a cannon, 16 cannonballs and 16 gunpowder), and barrels come with their fluid.
+- **Price** depends on the kind of good, how rare it is (rarer costs more, up to 4×), the tier (+15% per tier above 1) and the trader (±20% each).
+- **Stock:** 6 of a building block, 4 of ammo; anything else 4 if it costs up to 8, 3 up to 20, 2 up to 50 and 1 above that.
+- **Traders placed before 0.12.4** got a new set of trades under these rules the first time they loaded, keeping the tier of their old trades.
+
+| Example prices (Team Emeralds, before a trader's ±20%) | |
 |---|---|
-| Common | 64 cobblestone 3, 32 logs 4, 12 iron 8, 32 bricks 5 (traders that sold stone bricks sell bricks now, same count, price and stock), 16 coal 2, 32 arrows 3, 16 bread 2, 12 cooked beef 3 |
-| Uncommon | 16 glass 3, 16 redstone 4, 8 gunpowder 4, 8 XP bottles 6, 6 gold 6, 3 dispensers 6, 4 pistons 5, a shield 6, 32 IE bullets 10 (Tier 2+) |
-| Less common | 2 diamonds 12 (Tier 2+), 4 ender pearls 10 (Tier 2+), a lava bucket 6 (Tier 2+), 8 steel 10 (Tier 3+), an anvil 15 (Tier 2+), a Goon Bag 15 |
-| Rare | an enchanting table 20 (Tier 2+), 2 golden apples 20 (Tier 3+), 8 obsidian 25 (Tier 5+), a backpack 25, a Sigil of Socketing 20 (Tier 3+) |
-| Very rare | a totem 60 (Tier 3+), 4 Blue bombs 30 (Tier 4+; traders placed before 0.10.0 offer these where they had a sentry), a netherite ingot 90 (Tier 6+), an enchanted golden apple 100 (Tier 7+) |
+| Tier 1 | 48 cobblestone 2, 12 iron 5, Potato cannon kit 40 |
+| Tier 5 | Cannon kit or Gun turret kit 64, a golden apple 24, a revolver 112, Blueprints 15 (oak Wall) to 86 (obsidian Big Wall) |
+| Tier 10 | Gun turret kit 79, Chemical turret kit 121, railgun 190, an enchanted golden apple 188 |

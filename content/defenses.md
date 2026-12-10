@@ -6,17 +6,17 @@ In the real game these come from loot bags (see [Loot bags](loot-bags.md)). **De
 
 ## Siege hardness
 
-Each wall material has a **siege hardness**: how long miners take to dig it and how well it stands up to explosions. Siege mobs (miners, wreckers, builders) and explosions use these numbers; your own mining speed is unchanged. There is one block per tier, so a wall is easy to read at a glance:
+Each wall material has a **siege hardness**: how long miners take to dig it, how long a Wall Wrecker rams it (since 0.12.4; before, every block took 1.5 s) and how well it stands up to explosions. Siege mobs (miners, wreckers, builders) and explosions use these numbers; your own mining speed is unchanged. There is one block per tier, so a wall is easy to read at a glance:
 
-| Tier | Block | Siege hardness | Miner dig time | Survives an explosion |
-|---|---|---|---|---|
-| 1 | Dirt | 0.5 | under 1 s | never |
-| 2 | Oak (planks and logs) | 2 | ≈ 3 s | never |
-| 3 | Cobblestone | 3 | ≈ 4.5 s | never |
-| 4 | **Bricks** (the red ones) | 4.5 | ≈ 7 s | 20% |
-| 5 | **White concrete** | lower than deepslate bricks | faster than deepslate bricks | less often than deepslate bricks |
-| 6 | **Deepslate bricks** | 7 | ≈ 10.5 s | 50% |
-| 7 | Obsidian | 50 | Elite miners only | always, except the 2-block core of an elite bomber's blast (3 blocks for the elite phantom creeper, whose blast also breaks every tiered block it reaches) |
+| Tier | Block | Siege hardness | Miner dig time | Wall Wrecker ram time | Survives an explosion |
+|---|---|---|---|---|---|
+| 1 | Dirt | 0.5 | under 1 s | under 1 s | never |
+| 2 | Oak (planks and logs) | 2 | ≈ 3 s | 1.5 s | never |
+| 3 | Cobblestone | 3 | ≈ 4.5 s | 2 s | never |
+| 4 | **Bricks** (the red ones) | 4.5 | ≈ 7 s | 2.75 s | 20% |
+| 5 | **White concrete** | 7 | ≈ 10.5 s | 4 s | 50% |
+| 6 | **Deepslate bricks** | 11 | ≈ 16.5 s | 6 s | 75% |
+| 7 | Obsidian | 50 | Elite miners only | 10 s (Elite Wreckers only) | always, except the 2-block core of an elite bomber's blast (3 blocks for the elite phantom creeper, whose blast also breaks every tiered block it reaches) |
 
 Since 0.11.0, IE concrete is plain **white concrete** everywhere (bags, Blueprints, Fill Balls), and it's **softer than deepslate bricks**, which are now the second-strongest material. Concrete you already built got softer too.
 
@@ -25,13 +25,13 @@ Since 0.11.0, IE concrete is plain **white concrete** everywhere (bags, Blueprin
 Other blocks:
 
 - Stairs, slabs and walls count as their material wherever they're placed (brick stairs, slabs and walls count as bricks).
-- Oak doors, fences, logs and ladders count as oak.
+- Oak doors, fences, logs and ladders count as oak. But since 0.12.4 **any wooden door** is no barrier to melee mobs that fit through a 1×2 doorway: they break it the moment they walk into it (see [Mobs](mobs.md#intelligence)). Use iron doors, which still hold.
 - Natural stone counts as tier 4, like bricks.
 - Any other block, stone bricks included, uses its normal hardness.
 
 **Explosions** work like vanilla mob explosions for ordinary blocks: most are deleted and some drop as items. Mob blasts and your own explosives (TNT, bombs, cannons, IE high-explosive cartridges) **always break blocks**, whatever the server's mob griefing setting. **Fire goes out like normal fire** after a few seconds (it never burns forever). **Defense blocks always drop** when a blast destroys them: IE gun and chemical turrets, Supplementaries cannons, bamboo spikes, cactus, big dripleaf, and Open Modular Turrets bases and turrets. **IE turrets are safe from IE cartridge blasts** (since 0.12.2): a gun turret's own high-explosive rounds, or your high-explosive revolver shots, never destroy or knock loose an IE turret. Siege mobs' blasts still do. Pick them up quickly: items on the ground are destroyed by the next explosion, fire or lava. **Loot bags on the ground can't be destroyed and never despawn.**
 
-**Builders cover your hazards:** builders, plunderers and engineers drop cobblestone over lava, fire, lit campfires and 3+ block drops on their path while their 32 blocks (64 for an Elite) last, so a lava moat or pit only stops a builder that has used up its blocks.
+**Builders cover your hazards:** builders (with oak planks since 0.12.4), plunderers and engineers (with cobblestone) cover lava, fire, lit campfires and 3+ block drops on their path while their 32 blocks (64 for an Elite) last, so a lava moat or pit only stops a builder that has used up its blocks.
 
 **Repairs:** Fill Balls patch craters and tunnels during the day, and Blueprints drop a finished wall or tower in one click (see [Loot bags](loot-bags.md#building-items)).
 

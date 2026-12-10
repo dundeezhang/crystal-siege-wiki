@@ -35,12 +35,13 @@
 | `/vote check` | Prints the vote decision table (who passes with how many accepts and declines) |
 | `/cs odds` | Elite and jockey chances per tier, normal and blood moon |
 | `/cs flicker <seconds>` | Samples the Jammer flicker for that long; the result goes to the server log |
+| `/cs defense`, `/cs defense blast`, `/cs defense set <damage> <radius> <rate>`, `/cs defense off` | The crystal's [self-defense](crystal.md#crystal-self-defense): show its status, fire one blast now, set its damage, radius and rate, or turn it off |
 | `/cs explosions` | Turns on or off logging of what each blast hits |
 | `/cs selftest all`, `list`, `abort`, `<names>` | Runs the automated game checks (one at a time, in a test area) and logs PASS/FAIL for each |
 | `/emeralds set <n>` | Set the Team Emerald balance |
 | `/bag give <kind> [tier] [count] [players]`, `/bag sim <kind> <tier> <bags>` | Bag items; simulate openings |
 | `/fillball <material> [count]` | Fill Balls, 16 if no count (dirt, oak, cobblestone, bricks, deepslate_bricks, concrete, obsidian; bags only give dirt) |
-| `/blueprint <design> [<material> [count]]` | Blueprints (wall, floor, pillbox, tower, big_wall, gate_wall; oak, cobblestone, bricks, deepslate_bricks, concrete, obsidian). With no material, one of that design in each of the 6 materials |
+| `/blueprint <design> [<material> [count]]` | Blueprints (wall, floor, pillbox, tower, big_wall; oak, cobblestone, bricks, deepslate_bricks, concrete, obsidian). With no material, one of that design in each of the 6 materials |
 | `/gate give <small/big> <tier>`, `/gate open <small/big> <tier>`, `/gate close`, `/gate status` | Gate Pearls and test gates. A pearl opens on the block you click; `/gate open` still sends its waves from the spawn ring |
 | `/cs pause`, `/cs resume` | Pause the game: the clock, all countdowns and the day cycle stop, siege mobs freeze and can't be hurt, the crystal can't be hurt, projectiles in the air vanish, turrets stop. The sidebar shows PAUSED; it survives a restart |
 | `/kit …`, `/survival`, `/creative`, `/spectate`, `/heal` | Testing kits and game modes |

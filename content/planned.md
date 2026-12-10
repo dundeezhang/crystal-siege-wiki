@@ -31,7 +31,7 @@ Bag experience stays Wave 75 and Elite 150 at Tier 3. Goon and Boss Bags are unc
 
 ## 0.13.1 loot plan (draft)
 
-0.13.1 is planned to follow 0.13.0 with more changes to bags and traders (plan written December 10, 2026). It builds on the 0.13.0 plan above; anything not listed here stays as in that plan.
+0.13.1 is planned to follow 0.13.0 with more changes to bags (plan written December 10, 2026). It builds on the 0.13.0 plan above; anything not listed here stays as in that plan. The plan lists every item each bag kind would give at every tier, with its chance: [spreadsheet (.xlsx)](/downloads/crystalsiege-loot-0.13.1-plan.xlsx) or [CSV](/downloads/crystalsiege-loot-0.13.1-plan.csv). The spreadsheet also has Traders and Keepers tabs.
 
 **Same stack size in every bag.** An item gives the same amount per roll whatever bag it comes from (a Tier 1 Boss Bag gives the same bread per roll as a Tier 1 Goon Bag); bigger bags roll more times instead. A Boss Bag will hold small amounts of many different things, and about half the blocks it gives today.
 
@@ -66,10 +66,6 @@ A Goon Bag has a 50% chance of blocks (2 rolls), a Wave Bag always has them (3 r
 
 **Other loot:** amethyst shards come back from Tier 5 (rare, the same chance at every tier), and the top chance gems at Tiers 9–10 are half Flawless and half Perfect (the 0.13.0 plan made them all Perfect).
 
-**Traders and Keepers:**
+**Already in the game:** the plan's trader and keeper changes (tiered eggs, 4 to 8 trades from the trader's tier, traders and keepers that can be hurt, no Keeper Egg for the top killer, the crystal's self-defense blast) came early, in server build 0.12.4, along with the plan's mob changes and the removal of the Gate Wall Blueprint. See [Loot bags](loot-bags.md#team-emeralds-and-traders), [Crystal](crystal.md#crystal-self-defense) and the [changelog](changelog.md). The bag changes above are still only a plan.
 
-- Eggs are named for the tier they came from, like "Tier 3 Trader Egg".
-- A trader offers **4 to 8 trades** from its tier: the first is always a block and the second always ammo, the rest at random from the other goods. Traders never sell gear, eggs, gems, plain food (golden apples are fine), experience, fill balls or rarity materials. A kit bought from a trader comes complete. Rarer goods show up less often and cost more, and prices go up with the tier.
-- Keepers keep selling crystal upgrades, and are planned to sell a self-defense blast for the crystal too (its prices aren't set yet).
-
-> **Warning:** This is a draft plan under review, not what the game drops or sells today. None of it is in the game yet, and the numbers can still change before 0.13.1 comes out.
+> **Warning:** The bag changes above are a draft plan under review, not what the game drops today. They aren't in the game yet, and the numbers can still change before 0.13.1 comes out.

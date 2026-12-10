@@ -2,6 +2,70 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.12.4",
+      "title": "Server build 0.12.4",
+      "date": "2026-12-10",
+      "summary": [
+        "**Live since December 10, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
+        "**Traders, keepers and a crystal that fights back.** Trader and Keeper Eggs now have a tier, traders sell 4 to 8 goods from their own tier, keepers sell crystal HP at their own tier, and a keeper can sell the crystal a **self-defense blast**. Traders and keepers can now be hurt by you, your traps and explosions. Melee mobs smash wooden doors, Wall Wreckers take longer on hard walls, builders build with planks, and there are some mob fixes. See [Crystal](crystal.md#crystal-self-defense) and [Traders](loot-bags.md#team-emeralds-and-traders)."
+      ],
+      "sections": [
+        {
+          "title": "Traders",
+          "items": [
+            "**Eggs have a tier:** they're named \"Tier 3 trader egg\" or \"Tier 7 keeper egg\", the tier of the bag they came from. Eggs you already have take the current bag tier when you place them.",
+            "**Names show the tier:** \"T3 trader: Rook\" above its head and as its menu title, and \"T7 keeper: Varga\" for keepers.",
+            "**The trader menu's title no longer runs off the window.** Your Team Emeralds are on the emerald button at the bottom of the menu: point at it to see how many you have.",
+            "**4 to 8 trades, all from the trader's own tier** (was 1 to 8, from one list shared by every tier). The first trade is always a building block and the second always ammo. The rest are different goods that loot bags of that tier can give: metals, traps, mob drops, defense kits, enchanting, Blueprints, golden apples, Gate Pearls, travel items and weapons. Traders never sell gear or accessories, eggs, gems, plain food, experience, Fill Balls or rarity materials, and they no longer sell Goon Bags.",
+            "**Rarer goods show up less often and cost more.** Prices go up 15% per tier above 1, and each trader is up to 20% cheaper or dearer. One purchase is what one roll in a bag gives, and **weapon and defense kits come complete** (the Cannon kit: a cannon, 16 cannonballs and 16 gunpowder).",
+            "**Example prices** (before a trader's ±20%): Tier 1: 48 cobblestone for 2, 12 iron for 5, the Potato cannon kit for 40. Tier 5: Cannon and Gun turret kits 64, a golden apple 24, a revolver 112, Blueprints 15 (oak Wall) to 86 (obsidian Big Wall). Tier 10: Gun turret kit 79, Chemical turret kit 121, railgun 190, an enchanted golden apple 188.",
+            "**Stock:** 6 of a building block, 4 of ammo, and 1 to 4 of anything else (the dearer it is, the fewer). Stock still refills every morning and after a won campaign wave.",
+            "**Traders you placed before 0.12.4 get a new set of trades** under these rules. They keep the tier of their old trades.",
+            "**Traders and keepers can now be hurt and killed** by players, traps (cactus, spikes) and explosions, yours included, so keep them away from your traps and your TNT. Falling, suffocating, crowding, drowning and freezing still can't hurt them. Turrets never aim at them, but a turret shot can hit one that stands in the way, and an IE turret with **Neutrals** turned on shoots them."
+          ]
+        },
+        {
+          "title": "Crystal Keepers",
+          "items": [
+            "**A Crystal Keeper sells crystal HP at its own tier** (shown in its name), not the current one: a T7 keeper gives Tier 7 amounts, and an old T1 keeper stays at Tier 1, so place new keepers as you go. A fair Tier 1 keeper gives +45 max HP for 30 emeralds, a fair Tier 7 one +128: a T1 keeper at level 7 gives about a third of the HP per emerald. Amplify's price and the shop's text (\"Grows with this keeper's tier (Tier 7)\") follow the keeper's tier too.",
+            "**Keepers placed before 0.12.4** take the current level's tier the first time they load after the update, and keep it.",
+            "**The player with the most kills in a campaign wave no longer gets a Keeper Egg.** Keeper Eggs come from loot bags only."
+          ]
+        },
+        {
+          "title": "Crystal self-defense",
+          "items": [
+            "**New: buy the crystal a self-defense blast from any Crystal Keeper**, once for the whole team, for **60 Team Emeralds**. While the crystal is under attack it lets off a blast every 20 seconds that deals 4 damage to hostile mobs within 1 block of it. It never hurts players, traders, keepers, pets or tamed animals, and breaks no blocks.",
+            "**Three upgrades** at the keeper: **Damage** (+4 a level, up to 36), **Radius and knockback** (+1 block and more knockback a level, up to 6 blocks) and **Rate** (a blast every 20 s, down to every 5 s). Everything maxed costs 2,050 Team Emeralds in all. The keeper menu and the crystal menu show the levels and the next step.",
+            "**What it does:** it's a last line against mobs already at the crystal, not a replacement for your defense. In a test with six mobs walking at an undefended crystal for 40 s, the just-bought blast killed none of them, a mid build (620 emeralds in all) killed all six, and a maxed one killed all six in 14 s. Armour and Blast Protection reduce it.",
+            "**A new game resets it.** See [Crystal](crystal.md#crystal-self-defense) for every price."
+          ]
+        },
+        {
+          "title": "Mobs",
+          "items": [
+            "**Wooden doors don't stop melee mobs any more.** Any melee siege mob small enough for a 1×2 doorway (zombies, husks, vindicators, piglins, cave spiders and the like) breaks a wooden door the moment it walks into it, and mobs now walk at wooden doors instead of around them. **Iron doors still hold.** Spiders, wither skeletons, Wall Wreckers, ranged and flying mobs don't break doors, and most Elites are too big (Elite Brutes already broke doors).",
+            "**Wall Wreckers take longer on harder walls:** 1.5 s of ramming on oak (as before for every block), 2 s on cobblestone, 2.75 s on bricks, 4 s on white concrete and 6 s on deepslate bricks; obsidian (Elite Wreckers only) takes 10 s. You can see the block crack and hear it ramming.",
+            "**Builders build with oak planks** (pillars and bridges, over lava too). Plunderers and engineers still use cobblestone.",
+            "**Witch aura:** Strength and Speed, **no Fire Resistance** any more. **Provoker aura:** Strength, Speed, Resistance and now **Fire Resistance**.",
+            "**Elite Skeleton and Elite Stray summons hold a bow and shoot** (before, they only walked). Stray summons shoot Slowness arrows like a normal stray.",
+            "**Fixed some siege mobs stopping about 12 blocks from the crystal and never attacking.** About one mob per campaign wave did this, and a wave couldn't end until someone went out and killed it.",
+            "Siege mobs no longer throw bombs or wind charges they picked up from another mod's random gear.",
+            "Fixed some Defusers walking past traps.",
+            "Fixed a rare case where a Tunneler walked up to the crystal without ever digging.",
+            "Fixed a rare case where a mob building a bridge over lava or a pit stopped on its own bridge and never moved again.",
+            "Siege zombies no longer spawn riding chickens. Tunnelers on a chicken never dug, and climbers couldn't use ropes."
+          ]
+        },
+        {
+          "title": "Blueprints",
+          "items": [
+            "**The Gate Wall Blueprint is gone.** Bags had stopped giving it; any you still have turn into a Wall Blueprint of the same material. Gate walls you already built stay as they are."
+          ]
+        }
+      ]
+    },
+    {
       "id": "New address",
       "title": "Simpler server address",
       "date": "2026-12-10",
