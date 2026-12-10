@@ -5,3 +5,9 @@
 - **A real red moon** needs a small client-side mod or resource pack switch (see Known limits).
 - **Wave tuning:** the ten waves are a first pass; numbers will change after playtests.
 - **Cosmetic blocks and detailing:** decorative blocks for building, beyond the one block per hardness tier from bags.
+
+## 0.13.0 loot plan (draft)
+
+The next big update, 0.13.0, is planned to bring Apotheosis gems, sigils, rarity materials and workstations into the bags. The draft loot plan lists every item each bag kind would give at every tier, with its chance: [spreadsheet (.xlsx)](/downloads/crystalsiege-loot-0.13.0-plan.xlsx) or [CSV](/downloads/crystalsiege-loot-0.13.0-plan.csv). The spreadsheet also has tabs on gems, gear affixes, the open choices and what changed from today's loot.
+
+> **Warning:** This is a draft plan under review, not what the game drops today. None of it is in the game yet, and the numbers can still change before 0.13.0 comes out. For the live loot, go by what the game shows and the [current loot sheet](loot-bags.md).
