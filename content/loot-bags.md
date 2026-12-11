@@ -19,7 +19,7 @@ Every bag has a **tier**, the number of your **level** (the next campaign wave):
 
 ## What's inside
 
-**Download every drop:** the loot sheet lists every item each bag kind can give at every tier, with its chance per bag opened: [CSV for server build 0.12.2](/downloads/crystalsiege-loot-0.12.2.csv) (opens in any spreadsheet app). The older sheets are still there for comparison: [0.11.0 spreadsheet (.xlsx)](/downloads/crystalsiege-loot-0.11.0.xlsx) and [CSV](/downloads/crystalsiege-loot-0.11.0.csv), which were right from 0.11.0 to 0.12.1.
+**Download every drop:** the loot sheet lists every item each bag kind can give at every tier, with its chance per bag opened: [CSV for server build 0.12.2](/downloads/crystalsiege-loot-0.12.2.csv) (opens in any spreadsheet app). The older sheets are still there for comparison: [0.11.0 spreadsheet (.xlsx)](/downloads/crystalsiege-loot-0.11.0.xlsx) and [CSV](/downloads/crystalsiege-loot-0.11.0.csv), which were right from 0.11.0 to 0.12.1. **Since 0.12.5 the 0.12.2 sheet is out of date in four places:** bags give deepslate where it lists deepslate bricks (same tiers and amounts), there's no sand on its own, cactus only drops at Tiers 1–2, and barrels of ethanol and biodiesel always hold 12,000 mB.
 
 | | Goon | Wave | Elite | Boss |
 |---|---|---|---|---|
@@ -46,15 +46,15 @@ Every bag has a **tier**, the number of your **level** (the next campaign wave):
 
 **Supplies** (each roll picks one):
 
-- **Building:** cobblestone, oak logs, glass, sand (Tiers 1–2 only), dirt (Tiers 1–4 only), **bricks** (the red ones) from Tier 2, **white concrete** from Tier 3, deepslate bricks from Tier 4, obsidian from Tier 5. Stone bricks no longer drop.
+- **Building:** cobblestone, oak logs, glass, dirt (Tiers 1–4 only), **bricks** (the red ones) from Tier 2, **white concrete** from Tier 3, **deepslate** from Tier 4 (deepslate bricks before 0.12.5), obsidian from Tier 5. Stone bricks and sand on its own no longer drop.
 - **Metals:** iron, coal and redstone dust; gold and nether quartz from Tier 2, diamonds from Tier 3. No modded ingots or parts (see the list below).
 - **Mob drops:** string, bones, leather and slimeballs; ender pearls and blaze rods from Tier 3.
-- **Traps:** bamboo spikes, pointed dripstone, cactus (with sand to place it on), big dripleaf (Tiers 1–3 only), and from Tier 2 cobwebs, magma, soul sand and lava buckets. **Bamboo spikes** come 4–8 at Tiers 1–2, 5–10 at 3–4, 6–12 at 5–6, 7–14 at 7–8 and 8–16 at 9–10, the same in every bag kind.
+- **Traps:** bamboo spikes, pointed dripstone, cactus (with sand to place it on; Tiers 1–2 only), big dripleaf (Tiers 1–3 only), and from Tier 2 cobwebs, magma, soul sand and lava buckets. **Bamboo spikes** come 4–8 at Tiers 1–2, 5–10 at 3–4, 6–12 at 5–6, 7–14 at 7–8 and 8–16 at 9–10, the same in every bag kind.
 - No farming: seeds and animals are gone. No amethyst shards.
 
 **Enchanting** (its own part of the bag from Tier 3; one roll, amounts grow with the bag kind like supplies): books, lapis, bookshelves or an enchanting table. **Bottles o' enchanting are gone:** Tier 3+ bags give you **experience** straight away when you open them instead (chat shows "+N experience"). No Iron's Spells items.
 
-**No longer in bags at any tier:** oak planks, ladders, chests, torches, oak fences and doors, iron bars and doors, blocks of iron; copper, aluminium, silver, nickel, steel, constantan, electrum and netherite ingots; coal coke, hemp fiber, treated wood, wire coils, mechanical components; lead, rope, flax, feathers, spider eyes, ink sacs, glowstone dust, blaze powder, phantom membranes, ghast tears; pistons, sticky pistons, repeaters, tripwire hooks, hoppers, dispensers, observers, campfires, water buckets; furnaces, stonecutters, grindstones, smithing tables, anvils, crafting tables; every Traveler's Backpack item and upgrade; every Apotheosis item and table (gems, sigils, gem dust, salvage materials) and the enchantment library. Modded gear (Cataclysm, Born in Chaos) no longer drops either. Since 0.12.2 also gone: stone bricks, amethyst shards, bottles o' enchanting, graphite electrodes, and poison and harming spikes.
+**No longer in bags at any tier:** oak planks, ladders, chests, torches, oak fences and doors, iron bars and doors, blocks of iron; copper, aluminium, silver, nickel, steel, constantan, electrum and netherite ingots; coal coke, hemp fiber, treated wood, wire coils, mechanical components; lead, rope, flax, feathers, spider eyes, ink sacs, glowstone dust, blaze powder, phantom membranes, ghast tears; pistons, sticky pistons, repeaters, tripwire hooks, hoppers, dispensers, observers, campfires, water buckets; furnaces, stonecutters, grindstones, smithing tables, anvils, crafting tables; every Traveler's Backpack item and upgrade; every Apotheosis item and table (gems, sigils, gem dust, salvage materials) and the enchantment library. Modded gear (Cataclysm, Born in Chaos) no longer drops either. Since 0.12.2 also gone: stone bricks, amethyst shards, bottles o' enchanting, graphite electrodes, and poison and harming spikes; since 0.12.5, deepslate bricks (deepslate replaces them) and sand on its own.
 
 **Ammo** is its own part of every bag: 2 rolls in a Goon Bag, 3 in a Wave Bag, 4 in an Elite Bag, 5 in a Boss Bag. Each roll is one stack, picked by the bag's tier (same odds for every bag kind; the stack size doesn't grow with the bag kind, better bags just roll more often):
 
@@ -72,8 +72,8 @@ Every bag has a **tier**, the number of your **level** (the next campaign wave):
 | Armor-piercing cartridges | 5–10 | 3–6 |
 | Buckshot cartridges | 6–10 | 3–6 |
 | High-explosive cartridges | 7–10 | 1–3 |
-| Barrel of ethanol | 7–10 | one barrel, 2,000–6,000 mB |
-| Barrel of biodiesel | 8–10 | one barrel, 2,000–6,000 mB |
+| Barrel of ethanol | 7–10 | one full barrel, 12,000 mB |
+| Barrel of biodiesel | 8–10 | one full barrel, 12,000 mB |
 | Netherite rods (railgun ammo) | 9–10 | 1–2 |
 | Dragon's breath cartridges | 9–10 | 2–4 |
 
@@ -124,7 +124,7 @@ Turrets and the generator are explained in [Turrets](defenses.md#turrets), spike
 
 - **Daytime only:** at night the throw is refused and you keep the ball (one that lands after dark drops back).
 - From Tier 2, **every Wave Bag has 8 and every Boss Bag 16**, always that many. Goon and Elite Bags don't give them.
-- Bags only give dirt balls. Balls of other materials (oak, cobblestone, bricks, deepslate bricks, concrete, obsidian) no longer drop, but ones you already have still work. Concrete balls place white concrete, and old stone brick balls place bricks.
+- Bags only give dirt balls. Balls of other materials (oak, cobblestone, bricks, deepslate, concrete, obsidian) no longer drop, but ones you already have still work. Concrete balls place white concrete, old stone brick balls place bricks, and old deepslate brick balls place deepslate.
 
 **Blueprints** place a whole prebuilt in one click, with every block included. Hold one to see a particle outline of the build where you're looking (white = placed, red = blocked); right-click a block to build it **in front of you, facing the way you're looking**. It works any time, day or night, even on top of mobs. It only fills air, plants, snow and fluids, never your blocks, bedrock or the crystal zone, and skips any blocks that fall in the red spawn ring. It needs **at least half its blocks to fit**, otherwise it refuses and you keep it.
 
@@ -138,9 +138,9 @@ Turrets and the generator are explained in [Turrets](defenses.md#turrets), spike
 
 The **Outpost, Bastion and Keep** are gone: those blueprints, and old **Thick Wall** ones, now build a **Big Wall**. The **Gate Wall** is gone (since 0.12.4): an old Gate Wall Blueprint turns into a Wall Blueprint of the same material, and gate walls you already built stay as they are.
 
-**Materials follow the level.** Every design comes in every material, built from that material's main block (concrete Blueprints build **white concrete**, old ones included). **Bricks** (the red ones) replaced stone bricks in 0.12.2: stone brick Blueprints you already have build bricks now and rename themselves to "Bricks …" (a name you gave one with an anvil stays). A material gets rarer as it nears its last level; obsidian starts rare at level 5. The same odds apply to every bag kind (share of blueprints, %):
+**Materials follow the level.** Every design comes in every material, built from that material's main block (concrete Blueprints build **white concrete**, old ones included). **Bricks** (the red ones) replaced stone bricks in 0.12.2: stone brick Blueprints you already have build bricks now and rename themselves to "Bricks …" (a name you gave one with an anvil stays). **Deepslate** replaced deepslate bricks in 0.12.5, just as strong: Deepslate Bricks Blueprints you have turn into Deepslate ones of the same design and count within a few seconds (a name you gave one stays), and build deepslate. A material gets rarer as it nears its last level; obsidian starts rare at level 5. The same odds apply to every bag kind (share of blueprints, %):
 
-| Level | Oak | Cobblestone | Bricks | Concrete | Deepslate bricks | Obsidian |
+| Level | Oak | Cobblestone | Bricks | Concrete | Deepslate | Obsidian |
 |---|---|---|---|---|---|---|
 | 1 | 60 | 40 | | | | |
 | 2 | 45 | 40 | 15 | | | |
@@ -206,7 +206,7 @@ Wave Bags (gear 60% of the time) by tier; Goon Bags roll like a Wave Bag one tie
 
 - **Team Emeralds** are shared by everyone (sidebar). Earned: surviving a Chud Night (10 + 4 × level, doubled on a blood moon), winning a campaign wave (40 + 40 × wave), killing a Merchant (a fixed 10 + 4 × level). Any emerald that lands in your inventory (an emerald block counts 9) is removed and added to the balance 1:1.
 - **Trader Eggs** have a tier (since 0.12.4): the tier of the bag they came from, in the egg's name ("Tier 3 trader egg"). An older egg without a tier takes the current bag tier when you place it. Right-click a block to place a trader, named for its tier ("T3 trader: Rook", above its head and as its menu title), with **4 to 8 trades from its tier**. Its trades never change. Trades cost Team Emeralds; every purchase is announced ("X exchanged 12 Team Emeralds for 12× Iron Ingot"). Your balance is on the emerald button at the bottom of the trader menu (point at it). Stock refills every morning after a Chud Night (survived or failed) and after every campaign wave you win.
-- **Beds:** every Trader and Keeper Egg comes with a **bed** of a random colour. A trader claims the **nearest free bed within 8 blocks** and stays within **4 blocks** of it. It sometimes tries to slip away, but never strays far from its bed. It **sleeps during Chud Nights and campaign waves**, and wakes for 10 s if a mob hits it. Breaking its bed frees it. A trader without a bed keeps the old rule (one that strays more than 16 blocks walks back) and also tries to slip away now and then.
+- **Beds:** every Trader and Keeper Egg comes with a **bed** of a random colour. A trader claims the **nearest free bed within 8 blocks** and stays within **4 blocks** of it. It sometimes tries to slip away, but never strays far from its bed. It **sleeps during Chud Nights and campaign waves**, and wakes for 10 s if a mob hits it. Breaking its bed frees it. **A trader without a bed** (since 0.12.5) wanders like a normal villager: nothing walks it back, it opens wooden doors and it can walk into danger. Give it a bed to keep it close.
 - Traders get a **random name** and wander like villagers near their bed. They can't be picked up. **They can be killed:** by mobs (siege mobs turn on them when close, like they do on players, Hunters go after them within 32 blocks, and **Vexes hunt them through walls**) and, since 0.12.4, by players, traps (cactus, spikes) and explosions, yours included. Falling, suffocating, crowding, drowning and freezing can't hurt them. Turrets never aim at them, but a turret shot can hit one that stands in the way, and an IE turret with **Neutrals** turned on shoots them.
 - **Keeper Eggs** place a **Crystal Keeper**, who sells crystal max HP at its own tier and the crystal's self-defense blast; every keeper has its own prices (see [Crystal](crystal.md#crystal-keeper)).
 

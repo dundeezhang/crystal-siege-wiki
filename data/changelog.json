@@ -2,6 +2,64 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.12.5",
+      "title": "Server build 0.12.5",
+      "date": "2026-12-10",
+      "summary": [
+        "**Live since December 10, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
+        "**Deepslate blueprints and a batch of smaller changes.** Deepslate takes over from deepslate bricks, just as strong, and walls you already built keep their strength. Cactus only drops at low tiers, Wall Wreckers walk slower, a lost blood moon no longer costs crystal max HP, fuel barrels come full and the chemical thrower comes lit. See [Defenses](defenses.md#siege-hardness) and [Loot bags](loot-bags.md#whats-inside)."
+      ],
+      "sections": [
+        {
+          "title": "Blueprints and blocks",
+          "items": [
+            "**Deepslate replaces deepslate bricks** in every Blueprint, just as strong: siege hardness 11 and 75% blast survival, at the same levels and odds (from level 4).",
+            "**Deepslate Bricks Blueprints you already have turn into Deepslate ones** of the same design and count within a few seconds, and build deepslate. A name you gave one with an anvil stays.",
+            "**Deepslate brick walls you already built stay as strong as they were**, and so do deepslate brick stairs, slabs and walls. Cobbled deepslate is still an ordinary block.",
+            "**Bags give deepslate instead of deepslate bricks** (from Tier 4, same amounts), so traders' building block offers follow. A trader that already sells deepslate bricks keeps that offer.",
+            "Natural deepslate deep underground now counts as deepslate for siege mobs and explosions too.",
+            "Old deepslate brick Fill Balls place deepslate."
+          ]
+        },
+        {
+          "title": "Loot bags",
+          "items": [
+            "**No more sand on its own** in bags (it was a building supply at Tiers 1–2).",
+            "**Cactus (with its sand) only drops at Tiers 1 and 2** (it was every tier).",
+            "**Barrels of ethanol and biodiesel from bags are always full: 12,000 mB** (they were 2,000 to 6,000). That's three times the fuel on average. The tooltip says \"(full)\".",
+            "**The chemical thrower comes lit:** its pilot flame is already on, so there's no need to crouch right-click it first. It still comes empty, with its full barrel of ethanol to fill it from. A trader's chemical thrower comes lit too.",
+            "The [loot sheet](loot-bags.md#whats-inside) for 0.12.2 is still the latest; the loot bags page lists what's changed since."
+          ]
+        },
+        {
+          "title": "Mobs",
+          "items": [
+            "**Wall Wreckers walk about a quarter slower** (about a zombie's speed), so they take longer to reach your walls. Ramming takes as long as before, and the Siege Ram boss keeps its full speed.",
+            "**Vex: 8 health, 5 damage** (was 8.4 and 5.4)."
+          ]
+        },
+        {
+          "title": "Crystal and waves",
+          "items": [
+            "**Losing a blood moon no longer lowers the crystal's max HP.** The crystal still reforms at 30%, difficulty still drops a step and it's still the next morning; the title and chat say \"max HP kept\". An ordinary failed Chud Night still costs 20% of max HP.",
+            "**The campaign wave countdown chimes instead of thumping:** a bell once a second, higher in the last 3 seconds."
+          ]
+        },
+        {
+          "title": "Traders and keepers",
+          "items": [
+            "**Traders and Crystal Keepers without a bed now wander like normal villagers:** nothing walks them back any more, they open wooden doors and they can walk into danger. **Give them a bed to keep them close.** With a bed nothing changed: they stay within 4 blocks of it and sleep through Chud Nights and campaign waves."
+          ]
+        },
+        {
+          "title": "For operators",
+          "items": [
+            "New: `/cs give weapon <name>` gives a bag's weapon kit and `/cs give ammo <kind>` one ammo roll's stack, exactly as a bag makes them. `/blueprint` and `/fillball` take `deepslate` (the old `deepslate_bricks` still works and gives deepslate)."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.12.4",
       "title": "Server build 0.12.4",
       "date": "2026-12-10",

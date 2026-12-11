@@ -16,6 +16,7 @@
 - The 0.12.2 changes with a real client (tested on a test server only): gate pearls used on a block, the mining sounds and how far they carry, the experience from opening bags, the "Thanks for playing" book, the redstone reminder in chat and the Crystal Keeper's deal lines, an IE gun turret firing high-explosive rounds next to itself, old stone brick and Floor/Roof Blueprints renaming themselves.
 - The 0.12.3 changes with a real client (tested on a test server only): phantom creeper copies and siamese halves (their names, sizes and blasts as you see them), inquisitors in 1×2 holes and Elite Wall Wreckers on real walls, boxed-in creepers, rigger swords, ropers on grooved walls, ranged mobs stepping aside, tunnelers digging out, the illusioner's blindness, and how fast dread hounds and savagers really are. Whether a phantom creeper also splits when a turret, trap or fire hurts it (not only a player) is unconfirmed.
 - The 0.12.4 changes in a real game (seen in a real client on a test server only: tiered egg names and tooltips, trader and keeper names, a trader's first two trades, buying the self-defense and its upgrade rows in the keeper menu, its lines in the crystal menu). Not yet seen in a client: the self-defense blast itself (its particles and sound), mobs breaking doors, the Wall Wrecker's cracks. Only a zombie was tested going through a door; which other mobs break doors follows their size. Whether a builder's plank bridge over lava catches fire hasn't been checked.
+- The 0.12.5 changes in a real game (tested on a test server; the lit chemical thrower, the full barrels and the slower Wall Wrecker were also seen in a real client). Not yet checked: the countdown's new chime by ear, a bedless trader walking into real danger, natural deepslate underground, the slower Wall Wreckers in every wave they're in, the vex change in a fight, and how fast you use up a full fuel barrel.
 
 **Known limits of this build:**
 
@@ -31,7 +32,7 @@
 - **The bedrock pyramid** fills everything under the crystal down to the bottom of the world, 269 blocks wide at the bottom; ores and caves there are gone.
 - **The crystal starts at 500 max HP** and later levels hit it up to ×10.6 harder (bosses ×5 more). Without Crystal Keeper upgrades, late waves will break it fast.
 - **Blueprint previews are particle outlines,** not a full hologram of the blocks like Litematica; that needs a client mod.
-- **Siege hardness is for mobs and explosions only.** Your own mining speed is vanilla, so deepslate bricks and concrete don't take longer for you to break.
+- **Siege hardness is for mobs and explosions only.** Your own mining speed is vanilla, so deepslate and concrete don't take longer for you to break.
 - **Jammers have no markers.** Their effect flickers on and off at random; find them in the spawn ring.
 - **Open Modular Turrets bundles omlib, an alpha library.** It ran without errors on the test server, but it's less proven than the rest of the pack.
 - **Mob names** show when you look at a mob (and in Jade), not above every mob all the time (bosses always show their name).

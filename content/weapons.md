@@ -28,7 +28,7 @@ Six rarities. **Legendary** sits between Epic and Mythic: its affix values are h
 |---|---|---|
 | **Revolver** | Tier 5 | Casull rounds |
 | **Heavy Plated Shield** | Tier 6 | |
-| **Chemical Thrower** | Tier 7 | **empty**, with a barrel of ethanol to fill it from |
+| **Chemical Thrower** | Tier 7 | **lit** (since 0.12.5) but **empty**, with a full barrel of ethanol (12,000 mB) to fill it from |
 | **Railgun** | Tier 8 | **uncharged**, with 10 iron rods, a Charging Station and a generator to charge it |
 
 Every Cataclysm weapon is gone from bags, as are the Slingshot, the Taser and every Mowzie's Mobs weapon. The [loot sheet](loot-bags.md#whats-inside) lists every weapon each bag can give, with its chance.
@@ -37,7 +37,7 @@ Every Cataclysm weapon is gone from bags, as are the Slingshot, the Taser and ev
 
 - **Iron's Spells:** not in the game since 0.9.0. The mod stays in the pack (only the Dead King boss uses it), but no spell books, scrolls, inks, orbs or spell weapons come from bags, traders or mobs. Magic is [planned, not built](planned.md).
 - **Better Combat + Combat Roll:** arc swings hit several mobs; movesets for vanilla, Cataclysm and Born in Chaos weapons (other modded weapons unverified). The **Roll** keybind dodges.
-- **IE:** Revolver (sneak-right-click to load cartridges; bayonet, magazine, electro and scope upgrades); Railgun (comes uncharged, with a Charging Station and a generator to charge it; the Charging Station takes power only from its back; hold right-click to charge a shot, release to fire; **netherite rods** drop as railgun ammo from Tier 9, replacing graphite electrodes); Chemical Thrower (comes empty: fill it from its barrel of ethanol; sneak-right-click for pilot flame); Heavy Plated Shield (Shock Emitters vaporize projectiles). The Accumulator Backpack can't be crafted any more.
+- **IE:** Revolver (sneak-right-click to load cartridges; bayonet, magazine, electro and scope upgrades); Railgun (comes uncharged, with a Charging Station and a generator to charge it; the Charging Station takes power only from its back; hold right-click to charge a shot, release to fire; **netherite rods** drop as railgun ammo from Tier 9, replacing graphite electrodes); Chemical Thrower (comes empty: fill it from its barrel of ethanol; since 0.12.5 it comes with its pilot flame already lit, so there's no need to sneak-right-click it first); Heavy Plated Shield (Shock Emitters vaporize projectiles). The Accumulator Backpack can't be crafted any more.
 - **Supplementaries:** Bomb, Blue Bomb (fire scatter). They drop as ammo from Tier 4, not as kits.
 - **Artifacts** (ability mapping unverified): Power Glove, Feral Claws, Vampiric Glove, Crystal Heart, Steadfast Spikes, Cloud in a Bottle, Kitty Slippers (creepers avoid you).
 - **Relics** (level up with use): Rage Glove (stacking rage, dash), Shadow Glaive (bouncing projectile), Reflecting Necklace (stores and releases damage).

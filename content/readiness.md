@@ -41,7 +41,7 @@ Boss: Krampus.
 - **Threats:** savagers that leap at players and traders within 32 blocks before they go for the crystal (since 0.12.3; before, this wave had dread hounds in their place), endermen and alchemists, defusers that disarm traps and spikes, phantoms, tunnelers, Door Knights that soak half the damage aimed at mobs near them.
 - **Crystal HP:** about 1,000.
 - **Gear:** iron, now 40% Rare with a few Epic pieces. Shields help against the savagers.
-- **Kits by now:** your Potato cannons, possibly a Crossbow turret or a cannon (from Tier 3). Spikes and cactus from trap supplies.
+- **Kits by now:** your Potato cannons, possibly a Crossbow turret or a cannon (from Tier 3). Spikes from trap supplies, and any cactus left from Tiers 1–2 (it no longer drops from Tier 3).
 - **Blueprints:** about 22: 9 oak, 8 cobblestone, 4 brick, 1 concrete.
 - **Plan:** defusers walk up to your traps and take them apart, so kill them on the way in and lean on swords and turrets. Kill the Door Knights first or every other mob takes half damage. Stick together when the savagers arrive.
 
@@ -54,7 +54,7 @@ Boss: the Invoker.
 - **Gear:** diamond starts here. Half your gear is Rare, 14% Epic.
 - **Kits by now:** plenty of spikes, your Potato cannons, a Crossbow turret or two and maybe a cannon.
 - **Blueprints:** about 36: 11 oak, 12 cobblestone, 8 brick, 3–4 concrete, maybe a deepslate one.
-- **Plan:** kill the Jammer at 10 s and your machines stay on. Use deepslate for walls that face demomen, because it survives half of each blast. Bring melee or explosives for the Invoker.
+- **Plan:** kill the Jammer at 10 s and your machines stay on. Use deepslate for walls that face demomen: each block of it survives a blast 75% of the time (concrete 50%). Bring melee or explosives for the Invoker.
 
 ## Wave 5: The Monstrosity
 
@@ -85,7 +85,7 @@ Boss: Ignis.
 - **Crystal HP:** about 3,700.
 - **Gear:** netherite starts here. More than half your gear is Epic, 6% Legendary. Fire resistance helps.
 - **Kits by now:** your first Chemical turret is possible.
-- **Blueprints:** deepslate brick walls are now stronger than concrete ones (concrete got softer in 0.11.0). That matters against the demomen.
+- **Blueprints:** deepslate walls are stronger than concrete ones (concrete got softer in 0.11.0). That matters against the demomen.
 - **Plan:** this wave has the most brute HP so far. Walls slow it, but the Wall Wreckers, inquisitors and blasts will open them. Ignis has three phases and can break through a wall. Watch the shield.
 
 ## Wave 8: Steel Rain

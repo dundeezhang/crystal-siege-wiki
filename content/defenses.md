@@ -15,18 +15,20 @@ Each wall material has a **siege hardness**: how long miners take to dig it, how
 | 3 | Cobblestone | 3 | ≈ 4.5 s | 2 s | never |
 | 4 | **Bricks** (the red ones) | 4.5 | ≈ 7 s | 2.75 s | 20% |
 | 5 | **White concrete** | 7 | ≈ 10.5 s | 4 s | 50% |
-| 6 | **Deepslate bricks** | 11 | ≈ 16.5 s | 6 s | 75% |
+| 6 | **Deepslate** (and deepslate bricks) | 11 | ≈ 16.5 s | 6 s | 75% |
 | 7 | Obsidian | 50 | Elite miners only | 10 s (Elite Wreckers only) | always, except the 2-block core of an elite bomber's blast (3 blocks for the elite phantom creeper, whose blast also breaks every tiered block it reaches) |
 
-Since 0.11.0, IE concrete is plain **white concrete** everywhere (bags, Blueprints, Fill Balls), and it's **softer than deepslate bricks**, which are now the second-strongest material. Concrete you already built got softer too.
+Since 0.11.0, IE concrete is plain **white concrete** everywhere (bags, Blueprints, Fill Balls), and it's **softer than deepslate**, the second-strongest material. Concrete you already built got softer too.
+
+**Since 0.12.5, deepslate replaces deepslate bricks** in bags, Blueprints and trades, just as strong. **Deepslate bricks keep their strength** (and so do their stairs, slabs and walls), so walls you already built are as strong as before. Cobbled deepslate is an ordinary block.
 
 **Since 0.12.2, bricks replace stone bricks** in bags, Blueprints and trades, with the numbers stone bricks had. **Stone bricks are an ordinary block again:** their normal hardness (1.5, about 2 s for a miner), no blast survival, and Elite Brutes walk through them. That includes stone bricks you already built, so swap them for bricks or better where it matters.
 
 Other blocks:
 
-- Stairs, slabs and walls count as their material wherever they're placed (brick stairs, slabs and walls count as bricks).
+- Stairs, slabs and walls count as their material wherever they're placed (brick stairs, slabs and walls count as bricks; deepslate brick ones as deepslate).
 - Oak doors, fences, logs and ladders count as oak. But since 0.12.4 **any wooden door** is no barrier to melee mobs that fit through a 1×2 doorway: they break it the moment they walk into it (see [Mobs](mobs.md#intelligence)). Use iron doors, which still hold.
-- Natural stone counts as tier 4, like bricks.
+- Natural stone counts as tier 4, like bricks. Natural deepslate (deep underground) counts as deepslate, tier 6.
 - Any other block, stone bricks included, uses its normal hardness.
 
 **Explosions** work like vanilla mob explosions for ordinary blocks: most are deleted and some drop as items. Mob blasts and your own explosives (TNT, bombs, cannons, IE high-explosive cartridges) **always break blocks**, whatever the server's mob griefing setting. **Fire goes out like normal fire** after a few seconds (it never burns forever). **Defense blocks always drop** when a blast destroys them: IE gun and chemical turrets, Supplementaries cannons, bamboo spikes, cactus, big dripleaf, and Open Modular Turrets bases and turrets. **IE turrets are safe from IE cartridge blasts** (since 0.12.2): a gun turret's own high-explosive rounds, or your high-explosive revolver shots, never destroy or knock loose an IE turret. Siege mobs' blasts still do. Pick them up quickly: items on the ground are destroyed by the next explosion, fire or lava. **Loot bags on the ground can't be destroyed and never despawn.**
@@ -98,7 +100,7 @@ For comparison, one player with a stone sword does about 4. The Disposable turre
 | Trap supply | How to use it |
 |---|---|
 | Bamboo spikes (4–8 at Tier 1, up to 8–16 at Tier 10) | See [Bamboo spikes](#bamboo-spikes) |
-| Cactus (comes with sand) | Place the sand, then the cactus on it: it hurts anything that walks into it |
+| Cactus (Tiers 1–2, comes with sand) | Place the sand, then the cactus on it: it hurts anything that walks into it. Since 0.12.5 it only drops at Tiers 1–2 |
 | Big dripleaf (Tiers 1–3) | Tilts and drops whatever stands on it |
 | Pointed dripstone, cobwebs, magma, soul sand, lava buckets | As in vanilla |
 

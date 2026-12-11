@@ -40,8 +40,9 @@
 | `/cs selftest all`, `list`, `abort`, `<names>` | Runs the automated game checks (one at a time, in a test area) and logs PASS/FAIL for each |
 | `/emeralds set <n>` | Set the Team Emerald balance |
 | `/bag give <kind> [tier] [count] [players]`, `/bag sim <kind> <tier> <bags>` | Bag items; simulate openings |
-| `/fillball <material> [count]` | Fill Balls, 16 if no count (dirt, oak, cobblestone, bricks, deepslate_bricks, concrete, obsidian; bags only give dirt) |
-| `/blueprint <design> [<material> [count]]` | Blueprints (wall, floor, pillbox, tower, big_wall; oak, cobblestone, bricks, deepslate_bricks, concrete, obsidian). With no material, one of that design in each of the 6 materials |
+| `/fillball <material> [count]` | Fill Balls, 16 if no count (dirt, oak, cobblestone, bricks, deepslate, concrete, obsidian; bags only give dirt; the old name deepslate_bricks gives deepslate) |
+| `/blueprint <design> [<material> [count]]` | Blueprints (wall, floor, pillbox, tower, big_wall; oak, cobblestone, bricks, deepslate, concrete, obsidian). With no material, one of that design in each of the 6 materials |
+| `/cs give weapon <name>`, `/cs give ammo <kind>` | A bag's weapon kit (`chemical_thrower`, `revolver` …) or one ammo roll's stack (`ethanol_barrel` …), exactly as a bag gives them; a wrong name lists the right ones |
 | `/gate give <small/big> <tier>`, `/gate open <small/big> <tier>`, `/gate close`, `/gate status` | Gate Pearls and test gates. A pearl opens on the block you click; `/gate open` still sends its waves from the spawn ring |
 | `/cs pause`, `/cs resume` | Pause the game: the clock, all countdowns and the day cycle stop, siege mobs freeze and can't be hurt, the crystal can't be hurt, projectiles in the air vanish, turrets stop. The sidebar shows PAUSED; it survives a restart |
 | `/kit …`, `/survival`, `/creative`, `/spectate`, `/heal` | Testing kits and game modes |
