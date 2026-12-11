@@ -2,6 +2,114 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.13.0",
+      "title": "Server build 0.13.0",
+      "date": "2026-12-10",
+      "summary": [
+        "**Live since December 10, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
+        "**The Apotheosis update.** Loot bags are rebuilt from the published loot plan: **gems are back**, along with sigils, rarity materials, Apotheosis's workstations (salvaging, gem cutting, reforging and more) and new enchanting shelves, and blocks get their own part of the bag. Gear rolls fewer stat bonuses and more sockets, effects and abilities, every piece ignores part of its durability damage, and bags and siege mobs give much more experience. See [Loot bags](loot-bags.md#whats-inside) and [Weapons](weapons.md#apotheosis-main-late-game-power)."
+      ],
+      "sections": [
+        {
+          "title": "How bags roll",
+          "items": [
+            "**Every bag gives exactly what the loot plan lists:** every bag kind, every tier, every item, amount and chance. The plan is the new [loot sheet](loot-bags.md#whats-inside) (it's named \"0.13.1 plan\"; its numbers are the game's).",
+            "**The same amount per roll in every bag kind.** A bigger bag rolls more often instead of giving bigger stacks: a Boss Bag's food is 3 rolls of the same size as a Goon Bag's one (Tier 1: 6–10 bread a roll; a Boss Bag gave one stack of 18–30 before).",
+            "**A part of a bag with a chance under 100% and several rolls now checks its chance on each roll.** For example, a Wave Bag's bonus gems (10%, 2 rolls) give no bonus gem in 81% of bags, one in 18% and two in 1%. The chances per bag on the loot sheet already work this way.",
+            {
+              "text": "**Rolls per bag** (Goon / Wave / Elite / Boss):",
+              "items": [
+                "Food: 1 / 2 / 2 / 3 (was one in every bag).",
+                "Supplies: 1 / 3 / 6 / 12 (was 2 / 4 / 5 / 7), now without building blocks.",
+                "Blocks (new): 50% for 2 / 3 / **none** / 5.",
+                "Ammo: 2 / 3 / 4 / 5, as before."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Gems, sigils, materials and workstations",
+          "items": [
+            "**Gems are back** as Apotheosis gems you can socket. From Tier 2 every bag has guaranteed gems: Goon 1, Wave 2, Elite 3, Boss 4. **Bonus gems** roll on top: Goon 1% for 1, Wave 10% for 2, Elite 25% for 3, Boss 50% for 4.",
+            "**A gem's purity follows the tier.** A guaranteed gem at Tier 2 is 55% Cracked, 41% Chipped and 4% Flawed; at Tier 5, 2/25/56/16/1% Cracked/Chipped/Flawed/Normal/Flawless; at Tiers 9–10, 10/33/47/10% Flawed/Normal/Flawless/Perfect. A bonus gem is one tier better, and at Tiers 9–10 half Flawless, half Perfect. The gem's type is picked evenly from the types that exist at that purity (21 types, fewer at the low purities).",
+            "**A Flawless gem from a bag has a yellow name, a Perfect one a red name.** Gems are never announced in chat.",
+            "**Workstations:** each Apotheosis workstation has its own chance in every bag, 5% (Goon), 10% (Wave), 20% (Elite) or 50% (Boss), so one bag can hold several: Salvaging Table and Gem Case from Tier 2, the **Enchanting Table** from Tier 3, Gem Cutting Table from Tier 4, Reforging Table from Tier 5, Enchantment Library from Tier 7 and Augmenting Table from Tier 8. At Tiers 9–10 the Enchanting Table is the **Enchanting Table of the Raven**. Before, the only workstation was the vanilla enchanting table, inside the enchanting part.",
+            "**Sigils** from Tier 2, one roll: Goon 3%, Wave 10%, Elite 20%, Boss 50%. Socketing and withdrawal from Tier 2, rebirth from Tier 5, enhancement and malice from Tier 8, supremacy at Tiers 9–10. There is no sigil of unnaming.",
+            "**Rarity materials** from Tier 5: luminous crystal shards, arcane sands and godforged pearls (the rarer ones get more common at higher tiers). Goon 5% for 1 roll, Wave 20% for 2, Elite 50% for 3, Boss always, 4 rolls."
+          ]
+        },
+        {
+          "title": "Enchanting",
+          "items": [
+            "**More enchanting rolls, from Tier 3:** Goon 10% for 2 rolls, Wave 30% for 3, Elite 50% for 4, Boss always, 5 rolls (was one roll at 25 / 40 / 60 / 80%).",
+            "**No more enchanted books**, and the enchanting table is now a workstation (above). The enchanting part gives lapis, bookshelves and, from Tier 4, the Apothic shelves: hellshelves, seashelves, deepshelves, sculkshelves, endshelves and their upgrades, by tier.",
+            "**New:** the glowing and blazing hellshelf and the crystalline and heart-forged seashelf at Tiers 4–8. Eight specials have 1% each at Tiers 5–10: the geode-encased bookshelf of stability, deepshelf of arcane treasures, seashelf of aquatic filtration, hellshelf of sight, hellshelf of masterful sight, tome of superior scrapping, tome of extraction and prismatic cobweb."
+          ]
+        },
+        {
+          "title": "Blocks and supplies",
+          "items": [
+            "**Blocks have their own part of the bag** instead of coming out of supplies: dirt, oak logs, glass, cobblestone, bricks, white concrete, deepslate and obsidian, by tier. Goon 50% for 2 rolls, Wave 3, Boss 5. **Elite Bags have no blocks** (and so no obsidian).",
+            "**One block roll** gives 32–64 cobblestone, 16–32 dirt, oak logs or glass, or 24–48 bricks, concrete or deepslate, all +6% a tier; obsidian is 4–8 at every tier.",
+            "**Bamboo spikes come in three kinds again:** plain, **poison** (from Tier 2) and **harming II** (from Tier 3), with the same total chance as before split between them. Harming spikes come in half the amount.",
+            "**The spring launcher is rare now:** 1% of a supplies roll at every tier (it had its own 5 / 10 / 15 / 20% chance in every bag).",
+            "**Amethyst shards are back:** 2% of a supplies roll from Tier 5.",
+            "**Magma blocks and soul sand** now drop at Tiers 2–5 only, and **cobwebs** from Tier 4 (they were Tier 2 and up)."
+          ]
+        },
+        {
+          "title": "Gear",
+          "items": [
+            {
+              "text": "**Gear comes in three parts, with fixed odds at every tier:**",
+              "items": [
+                "**Standard piece:** Goon 10% (was 15%), Wave 50% (was 60%), Elite always. 50% Common, 30% Uncommon, 15% Rare, 4% Epic, 0.9% Legendary, 0.1% Mythic (before, higher tiers gave better odds).",
+                "**Premium piece:** Elite 50%, Boss always. 30% Rare, 40% Epic, 25% Legendary, 5% Mythic.",
+                "**Legendary piece:** Boss always. 80% Legendary, 20% Mythic.",
+                "Before, an Elite Bag gave 1 piece (5% Mythic, 50% Legendary, else up to Epic) and 30% a 2nd; a Boss Bag 1 Legendary, 20% a Mythic and 1 piece up to Epic."
+              ]
+            },
+            "**New affix counts per rarity: fewer stat bonuses, more sockets, effects and abilities.** On average a Common piece has 1 affix or socket in all, Uncommon 2.75, Rare 5.05, Epic 6.50, Legendary 8.05 and Mythic 10.50. The full table is on [Weapons](weapons.md#apotheosis-main-late-game-power). **Reforging on the Reforging Table follows the same table.**",
+            "**Rare gear can now get abilities** (50% of Rare pieces). Every ability that used to start at Epic has a Rare version with the lower half of Epic's numbers: executing 10–15% at Rare (Epic 10–20%), thunderstruck 3–4 damage (Epic 3–6), spectral shot 20–35% (Epic 20–50%). Retreating, magical, surefooted and unhurried now start at Rare. Supermassive and steadfast stay Mythic only.",
+            "**An item can't hold the same affix twice**, and each kind of item has only so many of each kind, so a piece sometimes gets fewer than the table: a shield or bow can't reach 4 stat affixes, and armour has few abilities.",
+            "**Every bag piece ignores some durability damage:** the tooltip says \"This item ignores X% of durability damage.\" Common 5–10%, Uncommon 10–15%, Rare 10–25%, Epic 25–55%, Legendary 35–65%, Mythic 45–75%. **1% of Mythic pieces are Unbreakable instead.** Before, only Rare and up had it."
+          ]
+        },
+        {
+          "title": "Experience",
+          "items": [
+            "**Bag experience ×3:** at Tier 3, Goon 30, Wave 75, Elite 150 and Boss 300 points, +10% a tier (Wave 128 at Tier 10). It was 10, 25, 50 and 100.",
+            "**Siege mobs drop ×3 experience** (waves, Chud Nights and gates) and **bosses ×5** (a boss counts at least 50 before that): a zombie 15 (was 5), a skeleton 18 (was 6), a Wall Wrecker 60 (was 20); Sir and Lord Pumpkinhead 250, the Siege Ram 100, Krampus 250, the Invoker 400, the Dead King 300, the Harbinger about 1,500, and the Monstrosity, Ignis and Maledictus 2,500. Summons still drop none.",
+            "By our estimate a team that kills its share reaches **level 30** (Epic reforging, a full enchanting table) by wave 3 instead of wave 4. Augmenting needs level 225 and stays out of reach."
+          ]
+        },
+        {
+          "title": "Other bag changes",
+          "items": [
+            "**Golden apples** come one a roll; Elite and Boss Bags roll twice (they gave 2 in one roll).",
+            "**Big Gate Pearls:** 30% of pearls in every bag from Tier 4 (Goon Bags: 10% at Tier 2, 20% at Tier 3; Wave Bags: 20% at Tier 2).",
+            "**Eggs are named \"Tier 3 Trader Egg\" and \"Tier 7 Keeper Egg\"** (were \"Tier 3 trader egg\").",
+            "Fuel barrels from bags stay full (12,000 mB), the Wave and Boss Bags' Fill Balls (8 and 16) are unchanged, and the Tier 10 Boss Bag is still the \"Thanks for playing\" book."
+          ]
+        },
+        {
+          "title": "Traders",
+          "items": [
+            "**The first offer is still a building block**, now taken from the blocks part of the bag, with a stock of 6. Every other offer follows the same rules as before, applied to the new loot: **workstations, sigils, the new shelves and the Raven table can now show up in trades.** Gems, rarity materials, gear, eggs and books never do.",
+            "**Example prices** (before a trader's ±20%): Tier 1: 48 cobblestone for 3 Team Emeralds, the Potato cannon kit 40. Tier 5: a sigil of socketing 14, a reforging table 16, a revolver 112. Tier 10: 56 deepslate for 5, the enchanting table of the Raven 23, a railgun 184, an enchanted golden apple 188.",
+            "Deepslate Blueprints are priced for deepslate's strength."
+          ]
+        },
+        {
+          "title": "For operators",
+          "items": [
+            "**New: `/cs testbase`** lists five test bases (`walls-low`, `walls-high`, `traps`, `moats`, `floors`), each with a different obstacle on every side, to see how mobs handle each one. `/cs testbase <name>` says what it would place, and `/cs testbase <name> confirm` places it around the crystal. Every block in them is one a loot bag can give. `/cs areareset confirm` puts the ground back. See [Commands](commands.md#test-bases).",
+            "**`/kit gear <rarity> loose`** gives the nine pieces straight into your inventory instead of in a shulker box."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.12.5",
       "title": "Server build 0.12.5",
       "date": "2026-12-10",

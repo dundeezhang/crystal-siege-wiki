@@ -71,7 +71,7 @@
     "slug": "commands",
     "title": "Commands",
     "group": "Reference",
-    "description": "Player and operator commands, the debug book and spawning test mobs."
+    "description": "Player and operator commands, the debug book, spawning test mobs and test bases."
   },
   {
     "slug": "planned",

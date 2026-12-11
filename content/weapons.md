@@ -6,23 +6,31 @@ Gear drops as **affix items** with a rarity, rolling random stats, effects, abil
 
 Six rarities. **Legendary** sits between Epic and Mythic: its affix values are halfway between theirs. Legendary and Mythic pulls are announced to the whole server.
 
-| Rarity | Affixes | Sockets | Salvages into |
-|---|---|---|---|
-| Common | 1 stat (25% chance of a 2nd) | 0 | Mysterious Scrap Metal |
-| Uncommon | 2 stat, 50% chance of 1 effect | 0–1 | Timeworn Fabric |
-| Rare | 2 stat, 1 effect (35% chance of a 2nd) | 0–2 | Luminous Crystal Shard |
-| Epic | 3 stat, 1–2 effect, **1 ability** | 1–3 | Arcane Sands |
-| Legendary (yellow) | 4 stat, 1–2 effect, **1 ability** | 2–3 | Echo Shard |
-| Mythic (red) | 4 stat, 2 effect, **1 ability** | 1–3 (5% chance of 4) | Godforged Pearl |
+**How many affixes a piece gets** (since 0.13.0). Each cell is the chance of 1, 2, 3 or 4 affixes of that kind; the rest of the time it gets none. **Stat** affixes are attributes (damage, armour, speed…), **effects** are things like potion effects on hit or when hurt, fire and piercing, **abilities** are the big ones (executing, cleaving, thunderstruck, spectral shot, retreating and more), and **sockets** hold gems.
 
-- **Abilities worth chasing:** Executing, Cleaving, Thunderstruck (melee); Spectral, Magical (ranged); Psychic (shield reflects projectiles); Durable.
-- **No gems, sigils or Apotheosis tables from bags:** since 0.11.0, bags give no gems, sigils, gem dust, salvage materials (mysterious scrap, timeworn fabric, luminous shards, arcane sands, echo shards, godforged pearls) and no Apotheosis or Apothic tables. Gear keeps the affixes, rarity and sockets it rolled.
-- **Vanilla enchanting** is how you improve gear now: from Tier 3, bags give books, lapis, bookshelves and enchanting tables, and experience when you open them (bottles o' enchanting no longer drop).
-- **More of Apotheosis** (gems, salvaging, reforging and the rest) is [planned, not built](planned.md).
+| Rarity | Stat (1/2/3/4) | Effect (1/2/3) | Ability (1/2) | Sockets (1/2/3/4) | Average in all | Salvages into |
+|---|---|---|---|---|---|---|
+| Common | 100/0/0/0 | none | none | none | 1.00 | Mysterious Scrap Metal |
+| Uncommon | 75/25/0/0 | 50/0/0 | none | 100/0/0/0 | 2.75 | Timeworn Fabric |
+| Rare | 25/70/5/0 | 75/25/0 | 50/0 | 50/50/0/0 | 5.05 | Luminous Crystal Shard |
+| Epic | 10/70/20/0 | 50/50/0 | 90/0 | 20/60/20/0 | 6.50 | Arcane Sands |
+| Legendary (yellow) | 0/50/40/10 | 25/75/0 | 90/10 | 0/50/40/10 | 8.05 | Echo Shard |
+| Mythic (red) | 0/0/50/50 | 0/75/25 | 75/25 | 0/0/50/50 | 10.50 | Godforged Pearl |
+
+- **Fewer stat affixes, more sockets, effects and abilities** than before 0.13.0. On average a piece now has 1.00 / 1.25 / 1.80 / 2.10 / 2.60 / 3.50 stat affixes from Common to Mythic (it was 1.25 / 2 / 2 / 3 / 4 / 4).
+- **Rare gear can get abilities.** Every ability that starts at Epic also has a Rare version with the lower half of Epic's numbers: executing 10–15% at Rare (Epic 10–20%), thunderstruck 3–4 damage (Epic 3–6), spectral shot 20–35% (Epic 20–50%). Retreating, magical, surefooted and unhurried start at Rare. Supermassive and steadfast are Mythic only.
+- **The item can limit the count.** A piece can't have the same affix twice, and each kind of item has only so many affixes of each kind: a shield or bow can't reach 4 stat affixes, and armour has few abilities. Then the piece gets fewer than the table (Mythic armour most often). Stat affixes and sockets come out as the table says.
+- **Durability:** every bag piece ignores part of its durability damage. The tooltip says **"This item ignores X% of durability damage."** Common 5–10%, Uncommon 10–15%, Rare 10–25%, Epic 25–55%, Legendary 35–65%, Mythic 45–75%. **1% of Mythic pieces are Unbreakable** instead.
+- **Reforging** on the Reforging Table rerolls a piece by the same table.
+- **Abilities worth chasing:** Executing, Cleaving, Thunderstruck (melee); Spectral, Magical (ranged); Psychic (shield reflects projectiles).
+
+**Gems, sigils, materials and workstations come from bags** (since 0.13.0; see [Loot bags](loot-bags.md#whats-inside)): gems to socket from Tier 2, sigils from Tier 2, rarity materials (luminous crystal shards, arcane sands, godforged pearls) from Tier 5, and each workstation from its tier: Salvaging Table and Gem Case from 2, Enchanting Table from 3 (the Enchanting Table of the Raven at 9–10), Gem Cutting Table from 4, Reforging Table from 5, Enchantment Library from 7 and Augmenting Table from 8. Enchanting supplies (lapis, bookshelves and the Apothic shelves) come from Tier 3, with no enchanted books.
+
+**What it costs** (Apotheosis's own prices): reforging needs experience level 2 for Common, 5 for Uncommon, 15 for Rare, 30 for Epic and Legendary and 50 for Mythic, and charges that level's worth of points (an Epic reforge about 106 points, a Mythic one about 282). Enchanting at level 30 costs 3 levels. Gem cutting costs gem dust and materials, no experience. **Augmenting needs level 225**, charged in full: far more than a normal campaign gives. Bags give experience when you open them and siege mobs drop three times their old experience (bosses five times), so by our estimate a team reaches level 30 around wave 3.
 
 ## Everything else
 
-**From bags:** only **four weapon kits** drop, each ready to use with its ammo, fuel or charge. Like gear, the strong ones are rarer above your bag's luck:
+**From bags:** only **four weapon kits** drop, each ready to use with its ammo, fuel or charge. The mix by tier, the same in every bag kind: Tier 5 only the revolver; Tier 6 revolver 60%, shield 40%; Tier 7 revolver 40%, shield 30%, chemical thrower 30%; Tiers 8–10 revolver 30%, shield 25%, chemical thrower 25%, railgun 20%.
 
 | Weapon | From | Comes with |
 |---|---|---|

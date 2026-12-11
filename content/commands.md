@@ -45,7 +45,8 @@
 | `/cs give weapon <name>`, `/cs give ammo <kind>` | A bag's weapon kit (`chemical_thrower`, `revolver` …) or one ammo roll's stack (`ethanol_barrel` …), exactly as a bag gives them; a wrong name lists the right ones |
 | `/gate give <small/big> <tier>`, `/gate open <small/big> <tier>`, `/gate close`, `/gate status` | Gate Pearls and test gates. A pearl opens on the block you click; `/gate open` still sends its waves from the spawn ring |
 | `/cs pause`, `/cs resume` | Pause the game: the clock, all countdowns and the day cycle stop, siege mobs freeze and can't be hurt, the crystal can't be hurt, projectiles in the air vanish, turrets stop. The sidebar shows PAUSED; it survives a restart |
-| `/kit …`, `/survival`, `/creative`, `/spectate`, `/heal` | Testing kits and game modes |
+| `/kit …`, `/survival`, `/creative`, `/spectate`, `/heal` | Testing kits and game modes. `/kit gear <rarity> loose` gives the nine gear pieces straight into your inventory instead of in a shulker box |
+| `/cs testbase`, `/cs testbase <name> [confirm]` | Test bases for mob tests (see [Test bases](#test-bases)) |
 
 **Spawning every mob type**, elites included (run where you stand, near the crystal):
 
@@ -62,3 +63,24 @@
 ```
 
 Replace the name with any mob from the [Mobs](mobs.md#every-mob) tables and the count with up to 30. There's no difficulty to pick: every mob has fixed stats, bosses included. The debug book (`/cs book`) gives clickable links for every mob at once. Bosses have no Elite form.
+
+## Test bases
+
+`/cs testbase` (operators, since 0.13.0) builds an obstacle course around the crystal to see how mobs handle each kind of obstacle. **Each side of a base has a different obstacle.** It's a testing tool only: nothing in it changes loot, mobs, waves or balance.
+
+- `/cs testbase` lists the bases. `/cs testbase <name>` says what it would place and how many solid blocks it would replace. `/cs testbase <name> confirm` places it.
+- It clears a 21×21 area, 6 high from the crystal's level, keeping the 5×5×3 crystal zone and every mob, player and item. Holes in the floor are filled with dirt.
+- Each side's obstacle fills a band 6–9 blocks out from the crystal, 11 wide: a wall sits on the band's inner edge, traps and moats fill the whole band. Walls are 3 high; moats, pits and floors are 4 wide.
+- The four corners are solid obsidian (4×4, 3 high), so every way in on foot crosses one side's band.
+- **Every block is one a loot bag can give**, or what one becomes: lava from a lava bucket, big dripleaf grown with bone meal from bag bones, an oak door crafted from bag oak logs. No water: bags don't give any.
+- `/cs areareset confirm` puts the ground back.
+
+| Base | North | East | South | West |
+|---|---|---|---|---|
+| `walls-low` | dirt wall | oak log wall | cobblestone wall | bricks wall |
+| `walls-high` | white concrete wall | deepslate wall | obsidian wall | glass wall |
+| `traps` | bamboo spikes, points up | cactus on sand, every other block | pointed dripstone, points up | cobweb, 2 high |
+| `moats` | lava moat, 2 deep | open pit, 3 deep | pit covered by big dripleaf | cobblestone wall with an oak door |
+| `floors` | magma floor | soul sand floor | nothing (to compare against) | ditch, 1 deep |
+
+All 20 obstacles are different. **First test runs** (wave 3, two runs each, no players): mobs met every side of both bases they were tried on. With `walls-low` the crystal lost about 40% less than with no base in one pair of runs (first hit at 40 s instead of 21 s) and about 10% less in another. On `traps`, spikes killed or stopped most of what walked onto them, upward dripstone on flat ground barely slowed mobs, and mobs cleared cobwebs and broke cactus. Two runs is a demonstration, not a balance number.

@@ -112,10 +112,10 @@ Your own traps never damage the crystal (see [Crystal](crystal.md)). SecurityCra
 
 ### Bamboo spikes
 
-**Bamboo spikes** are a trap supply in bags at every tier: 4–8 at Tiers 1–2, 5–10 at 3–4, 6–12 at 5–6, 7–14 at 7–8 and 8–16 at 9–10. **Poison and harming spikes no longer drop** (since 0.12.2); ones you already have still work.
+**Bamboo spikes** are a trap supply in bags at every tier, in three kinds since 0.13.0: plain, **poison** (from Tier 2) and **harming II** (from Tier 3), split evenly. Plain and poison spikes come 4–8 at Tiers 1–2, 5–10 at 3–4, 6–12 at 5–6, 7–14 at 7–8 and 8–16 at 9–10; harming spikes do about twice the damage and come in half the amount. (From 0.12.2 to 0.12.5 only plain spikes dropped.)
 
 - They **slow and hurt anything that walks on them, players too**, unless you sneak (or are in creative).
-- Tipped spikes (poison, harming) you still have **never run out**.
+- Tipped spikes (poison, harming) **never run out**.
 - **Undead siege mobs** (zombies, skeletons…) take Poison and Harming damage like living mobs, from spikes, potions or arrows. Other undead (and players) work as in vanilla.
 - **Measured** on a caged siege zombie: plain spikes about 5 damage per second, poison spikes 5 plus the poison, harming spikes about 10.
 - **Defusers** can remove them.
@@ -128,7 +128,7 @@ Your own traps never damage the crystal (see [Crystal](crystal.md)). SecurityCra
 |---|---|---|---|---|---|
 | Cannon (`supplementaries:cannon`; kit Tiers 3–7 with 16 cannonballs and 16 gunpowder) | Shoots anything: cannonballs, TNT, bombs, potions | Gunpowder (1 per power level per shot) | Shift-click or Maneuver to aim with a trajectory preview; fire with flint and steel, a gunpowder trail or redstone (2 s fuse, 3 s cooldown) | Cannonballs and TNT damage your base | Turn Table to sweep; clock for fixed fire |
 | Bomb / Blue Bomb (`bomb`, `bomb_blue`; ammo drops from Tier 4) | Contact blast, radius 2 / radius 3 + 5 fiery baby bombs | — | Throw, or fire from a cannon | Breaks only fragile blocks; blue bomb timing and dispenser use (unverified) | Into mobs held by soul sand |
-| Spring Launcher (`spring_launcher`; a small chance in every bag, every tier; Defusers take it apart) | Powered: flings entities on it; also relaunches anything falling 5+ blocks onto it | Redstone | On a choke point, triggered by plate or tripwire | Moves entities only | Launch into lava or dripstone |
+| Spring Launcher (`spring_launcher`; 2 at a time, 1% of a supplies roll at every tier since 0.13.0; Defusers take it apart) | Powered: flings entities on it; also relaunches anything falling 5+ blocks onto it | Redstone | On a choke point, triggered by plate or tripwire | Moves entities only | Launch into lava or dripstone |
 
 ## Cross-mod gotchas
 

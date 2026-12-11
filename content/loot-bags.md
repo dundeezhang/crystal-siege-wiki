@@ -15,46 +15,77 @@ Failing a night or wave voids its pot (Wave Bags and the pot's Goon Bags; after 
 
 ## Tiers
 
-Every bag has a **tier**, the number of your **level** (the next campaign wave): level 1 gives Tier 1 bags; after the first campaign wave, Chud Nights give Tier 2. A campaign wave's reward bags (Boss Bags, Wave Bags and the pot's Goon Bags) are that wave's tier (wave 1 = Tier 1), even when an operator starts another level's wave with `/wave`; bags that drop from kills during it use your level's tier. **Gear, weapons and supplies share one loot pool per tier**; a better kind or a higher tier only shifts the odds toward stronger entries. Each entry has a first tier (obsidian from Tier 5, the Railgun from 8) and a power; entries above the bag's luck (tier + 0 Goon, +1 Wave, +3 Elite or Boss) get 55% rarer per step. **Ammo and defense kits** follow a fixed table per tier instead (below), the same for every bag kind.
+Every bag has a **tier**, the number of your **level** (the next campaign wave): level 1 gives Tier 1 bags; after the first campaign wave, Chud Nights give Tier 2. A campaign wave's reward bags (Boss Bags, Wave Bags and the pot's Goon Bags) are that wave's tier (wave 1 = Tier 1), even when an operator starts another level's wave with `/wave`; bags that drop from kills during it use your level's tier. **Since 0.13.0 every part of a bag has a fixed table per tier**, exactly as the [loot sheet](#whats-inside) lists it. **One roll gives the same amount in every bag kind** (a Tier 1 Boss Bag's bread roll is the same 6–10 as a Goon Bag's); a better bag kind rolls more often and has better chances at the rare parts. Each item has a first tier (obsidian from Tier 5, the Railgun from 8), and the odds within a part shift toward stronger items as the tier goes up.
+
+**How a part rolls:** a part with a chance under 100% and several rolls checks its chance on each roll. A Wave Bag's bonus gems (10%, 2 rolls) give no bonus gem in 81% of bags, one in 18% and two in 1%.
 
 ## What's inside
 
-**Download every drop:** the loot sheet lists every item each bag kind can give at every tier, with its chance per bag opened: [CSV for server build 0.12.2](/downloads/crystalsiege-loot-0.12.2.csv) (opens in any spreadsheet app). The older sheets are still there for comparison: [0.11.0 spreadsheet (.xlsx)](/downloads/crystalsiege-loot-0.11.0.xlsx) and [CSV](/downloads/crystalsiege-loot-0.11.0.csv), which were right from 0.11.0 to 0.12.1. **Since 0.12.5 the 0.12.2 sheet is out of date in four places:** bags give deepslate where it lists deepslate bricks (same tiers and amounts), there's no sand on its own, cactus only drops at Tiers 1–2, and barrels of ethanol and biodiesel always hold 12,000 mB.
+**Download every drop:** the loot sheet lists every item each bag kind can give at every tier, with its chance per roll and per bag opened: [spreadsheet (.xlsx)](/downloads/crystalsiege-loot-0.13.1-plan.xlsx) or [CSV](/downloads/crystalsiege-loot-0.13.1-plan.csv) (opens in any spreadsheet app). It's named "0.13.1 plan" because it was written as a plan, but **since server build 0.13.0 the bags roll straight from it**, so its numbers are the game's. The older sheets are still there for comparison: [0.12.2 CSV](/downloads/crystalsiege-loot-0.12.2.csv) (right from 0.12.2 to 0.12.5, apart from 0.12.5's deepslate, sand, cactus and barrel changes) and the [0.11.0 spreadsheet (.xlsx)](/downloads/crystalsiege-loot-0.11.0.xlsx) and [CSV](/downloads/crystalsiege-loot-0.11.0.csv).
 
 | | Goon | Wave | Elite | Boss |
 |---|---|---|---|---|
-| Food | exactly 1 | 1 | 1 | 1 |
-| Supply rolls | 2 | 4 | 5 | 7 |
-| Amounts | ×1 | ×1.5 | ×2 | ×3 (all +6% per tier above 1) |
-| **Ammo rolls** (every tier) | 2 | 3 | 4 | 5 |
-| **Experience** when you open it (from Tier 3) | 10 | 25 | 50 | 100 (Tier 3 amounts; +10% of that per tier, so 17, 43 and 85 at Tier 10) |
-| Gear (vanilla weapons and armour) | 15%: 1 piece | 60%: 1 piece | 1 piece: **5% Mythic, 50% Legendary**, else up to Epic; 30% a 2nd piece | **1 Legendary**, **20% a Mythic**, + 1 piece up to Epic |
+| Food rolls | 1 | 2 | 2 | 3 |
+| Supply rolls | 1 | 3 | 6 | 12 |
+| **Block rolls** | 50%: 2 | 3 | **none** | 5 |
+| **Ammo rolls** | 2 | 3 | 4 | 5 |
+| **Gems** (from Tier 2) | 1 | 2 | 3 | 4 |
+| **Bonus gems** (from Tier 2, one purity tier better) | 1%, 1 roll | 10%, 2 rolls | 25%, 3 rolls | 50%, 4 rolls |
+| **Experience** when you open it (from Tier 3) | 30 | 75 | 150 | 300 (Tier 3 amounts; +10% of that per tier, so 51, 128 and 255 at Tier 10) |
+| Gear (vanilla weapons and armour; see [Gear](#gear-in-bags)) | 10%: 1 standard piece | 50%: 1 standard piece | 1 standard piece, 50% a premium piece | 1 premium piece and 1 Legendary or Mythic |
 | Weapon kit (from Tier 5) | 0.8% | 3.3% | 8% | 16% |
 | Defense kit | 10% | 25% | 50% | 90% |
-| **Enchanting** (from Tier 3) | 25% | 40% | 60% | 80% |
+| **Enchanting** (from Tier 3) | 10%, 2 rolls | 30%, 3 rolls | 50%, 4 rolls | 5 rolls |
+| **Each workstation** (from its tier, below) | 5% | 10% | 20% | 50% |
+| **Sigil** (from Tier 2) | 3% | 10% | 20% | 50% |
+| **Rarity materials** (from Tier 5) | 5%, 1 roll | 20%, 2 rolls | 50%, 3 rolls | 4 rolls |
 | Accessory (Artifacts, Relics; from Tier 3) | 2% | 8% | 25% | 50% |
 | **Egg** (Trader Egg or Keeper Egg, half and half, of the bag's tier; comes with a bed) | 2% | 5% | 20% | 50% |
 | **Fill Balls** (dirt, from Tier 2) | none | **8 in every bag** | none | **16 in every bag** |
 | **Blueprint** | 5% | 15% | 25% | 35% |
 | **Gate Pearl** (from Tier 2) | 3% | 8% | 15% | 20% |
-| Spring launchers (2) | 5% | 10% | 15% | 20% |
 | Waystone (from Tier 3) | 1% | 5% | 5% | 10% |
+
+A percentage with several rolls is checked on each roll (see [Tiers](#tiers)). **Elite Bags give at least as much as Wave Bags** in every part except blocks and Fill Balls, which Elite Bags don't give.
 
 **The Tier 10 Boss Bag** (from beating wave 10) holds only a written book: **"Thanks for playing"**. No gear, food, ammo or experience. `/bag odds boss 10` says so.
 
-**Food:** every bag has exactly one food: **bread** at Tiers 1–3, **cooked steak** at 4–6, **golden carrots** at 7–10. On top of that, **golden apples** are an extra chance from Tier 4 (better at higher tiers and in better bags), and **enchanted golden apples** a small extra chance from Tier 7.
+**Food:** each food roll gives **bread** at Tiers 1–3 (6–10 at Tier 1), **cooked steak** at 4–6, **golden carrots** at 7–10. On top of that, **golden apples** are an extra chance from Tier 4, one a roll (Goon and Wave 1 roll, Elite and Boss 2; better at higher tiers and in better bags), and **enchanted golden apples** a small extra chance from Tier 7.
 
-**Supplies** (each roll picks one):
+**Blocks** (each roll picks one; amounts +6% a tier): 32–64 cobblestone; 16–32 dirt, oak logs or glass; 24–48 **bricks** (the red ones), **white concrete** or **deepslate**; 4–8 obsidian at every tier. Glass is 5% of every block roll; the rest by tier (% of a block roll):
 
-- **Building:** cobblestone, oak logs, glass, dirt (Tiers 1–4 only), **bricks** (the red ones) from Tier 2, **white concrete** from Tier 3, **deepslate** from Tier 4 (deepslate bricks before 0.12.5), obsidian from Tier 5. Stone bricks and sand on its own no longer drop.
-- **Metals:** iron, coal and redstone dust; gold and nether quartz from Tier 2, diamonds from Tier 3. No modded ingots or parts (see the list below).
-- **Mob drops:** string, bones, leather and slimeballs; ender pearls and blaze rods from Tier 3.
-- **Traps:** bamboo spikes, pointed dripstone, cactus (with sand to place it on; Tiers 1–2 only), big dripleaf (Tiers 1–3 only), and from Tier 2 cobwebs, magma, soul sand and lava buckets. **Bamboo spikes** come 4–8 at Tiers 1–2, 5–10 at 3–4, 6–12 at 5–6, 7–14 at 7–8 and 8–16 at 9–10, the same in every bag kind.
-- No farming: seeds and animals are gone. No amethyst shards.
+| Tier | Dirt | Oak log | Cobblestone | Bricks | Concrete | Deepslate | Obsidian |
+|---|---|---|---|---|---|---|---|
+| 1 | 30 | 40 | 25 | | | | |
+| 2 | 20 | 40 | 30 | 5 | | | |
+| 3 | | 20 | 50 | 20 | 5 | | |
+| 4 | | 20 | 20 | 30 | 20 | 5 | |
+| 5 | | 15 | 15 | 20 | 30 | 10 | 5 |
+| 6 | | 10 | 10 | 10 | 30 | 25 | 10 |
+| 7 | | 5 | 10 | | 30 | 35 | 15 |
+| 8 | | 5 | 5 | | 25 | 40 | 20 |
+| 9 | | 5 | 5 | | 10 | 50 | 25 |
+| 10 | | | | | | 65 | 30 |
 
-**Enchanting** (its own part of the bag from Tier 3; one roll, amounts grow with the bag kind like supplies): books, lapis, bookshelves or an enchanting table. **Bottles o' enchanting are gone:** Tier 3+ bags give you **experience** straight away when you open them instead (chat shows "+N experience"). No Iron's Spells items.
+**Supplies** (each roll picks one; no building blocks since 0.13.0):
 
-**No longer in bags at any tier:** oak planks, ladders, chests, torches, oak fences and doors, iron bars and doors, blocks of iron; copper, aluminium, silver, nickel, steel, constantan, electrum and netherite ingots; coal coke, hemp fiber, treated wood, wire coils, mechanical components; lead, rope, flax, feathers, spider eyes, ink sacs, glowstone dust, blaze powder, phantom membranes, ghast tears; pistons, sticky pistons, repeaters, tripwire hooks, hoppers, dispensers, observers, campfires, water buckets; furnaces, stonecutters, grindstones, smithing tables, anvils, crafting tables; every Traveler's Backpack item and upgrade; every Apotheosis item and table (gems, sigils, gem dust, salvage materials) and the enchantment library. Modded gear (Cataclysm, Born in Chaos) no longer drops either. Since 0.12.2 also gone: stone bricks, amethyst shards, bottles o' enchanting, graphite electrodes, and poison and harming spikes; since 0.12.5, deepslate bricks (deepslate replaces them) and sand on its own.
+- **Metals:** iron, coal and redstone dust; gold and nether quartz from Tier 2, diamonds from Tier 3, **amethyst shards** from Tier 5 (2% of a roll), netherite scrap from Tier 6, a smithing template now and then from Tier 7. No modded ingots or parts (see the list below).
+- **Mob drops:** string, bones, leather and slimeballs; ender pearls and blaze rods from Tier 3, a few shulker shells from Tier 8.
+- **Traps:** pointed dripstone, cactus (with sand to place it on; Tiers 1–2 only), big dripleaf (Tiers 1–3 only), lava buckets from Tier 2, magma and soul sand at Tiers 2–5, cobwebs from Tier 4, and the **spring launcher** (2 of them, 1% of a roll at every tier).
+- **Bamboo spikes** in three kinds: plain, **poison** from Tier 2 and **harming II** from Tier 3, split evenly. Plain and poison come 4–8 at Tiers 1–2, 5–10 at 3–4, 6–12 at 5–6, 7–14 at 7–8 and 8–16 at 9–10; harming spikes half that.
+- No farming: seeds and animals are gone.
+
+**Enchanting** (its own part of the bag from Tier 3; the same amount per roll in every bag kind): lapis and bookshelves, and from Tier 4 the Apothic shelves by tier: hellshelves and seashelves, then deepshelves and sculkshelves, then endshelves. The **glowing and blazing hellshelf** and the **crystalline and heart-forged seashelf** drop at Tiers 4–8. Eight specials are 1% of a roll each at Tiers 5–10: the geode-encased bookshelf of stability, deepshelf of arcane treasures, seashelf of aquatic filtration, hellshelf of sight, hellshelf of masterful sight, tome of superior scrapping, tome of extraction and prismatic cobweb. **No enchanted books** since 0.13.0. **Bottles o' enchanting are gone:** Tier 3+ bags give you **experience** straight away when you open them instead (chat shows "+N experience"). No Iron's Spells items.
+
+**Workstations:** each one has its own chance in every bag from its tier (the table above), so one bag can hold several: **Salvaging Table** and **Gem Case** from Tier 2, the **Enchanting Table** from Tier 3 (at Tiers 9–10 the **Enchanting Table of the Raven** instead), **Gem Cutting Table** from Tier 4, **Reforging Table** from Tier 5, **Enchantment Library** from Tier 7 and **Augmenting Table** from Tier 8.
+
+**Gems** (from Tier 2) are Apotheosis gems you can socket into gear. Their purity follows the tier: a gem at Tier 2 is 55% Cracked, 41% Chipped and 4% Flawed; at Tier 5, 2% Cracked, 25% Chipped, 56% Flawed, 16% Normal and 1% Flawless; at Tiers 9–10, 10% Flawed, 33% Normal, 47% Flawless and 10% Perfect. A **bonus gem** is one tier better (at Tiers 9–10 half Flawless, half Perfect). The type is picked evenly from the types that exist at that purity (21 types, fewer at the low purities). **A Flawless gem from a bag has a yellow name, a Perfect one a red name.** Gems are never announced in chat.
+
+**Sigils** (from Tier 2, one at a time): socketing and withdrawal from Tier 2, rebirth from Tier 5, enhancement and malice from Tier 8, supremacy at Tiers 9–10. There is no sigil of unnaming.
+
+**Rarity materials** (from Tier 5): luminous crystal shards (2–4), arcane sands (1–2) and godforged pearls (1). Shards are 80% of a roll at Tier 5 and 10% at Tier 10; sands and pearls get more common as the tier goes up.
+
+**No longer in bags at any tier:** oak planks, ladders, chests, torches, oak fences and doors, iron bars and doors, blocks of iron; copper, aluminium, silver, nickel, steel, constantan, electrum and netherite ingots; coal coke, hemp fiber, treated wood, wire coils, mechanical components; lead, rope, flax, feathers, spider eyes, ink sacs, glowstone dust, blaze powder, phantom membranes, ghast tears; pistons, sticky pistons, repeaters, tripwire hooks, hoppers, dispensers, observers, campfires, water buckets; furnaces, stonecutters, grindstones, smithing tables, anvils, crafting tables; every Traveler's Backpack item and upgrade; gem dust, mysterious scrap metal, timeworn fabric and echo shards; enchanted books (since 0.13.0). Modded gear (Cataclysm, Born in Chaos) no longer drops either. Since 0.12.2 also gone: stone bricks, bottles o' enchanting and graphite electrodes; since 0.12.5, deepslate bricks (deepslate replaces them) and sand on its own.
 
 **Ammo** is its own part of every bag: 2 rolls in a Goon Bag, 3 in a Wave Bag, 4 in an Elite Bag, 5 in a Boss Bag. Each roll is one stack, picked by the bag's tier (same odds for every bag kind; the stack size doesn't grow with the bag kind, better bags just roll more often):
 
@@ -114,7 +145,7 @@ Graphite electrodes no longer drop (netherite rods replace them). Fireworks, fir
 
 **IE turrets need a redstone signal** to fire, and their kits don't include a lever: put a lever (cobblestone + stick), a redstone torch or a block of redstone next to the turret. The bag reminds you in chat when one drops.
 
-The Cactus, Bamboo spikes, Poison spikes and Harming spikes kits are gone: bamboo spikes, cactus and big dripleaf are trap supplies now, and poison and harming spikes no longer drop. The Dispenser trap, Disposable turret, TNT trap, Slowing floor, Bombs, Blue bombs, Lava trap, Turret pair and Cannon battery kits went in 0.11.0.
+The Cactus, Bamboo spikes, Poison spikes and Harming spikes kits are gone: bamboo spikes (plain, poison and harming), cactus and big dripleaf are trap supplies now. The Dispenser trap, Disposable turret, TNT trap, Slowing floor, Bombs, Blue bombs, Lava trap, Turret pair and Cannon battery kits went in 0.11.0.
 
 Turrets and the generator are explained in [Turrets](defenses.md#turrets), spikes and traps in [Defenses](defenses.md#bamboo-spikes). The chat explains the setup when you get one.
 
@@ -142,16 +173,16 @@ The **Outpost, Bastion and Keep** are gone: those blueprints, and old **Thick Wa
 
 | Level | Oak | Cobblestone | Bricks | Concrete | Deepslate | Obsidian |
 |---|---|---|---|---|---|---|
-| 1 | 60 | 40 | | | | |
-| 2 | 45 | 40 | 15 | | | |
-| 3 | 30 | 35 | 25 | 10 | | |
-| 4 | 18 | 30 | 27 | 17 | 8 | |
-| 5 | 5 | 22 | 28 | 24 | 15 | 6 |
+| 1 | 59 | 41 | | | | |
+| 2 | 44 | 41 | 15 | | | |
+| 3 | 31 | 35 | 24 | 10 | | |
+| 4 | 18 | 30 | 28 | 16 | 8 | |
+| 5 | 5 | 22 | 29 | 23 | 15 | 6 |
 | 6 | | 14 | 26 | 28 | 22 | 10 |
 | 7 | | 5 | 22 | 30 | 29 | 14 |
-| 8 | | | 14 | 30 | 38 | 18 |
-| 9 | | | 5 | 28 | 43 | 24 |
-| 10 | | | | 25 | 45 | 30 |
+| 8 | | | 14 | 30 | 39 | 17 |
+| 9 | | | 5 | 29 | 43 | 23 |
+| 10 | | | | 24 | 46 | 30 |
 
 A bag holds a blueprint 5% (Goon), 15% (Wave), 25% (Elite) or 35% (Boss) of the time.
 
@@ -179,42 +210,37 @@ A **Gate Pearl** is a low-risk way to **test your defenses by day**. **Right-cli
 - **How risky:** a few simple Walls keep crystal damage near zero; with no defense at all it's usually small, but an unlucky pearl can hurt the crystal badly, so build something first.
 - Old pearls rename themselves: Minor becomes Small, Major and Grand become Big.
 
-**How often:** a bag holds a pearl 3% (Goon), 8% (Wave), 15% (Elite) or 20% (Boss) of the time. Big pearls are rarer at low luck (luck = bag tier, +1 Wave, +3 Elite or Boss): a Big pearl is 4.4% of pearls at luck 1, 9.2% at 2, 18.4% at 3 and 33.3% from 4 (so an Elite or Boss Bag pearl is a Big one a third of the time).
+**How often:** a bag holds a pearl 3% (Goon), 8% (Wave), 15% (Elite) or 20% (Boss) of the time. **A Big pearl is 30% of pearls** in every bag from Tier 4, and in Elite and Boss Bags from Tier 2. Lower down it's rarer: a Goon Bag pearl is Big 10% of the time at Tier 2 and 20% at Tier 3, a Wave Bag pearl 20% at Tier 2.
 
-## Gear rarity in Goon and Wave Bags
+## Gear in bags
 
-Wave Bags (gear 60% of the time) by tier; Goon Bags roll like a Wave Bag one tier lower, with half the Mythic chance:
+Since 0.13.0 a bag's gear comes in three kinds of piece, each with **the same rarity odds at every tier**:
 
-| Bag tier | Common | Uncommon | Rare | Epic | Legendary | Mythic |
-|---|---|---|---|---|---|---|
-| 1 | 35.9% | 50.1% | 13.2% | 0.7% | 0.0% | 0.1% |
-| 2 | 20.9% | 52.1% | 24.6% | 2.2% | 0.0% | 0.2% |
-| 3 | 10.1% | 45.2% | 38.3% | 6.1% | 0.1% | 0.2% |
-| 4 | 4.0% | 32.3% | 49.1% | 14.1% | 0.3% | 0.3% |
-| 5 | 1.3% | 19.1% | 51.8% | 26.6% | 0.9% | 0.3% |
-| 6 | 0.4% | 9.3% | 45.5% | 41.9% | 2.5% | 0.4% |
-| 7 | 0.1% | 3.9% | 33.8% | 55.7% | 6.1% | 0.5% |
-| 8 | 0.0% | 1.4% | 21.6% | 63.9% | 12.5% | 0.6% |
-| 9 | 0.0% | 0.4% | 12.1% | 64.2% | 22.5% | 0.8% |
-| 10 | 0.0% | 0.1% | 6.0% | 57.0% | 35.7% | 1.1% |
+| Piece | Common | Uncommon | Rare | Epic | Legendary | Mythic | In |
+|---|---|---|---|---|---|---|---|
+| **Standard** | 50% | 30% | 15% | 4% | 0.9% | 0.1% | Goon 10%, Wave 50%, Elite always |
+| **Premium** | | | 30% | 40% | 25% | 5% | Elite 50%, Boss always |
+| **Legendary** | | | | | 80% | 20% | Boss always |
 
-**Gear strength follows the tier:** base material (chainmail at Tier 1, iron 2–3, diamond 4–6, netherite 7–10; Common one step lower, Mythic one higher) and affix roll strength (Tier 1 rolls low, Tier 10 near the top; Legendary rolls a bit higher and Mythic much higher). A Tier 1 Mythic carries you through the early levels and is outclassed later; a Tier 9 Mythic still holds up in wave 10. Legendary and Mythic pulls are announced to everyone.
+So most of your Rare and better gear comes from Elite and Boss Bags: every won campaign wave gives each player a Boss Bag with a Legendary or Mythic piece and a premium one.
+
+**Gear strength follows the tier:** base material (chainmail at Tier 1, iron 2–3, diamond 4–6, netherite 7–10; Common one step lower, Mythic one higher) and affix roll strength (Tier 1 rolls low, Tier 10 near the top; Legendary rolls a bit higher and Mythic much higher). A Tier 1 Mythic carries you through the early levels and is outclassed later; a Tier 9 Mythic still holds up in wave 10. How many affixes and sockets each rarity gets is on [Weapons](weapons.md#apotheosis-main-late-game-power). Legendary and Mythic pulls are announced to everyone.
 
 `/bag odds <kind> [tier]` shows these numbers in game.
 
 ## Team Emeralds and Traders
 
 - **Team Emeralds** are shared by everyone (sidebar). Earned: surviving a Chud Night (10 + 4 × level, doubled on a blood moon), winning a campaign wave (40 + 40 × wave), killing a Merchant (a fixed 10 + 4 × level). Any emerald that lands in your inventory (an emerald block counts 9) is removed and added to the balance 1:1.
-- **Trader Eggs** have a tier (since 0.12.4): the tier of the bag they came from, in the egg's name ("Tier 3 trader egg"). An older egg without a tier takes the current bag tier when you place it. Right-click a block to place a trader, named for its tier ("T3 trader: Rook", above its head and as its menu title), with **4 to 8 trades from its tier**. Its trades never change. Trades cost Team Emeralds; every purchase is announced ("X exchanged 12 Team Emeralds for 12× Iron Ingot"). Your balance is on the emerald button at the bottom of the trader menu (point at it). Stock refills every morning after a Chud Night (survived or failed) and after every campaign wave you win.
+- **Trader Eggs** have a tier (since 0.12.4): the tier of the bag they came from, in the egg's name ("Tier 3 Trader Egg"). An older egg without a tier takes the current bag tier when you place it. Right-click a block to place a trader, named for its tier ("T3 trader: Rook", above its head and as its menu title), with **4 to 8 trades from its tier**. Its trades never change. Trades cost Team Emeralds; every purchase is announced ("X exchanged 12 Team Emeralds for 12× Iron Ingot"). Your balance is on the emerald button at the bottom of the trader menu (point at it). Stock refills every morning after a Chud Night (survived or failed) and after every campaign wave you win.
 - **Beds:** every Trader and Keeper Egg comes with a **bed** of a random colour. A trader claims the **nearest free bed within 8 blocks** and stays within **4 blocks** of it. It sometimes tries to slip away, but never strays far from its bed. It **sleeps during Chud Nights and campaign waves**, and wakes for 10 s if a mob hits it. Breaking its bed frees it. **A trader without a bed** (since 0.12.5) wanders like a normal villager: nothing walks it back, it opens wooden doors and it can walk into danger. Give it a bed to keep it close.
 - Traders get a **random name** and wander like villagers near their bed. They can't be picked up. **They can be killed:** by mobs (siege mobs turn on them when close, like they do on players, Hunters go after them within 32 blocks, and **Vexes hunt them through walls**) and, since 0.12.4, by players, traps (cactus, spikes) and explosions, yours included. Falling, suffocating, crowding, drowning and freezing can't hurt them. Turrets never aim at them, but a turret shot can hit one that stands in the way, and an IE turret with **Neutrals** turned on shoots them.
 - **Keeper Eggs** place a **Crystal Keeper**, who sells crystal max HP at its own tier and the crystal's self-defense blast; every keeper has its own prices (see [Crystal](crystal.md#crystal-keeper)).
 
-**What a trader sells** (since 0.12.4):
+**What a trader sells** (since 0.12.4; the goods follow the 0.13.0 loot):
 
-- **Trade 1** is always a building block and **trade 2** always ammo, both of the trader's tier.
-- **The other 2 to 6** are different goods that loot bags of that tier can give: metals, traps, mob drops, defense kits, enchanting, Blueprints, golden and enchanted golden apples, Gate Pearls, travel items and weapon kits. Each is picked about as often as bags of that tier give it, so metals and traps are common and weapons rare.
-- **Never sold:** gear and accessories, Trader and Keeper Eggs, gems, plain food, experience, Fill Balls, rarity materials and loot bags.
+- **Trade 1** is always a building block (from the blocks part of the bags) and **trade 2** always ammo, both of the trader's tier.
+- **The other 2 to 6** are different goods that loot bags of that tier can give: metals, traps, mob drops, defense kits, enchanting (including the new shelves), **workstations** (the enchanting table of the Raven too), **sigils**, Blueprints, golden and enchanted golden apples, Gate Pearls, travel items and weapon kits. Each is picked about as often as bags of that tier give it, so metals and traps are common and weapons rare.
+- **Never sold:** gear and accessories, Trader and Keeper Eggs, gems, rarity materials, books, plain food, experience, Fill Balls and loot bags.
 - **One purchase** is what one roll in a bag gives. Weapon and defense kits come complete (the Cannon kit: a cannon, 16 cannonballs and 16 gunpowder), and barrels come with their fluid.
 - **Price** depends on the kind of good, how rare it is (rarer costs more, up to 4×), the tier (+15% per tier above 1) and the trader (±20% each).
 - **Stock:** 6 of a building block, 4 of ammo; anything else 4 if it costs up to 8, 3 up to 20, 2 up to 50 and 1 above that.
@@ -222,6 +248,8 @@ Wave Bags (gear 60% of the time) by tier; Goon Bags roll like a Wave Bag one tie
 
 | Example prices (Team Emeralds, before a trader's ±20%) | |
 |---|---|
-| Tier 1 | 48 cobblestone 2, 12 iron 5, Potato cannon kit 40 |
-| Tier 5 | Cannon kit or Gun turret kit 64, a golden apple 24, a revolver 112, Blueprints 15 (oak Wall) to 86 (obsidian Big Wall) |
-| Tier 10 | Gun turret kit 79, Chemical turret kit 121, railgun 190, an enchanted golden apple 188 |
+| Tier 1 | 48 cobblestone 3, Potato cannon kit 40 |
+| Tier 5 | a sigil of socketing 14, a reforging table 16, a revolver 112 |
+| Tier 10 | 56 deepslate 5, the enchanting table of the Raven 23, a railgun 184, an enchanted golden apple 188 |
+
+Deepslate Blueprints are priced for deepslate's strength.

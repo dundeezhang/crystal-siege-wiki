@@ -5,7 +5,7 @@ What a team of four should have before each campaign wave: crystal HP, gear, def
 ## How to read this
 
 - **Team** means 4 players. With fewer players the waves stay the same size, so each of you needs to bring more.
-- **Gear** is what the Wave Bags of that tier give out. You don't need every piece to be that good, but most of the team should be close.
+- **Gear:** the material follows the tier. Since 0.13.0 Wave Bag gear has the same rarity odds at every tier (mostly Common and Uncommon), so your best pieces come from **Boss Bags**: every won wave gives each player one with a Legendary or Mythic piece and a Rare-to-Mythic one. Elite Bags add a piece each, often Epic or better. You don't need every piece to be that good, but most of the team should be close.
 - **Crystal HP** is the max HP we suggest before the wave. The sidebar shows it, and you can raise it at the Crystal Keeper.
 - **Kits** are the defense kits a team usually has rolled by then. Most kits get used up during Chud Nights, so keep some in reserve for the wave.
 - **Blueprints** are the prebuilt walls from bags (counts are rough: about how many a team has collected by then). Better materials take longer for diggers to break and survive more blasts; oak is the weakest.
@@ -29,7 +29,7 @@ Boss: the Siege Ram.
 
 - **Threats:** miners, tunnelers that come up from below, builders that pillar up walls and bridge gaps, riggers that put ladders on your walls and then hit the crystal with their swords, aquifers that put out fire and lava, and the Siege Ram. A Merchant drains your Team Emeralds.
 - **Crystal HP:** about 700.
-- **Gear:** iron sword, chainmail to iron armour, mostly Uncommon with a quarter Rare.
+- **Gear:** iron sword, chainmail to iron armour, mostly Common and Uncommon from Wave Bags, plus wave 1's Boss Bag: a Legendary or Mythic piece and a Rare-or-better one each.
 - **Kits by now:** more Potato cannons, plus bamboo spikes and cactus from trap supplies.
 - **Blueprints:** about 12: 6 oak, 5 cobblestone, 1 brick. Put the cobblestone ones where the Ram comes.
 - **Plan:** don't trust a single wall. The Ram smashes straight through it, and miners and tunnelers get through or under it. Put walls a few blocks out so mobs stop at them while you hit them. Kill the Merchant fast. Focus the Ram when it shows up at 70 s.
@@ -40,7 +40,7 @@ Boss: Krampus.
 
 - **Threats:** savagers that leap at players and traders within 32 blocks before they go for the crystal (since 0.12.3; before, this wave had dread hounds in their place), endermen and alchemists, defusers that disarm traps and spikes, phantoms, tunnelers, Door Knights that soak half the damage aimed at mobs near them.
 - **Crystal HP:** about 1,000.
-- **Gear:** iron, now 40% Rare with a few Epic pieces. Shields help against the savagers.
+- **Gear:** iron, with two Boss Bags each by now (two Legendary or Mythic pieces). Shields help against the savagers. Bags and kills should have taken you to about experience level 30 by this wave (our estimate): enough for Epic reforging and a full enchanting table.
 - **Kits by now:** your Potato cannons, possibly a Crossbow turret or a cannon (from Tier 3). Spikes from trap supplies, and any cactus left from Tiers 1–2 (it no longer drops from Tier 3).
 - **Blueprints:** about 22: 9 oak, 8 cobblestone, 4 brick, 1 concrete.
 - **Plan:** defusers walk up to your traps and take them apart, so kill them on the way in and lean on swords and turrets. Kill the Door Knights first or every other mob takes half damage. Stick together when the savagers arrive.
@@ -51,7 +51,7 @@ Boss: the Invoker.
 
 - **Threats:** a **Jammer** (your machines cut out about a quarter of the time while it lives), miners, snipers, vindicators, demomen that blast walls, savagers, vexes that go for your traders, the first Wall Wrecker. The Invoker is immune to magic and blocks projectiles while it is shielded.
 - **Crystal HP:** about 1,400.
-- **Gear:** diamond starts here. Half your gear is Rare, 14% Epic.
+- **Gear:** diamond starts here. Three Boss Bags each by now, so three Legendary or Mythic pieces.
 - **Kits by now:** plenty of spikes, your Potato cannons, a Crossbow turret or two and maybe a cannon.
 - **Blueprints:** about 36: 11 oak, 12 cobblestone, 8 brick, 3–4 concrete, maybe a deepslate one.
 - **Plan:** kill the Jammer at 10 s and your machines stay on. Use deepslate for walls that face demomen: each block of it survives a blast 75% of the time (concrete 50%). Bring melee or explosives for the Invoker.
@@ -62,7 +62,7 @@ Boss: the Netherite Monstrosity.
 
 - **Threats:** ghasts whose fireballs blow holes in walls, blazes, siamese skeletons that split into two halves that keep coming, engineers, illusioners that blind you, shulkers, a Wall Wrecker. A big group of zombies comes at 90 s.
 - **Crystal HP:** about 1,900.
-- **Gear:** diamond, about half Rare and a quarter Epic, the first Legendaries.
+- **Gear:** diamond, with four Legendary or Mythic pieces each from Boss Bags.
 - **Kits by now:** a few Crossbow turrets and cannons. Gun turrets and the Revolver start at Tier 5, so your first Gun turret is possible (it needs a redstone signal: bring a lever).
 - **Blueprints:** brick and concrete are common now, with some deepslate and your first obsidian (from level 5).
 - **Plan:** this wave has the most mobs before wave 10. Shoot the ghasts down early. Leave the Monstrosity's flame ring before it slams, then punish the recovery.
@@ -73,7 +73,7 @@ Boss: Lord Pumpkinhead, in three stages.
 
 - **Threats:** dread hounds (fast, 40 HP), a Jammer, ropers that rope your walls and climb them, persecutors, archivists, vindicators, ghasts, Door Knights, Merchants.
 - **Crystal HP:** about 2,650.
-- **Gear:** diamond with 40% Epic, a few Legendary.
+- **Gear:** diamond, five Legendary or Mythic pieces each, plus what Elite Bags gave.
 - **Kits by now:** 4 or more turrets are realistic: Crossbow turrets, cannons and Gun turrets (from Tier 5).
 - **Plan:** Lord Pumpkinhead has more HP than any wave-5 group, and he can jump a wall. Kill the horse, then the lord, then the head. Kill the Jammer early again.
 
@@ -83,7 +83,7 @@ Boss: Ignis.
 
 - **Threats:** wither skeletons (as fast as vindicators since 0.12.3), inquisitors, Wall Wreckers, firecallers, blazes, railgunners, demomen. Fire everywhere.
 - **Crystal HP:** about 3,700.
-- **Gear:** netherite starts here. More than half your gear is Epic, 6% Legendary. Fire resistance helps.
+- **Gear:** netherite starts here, though your best pieces may still be earlier tiers' Legendaries until new ones drop. Fire resistance helps.
 - **Kits by now:** your first Chemical turret is possible.
 - **Blueprints:** deepslate walls are stronger than concrete ones (concrete got softer in 0.11.0). That matters against the demomen.
 - **Plan:** this wave has the most brute HP so far. Walls slow it, but the Wall Wreckers, inquisitors and blasts will open them. Ignis has three phases and can break through a wall. Watch the shield.
@@ -94,7 +94,7 @@ Boss: the Harbinger, which flies. **Untested in real play; very dangerous to the
 
 - **Threats:** **two Jammers** (machines off about 40% of the time until both die), engineers, Wall Wreckers, inquisitors, railgunners, phantom creepers (hitting one splits it into two creepers), bulwarks, vexes, persecutors, ghasts.
 - **Crystal HP:** about 5,100.
-- **Gear:** netherite, about two thirds Epic and 12% Legendary. Bows or guns for the Harbinger.
+- **Gear:** netherite, seven Boss Bags each by now. Bows or guns for the Harbinger.
 - **Plan:** hunt both Jammers. The Harbinger flies, so walls don't stop it: in test runs it did almost all of the crystal's damage. Bring ranged weapons, stand under cover from its missiles, and put the whole team on it as soon as it arrives.
 
 ## Wave 9: Curse of the Deep
@@ -103,7 +103,7 @@ Boss: Maledictus, which leaps. **Untested in real play; very dangerous to the cr
 
 - **Threats:** Jammers, a big siamese horde (each one leaves two halves), dread hounds, defusers, medics that heal mobs, illusioners, Wall Wreckers, phantoms, ghasts.
 - **Crystal HP:** about 7,200.
-- **Gear:** netherite, two thirds Epic and a fifth Legendary.
+- **Gear:** netherite, eight Boss Bags each by now.
 - **Plan:** kill the Jammers early, and kill defusers before they reach your traps. Kill medics before you work on the big mobs. Maledictus leaps over walls to the crystal, so meet it there and spread out for the leap.
 
 ## Wave 10: The Dead King
@@ -112,5 +112,5 @@ Boss: the Dead King, who flies in phase two. **Untested in real play; very dange
 
 - **Threats:** everything: Jammers, Wall Wreckers, phantom creepers, dread hounds, ropers, persecutors, railgunners, shulkers, bulwarks, wither skeletons, a husk and koboleton horde.
 - **Crystal HP:** 10,000.
-- **Gear:** netherite, more Legendary than Rare (36% Legendary, 57% Epic).
+- **Gear:** netherite, nine Boss Bags each: a Legendary or Mythic piece in most slots.
 - **Plan:** this wave has about twice the HP of wave 9, so it is the longest fight. Use every turret you have, the best walls you have, and stockpile kits during the nights before. Walls won't stop the Dead King once he flies, so keep ranged weapons ready for phase two.
