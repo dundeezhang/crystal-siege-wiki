@@ -16,11 +16,11 @@ One handcrafted wave per level, each ending with a boss. A wave starts from the 
 
 | # | Wave | Boss | Enemies | Mobs in the wave |
 |---|---|---|---|---|
-| 1 | First Contact | Sir Pumpkinhead (164 HP, teleports) | 74 | Zombies, skeletons, spiders, a maggot swarm, miners, creepers, witches, snipers |
-| 2 | Diggers and Rams | The Siege Ram (338 HP ravager that wrecks walls) | 138 | Zombies, maggots, miners, tunnelers, creepers, builders that pillar and bridge, aquifers, riggers, snipers, a Merchant |
+| 1 | First Contact | Sir Pumpkinhead (164 HP, teleports) | 74 | Zombies, skeletons, spiders, a maggot swarm, Diggers, creepers, witches, snipers |
+| 2 | Diggers and Rams | The Siege Ram (338 HP ravager that wrecks walls) | 138 | Zombies, maggots, Diggers, tunnelers, creepers, Lumberjacks that pillar and bridge, aquifers, riggers, snipers, a Merchant |
 | 3 | Frost and Fang | Krampus (306 HP) | 144 | Hunters (savagers, endermen, alchemists), zombies, skeletons, spiders, koboletons, phantoms, tunnelers, creepers, Door Knight taunters, defusers |
-| 4 | Iron Tide | The Invoker (331 HP, magic-immune, projectile shield) | 135 | The first **Jammer** and **Wall Wrecker**, demomen, vindicators, savagers, vexes, medics, witches, miners, creepers, zombies, snipers |
-| 5 | The Monstrosity | Netherite Monstrosity (855 HP, fair telegraphed slam) | 209 | Ghasts, siamese, engineers, illusioners, blazes, shulkers, a Wall Wrecker, miners, creepers, koboletons, zombies, witches, aquifers |
+| 4 | Iron Tide | The Invoker (331 HP, magic-immune, projectile shield) | 135 | The first **Jammer** and **Wall Wrecker**, demomen, vindicators, savagers, vexes, medics, witches, Diggers, creepers, zombies, snipers |
+| 5 | The Monstrosity | Netherite Monstrosity (855 HP, fair telegraphed slam) | 209 | Ghasts, siamese, engineers, illusioners, blazes, shulkers, a Wall Wrecker, Diggers, creepers, koboletons, zombies, witches, aquifers |
 | 6 | Harvest of Heads | Lord Pumpkinhead (1,016 HP; horse, lord, head) | 165 | **Dread hounds, jammed machines** (a Jammer), ropers, persecutors, archivists, cave spiders, vindicators, ghasts, Door Knights, creepers, zombies, skeletons, snipers, Merchants |
 | 7 | Ignition | Ignis (731 HP, fire phases) | 130 | Husks, wither skeletons, inquisitors, Wall Wreckers, demomen, firecallers, blazes, railgunners, provokers, aquifers, endermen, koboletons |
 | 8 | Steel Rain | The Harbinger (673 HP, flies, missiles and lasers) | 189 | Jammers, Wall Wreckers, phantom creepers, inquisitors, engineers, railgunners, bulwarks, provokers, vexes, persecutors, ghasts, wither skeletons, husks, strays |

@@ -53,16 +53,16 @@
 ```
 /cs spawn zombie 1                /cs spawn zombie 1 elite
 /cs spawn skeleton 1              /cs spawn skeleton 1 elite
-/cs spawn miner 1                 /cs spawn wall_wrecker 1 elite
+/cs spawn digger 1                /cs spawn wall_wrecker 1 elite
 /cs spawn creeper 1               /cs spawn ghast 1 elite
-/cs spawn builder 1               /cs spawn vindicator 1 elite
+/cs spawn lumberjack 1            /cs spawn vindicator 1 elite
 /cs spawn witch 1                 /cs spawn door_knight 1 elite
 /cs spawn enderman 1              /cs spawn phantom 1 elite
 /cs spawn sniper 1                /cs spawn jammer 1 elite
 /cs spawn dead_king 1
 ```
 
-Replace the name with any mob from the [Mobs](mobs.md#every-mob) tables and the count with up to 30. There's no difficulty to pick: every mob has fixed stats, bosses included. The debug book (`/cs book`) gives clickable links for every mob at once. Bosses have no Elite form.
+Replace the name with any mob from the [Mobs](mobs.md#every-mob) tables and the count with up to 30. Since 0.13.2 the Digger and the Lumberjack spawn as `digger` and `lumberjack`; their old names `miner` and `builder` still work. There's no difficulty to pick: every mob has fixed stats, bosses included. The debug book (`/cs book`) gives clickable links for every mob at once. Bosses have no Elite form.
 
 ## Test bases
 

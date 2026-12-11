@@ -8,7 +8,7 @@ What a team of four should have before each campaign wave: crystal HP, gear, def
 - **Gear:** the material follows the tier. Since 0.13.0 Wave Bag gear has the same rarity odds at every tier (mostly Common and Uncommon), so your best pieces come from **Boss Bags**: every won wave gives each player one with a Legendary or Mythic piece and a Rare-to-Mythic one. Elite Bags add a piece each, often Epic or better. You don't need every piece to be that good, but most of the team should be close.
 - **Crystal HP** is the max HP we suggest before the wave. The sidebar shows it, and you can raise it at the Crystal Keeper.
 - **Kits** are the defense kits a team usually has rolled by then. Most kits get used up during Chud Nights, so keep some in reserve for the wave.
-- **Blueprints** are the prebuilt walls from bags (counts are rough: about how many a team has collected by then). Better materials take longer for diggers to break and survive more blasts; oak is the weakest.
+- **Blueprints** are the prebuilt walls from bags (counts are rough: about how many a team has collected by then). Better materials take longer for mobs to dig through and survive more blasts; oak is the weakest.
 - **Turrets:** there's no limit on how many fire at once; how many you have depends on your bags.
 - A full team at the expected gear level kills about as fast as the wave spawns. If you are well under that, mobs pile up at the crystal.
 
@@ -16,23 +16,23 @@ What a team of four should have before each campaign wave: crystal HP, gear, def
 
 Boss: Sir Pumpkinhead.
 
-- **Threats:** grunts from two sides, 4 miners, 4 creepers, 2 snipers on pillars, 2 witches. Sir Pumpkinhead teleports.
+- **Threats:** grunts from two sides, 4 Diggers (miners), 4 creepers, 2 snipers on pillars, 2 witches. Sir Pumpkinhead teleports.
 - **Crystal HP:** 500 or more.
 - **Gear:** stone sword or axe, leather to chainmail, a bow for the snipers. Mostly Common and Uncommon, the odd Rare.
 - **Kits by now:** a Potato cannon (the Tier 1–2 kit), plus bamboo spikes and cactus from trap supplies.
-- **Blueprints:** 3–4, about half oak and half cobblestone. Two Walls or a Big Wall on the side the miners come from is plenty.
+- **Blueprints:** 3–4, about half oak and half cobblestone. Two Walls or a Big Wall on the side the Diggers come from is plenty.
 - **Plan:** fight at the crystal. One player goes out to the snipers. Keep the creepers off the walls. Witches buff the mobs around them, so kill them first when they arrive.
 
 ## Wave 2: Diggers and Rams
 
 Boss: the Siege Ram.
 
-- **Threats:** miners, tunnelers that come up from below, builders that pillar up walls and bridge gaps, riggers that put ladders on your walls and then hit the crystal with their swords, aquifers that put out fire and lava, and the Siege Ram. A Merchant drains your Team Emeralds.
+- **Threats:** Diggers (miners), tunnelers that come up from below, Lumberjacks (builders) that pillar up walls and bridge gaps, riggers that put ladders on your walls and then hit the crystal with their swords, aquifers that put out fire and lava, and the Siege Ram. A Merchant drains your Team Emeralds.
 - **Crystal HP:** about 700.
 - **Gear:** iron sword, chainmail to iron armour, mostly Common and Uncommon from Wave Bags, plus wave 1's Boss Bag: a Legendary or Mythic piece and a Rare-or-better one each.
 - **Kits by now:** more Potato cannons, plus bamboo spikes and cactus from trap supplies.
 - **Blueprints:** about 12: 6 oak, 5 cobblestone, 1 brick. Put the cobblestone ones where the Ram comes.
-- **Plan:** don't trust a single wall. The Ram smashes straight through it, and miners and tunnelers get through or under it. Put walls a few blocks out so mobs stop at them while you hit them. Kill the Merchant fast. Focus the Ram when it shows up at 70 s.
+- **Plan:** don't trust a single wall. The Ram smashes straight through it, and Diggers and tunnelers get through or under it. Put walls a few blocks out so mobs stop at them while you hit them. Kill the Merchant fast. Focus the Ram when it shows up at 70 s.
 
 ## Wave 3: Frost and Fang
 
@@ -60,7 +60,7 @@ Boss: the Invoker.
 
 Boss: the Netherite Monstrosity.
 
-- **Threats:** ghasts whose fireballs blow holes in walls, blazes, siamese skeletons that split into two halves that keep coming, engineers, illusioners that blind you, shulkers, a Wall Wrecker. A big group of zombies comes at 90 s.
+- **Threats:** ghasts whose fireballs blow holes in walls, blazes, siamese skeletons that split into two halves that keep coming, engineers that shoot the crystal (since 0.13.2), illusioners that blind you, shulkers, a Wall Wrecker. A big group of zombies comes at 90 s.
 - **Crystal HP:** about 1,900.
 - **Gear:** diamond, with four Legendary or Mythic pieces each from Boss Bags.
 - **Kits by now:** a few Crossbow turrets and cannons. Gun turrets and the Revolver start at Tier 5, so your first Gun turret is possible (it needs a redstone signal: bring a lever).
@@ -92,10 +92,10 @@ Boss: Ignis.
 
 Boss: the Harbinger, which flies. **Untested in real play; very dangerous to the crystal.**
 
-- **Threats:** **two Jammers** (machines off about 40% of the time until both die), engineers, Wall Wreckers, inquisitors, railgunners, phantom creepers (hitting one splits it into two creepers), bulwarks, vexes, persecutors, ghasts.
+- **Threats:** **two Jammers** (machines off about 40% of the time until both die), engineers that shoot the crystal from the start (since 0.13.2; before, they never hit it), Wall Wreckers that get through corners, inquisitors, railgunners, phantom creepers (hitting one splits it into two creepers), bulwarks (flamethrowers, 9-block reach), vexes, persecutors, ghasts that fly in.
 - **Crystal HP:** about 5,100.
 - **Gear:** netherite, seven Boss Bags each by now. Bows or guns for the Harbinger.
-- **Plan:** hunt both Jammers. The Harbinger flies, so walls don't stop it: in test runs it did almost all of the crystal's damage. Bring ranged weapons, stand under cover from its missiles, and put the whole team on it as soon as it arrives.
+- **Plan:** hunt both Jammers. The Harbinger flies, so walls don't stop it: in test runs it did almost all of the crystal's damage. Bring ranged weapons, stand under cover from its missiles, and put the whole team on it as soon as it arrives. **Since 0.13.2 the crystal takes damage from early on:** in simulated runs behind deepslate walls the first hit came at about 30 s and the crystal lost about twice as much as on 0.13.0, so kill the engineers as they arrive.
 
 ## Wave 9: Curse of the Deep
 

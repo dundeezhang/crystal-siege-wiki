@@ -2,6 +2,55 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.13.2",
+      "title": "Server build 0.13.2",
+      "date": "2026-12-11",
+      "summary": [
+        "**Live since December 11, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
+        "**Mob fixes, a weaker Bulwark, and two new names.** Engineers really shoot the crystal now, mobs far out in the ring always come in, flyers fly in instead of hanging back, Wall Wreckers get through corners, plunderers handle overhangs and reuse their staircases, and builders cross moats more surely. The Bulwark's flamethrower has half the range and half the damage. The builder mob is now the **Lumberjack** and the miner mob the **Digger**. **Wave 8 is harder** now that its engineers attack. See [Mobs](mobs.md)."
+      ],
+      "sections": [
+        {
+          "title": "Lumberjack and Digger",
+          "items": [
+            "**The builder mob is now called the Lumberjack and the miner mob the Digger** wherever you see them: their name tags (\"Lumberjack\", \"Elite Digger\", in Jade too), the wave callouts in chat, bag-drop messages, `/cs mobs`, the debug book and `/cs spawn`. They do exactly what they did before.",
+            "They're still a Builder and a Miner (their class), and every other mob's tag still shows only its class: a plunderer's or engineer's tag still says Builder, an inquisitor's or Wall Wrecker's Miner."
+          ]
+        },
+        {
+          "title": "Mob fixes",
+          "items": [
+            "**Engineers attack the crystal now.** Before, they walked in but never fired at it: they lost the shield their revolver needs, and their shots that did land on the crystal didn't count. They keep their shield now, and their shots hurt the crystal like any mob's. Engineers come in waves 5 and 8 and in Chud Nights and gates from level 5.",
+            "**Mobs that spawn far out always come in.** On later levels the spawn ring is about 100 blocks out, so with everyone at the crystal a mob could spawn just past the area the server keeps moving around players and stand frozen there. Now it keeps moving and comes in like any other. This is for every siege mob, flyers and walkers.",
+            "**Flyers fly in.** Ghasts, phantoms, vexes, Scarlet Persecutors and the Harbinger now fly toward their target while they're more than 24 blocks from it, about 12 blocks up, and then fight as before. Before, a ghast drifted around until it happened to see the crystal, and a phantom circled where it spawned. In a test from 104 blocks out, ghasts got to 16–18 blocks from the crystal within 12 s (before: 88–105). **Blazes still hover at the ring.**",
+            "**Wall Wreckers get through corners.** The 3×3 hole a wrecker rams now always goes across its way in. Coming at your walls at an angle (where two walls meet) it could ram a 1-wide or diagonal hole and get stuck. It also rams blocks beside a gap that's too narrow for it. In a test against a ring of deepslate walls, a wrecker coming at a corner got through in about 54 s; before, it never got through. Straight on, nothing changed.",
+            "**Builders cross moats more surely.** A builder that stops at the edge of lava, fire or a pit on its way to the crystal now covers the next block toward the crystal and steps onto it, one block at a time. In tests a Lumberjack, an Elite Lumberjack, a plunderer and an engineer all got across a 4-wide lava moat and a 4-wide pit.",
+            "**Plunderers handle overhangs.** At a wall with an overhang a plunderer now walks in until something is right above it and builds its staircase out from there, so the top step ends beside the overhang's edge and it climbs on top. Before, it built the staircase up into the overhang.",
+            "**Plunderers climb their own staircases again.** One that comes back to a wall first looks for its own staircase within 24 blocks that still leads up, and walks over and climbs it. It builds a new one only when that's blocked. Before, it built another staircase or pillared on top of the old one.",
+            "**Staircases stay walkable.** No builder places a block in the 2 blocks above a staircase step any more, so other mobs can still walk up it.",
+            "**Elite builders don't suffocate under overhangs.** An Elite is 25% taller, and it now checks it has room over its head before it pillars up.",
+            "**Elite brutes walk through soft blocks without stopping.** An Elite Brute breaks blocks weaker than bricks in its path; it now plans its way straight through them and breaks them as it walks, instead of stopping at each one and waiting. Bricks and harder still stop it.",
+            "**No snowballs in mobs' hands.** Bosses and mobs that other mods spawn alongside siege mobs are now checked too, so none of them holds snowballs or other throwables.",
+            "**Railgunner shots should stay on their line on your screen.** The shot is very fast, and your game used to show it flying off its line while the real one hit. Your game now gets its real position every tick. Hits and damage are unchanged."
+          ]
+        },
+        {
+          "title": "Balance",
+          "items": [
+            "**Bulwark: half the range and half the damage.** Its flamethrower starts firing at 9 blocks (was 18) and the spray reaches 9 blocks from the nozzle. A spray hit does half the damage, and the fire it sets on you burns 5 s (was 10 s). Its melee hit is 2.5 (Elite 5; was 5 and 10). Its health is unchanged (60, Elite 240). Bulwarks come in waves 8, 9 and 10.",
+            "**Plunderers build at most 3 staircases each, at least 10 s apart.** Plunderers come in Chud Nights and gates from level 5, not in campaign waves.",
+            "**Wave 8 (Steel Rain) is harder than on 0.13.0.** The wave itself didn't change: the fixes above did. Its engineers shoot the crystal from the start, its flyers come in, and its Wall Wreckers get through angled walls. In our simulated runs (no players) behind deepslate walls, the crystal took its first hit at about 30 s instead of about 47–65 s and lost about twice as much health. Deal with the engineers early."
+          ]
+        },
+        {
+          "title": "For operators",
+          "items": [
+            "**`/cs spawn lumberjack` and `/cs spawn digger`** spawn the two renamed mobs; `/cs spawn builder` and `/cs spawn miner` still work. See [Commands](commands.md)."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.13.1",
       "title": "Server build 0.13.1",
       "date": "2026-12-11",
