@@ -23,7 +23,7 @@
 | `/cs mobs [class]` | Lists every mob name by class, with its levels |
 | `/cs book` | The debug book: a page per class, each mob with links to spawn one, five, or one Elite (`/cs spawn <mob> 1`, `5` or `1 elite`); tools on the last page |
 | `/cs clear` | Removes chud and test mobs, and the summons they left (siamese halves, phantom creeper copies, maggots) |
-| `/cs areareset [radius]` | Resets the area within the radius (48 blocks by default, 4 to 128) straight away (since 0.13.1 there's no confirm step; `confirm` at the end is still accepted). Refused during a Chud Night, a campaign wave or a gate |
+| `/cs areareset [radius]` | Resets the area within the radius (48 blocks by default, 4 to 128) straight away (since 0.13.1 there's no confirm step; `confirm` at the end is still accepted). Refused during a Chud Night, a campaign wave or a gate, and (since 0.13.3) while a flood or unflood runs |
 | `/cs lootdump` | Writes the full loot table (every drop of every bag at every tier, with its chance) as a spreadsheet file on the server; the same data is the [loot sheet](loot-bags.md#whats-inside) |
 | `/cs status` | Day or night, blood moon, level and Chud Nights this level, difficulty (1-02), bag tier, ring, chuds alive, pot, emeralds, campaign, jammed |
 | `/cs difficulty <1.00–10.15>`, `/cs stage <n>`, `/cs nights <n>` | Set the Chud difficulty (typed as a decimal: 1.02 is shown as 1-02), the level (also bag tier and ring) or the Chud Nights this level |
@@ -47,6 +47,8 @@
 | `/cs pause`, `/cs resume` | Pause the game: the clock, all countdowns and the day cycle stop, siege mobs freeze and can't be hurt, the crystal can't be hurt, projectiles in the air vanish, turrets stop. The sidebar shows PAUSED; it survives a restart |
 | `/kit …`, `/survival`, `/creative`, `/spectate`, `/heal` | Testing kits and game modes. `/kit gear <rarity> loose` gives the nine gear pieces straight into your inventory instead of in a shulker box |
 | `/cs testbase`, `/cs testbase <name>` | Test bases for mob tests (see [Test bases](#test-bases)) |
+| `/cs boss`, `/cs boss <name> [wave [distance]]` | List the bosses, or spawn one to test (since 0.13.3; see [Testing bosses](#testing-bosses)) |
+| `/cs flood <depth> [radius]`, `/cs unflood` | Flood the arena around the crystal for the Leviathan, and drain it again; `/cs flood` alone shows the status (since 0.13.3; see [Testing bosses](#testing-bosses)) |
 
 **Spawning every mob type**, elites included (run where you stand, near the crystal):
 
@@ -84,3 +86,36 @@ Replace the name with any mob from the [Mobs](mobs.md#every-mob) tables and the 
 | `floors` | magma floor | soul sand floor | nothing (to compare against) | ditch, 1 deep |
 
 All 20 obstacles are different. **First test runs** (wave 3, two runs each, no players): mobs met every side of both bases they were tried on. With `walls-low` the crystal lost about 40% less than with no base in one pair of runs (first hit at 40 s instead of 21 s) and about 10% less in another. On `traps`, spikes killed or stopped most of what walked onto them, upward dripstone on flat ground barely slowed mobs, and mobs cleared cobwebs and broke cactus. Two runs is a demonstration, not a balance number.
+
+## Testing bosses
+
+`/cs boss` and `/cs flood` (operators, since 0.13.3) are for trying out bosses at the crystal. **They change nothing in the game:** none of the extra bosses is in a wave, a Chud Night, a gate or a bag.
+
+- `/cs boss` (or `/cs boss list`) lists the bosses. `/cs boss <name> [wave [distance]]` (names tab-complete) spawns one on the spawn ring on your side of the crystal, or `distance` blocks out (8 to 128).
+- `wave` (1 to 10) picks which wave's boss health and damage it gets. Without it a wave boss gets its own wave's, and the test-only bosses wave 1's.
+- It's an ordinary siege boss: the crystal is its target, it has a purple boss bar, it drops no loot and adds nothing to the pot, what it summons counts as its own, and `/cs clear` removes it.
+
+| `/cs boss` name | Boss | In the game |
+|---|---|---|
+| `monstrosity` | Netherite Monstrosity (Cataclysm) | Wave 5's boss, unchanged |
+| `ignis` | Ignis (Cataclysm) | Wave 7's boss, unchanged |
+| `harbinger` | The Harbinger (Cataclysm) | Wave 8's boss, unchanged |
+| `maledictus` | Maledictus (Cataclysm) | Wave 9's boss, unchanged |
+| `umvuthi` | Umvuthi, the Sunbird (Mowzie's Mobs) | Test only; ranged, comes in to about 12 blocks |
+| `tongbi` | Tongbi, the Sculptor (Mowzie's Mobs) | Test only; ranged, comes in to about 12 blocks |
+| `frostmaw` | Frostmaw (Mowzie's Mobs) | Test only; kept awake |
+| `ancient_remnant` | Ancient Remnant (Cataclysm) | Test only |
+| `scylla` | Scylla (Cataclysm) | Test only |
+| `ender_guardian` | Ender Guardian (Cataclysm) | Test only |
+| `leviathan` | The Leviathan (Cataclysm) | Test only; **needs water** |
+
+`/cs mobs` and the debug book list the test-only bosses as "wave 0" (no wave).
+
+**The Leviathan** can't be hurt out of water and circles its target at range, so `/cs boss leviathan` is refused unless its spot is water, and then spawns it under the surface. Flood the arena first:
+
+- `/cs flood <depth> [radius]` fills a circle around the crystal with water up to `depth` (1 to 32) blocks above the crystal's floor. It says what it will do (the water level, the radius, about how many seconds, and that `/cs unflood` takes it away) and floods straight away; `confirm` at the end is still accepted. `/cs flood` on its own shows the status.
+- The radius is the spawn ring's outer edge + 24 by default (60 blocks at level 1, 124 at level 9, 128 at level 10), or 8 to 128 if you give one. A 60-block flood takes about 9 s.
+- Only air, plants and flowing water become water, from the water level down to the first other block, so caves and roofed rooms stay dry. The crystal still works under water and takes no drowning damage.
+- Refused during a Chud Night, a campaign wave (or one starting), a gate, an area reset, another flood or unflood, and while the arena is already flooded.
+- `/cs unflood` drains exactly the water the flood placed (also half-way through a flood); in a test a 60-block unflood finished within 20 s. Plants the water washed away stay gone, and grass that was under water stays dirt (`/cs areareset` makes it grass again). Water that spilled past the edge drains only where players are near.
+- While the arena is flooded, water sources don't spread into new ones (the game rule is put back by the unflood). Animals in the area float about in the water.

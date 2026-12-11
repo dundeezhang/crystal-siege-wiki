@@ -214,6 +214,6 @@ These were in earlier builds and are no longer in the game: nothing spawns them 
 | maledictus | cataclysm:maledictus | 9 | 767 |
 | dead_king | irons_spellbooks:dead_king (drops no Iron's Spells items) | 10 | 963 |
 
-Bosses come only in their campaign wave, never in Chud Nights or gates. Their health and damage are fixed (since 0.12.0): each keeps the numbers it had at its wave in 0.11.0, so the HP column is what you fight.
+Bosses come only in their campaign wave, never in Chud Nights or gates. Operators can spawn these and seven test-only bosses that are in no wave with `/cs boss` (since 0.13.3; see [Testing bosses](commands.md#testing-bosses)). Their health and damage are fixed (since 0.12.0): each keeps the numbers it had at its wave in 0.11.0, so the HP column is what you fight.
 
 **Testing mobs:** spawn eggs make ordinary mobs that ignore the crystal. Use the debug book or `/cs spawn <mob> [count] [elite]` (see [Commands](commands.md)).

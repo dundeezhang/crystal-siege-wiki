@@ -2,6 +2,24 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.13.3",
+      "title": "Server build 0.13.3",
+      "date": "2026-12-11",
+      "summary": [
+        "**Live since December 11, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
+        "**Nothing changes for players.** This build only adds operator commands for testing bosses: `/cs boss` spawns a boss that goes for the crystal, and `/cs flood` and `/cs unflood` flood the arena and drain it again for the one boss that needs water. **No boss is added to any wave, Chud Night, gate or bag**, and waves, mobs, loot and balance are exactly as in 0.13.2."
+      ],
+      "sections": [
+        {
+          "title": "For operators",
+          "items": [
+            "**`/cs boss`** lists the bosses you can test, and **`/cs boss <name> [wave [distance]]`** spawns one on the spawn ring on your side of the crystal (or `distance` blocks out, 8 to 128). It's an ordinary siege boss: it goes for the crystal, drops no loot, and `/cs clear` removes it. `wave` (1 to 10) picks which wave's boss health and damage it gets. There are eleven: the four Cataclysm wave bosses (Netherite Monstrosity, Ignis, the Harbinger and Maledictus, as in their waves) and seven that are in **no** wave, for testing only: Umvuthi, Tongbi, Frostmaw, the Ancient Remnant, Scylla, the Ender Guardian and the Leviathan. `/cs mobs` and the debug book list those seven as \"wave 0\". See [Commands](commands.md#testing-bosses).",
+            "**`/cs flood <depth> [radius]`** fills the arena around the crystal with water up to `depth` blocks above the crystal's floor, for the Leviathan, which can't be hurt out of water (`/cs boss leviathan` is refused on dry land). It says what it will do and floods straight away, with no confirm step (`confirm` at the end is still accepted). **`/cs unflood`** drains it again, also half-way through a flood, and `/cs flood` on its own shows the status. Refused during a Chud Night, a campaign wave or a gate, during an area reset, while a flood or unflood runs and while the arena is flooded. `/cs areareset` is refused while a flood or unflood runs."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.13.2",
       "title": "Server build 0.13.2",
       "date": "2026-12-11",
