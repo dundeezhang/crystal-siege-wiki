@@ -2,6 +2,77 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.14.0",
+      "title": "Server build 0.14.0",
+      "date": "2026-12-11",
+      "summary": [
+        "**Live since December 11, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
+        "**Mobs hit the crystal exactly as hard as they hit you**, at every level, so the crystal starts bigger (750 HP) and Crystal Keepers sell less HP per emerald, most from low-tier keepers. Your crystal is converted once so it takes as many hits as before. Also: Gate Pearls work at night and in waves, name tags show the class again, bombers are back in jockeys and go for players, stricter creepers, bigger elite endermen and phantoms, maggots only from dead zombies, Merchants drain more later on, and new mob costs. See [Crystal](crystal.md) and [Mobs](mobs.md)."
+      ],
+      "sections": [
+        {
+          "title": "Crystal damage and crystal HP",
+          "items": [
+            "**A hit on the crystal is now exactly the same mob's hit on a player with no armour**: its own damage with Minecraft's difficulty scaling (×1.5 on the server's Hard: a zombie's 3 is 4.5), and nothing else. The same at every level, bosses included. Before, hits grew ×1.3 per level after the first (×10.6 at level 10) and bosses hit 5× harder on top. So a level-1 hit is half again as big as before, a level-10 hit about 7× smaller, and a boss's hit at level 10 about 35× smaller.",
+            "**The crystal starts at 750 max HP** (was 500). A failed Chud Night still costs 20% of max HP, but never below **150** (was 100).",
+            "**Recommended max HP** before each campaign wave is now 750, 805, 864, 927, 994, 1,067, 1,145, 1,228, 1,318 and **1,414** for wave 10 (was 500 up to 10,000). Each wave costs about the same share of it as before. The sidebar and [Readiness](readiness.md) show the new numbers.",
+            "**Your crystal is converted once**, the first time this build starts, so it takes as many hits as before: HP and max HP × 1.5 ÷ 1.3 for each level after the first. On level 1 that's ×1.5 (a 400 max becomes 600); on level 8 a 5,000 max would become 1,195.",
+            "**Balance:** in simulated waves with an undefended crystal, waves 2, 6 and 10 did a little less damage, as a share of the recommended HP, than before; most of it is bosses losing their 5×. Other waves, Chud Nights and real defended games weren't measured."
+          ]
+        },
+        {
+          "title": "Crystal Keepers",
+          "items": [
+            "**Keepers sell less HP per emerald, and a lower tier now gives more.** A fair keeper gives 0.95 HP per emerald at Tier 1, 0.575 at Tier 2, 0.35 at Tier 5 and 0.275 at Tier 10 (was 1.5 at Tier 1 rising to 7.2 at Tier 10). So **Reinforce** (30 emeralds) gives +29 max HP at Tier 1 and +8 at Tier 10 (was +45 and +215). **Keep your early keepers alive**: before its deal, a Tier 1 keeper gives the most HP for your emeralds for the whole game.",
+            "**Amplify** (+5% of max HP) follows the same rate: a fair Tier 1 keeper asks 40 emeralds at 750 max HP (was 17 at 500), a fair Tier 10 keeper 259 at 1,414 (was 70 at 10,000), never under 10. Each keeper's deal (×0.5 to ×2) works as before.",
+            "With hits the same size all game, an HP you buy early is still worth as much at wave 10 as one bought late, so each purchase looks smaller than it used to but keeps its value."
+          ]
+        },
+        {
+          "title": "Gate Pearls",
+          "items": [
+            "**Gate Pearls work during Chud Nights and campaign waves.** Still one gate at a time. A gate's mobs aren't the night's or the wave's: dawn and a won wave leave them fighting, and a gate still running keeps running. They're cleared only when every mob is, when the crystal breaks (a failed night or wave); then the gate's waves that haven't come out yet never do. See [Gate pearls](loot-bags.md#gate-pearls)."
+          ]
+        },
+        {
+          "title": "Mobs",
+          "items": [
+            "**Name tags show the class again**: a Lumberjack's says \"Builder\" (\"Elite Builder\") and a Digger's \"Miner\", like every other mob's. Chat, bag messages, `/cs spawn`, `/cs mobs` and the debug book still call them the Lumberjack and the Digger.",
+            "**Bombers are back in jockeys**, as riders and as mounts (out since 0.10.0), so a creeper can come riding a hunter. Still never a lurker or boss, and riders never fly. A creeper or phantom creeper that blows up in a jockey leaves the other one as a normal mob (the blast never hurts siege mobs). Splitting mobs (siamese, phantom creepers) come apart completely from their partner, and their halves and copies never ride or carry anything. A mob whose partner died or vanished is let go within a second.",
+            "**Bombers go for players** by the same aggro rules as every other class (they ignored players before).",
+            "**Stricter creepers.** One going for you only starts to swell within **2 blocks** (vanilla 3) and stops again once you're more than **3.5 blocks** away (vanilla 7), so you can't step in to set one off and step back to let it blow up on your wall. While it's after a player it doesn't blow up on walls or when boxed in. At the crystal and walls it's as before. **Flint and steel (and fire charges) can't light any creeper.**",
+            "**Bigger elites.** The elite enderman is now 1.34× (3.9 blocks tall; it used to be normal size). The elite phantom is **2×** (was 1.25×), so you can tell it from the normal phantoms it summons. Other elites are unchanged.",
+            "**Maggots only come from dead zombies.** Zombies, husks and other zombie-type mobs leave one 15% of the time when they die; no other mob's death makes one, and an Elite Goon's summoned copies never leave any. Maggots no longer come from the spawn ring, gates or jockeys, and they're never Elite. Campaign waves 1 and 2 still send their maggot groups.",
+            "**Aquifers are out of Chud Nights, gates and jockeys.** They still come in campaign waves 2, 5 and 7.",
+            "**Campaign waves end without the leftovers:** once every mob but the summons is dead and nothing is left to come, the remaining summons (maggots, siamese halves, phantom creeper copies, Elite Goon copies) vanish in a puff and the wave is won.",
+            "**Engineers raise sand cover** (3 wide, 2 high; it was cobblestone). Their pillars and bridges are still cobblestone.",
+            "**Merchants drain as many Team Emeralds as your level every 5 seconds** (was 1 at every level): 1 at level 1, 10 at level 10. Killing one still pays 10 + 4 × level, so kill it within about 70 s at level 1 and 25 s at level 10 to come out ahead (it was 250 s at level 10). The balance still never goes below 0."
+          ]
+        },
+        {
+          "title": "Mob costs and health",
+          "notes": "Costs are what a mob takes out of a Chud Night's spawn budget. Cheaper spiders and cave spiders and no more maggots from the ring mean early nights bring about 6% more mob health for the same budget.",
+          "items": [
+            "**Cheaper:** spider 1 (was 1.5), cave spider 2 (was 2.6), ghast 5 (was 8), Door Knight 4 (was 5), defuser 3 (was 4), sniper 3 (was 4).",
+            "**Dearer:** stray 2.5 (was 2.25), plunderer 4 (was 3), vindicator 5 (was 4), wither skeleton 8 (was 6), provoker 6 (was 5), bulwark 8 (was 7), railgunner 8 (was 7).",
+            "**Less health:** ghast 10 (was 20), Lumberjack 20 (was 24), defuser 20 (was 24). Elites have 4× that."
+          ]
+        },
+        {
+          "title": "On the wiki",
+          "items": [
+            "**Real speeds for every mob** whose mod sets its own speed: the [Mobs](mobs.md#every-mob) table's Speed column now has a number where it said \"model\" (koboleton 0.4, merchant 0.7, Lumberjack 0.2…; a zombie is 0.23). They were read from live mobs on this build."
+          ]
+        },
+        {
+          "title": "For operators",
+          "items": [
+            "**`/cs jockey [mount] [elite] [rider] [elite]`** spawns a jockey where you stand, as test mobs like `/cs spawn` (`/cs clear` removes them). Mob names tab-complete. With no names you get a random pair this level could roll, with only a mount a random rider on it. Bosses and flying riders are refused. See [Commands](commands.md)."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.13.3",
       "title": "Server build 0.13.3",
       "date": "2026-12-11",

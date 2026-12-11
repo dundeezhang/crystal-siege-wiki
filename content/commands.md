@@ -22,7 +22,8 @@
 | `/cs spawn <mob> [count] [elite]` | Test mobs with the real AI, aggro rules and abilities. Use the names from the [mob list](mobs.md#every-mob); add `elite` for an Elite. Test mobs earn nothing. There's no difficulty argument: every mob has fixed stats, bosses included (see [Bosses](mobs.md#bosses)) |
 | `/cs mobs [class]` | Lists every mob name by class, with its levels |
 | `/cs book` | The debug book: a page per class, each mob with links to spawn one, five, or one Elite (`/cs spawn <mob> 1`, `5` or `1 elite`); tools on the last page |
-| `/cs clear` | Removes chud and test mobs, and the summons they left (siamese halves, phantom creeper copies, maggots) |
+| `/cs jockey [mount] [elite] [rider] [elite]` | Spawns a jockey where you stand, as test mobs like `/cs spawn` (since 0.14.0; mob names tab-complete). With no names, a random pair this level could roll; with only a mount, a random rider on it. Bosses and flying riders are refused. Example: `/cs jockey spider elite zombie` |
+| `/cs clear` | Removes chud and test mobs (jockeys from `/cs jockey` too), and the summons they left (siamese halves, phantom creeper copies, maggots) |
 | `/cs areareset [radius]` | Resets the area within the radius (48 blocks by default, 4 to 128) straight away (since 0.13.1 there's no confirm step; `confirm` at the end is still accepted). Refused during a Chud Night, a campaign wave or a gate, and (since 0.13.3) while a flood or unflood runs |
 | `/cs lootdump` | Writes the full loot table (every drop of every bag at every tier, with its chance) as a spreadsheet file on the server; the same data is the [loot sheet](loot-bags.md#whats-inside) |
 | `/cs status` | Day or night, blood moon, level and Chud Nights this level, difficulty (1-02), bag tier, ring, chuds alive, pot, emeralds, campaign, jammed |

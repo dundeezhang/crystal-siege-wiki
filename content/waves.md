@@ -3,7 +3,8 @@ One handcrafted wave per level, each ending with a boss. A wave starts from the 
 - **Groups** arrive on a schedule. Five seconds before each, a raid horn and a portal cloud mark where in the ring it will appear, and the Commander names notable groups and their compass direction.
 - **Difficulty:** campaign wave n plays at **n-05** (wave 1 at 1-05, wave 10 at 10-05) on the same curve as Chud Nights (see [Chud Nights](chud-nights.md)). Since 0.12.0 every mob, bosses included, has fixed health and damage, so the difficulty no longer makes wave mobs stronger (see [Bosses](mobs.md#bosses)); it sends more of them instead, and later waves are harder through their mobs and numbers. Elite and jockey chances follow the wave's tier: 1% per tier (10% at wave 10).
 - **Cap:** at most 100 wave mobs alive; the rest queue.
-- **Enemies left** on the sidebar counts the mobs alive plus the ones still to come. Summons (maggots a mob leaves behind, siamese halves, phantom creeper copies, Elite Goon copies) don't count.
+- **Enemies left** on the sidebar counts the mobs alive plus the ones still to come. Summons (maggots a mob leaves behind, siamese halves, phantom creeper copies, Elite Goon copies) don't count, and **since 0.14.0 they vanish** once the last other mob is dead and nothing is left to come, so the wave ends there.
+- **Gate Pearls** work during a wave (since 0.14.0); a gate's mobs aren't the wave's, so a won wave leaves them and a gate still running keeps running (see [Gate pearls](loot-bags.md#gate-pearls)).
 - **The title** shows "Campaign Wave N" and the wave's name; the full brief is in chat.
 - **Stragglers** glow two minutes after the last group spawns.
 - **Bosses** show a health bar under the crystal's.

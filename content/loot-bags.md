@@ -190,7 +190,7 @@ A bag holds a blueprint 5% (Goon), 15% (Wave), 25% (Elite) or 35% (Boss) of the 
 
 ## Gate pearls
 
-A **Gate Pearl** is a low-risk way to **test your defenses by day**. **Right-click a block with it** and it sends **3 waves** of mobs at the **crystal**, coming out **on that block** (on top of it, or beside it if you clicked the side of a wall), so you choose where they attack from. The next wave comes 10 seconds later, or straight away if you've killed the last one. There's **no timer, no bar on screen and no reward bag** for finishing. Chat says where the gate opened.
+A **Gate Pearl** is a low-risk way to **test your defenses**, by day or (since 0.14.0) during a Chud Night or campaign wave. **Right-click a block with it** and it sends **3 waves** of mobs at the **crystal**, coming out **on that block** (on top of it, or beside it if you clicked the side of a wall), so you choose where they attack from. The next wave comes 10 seconds later, or straight away if you've killed the last one. There's **no timer, no bar on screen and no reward bag** for finishing. Chat says where the gate opened.
 
 - **Where it works:** in the Overworld, outside the crystal's zone, on a spot where mobs can stand (solid ground with 2 blocks of air above it). Clicked on the side of a wall up to 3 blocks above the floor, the waves come out on the floor below. Used at the air, in another dimension or where mobs have no room to stand, it does nothing and you keep the pearl.
 - **If the spot is built over or dug out** while the gate runs, every mob still to come (the rest of the current wave too) comes from the red spawn ring instead; chat says so.
@@ -208,7 +208,8 @@ A **Gate Pearl** is a low-risk way to **test your defenses by day**. **Right-cli
 - Gate mobs **don't burn in daylight**, like every siege mob (your fire, lava, fire blocks and campfires still work on them).
 - Summons (maggots a mob leaves behind, siamese halves, phantom creeper copies, Elite Goon copies) don't count toward a gate's mobs.
 - Chat says who used which pearl. Only one gate runs at a time.
-- **Refused** (red message) without a placed crystal, during a Chud Night or campaign wave, while another gate is running, or while the game is paused.
+- **Refused** (red message) without a placed crystal, while another gate is running, or while the game is paused.
+- **During a Chud Night or campaign wave** (since 0.14.0) its mobs aren't the night's or the wave's: dawn and a won wave leave them fighting. They're cleared only if the crystal breaks (a failed night or wave clears every mob); then the gate closes and its waves that haven't come out yet never do.
 - **How risky:** a few simple Walls keep crystal damage near zero; with no defense at all it's usually small, but an unlucky pearl can hurt the crystal badly, so build something first.
 - Old pearls rename themselves: Minor becomes Small, Major and Grand become Big.
 
