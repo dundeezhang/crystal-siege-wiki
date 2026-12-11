@@ -2,6 +2,7 @@ import type { ReactNode } from 'react'
 import { getNav, getSite, pageHref, type Doc } from '@/lib/content'
 import AppChrome from './AppChrome'
 import Sidebar from './Sidebar'
+import StickyTables from './StickyTables'
 import { MobileToc, Rail } from './Toc'
 import { MenuButton, SearchTrigger } from './TopbarControls'
 import { BrandMark } from './icons'
@@ -51,6 +52,8 @@ export default function PageShell({ doc, children }: { doc: Doc; children?: Reac
           </div>
         </div>
       </div>
+      {/* keyed per page so it measures the new page's tables if navigation ever goes client-side */}
+      <StickyTables key={doc.slug} />
     </AppChrome>
   )
 }

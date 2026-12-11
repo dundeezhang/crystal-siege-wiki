@@ -221,8 +221,17 @@ button { font: inherit; color: inherit; }
 .prose pre:hover .copy-button, .copy-button:focus-visible { opacity: 1; }
 /* tables, the facts list and callouts are cards: raised surface, soft ring, tiny shadow */
 .table-wrap { margin: 0 0 1.5rem; overflow-x: auto; background: var(--raised); border-radius: var(--r); box-shadow: var(--edge), var(--shadow-xs); }
-.prose table { width: 100%; border-collapse: collapse; font-size: .875rem; line-height: 1.55; }
+.prose table { width: 100%; border-collapse: separate; border-spacing: 0; font-size: .875rem; line-height: 1.55; }
 .prose th { text-align: left; font-weight: 500; color: var(--muted); }
+/* The header row stays on screen while a table scrolls by (every table with a header; StickyTables.tsx marks the
+   wrapper). "fits": the wrapper stops being a scroll box and the cells stick under the panel's top edge, or under
+   the "On this page" dropdown. "scrolls" (too wide, scrolls sideways): the cells are moved down by --head-shift. */
+.prose thead th { z-index: 2; background: var(--raised); }
+.prose thead th:first-child { border-top-left-radius: var(--r); }
+.prose thead th:last-child { border-top-right-radius: var(--r); }
+.table-wrap.fits { overflow: visible; }
+.table-wrap.fits thead th { position: sticky; top: var(--table-head-top, 0px); }
+.table-wrap.scrolls thead th { position: relative; transform: translateY(var(--head-shift, 0px)); }
 .prose th, .prose td { padding: .6rem .85rem; border-bottom: 1px solid var(--border); vertical-align: top; }
 .prose tr:last-child td { border-bottom: 0; }
 .prose td:first-child { color: var(--text); font-weight: 500; }
