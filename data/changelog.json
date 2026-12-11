@@ -2,6 +2,40 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.13.1",
+      "title": "Server build 0.13.1",
+      "date": "2026-12-11",
+      "summary": [
+        "**Live since December 11, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
+        "**Explosions, Blueprints and a few operator commands.** Blasts now drop only some of the blocks they break, like vanilla, Blueprints build over weaker wall blocks so you can upgrade a wall in place, and their preview shows those blocks in orange. Loot bags, mobs and waves are unchanged. See [Defenses](defenses.md#siege-hardness) and [Loot bags](loot-bags.md#building-items)."
+      ],
+      "sections": [
+        {
+          "title": "Explosions",
+          "items": [
+            "**Most blocks a blast breaks are gone now; only some drop.** Each broken block drops with a chance of 1 in the blast's power: about a third for a creeper, 38% for a demoman, a quarter for TNT and a fifth for an elite creeper. Before, TNT and some other blasts dropped every block they broke.",
+            "**What it means for you:** fewer blocks to pick up and rebuild with after a wave full of bombers. Behind a cobblestone wall, a wave like Ignition leaves about a quarter fewer blocks on the ground than before, and on open ground about half as many. Keep Fill Balls and Blueprints for repairs.",
+            "**Unchanged:** walls survive blasts as often as before (bricks 20%, concrete 50%, deepslate 75%, obsidian always, except elite bombers), destroyed defenses (turrets, cannons, spikes and the like) **still always drop**, chests still spill what's in them, and block drops are still never swept away with mob loot."
+          ]
+        },
+        {
+          "title": "Blueprints",
+          "items": [
+            "**A Blueprint now builds over weaker wall blocks in its way.** A concrete Wall goes straight over dirt, oak, cobblestone or bricks, for example. The old blocks **vanish** (they don't drop). Stairs, slabs, walls, doors and ladders count as their material.",
+            "**Still in the way:** blocks of the same or a stronger material, natural stone, other solid blocks (grass blocks too), chests, turrets, bedrock and the crystal zone. Blocks in the red spawn ring are still skipped.",
+            "**The preview shows replaced blocks in orange**, next to white (placed) and red (blocked). Marks on a solid block now sit on the side facing you instead of inside the block, so they're easier to see. After a build, the action bar says how many weaker blocks were replaced.",
+            "Replaced blocks count toward the \"at least half must fit\" rule. See [Loot bags](loot-bags.md#building-items)."
+          ]
+        },
+        {
+          "title": "For operators",
+          "items": [
+            "**No more confirm step** for `/cs areareset [radius]`, `/pt resetworld` and `/cs testbase <name>`: they run straight away. Adding `confirm` still works. `/cs testbase <name>` now says what it placed and how many solid blocks it replaced. **`/start game reset` still asks** you to confirm within 60 seconds. See [Commands](commands.md)."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.13.0",
       "title": "Server build 0.13.0",
       "date": "2026-12-10",
@@ -495,7 +529,9 @@
         },
         {
           "title": "Late-game replacements",
-          "notes": ["From the level shown, the new mob takes the old one's place."],
+          "notes": [
+            "From the level shown, the new mob takes the old one's place."
+          ],
           "items": [
             "Zombie → **husk** from level 7.",
             "Skeleton → **stray** from level 7.",

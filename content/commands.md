@@ -23,7 +23,7 @@
 | `/cs mobs [class]` | Lists every mob name by class, with its levels |
 | `/cs book` | The debug book: a page per class, each mob with links to spawn one, five, or one Elite (`/cs spawn <mob> 1`, `5` or `1 elite`); tools on the last page |
 | `/cs clear` | Removes chud and test mobs, and the summons they left (siamese halves, phantom creeper copies, maggots) |
-| `/cs areareset [radius] confirm` | Resets the area within the radius (48 blocks by default, 4 to 128). Refused during a Chud Night, a campaign wave or a gate |
+| `/cs areareset [radius]` | Resets the area within the radius (48 blocks by default, 4 to 128) straight away (since 0.13.1 there's no confirm step; `confirm` at the end is still accepted). Refused during a Chud Night, a campaign wave or a gate |
 | `/cs lootdump` | Writes the full loot table (every drop of every bag at every tier, with its chance) as a spreadsheet file on the server; the same data is the [loot sheet](loot-bags.md#whats-inside) |
 | `/cs status` | Day or night, blood moon, level and Chud Nights this level, difficulty (1-02), bag tier, ring, chuds alive, pot, emeralds, campaign, jammed |
 | `/cs difficulty <1.00–10.15>`, `/cs stage <n>`, `/cs nights <n>` | Set the Chud difficulty (typed as a decimal: 1.02 is shown as 1-02), the level (also bag tier and ring) or the Chud Nights this level |
@@ -46,7 +46,7 @@
 | `/gate give <small/big> <tier>`, `/gate open <small/big> <tier>`, `/gate close`, `/gate status` | Gate Pearls and test gates. A pearl opens on the block you click; `/gate open` still sends its waves from the spawn ring |
 | `/cs pause`, `/cs resume` | Pause the game: the clock, all countdowns and the day cycle stop, siege mobs freeze and can't be hurt, the crystal can't be hurt, projectiles in the air vanish, turrets stop. The sidebar shows PAUSED; it survives a restart |
 | `/kit …`, `/survival`, `/creative`, `/spectate`, `/heal` | Testing kits and game modes. `/kit gear <rarity> loose` gives the nine gear pieces straight into your inventory instead of in a shulker box |
-| `/cs testbase`, `/cs testbase <name> [confirm]` | Test bases for mob tests (see [Test bases](#test-bases)) |
+| `/cs testbase`, `/cs testbase <name>` | Test bases for mob tests (see [Test bases](#test-bases)) |
 
 **Spawning every mob type**, elites included (run where you stand, near the crystal):
 
@@ -68,12 +68,12 @@ Replace the name with any mob from the [Mobs](mobs.md#every-mob) tables and the 
 
 `/cs testbase` (operators, since 0.13.0) builds an obstacle course around the crystal to see how mobs handle each kind of obstacle. **Each side of a base has a different obstacle.** It's a testing tool only: nothing in it changes loot, mobs, waves or balance.
 
-- `/cs testbase` lists the bases. `/cs testbase <name>` says what it would place and how many solid blocks it would replace. `/cs testbase <name> confirm` places it.
+- `/cs testbase` lists the bases. `/cs testbase <name>` places one straight away (since 0.13.1; `confirm` at the end is still accepted), then says what it placed and how many solid blocks it replaced.
 - It clears a 21×21 area, 6 high from the crystal's level, keeping the 5×5×3 crystal zone and every mob, player and item. Holes in the floor are filled with dirt.
 - Each side's obstacle fills a band 6–9 blocks out from the crystal, 11 wide: a wall sits on the band's inner edge, traps and moats fill the whole band. Walls are 3 high; moats, pits and floors are 4 wide.
 - The four corners are solid obsidian (4×4, 3 high), so every way in on foot crosses one side's band.
 - **Every block is one a loot bag can give**, or what one becomes: lava from a lava bucket, big dripleaf grown with bone meal from bag bones, an oak door crafted from bag oak logs. No water: bags don't give any.
-- `/cs areareset confirm` puts the ground back.
+- `/cs areareset` puts the ground back.
 
 | Base | North | East | South | West |
 |---|---|---|---|---|
