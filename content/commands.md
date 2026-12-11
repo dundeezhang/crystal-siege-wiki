@@ -26,8 +26,9 @@
 | `/cs clear` | Removes chud and test mobs (jockeys from `/cs jockey` too), and the summons they left (siamese halves, phantom creeper copies, maggots) |
 | `/cs areareset [radius]` | Resets the area within the radius (48 blocks by default, 4 to 128) straight away (since 0.13.1 there's no confirm step; `confirm` at the end is still accepted). Refused during a Chud Night, a campaign wave or a gate, and (since 0.13.3) while a flood or unflood runs |
 | `/cs lootdump` | Writes the full loot table (every drop of every bag at every tier, with its chance) as a spreadsheet file on the server; the same data is the [loot sheet](loot-bags.md#whats-inside) |
-| `/cs status` | Day or night, blood moon, level and Chud Nights this level, difficulty (1-02), bag tier, ring, chuds alive, pot, emeralds, campaign, jammed |
-| `/cs difficulty <1.00–10.15>`, `/cs stage <n>`, `/cs nights <n>` | Set the Chud difficulty (typed as a decimal: 1.02 is shown as 1-02), the level (also bag tier and ring) or the Chud Nights this level |
+| `/cs status` | Day or night, blood moon, level, difficulty (2-03), bag tier, ring, chuds alive, pot, emeralds, campaign, jammed |
+| `/cs difficulty <1.01–10.10>`, `/cs stage <n>`, `/cs nights <1–11>` | Set the Chud difficulty (typed as a decimal: 1.02 is shown as 1-02), the level (also bag tier and ring) or the night on this level (11: N-10 won, so the campaign wave is due). Since 0.15.0 nights run N-01 to N-10 (it was 1.00–10.15) |
+| `/cs cycles [debug]` | The current Chud Night's cycle clock: which cycle it's on, how many of each group have come, whether it's waiting for the alive cap, and why (since 0.15.0; see [Cycles](chud-nights.md#cycles)) |
 | `/cs bloodmoon` | Make the next Chud Night a blood moon |
 | `/wave <n>`, `/wave stop` | Start campaign wave n with **no vote**: the 10-second countdown, then a normal campaign wave at that number (night, rewards; the level only moves up when n is this level's wave). Refused while the crystal is under attack or a wave is starting or running. `/wave stop` stops it, and also ends a running Chud Night: its mobs and projectiles go, no bags, no Team Emeralds, no penalty, and it becomes morning (the night still counts) |
 | `/crystal heal`, `sethp <n>`, `setmax <hp>`, `invulnerable <true/false>`, `give`, `here`, `remove` | Crystal tools (`setmax` sets the max HP) |

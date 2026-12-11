@@ -1,7 +1,7 @@
-One handcrafted wave per level, each ending with a boss. A wave starts from the crystal menu after **every** player online votes yes (when the crystal hasn't been hit for 10 seconds; the wave starts after a 10-second countdown, which chimes each second), or by itself, with no vote, on the night after the 15th Chud Night of the level (chat warns you when 3 are left, and the sidebar counts them down). It stays night until the wave is won or lost; the crystal menu is closed meanwhile.
+One handcrafted wave per level, each ending with a boss. A wave starts from the crystal menu after **every** player online votes yes (when the crystal hasn't been hit for 10 seconds; the wave starts after a 10-second countdown, which chimes each second), or by itself, with no vote, on the night after you win the level's last Chud Night, N-10 (since 0.15.0; before, after the 15th Chud Night). The sidebar counts down the wins left from 3. It stays night until the wave is won or lost; the crystal menu is closed meanwhile.
 
 - **Groups** arrive on a schedule. Five seconds before each, a raid horn and a portal cloud mark where in the ring it will appear, and the Commander names notable groups and their compass direction.
-- **Difficulty:** campaign wave n plays at **n-05** (wave 1 at 1-05, wave 10 at 10-05) on the same curve as Chud Nights (see [Chud Nights](chud-nights.md)). Since 0.12.0 every mob, bosses included, has fixed health and damage, so the difficulty no longer makes wave mobs stronger (see [Bosses](mobs.md#bosses)); it sends more of them instead, and later waves are harder through their mobs and numbers. Elite and jockey chances follow the wave's tier: 1% per tier (10% at wave 10).
+- **Difficulty:** campaign wave n plays at **n-05** (wave 1 at 1-05, wave 10 at 10-05). Campaign waves didn't change in 0.15.0: they keep the spawn curve Chud Nights used before (Chud Nights now spawn in cycles, see [Chud Nights](chud-nights.md#cycles)). Since 0.12.0 every mob, bosses included, has fixed health and damage, so the difficulty no longer makes wave mobs stronger (see [Bosses](mobs.md#bosses)); it sends more of them instead, and later waves are harder through their mobs and numbers. Elite and jockey chances follow the wave's tier: 1% per tier (10% at wave 10).
 - **Cap:** at most 100 wave mobs alive; the rest queue.
 - **Enemies left** on the sidebar counts the mobs alive plus the ones still to come. Summons (maggots a mob leaves behind, siamese halves, phantom creeper copies, Elite Goon copies) don't count, and **since 0.14.0 they vanish** once the last other mob is dead and nothing is left to come, so the wave ends there.
 - **Gate Pearls** work during a wave (since 0.14.0); a gate's mobs aren't the wave's, so a won wave leaves them and a gate still running keeps running (see [Gate pearls](loot-bags.md#gate-pearls)).
@@ -9,11 +9,11 @@ One handcrafted wave per level, each ending with a boss. A wave starts from the 
 - **Stragglers** glow two minutes after the last group spawns.
 - **Bosses** show a health bar under the crystal's.
 
-**Started during a Chud Night?** That night ends at once (its chuds vanish, no rewards, no penalty) and doesn't resume. When the wave ends, won or lost, it's the next morning and the 15 Chud Nights before the next forced wave start again.
+**Started during a Chud Night?** That night ends at once (its chuds vanish, no rewards, no penalty) and doesn't resume. When the wave ends, won or lost, it's the next morning and Chud Nights start again at N-01 (of the next level if you won).
 
-**Win:** every player online gets **one Boss Bag**; participants also get a Wave Bag each and more by kills (players × ⌈wave ÷ 3⌉ extra Wave Bags, one Goon Bag per 10 kill points), and the team gets **40 + 40 × wave** Team Emeralds (since 0.12.4 there's no Keeper Egg for the top killer any more). Bags are the wave's tier (wave 1 = Tier 1). You move up a level: bag tier +1, spawn ring 8 blocks further out, Chud difficulty to the new baseline. Beating wave 10 wins the game; Chud Nights carry on at Tier 10.
+**Win:** every player online gets **one Boss Bag**; participants also get a Wave Bag each and more by kills (players × ⌈wave ÷ 3⌉ extra Wave Bags, one Goon Bag per 10 kill points), and the team gets **40 + 40 × wave** Team Emeralds (since 0.12.4 there's no Keeper Egg for the top killer any more). Bags are the wave's tier (wave 1 = Tier 1). You move up a level: bag tier +1, spawn ring 8 blocks further out, Chud difficulty to N-01 of the new level. Beating wave 10 wins the game; Chud Nights carry on at Tier 10.
 
-**Loss:** it becomes the next morning and the pot is lost. The crystal keeps its max HP and reforms at **30% of max**. Chud difficulty goes back to the start of your level (for example 3-07 → 3-00) and the 15 Chud Nights before the next forced wave start again.
+**Loss:** it becomes the next morning and the pot is lost. The crystal keeps its max HP and reforms at **30% of max**. Chud difficulty goes back to the start of your level (for example 3-07 → 3-01), so the wave is forced again only once you win N-10.
 
 | # | Wave | Boss | Enemies | Mobs in the wave |
 |---|---|---|---|---|
@@ -40,4 +40,4 @@ The Enemies column is each wave's count as of 0.12.0 (counts went up then, when 
 - **Voters** are the players online and not spectating when the vote starts.
 - **Skip day** passes with at least half the voters accepting **and** at least 2 accepts. Alone on the server, your own vote is enough.
 - **Campaign wave** needs **every** voter to accept.
-- The vote ends as soon as the result is certain, or fails after **30 seconds**. One vote at a time. The campaign wave forced after 15 Chud Nights, and an operator's `/wave <n>`, need no vote.
+- The vote ends as soon as the result is certain, or fails after **30 seconds**. One vote at a time. The campaign wave forced after you win N-10, and an operator's `/wave <n>`, need no vote.

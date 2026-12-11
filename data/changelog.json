@@ -2,6 +2,74 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.15.0",
+      "title": "Server build 0.15.0",
+      "date": "2026-12-11",
+      "summary": [
+        "**Live since December 11, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
+        "**Chud Nights are rebuilt.** Each level now has ten nights, N-01 to N-10, and the campaign wave is forced only after you win N-10. Mobs come in **cycles**: a group of goons, then a group of stronger mobs, again and again, faster the quicker you kill. Each night pays as many Wave Bags each as its number. Mobs wear vanilla gear by level, and chat introduces each new kind of mob. **Nights are much busier and harder than before: build walls.** See [Chud Nights](chud-nights.md)."
+      ],
+      "sections": [
+        {
+          "title": "Ten nights per level, and when the wave is forced",
+          "items": [
+            "**Difficulty now runs N-01 to N-10 on each level** (shown as level-night, e.g. 2-03; it was N-00 to N-15). Every level starts at N-01. Win a Chud Night and you go one up (N-10 stays N-10); lose one and you go one down (N-01 stays N-01). Losing the campaign wave puts you back to N-01.",
+            "**The campaign wave is forced on the night after you win N-10**, not after 15 Chud Nights. Losing N-10 doesn't force it, so a team that keeps losing is never pushed into the wave. You can still start it yourself from the crystal menu at any time before that.",
+            "**The sidebar** shows your night and the level's top (\"2-03 / 2-10\") and, when 3 or fewer wins are left, **Wins to campaign**. The crystal menu's campaign button says \"Forced once 2-10 is won\" and how many more wins that takes.",
+            "**Your game is converted once**, the first time this build starts: every step moves up one (1-02 becomes 1-03, never past N-10), and if you had already played the level's 15 Chud Nights, the campaign wave is due."
+          ]
+        },
+        {
+          "title": "Cycles replace the spawn budget",
+          "items": [
+            "**Each night has one cycle that repeats until spawning stops:** a set number of goons (zombies, skeletons, spiders and the mobs that replace them), then a set number of other mobs. The goons set off your traps and soak up your fire; then the stronger mobs come in. Each night says how many seconds pass between the two groups, how long until the next cycle, and what share of the cycle you must kill to bring the next one early.",
+            "**Some nights turn it round:** both groups at once, or the stronger mobs first (wall breakers open a hole, then the goons pour in).",
+            "**Every mob is a fresh random pick** from the night's mix, so a 20% skeleton chance can bring none in one cycle and ten in the next. Mobs come a moment apart, anywhere in the spawn ring.",
+            "**Alive cap:** a new cycle only starts while fewer mobs than the level's cap are alive (50 on level 1), and then it comes in full. Jockey riders come on top.",
+            "**Level 1 has its own table**, adding one new mob a night: Diggers on 1-02, creepers 1-03, Lumberjacks 1-04, witches 1-05, Merchants 1-06, **savagers 1-07** (new on level 1) and snipers 1-08. 1-09 is a fast night of small cycles; 1-10 sends 65 mobs a cycle. The full table is on [Chud Nights](chud-nights.md#level-1).",
+            "**Levels 2 to 10** each have one mix of mobs for all ten nights and a theme (level 8 \"Sky siege\", level 9 \"Iron wall\", level 10 \"Everything at once\"); only the cycles change, with nights of different kinds: standard, together, rush, goon flood, breach, swarm and finale.",
+            "**The number of players no longer changes a night.** Before, more players meant more mobs.",
+            "**Gone:** the spawn budget, the warm-up on a level's first nights and the old alive cap (30 rising to 80). Elite guarantees stay, but the night no longer forces a miner or bomber to spawn at 6:00 to make sure an Elite one appears: from level 7, the first miner and the first bomber after 5:00 come as Elites if none has come yet."
+          ]
+        },
+        {
+          "title": "Wave Bags",
+          "items": [
+            "**A won Chud Night gives each participant as many Wave Bags as the night's number**, at your level's tier: 5-01 gives one Tier 5 bag each, 2-06 six Tier 2 bags each. No extra Wave Bags by kill points any more; Goon Bags from the pot are split by kill points as before.",
+            "A level won straight through is 55 Wave Bags each at every level (before: 30 on level 1, 45 on level 2, up to 165 on level 10). So the early levels give more than before and the later ones fewer."
+          ]
+        },
+        {
+          "title": "Mob gear",
+          "items": [
+            "**In Chud Nights, mobs wear vanilla gear only**, rolled by the level: a chance of 10% on level 1, then 15, 20, 25, 30, 35, 40, 45, 50 and 60% on level 10, and a quality from 1 to 10 that picks the material (leather up to netherite armour, a stone up to netherite sword or axe) and how likely it's enchanted. Miners keep their pickaxes and riggers their swords. See [Mob gear](chud-nights.md#mob-gear).",
+            "Armour and weapons from other mods are taken off every siege mob, in waves and gates too. Campaign waves and gates otherwise keep their old gear."
+          ]
+        },
+        {
+          "title": "New mobs are announced",
+          "items": [
+            "**The first time a kind of mob comes in a Chud Night**, everyone sees one line about it in chat, e.g. \"New Bomber: Creeper, blows up your walls.\" None for zombies, skeletons, spiders or maggots, and none in campaign waves or gates. A new game starts the list again."
+          ]
+        },
+        {
+          "title": "Operator commands",
+          "items": [
+            "`/cs difficulty` takes 1.01 to 10.10, and `/cs nights` 1 to 11 (11: N-10 won, so the campaign wave is due).",
+            "New `/cs cycles [debug]` shows the current night's cycle clock. See [Commands](commands.md)."
+          ]
+        },
+        {
+          "title": "Balance",
+          "items": [
+            "**Nights are much harder than in 0.14.0.** Cycles keep pace with how fast you kill, so a night sends about 1.5 to 3 times as many mobs as before (on level 1 about 370 at 1-01 and 520 at 1-10) and you never get ahead of it.",
+            "In simulations of a team at the crystal: **with no walls**, levels 1 to 3 were lost on every night from N-02 on, and N-10 on every level. **With walls**, the crystal held through N-02 on levels 1 to 3 and through N-06 from level 4 up; N-10 was lost on levels 1 to 7 and held on levels 8 to 10. The old nights were never lost in the same simulations.",
+            "These are simulations, not real games (they leave out jockeys, summons and splitting mobs), and no real team has played the new nights yet. Expect the numbers to be tuned after the first games."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.14.0",
       "title": "Server build 0.14.0",
       "date": "2026-12-11",

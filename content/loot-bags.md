@@ -5,11 +5,11 @@
 | Bag | How you get it |
 |---|---|
 | **Goon Bag** | 2.5% chance from any siege mob kill except bosses (into the killer's inventory; kills by turrets or traps drop it on the ground), and from the pot: after a survived Chud Night one per 12 team kill points (leftover points carry to the next night), after a campaign win one per 10 |
-| **Wave Bag** | From completing a Chud Night or campaign wave (a Chud Night's pot holds tier + night steps ÷ 5 per participant; a campaign wave's holds 1 + wave ÷ 3, rounded up, per participant: 2 each for waves 1–3, 3 for 4–6, 4 for 7–9, 5 for wave 10). One each, the rest by kill points |
+| **Wave Bag** | From completing a Chud Night or campaign wave. **A Chud Night gives each participant as many as the night's number** (since 0.15.0): 1 for N-01 up to 10 for N-10, so 55 for a level won straight through. A campaign wave's pot holds 1 + wave ÷ 3, rounded up, per participant (2 each for waves 1–3, 3 for 4–6, 4 for 7–9, 5 for wave 10): one each, the rest by kill points |
 | **Elite Bag** | From killing Elites (20% each; on the ground if a turret or trap got it), in a Chud Night, a campaign wave or a gate. Never from night or wave completion rewards. |
 | **Boss Bag** | From winning a campaign wave (one for every player online) |
 
-**Who gets the pot:** only players who stayed within 100 blocks of the crystal for at least half the fight. Everyone gets one Wave Bag first. The extra Wave Bags and all the pot's Goon Bags are split by your **kill points + 2** (last hit only: 1 a mob, 3 an Elite, 10 a boss). You get bags × (your points + 2) ÷ everyone's (points + 2), rounded down; leftover bags go to whoever was closest to the next one (exact ties at random). Turret and trap kills count toward the team's total but not toward anyone's own points.
+**Who gets the pot:** only players who stayed within 100 blocks of the crystal for at least half the fight. After a Chud Night everyone gets the same number of Wave Bags (the night's number). After a campaign wave everyone gets one Wave Bag first. A campaign wave's extra Wave Bags and every pot's Goon Bags are split by your **kill points + 2** (last hit only: 1 a mob, 3 an Elite, 10 a boss). You get bags × (your points + 2) ÷ everyone's (points + 2), rounded down; leftover bags go to whoever was closest to the next one (exact ties at random). Turret and trap kills count toward the team's total but not toward anyone's own points.
 
 Failing a night or wave voids its pot (Wave Bags and the pot's Goon Bags; after a lost campaign wave there are no Boss Bags or Team Emeralds either), but bags that dropped from kills during the fight are yours.
 
@@ -201,7 +201,7 @@ A **Gate Pearl** is a low-risk way to **test your defenses**, by day or (since 0
 | **Small** (green name) | 3 waves × 4 (12) | the pearl's tier, N-00 |
 | **Big** (aqua, bold) | 3 waves × 8 (24) | a bit harder, N-05 |
 
-- Mobs are picked like a Chud Night's at the pearl's tier, but never lurkers or bosses.
+- Mobs are picked from the mobs of the pearl's tier, but never lurkers or bosses. Gates didn't change with 0.15.0's new Chud Nights.
 - **At most 25 gate mobs are alive at once.** Since 0.12.0 a wave bigger than that isn't cut short: the rest arrive as slots free up.
 - **Not on Peaceful:** Peaceful removes every siege mob, so a pearl says so instead of opening.
 - Gate kills still drop bags as usual: a Goon Bag 2.5% per kill and an Elite Bag 20% per elite, at the pearl's tier. They don't add to the night's pot.

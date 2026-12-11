@@ -3,6 +3,7 @@
 - **Turret ownership and upkeep** (dropped for now: defenses last until a mob or explosion breaks them).
 - **A real red moon** needs a small client-side mod or resource pack switch (see Known limits).
 - **Wave tuning:** the ten waves are a first pass; numbers will change after playtests.
+- **Flood moons:** a rare Chud Night from level 2 that floods the base, with water mobs. Not in the game yet.
 - **Cosmetic blocks and detailing:** decorative blocks for building, beyond the one block per hardness tier from bags.
 
 ## The loot plans are in the game now

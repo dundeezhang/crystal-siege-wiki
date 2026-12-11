@@ -1,47 +1,115 @@
-Every night (13000 to 23000, about 8 minutes) is a Chud Night once the game has started. The first one comes **5 minutes** after `/start game`. Mobs spawn continuously in the **spawn ring** and walk at the crystal. Spawning stops a little before dawn; at dawn every remaining chud vanishes.
+Every night (13000 to 23000, about 8 minutes) is a Chud Night once the game has started. The first one comes **5 minutes** after `/start game`. Mobs come from the **spawn ring** in **cycles** (below) and walk at the crystal. Spawning stops a little before dawn; at dawn every remaining chud vanishes.
 
-**Difficulty** reads **level-steps**, from **1-00** to **10-15**: the first number is your level, the second the Chud Night steps. It rises one step after a night you survive and drops one after a night you fail, never below the level's start (1-00 on level 1). Winning a campaign wave moves you to the next level at N-00; losing one puts you back to the start of your level. Chud Nights aren't numbered: there are **15 per level** before the campaign wave is forced. From 3 left, chat warns you and the sidebar shows **Chud Nights left** 3, 2, 1; after the last one, the sidebar shows **Next night: Campaign Wave N (forced)** with a countdown. Any campaign wave, won or lost, starts the 15 again.
+## Difficulty
 
-Difficulty drives the mobs directly, on one curve from 1-00 to 10-15. **The first night (1-00)** is built so four players with stone swords can clear it comfortably: about 90 mobs over the night, 1–2 alive at a time if you keep up, 0–3 elites, vanilla Hard damage and no mob gear. Each tier is matched to the gear and defenses that tier's bags give. Improved Mobs' own difficulty (which used to give mobs gear as days passed) is held at 0, so this curve is the only scaling.
+**Difficulty** reads **level-night**, from **1-01** to **10-10**: the first number is your level, the second the night, **N-01 to N-10** (since 0.15.0; before, it was N-00 to N-15 with 15 Chud Nights per level).
 
-**Since 0.12.0, difficulty adds more mobs instead of stronger ones.** Every non-boss mob has fixed health and damage (see [Mobs](mobs.md)); a higher level or more steps means a bigger spawn budget, so more mobs come. What still rises with the level is the mix: tougher mobs replace early ones from level 5 to 7 ([Late-game replacements](mobs.md#late-game-replacements)), mob gear is enchanted more often, and more mobs are smart.
+- **Every level starts at N-01.** Survive a Chud Night and you go one up (N-10 stays N-10); fail one and you go one down (N-01 stays N-01).
+- **The campaign wave is forced on the night after you win N-10.** Beating N-10 means you're ready for it. Losing N-10 doesn't force it (you drop to N-09), so a team that keeps losing is never pushed into the wave. You can still start the wave yourself from the crystal menu at any time before that.
+- **Win the campaign wave:** the next level, at N-01. **Lose it:** back to N-01 of your level.
+- **The sidebar** shows where you are and the top of the level, e.g. **2-03 / 2-10**. When 3 or fewer wins are left, it adds **Wins to campaign** 3, 2, 1; once N-10 is won, **Next night: Campaign Wave N (forced)** with a countdown. The crystal menu's campaign button says "Forced once 2-10 is won" and how many more wins that takes.
+- **Games from before 0.15.0** were converted once: each step moved up one (1-02 became 1-03, never past N-10), and a team that had already played its 15 Chud Nights has the campaign wave due.
 
-| Shown | Spawn budget | Wave Bags per participant | Gear the level assumes |
-|---|---|---|---|
-| 1-00 | ×1.00 | 1 | stone sword, leather/chain, bamboo spikes, cactus, potato cannons |
-| 1-15 | about ×1.4 | 4 | |
-| 2-00 | ×1.38 | 2 | iron sword, chainmail, bamboo spikes, potato cannons |
-| 2-15 | about ×1.9 | 5 | |
-| 5-00 | ×2.80 | 5 | diamond, Rare/Epic affixes, crossbow turrets, cannons, a revolver |
-| 5-15 | about ×3.8 | 8 | |
-| 10-00 | ×6.18 | 10 | netherite, Legendary/Mythic, gun and chemical turrets |
-| 10-15 | about ×8.3 | 13 | |
+Every non-boss mob has fixed health and damage at every level and night (see [Mobs](mobs.md)). A harder night sends **more** mobs, faster, and the mix gets tougher with the level: tougher mobs replace early ones from level 5 to 7 ([Late-game replacements](mobs.md#late-game-replacements)), more mobs wear better gear, and more mobs are smart.
 
-The other levels at N-00: ×1.80 (3), ×2.28 (4), ×3.38 (6), ×4.00 (7), ×4.68 (8), ×5.40 (9).
+## Cycles
+
+Since 0.15.0 a night spawns in **cycles** (before, it spent a spawn budget over the night). Each night has one cycle, written **a/b/c/d/e**, that repeats until spawning stops:
 
 | | |
 |---|---|
-| Spawn budget | Base budget × (1 + 0.25 × (tier − 1)) × (1 + 0.02 × night steps) × the **mob count**, 1 + 0.10 × (level − 1) + 0.005 × night steps (the two add, they don't multiply: ×1.00 at 1-00, ×1.90 at 10-00, ×1.975 at 10-15; since 0.12.0, it replaced the old health scaling), scaled by players and by the warm-up (first night of a level ×0.5, second ×0.65, third ×0.8) |
-| Mob costs | 1 (zombie, spider) to 12 (Wall Wrecker); each mob's cost is on [Mobs](mobs.md#every-mob). Since 0.14.0 spiders, cave spiders, ghasts, Door Knights, defusers and snipers cost less, and strays, plunderers, vindicators, wither skeletons, provokers, bulwarks and railgunners more |
+| **a** | Goons in the first group (zombies, skeletons, spiders and the mobs that replace them; see the Goon class on [Mobs](mobs.md#every-mob)) |
+| **b** | Other mobs in the second group: miners, bombers, builders, supports, hunters, lurkers |
+| **c** | Seconds from the cycle's first mob to the second group. **0**: both groups at once. **Negative**: the other mobs come first and the goons that many seconds later, so wall breakers can open a hole for the goons |
+| **d** | Seconds after the second group starts until the next cycle is due |
+| **e** | The next cycle comes early once **e%** of this cycle's mobs are dead |
+
+- **The idea:** the goons set off your traps and soak up your fire, then the stronger mobs come in to do the real damage.
+- **Every mob is a fresh random pick** from the night's mix. A 20% skeleton chance can give no skeleton in a cycle, or ten.
+- Mobs come a moment apart (to spare the server), each anywhere in the ring.
+- **Alive cap:** a new cycle only starts while fewer mobs than the level's cap are alive (50 on level 1), and then it comes in full, even if that takes it over the cap. A mob that rolls a jockey brings its rider on top. Summons (maggots, siamese halves, Elite Goon copies…) count toward the cap.
+- **The number of players doesn't change the night** (since 0.15.0; before, more players meant more mobs), so a bigger team has an easier night and a smaller one a harder one.
+
+Example, **1-10** (50/15/1/100/80): the night starts with nobody alive, so the full cycle of 65 comes (50 goons, then 15 others a second later). The next 65 come once 80% of those are dead, or after 100 seconds if fewer than 50 are alive then, whichever is first.
+
+### Level 1
+
+Goons: **50% zombie, 30% spider, 20% skeleton**. Alive cap **50**. Mob gear: 10% chance, quality 1 (see [Mob gear](#mob-gear)). New mobs join night by night (in bold):
+
+| Night | Cycle a/b/c/d/e | Other mobs |
+|---|---|---|
+| 1-01 | 10/0/0/30/80 | none, goons only |
+| 1-02 | 15/2/5/30/80 | **100% Digger** |
+| 1-03 | 20/3/5/30/70 | 70% Digger, **30% creeper** |
+| 1-04 | 20/5/5/30/70 | 30% Digger, 30% creeper, **40% Lumberjack** |
+| 1-05 | 20/7/5/30/70 | 30% Digger, 30% creeper, 20% Lumberjack, **20% witch** |
+| 1-06 | 25/7/5/30/70 | 30% Digger, 20% creeper, 20% Lumberjack, 10% witch, **20% Merchant** |
+| 1-07 | 30/9/7/40/70 | 20% Digger, 20% creeper, 20% Lumberjack, 20% witch, 10% Merchant, **10% savager** |
+| 1-08 | 30/10/7/40/70 | 20% Digger, 20% creeper, 20% Lumberjack, 20% witch, 5% Merchant, 5% savager, **10% sniper** |
+| 1-09 | 10/2/2/10/50 | 20% Digger, 25% creeper, 20% Lumberjack, 20% witch, 5% Merchant, 5% savager, 5% sniper |
+| 1-10 | 50/15/1/100/80 | as 1-09 |
+
+1-09 is the odd one: small cycles that come every 10 seconds, or as soon as half are dead.
+
+### Levels 2 to 10
+
+Each level has **one goon mix and one mix of other mobs for all ten nights**, from the mobs that level has (see [Mobs](mobs.md#every-mob)); only the cycle changes from night to night. No maggots or aquifers come from the ring. Nights come in kinds:
+
+- **Standard:** goons first, then the others.
+- **Together:** both groups at once (c = 0).
+- **Rush:** the others first, the goons after them (negative c).
+- **Goon flood, breach, swarm** and the **finale**, with the biggest cycles: up to 104 mobs in one cycle on the late levels.
+
+Every level has a theme, for example level 8 **Sky siege**, level 9 **Iron wall** and level 10 **Everything at once**. A cycle on levels 2 to 10 holds about as much mob health, counted in the time a team needs to kill it, as level 1's cycle on the same night. About 70% of it is goons.
+
+## Mob gear
+
+Since 0.15.0, in Chud Nights, mobs that can wear armour (the "gear" mobs on [Mobs](mobs.md#every-mob), never bosses) spawn bare and then roll the level's **gear chance** for armour and a weapon. **Vanilla items only**: no armour or weapons from other mods.
+
+| Level | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Gear chance | 10% | 15% | 20% | 25% | 30% | 35% | 40% | 45% | 50% | 60% |
+
+Each level also has a **gear quality** from 1 to 10 (1 on level 1). Quality picks the material, armour from leather through chainmail, iron and diamond to netherite, and a sword or axe from stone through iron and diamond to netherite, and the chance of an enchantment: none at quality 1, always at 10 (enchanted as at an enchanting table, level 5 to 40). Diggers and other miners keep their pickaxes and riggers their golden swords.
+
+Campaign waves and Gate Pearls keep the gear they had before 0.15.0 (enchanted more often at higher levels: 5% a piece at level 1 up to 27.5% at level 10), but any armour or weapon from another mod is now taken off them too.
+
+## New mobs are announced
+
+The first time a kind of mob comes in a Chud Night this game, everyone gets a line in chat, for example **"New Bomber: Creeper, blows up your walls."** (since 0.15.0). There's none for zombies, skeletons, spiders or maggots, and none in campaign waves or gates. A new game starts the list again.
+
+## Other rules
+
+| | |
+|---|---|
 | Spawn ring | 28–36 blocks from the crystal on level 1, moving 8 blocks out per level (100–108 at level 10) |
-| Alive cap | 30 on the first night of a level, +10 per night, up to 80 |
-| Stats | Fixed per mob (since 0.12.0): health and damage don't change with the level or steps. Elites have 4× health and 2× damage |
-| Mob gear | The chance that each piece of a mob's gear is enchanted rises with the level: 5% at level 1, +2.5% a level, 27.5% at level 10 |
+| Stats | Fixed per mob (since 0.12.0): health and damage don't change with the level or night. Elites have 4× health and 2× damage |
 | Elites | **1% per tier** (1% at tier 1, 10% at tier 10); ×4 on a blood moon (40% at tier 10). You hear an ominous trial-spawner sound where an elite appears, up to about 48 blocks away (once per group). |
-| Elite guarantees | From **level 2**, every Chud Night has at least one Elite by 7:00. From **level 7**, every Chud Night has an **Elite Miner** and an **Elite Bomber** |
-| Jockeys | Same chance, rolled separately: a second mob from anything this level has unlocked rides the spawned one (each rolls its own elite chance). Never a boss or lurker, and the rider never flies; **since 0.14.0 bombers can be in one again**. The rider's cost comes out of the night's budget (no rider if what's left doesn't cover it), and it counts toward the alive cap. Killing one leaves the other. See [Jockeys](mobs.md#intelligence) |
-| Roster | Level 1 opens with zombies, skeletons and spiders; Diggers (miners) and creepers join on its 2nd Chud Night; Lumberjacks (builders) on the 4th, witches on the 5th, snipers on the 6th, merchants on the 8th. Since 0.14.0 maggots and aquifers no longer come from the ring (maggots only from dead zombies, see [Mobs](mobs.md#every-mob)). Every later level adds its own mobs from the first night, and from level 5 to 7 twelve early mobs hand over to tougher ones (see [Mobs](mobs.md#every-mob)). **Fewer exploding mobs early:** on level 1, creepers and other bombers are about 2–3% of the mobs (from its 2nd night) and regular goons make up most of the rest; level 2 is in between; from level 3 the mix is the full roster. |
+| Elite guarantees | From **level 2**, every Chud Night has at least one Elite by 7:00. From **level 7**, the first miner and the first bomber to come after 5:00 come as **Elites**, if no Elite Miner or Elite Bomber has come yet (since 0.15.0 the night no longer forces a miner or bomber to spawn, so a night may have neither) |
+| Jockeys | Same chance, rolled separately: a second mob from anything this level has unlocked rides the spawned one (each rolls its own elite chance). Never a boss or lurker, and the rider never flies; since 0.14.0 bombers can be in one again. The rider comes on top of the cycle and counts toward the alive cap. Killing one leaves the other. See [Jockeys](mobs.md#intelligence) |
+| Gear you need | Level 1: stone sword, leather to chainmail, bamboo spikes, cactus, potato cannons. Level 2: iron sword, chainmail. Level 5: diamond, Rare/Epic affixes, crossbow turrets, cannons, a revolver. Level 10: netherite, Legendary/Mythic, gun and chemical turrets |
 | Empty server | The clock stops while nobody is online, so nights don't pass unattended. |
 
-**Dawn, if the crystal survived:**
+## How hard
 
-1. **The pot pays out.** Each player who was within 100 blocks of the crystal for at least half the night is a participant. The pot holds **tier + night steps ÷ 5** Wave Bags per participant (rounded down: 1 at 1-00, 4 at 1-15, 13 at 10-15): everyone gets one, and the rest are dealt by kill points. **Goon Bags**, one per 12 kill points (a kill is 1 point, an elite 3; the remainder carries to the next night), are split by kill points (since 0.9.3): each participant gets bags × (their points + 2) ÷ everyone's (points + 2), rounded down, and any leftover bags go to whoever was closest to the next one (exact ties at random). The extra Wave Bags are split the same way. Example: 5 Goon Bags at 35 vs 28 kills is always 3 and 2. Only last hits count as your points; turret and trap kills help the team pot but nobody's own points.
+**Since 0.15.0 nights are much busier and harder.** The next cycle comes as fast as you kill (the e%), so you never get ahead of a night. In our simulations of a team fighting at the crystal:
+
+- A night brings about 1.5 to 3 times as many mobs as before: on level 1 about 370 mobs at 1-01 and 520 at 1-10 (before: about 110 on the first night).
+- **Build walls.** With no walls, levels 1 to 3 were lost on every night from N-02 on (levels 1 and 2 even on N-01), and N-10 was lost on every level.
+- With walls, the crystal held through N-06 on every level from 4 up, and through N-02 on levels 1 to 3. N-10 was still lost on levels 1 to 7 and held on levels 8 to 10.
+- These are simulations, not real games (they leave out jockeys, summons and splitting mobs); the numbers will be tuned after playtests.
+
+## Dawn
+
+**If the crystal survived:**
+
+1. **The pot pays out.** Each player who was within 100 blocks of the crystal for at least half the night is a participant. **Each participant gets as many Wave Bags as the night's number** (since 0.15.0): 1 for N-01, 5 for N-05, 10 for N-10, so 2-06 gives six Tier 2 bags each. A level won straight through, 1 to 10, is 55 Wave Bags each. **Goon Bags**, one per 12 kill points (a kill is 1 point, an elite 3; the remainder carries to the next night), are split by kill points (since 0.9.3): each participant gets bags × (their points + 2) ÷ everyone's (points + 2), rounded down, and any leftover bags go to whoever was closest to the next one (exact ties at random). Example: 5 Goon Bags at 35 vs 28 kills is always 3 and 2. Only last hits count as your points; turret and trap kills help the team pot but nobody's own points.
 2. **Team Emeralds:** 10 + 4 × level (doubled on a blood moon).
 3. Traders restock.
 
 Bags from the pot are the current **tier** (level 1 = Tier 1, after the first campaign wave Tier 2, …). Kill credit goes to whoever lands the **finishing blow**. Turret, trap and lava kills still add to the pot (more Goon Bags), but not to anyone's share.
 
-**If the crystal breaks,** the night fails at once and it becomes the next morning: the chuds retreat, the pot is lost (Goon and Elite Bags that dropped during the fight are yours to keep), the crystal loses 20% of its max HP and reforms at 30% of the new max (see [Crystal](crystal.md)), and difficulty drops a step (never below the level's start). **A failed blood moon doesn't cost max HP** (since 0.12.5): the crystal reforms at 30% of the same max; everything else is the same.
+**If the crystal breaks,** the night fails at once and it becomes the next morning: the chuds retreat, the pot is lost (Goon and Elite Bags that dropped during the fight are yours to keep), the crystal loses 20% of its max HP and reforms at 30% of the new max (see [Crystal](crystal.md)), and difficulty drops a step (never below N-01). **A failed blood moon doesn't cost max HP** (since 0.12.5): the crystal reforms at 30% of the same max; everything else is the same.
 
 ## Blood moon
 
