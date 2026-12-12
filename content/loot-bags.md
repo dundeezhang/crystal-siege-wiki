@@ -52,7 +52,7 @@ A percentage with several rolls is checked on each roll (see [Tiers](#tiers)). *
 
 **Food:** each food roll gives **bread** at Tiers 1–3 (6–10 at Tier 1), **cooked steak** at 4–6, **golden carrots** at 7–10. On top of that, **golden apples** are an extra chance from Tier 4, one a roll (Goon and Wave 1 roll, Elite and Boss 2; better at higher tiers and in better bags), and **enchanted golden apples** a small extra chance from Tier 7.
 
-**Blocks** (each roll picks one; amounts +6% a tier): 32–64 cobblestone; 16–32 dirt, oak logs or glass; 24–48 **bricks** (the red ones), **white concrete** or **deepslate**; 4–8 obsidian at every tier. Glass is 5% of every block roll; the rest by tier (% of a block roll):
+**Blocks** (each roll picks one; amounts +6% a tier): 32–64 cobblestone; 16–32 dirt or glass; 8–16 oak logs (half since 0.16.4, was 16–32); 24–48 **bricks** (the red ones), **white concrete** or **deepslate**; 4–8 obsidian at every tier. Glass is 5% of every block roll; the rest by tier (% of a block roll):
 
 | Tier | Dirt | Oak log | Cobblestone | Bricks | Concrete | Deepslate | Obsidian |
 |---|---|---|---|---|---|---|---|

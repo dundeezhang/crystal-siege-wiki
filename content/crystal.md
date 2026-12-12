@@ -20,11 +20,11 @@
 
 ## Crystal Keeper
 
-The Crystal Keeper is a villager who sells the crystal **max HP** for Team Emeralds, and the crystal's [self-defense](#crystal-self-defense). Place one with a **Keeper Egg** (right-click a block). Keeper Eggs come from loot bags (an egg in a bag is a Keeper Egg or a Trader Egg, half and half). Since 0.12.4 the player with the most kills in a campaign wave no longer gets one.
+The Crystal Keeper is a villager who sells the crystal **max HP** for Team Emeralds, a [full heal](#full-heal) (since 0.16.4), and the crystal's [self-defense](#crystal-self-defense). Place one with a **Keeper Egg** (right-click a block). Keeper Eggs come from loot bags (an egg in a bag is a Keeper Egg or a Trader Egg, half and half). Since 0.12.4 the player with the most kills in a campaign wave no longer gets one.
 
 **Every keeper has a tier** (since 0.12.4): the tier of the bag its egg came from, in the egg's name ("Tier 7 Keeper Egg") and in the keeper's ("T7 keeper: Varga"). An egg from a campaign wave's bags has that wave's tier, and an older egg without a tier takes the current bag tier when you place it. **A keeper sells crystal HP at its own tier, and keeps it**: a T7 keeper gives Tier 7 amounts even at level 1, and a T1 keeper still gives Tier 1 amounts at level 7. **A higher tier gives a little more HP per emerald** (again, since 0.15.2): a fair keeper gives 0.27 HP per emerald at T1, 0.01 more for each tier up, so 0.28 at T2, 0.31 at T5, 0.33 at T7 and 0.36 at T10 (a third more than T1). A higher-tier keeper is never worse than a lower one, before its deal. From 0.14.0 to 0.15.1 it was the other way round: a lower tier gave more (0.95 at T1 down to 0.275 at T10), and before 0.14.0 a higher tier gave much more (1.5 at T1 up to 7.2 at T10). Keepers placed before 0.12.4 take the current level's tier the first time they load after the update, and keep it.
 
-Its shop shows End Crystal icons; hover over one to see what it gives and costs. Both HP offers restock at dawn, after a failed Chud Night and after a won campaign wave.
+Its shop shows End Crystal icons for the max HP offers (and a glistering melon for the full heal); hover over one to see what it gives and costs. Both max HP offers restock at dawn, after a failed Chud Night and after a won campaign wave.
 
 **Every keeper has its own deals** (since 0.12.2). The first time you use a keeper it rolls one deal for Reinforce and a separate one for Amplify, and keeps them. A deal multiplies the max HP you get per emerald, from **×0.5** (very greedy) to **×2** (very generous): most keepers are close to the usual rate (×1, "fair"), and the most generous keeper gives four times the HP per emerald of the greediest. A keeper can have a generous Reinforce deal and a greedy Amplify deal. The shop shows how good each deal is (very greedy, greedy, fair, generous or very generous) and its HP per emerald at the keeper's tier ("A fair keeper: 0.33 HP per emerald at Tier 7", and since 0.15.2 "Higher-tier keepers give a little more."). Keepers placed before 0.12.2 roll their deals the next time they're used.
 
@@ -38,6 +38,22 @@ Buying max HP also heals the crystal by the same amount. With two or more keeper
 **Crystals from before 0.14.0 were converted once**, the first time the new build started, so they take as many hits as before: HP and max HP × 1.5 ÷ 1.3 for each level after the first. On level 1 that's ×1.5 (400 max becomes 600); on level 8 a 5,000 max becomes 1,195.
 
 A Keeper Egg comes with a **bed** of a random colour. Like Traders, a Keeper claims the nearest free bed within 8 blocks and stays within 4 blocks of it (it sometimes tries to slip away, but never strays far), sleeps during Chud Nights and campaign waves (a mob hitting it wakes it for 10 s), and is freed if its bed breaks. **Without a bed** (since 0.12.5) it wanders like a normal villager: nothing walks it back, it opens wooden doors and it can walk into danger, so give it a bed to keep it close. The bed behaviour hasn't been tested with a real client yet (see [Known limits](known-limits.md)). It has a random name and **can be killed**: by mobs (Vexes hunt it through walls) and, since 0.12.4, by players, traps (cactus, spikes) and explosions, yours included. Falling, suffocating, crowding, drowning and freezing can't hurt it. Turrets never aim at it, but a turret shot can hit it if it stands in the way, and an IE turret with **Neutrals** turned on shoots it.
+
+### Full heal
+
+Since 0.16.4 the **top row of every keeper's shop** is **Full heal** (a glistering melon): it brings the crystal back to its full max HP at once. It doesn't raise max HP.
+
+- **Price:** the missing HP at that keeper's Reinforce rate (its tier and its Reinforce deal), **plus 25%**, rounded up; at least 5 Team Emeralds. The tooltip shows the price. No stock limit.
+- **Greyed out**, with the reason in red: when the crystal is already full, **during a Chud Night** ("No full heal during a Chud Night. Come back at dawn."), and while a campaign wave is starting (the vote or the countdown) or running.
+- **It's expensive.** Team Emeralds a fair keeper asks, with the crystal at the recommended max HP for that tier's wave:
+
+| Keeper tier (recommended max HP) | From half HP | From three quarters |
+|---|---|---|
+| 1 (750) | 1,737 | 869 |
+| 5 (994) | 2,005 | 1,003 |
+| 10 (1,414) | 2,456 | 1,228 |
+
+A generous keeper (×2) asks half that and a very greedy one (×0.5) twice as much. For scale, a won Chud Night pays 10 + 4 × level. Reinforce gives the same HP for 20% less and raises max HP as well, so a full heal is best for a small top-up when you can't wait for the crystal to regenerate.
 
 ## Crystal self-defense
 

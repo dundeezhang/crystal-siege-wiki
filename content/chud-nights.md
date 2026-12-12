@@ -40,20 +40,20 @@ Goons: **50% zombie, 30% spider, 20% skeleton**. Alive cap **50**. Mob gear: 10%
 |---|---|---|
 | 1-01 | 10/0/0/30/80 | none, goons only |
 | 1-02 | 15/2/5/30/80 | **100% Digger** |
-| 1-03 | 20/3/5/30/70 | 100% Digger |
-| 1-04 | 20/5/5/30/70 | 100% Digger |
-| 1-05 | 20/7/5/30/70 | 30% Digger, **30% creeper**, **20% Lumberjack**, **20% witch** |
+| 1-03 | 20/3/5/30/70 | 70% Digger, **30% creeper** |
+| 1-04 | 20/5/5/30/70 | 30% Digger, 30% creeper, **40% Lumberjack** |
+| 1-05 | 20/7/5/30/70 | 30% Digger, 30% creeper, 20% Lumberjack, **20% witch** |
 | 1-06 | 25/7/5/30/70 | 30% Digger, 20% creeper, 20% Lumberjack, 10% witch, **20% Merchant** |
 | 1-07 | 30/9/7/40/70 | 20% Digger, 20% creeper, 20% Lumberjack, 20% witch, 10% Merchant, **10% savager** |
 | 1-08 | 30/10/7/40/70 | 20% Digger, 20% creeper, 20% Lumberjack, 20% witch, 5% Merchant, 5% savager, **10% sniper** |
 | 1-09 | 10/2/2/10/50 | 20% Digger, 25% creeper, 20% Lumberjack, 20% witch, 5% Merchant, 5% savager, 5% sniper |
 | 1-10 | 50/15/1/100/80 | as 1-09 |
 
-Since 0.16.1 1-03 and 1-04 bring only Diggers (before, creepers came from 1-03 and Lumberjacks from 1-04), so creepers, Lumberjacks and witches all first come on 1-05. 1-09 is the odd one: small cycles that come every 10 seconds, or as soon as half are dead.
+Since 0.16.4 creepers first come on 1-03 and Lumberjacks on 1-04 again, as in the original table (in 0.16.1 to 0.16.3 those two nights brought only Diggers, and both first came on 1-05). 1-09 is the odd one: small cycles that come every 10 seconds, or as soon as half are dead.
 
 ### Levels 2 to 10
 
-Each level has **one goon mix and one mix of other mobs for all ten nights**, from the mobs that level has (see [Mobs](mobs.md#every-mob)); only the cycle changes from night to night. No maggots or aquifers come from the ring. Nights come in kinds:
+Each level has **one goon mix and one mix of other mobs for all ten nights**, from the mobs that level has (see [Mobs](mobs.md#every-mob)); only the cycle changes from night to night. No maggots come from the ring. Nights come in kinds:
 
 - **Standard:** goons first, then the others.
 - **Together:** both groups at once (c = 0).
@@ -92,7 +92,7 @@ The first time a kind of mob comes in a Chud Night this game, everyone gets a li
 | Stats | Fixed per mob (since 0.12.0): health and damage don't change with the level or night. Elites have 4× health and 2× damage |
 | Elites | **1% per tier** (1% at tier 1, 10% at tier 10); ×4 on a blood moon (40% at tier 10), the normal chance on a flood moon. You hear an ominous trial-spawner sound where an elite appears, up to about 48 blocks away (once per group). |
 | Elite guarantees | From **level 2**, every Chud Night has at least one Elite by 7:00. From **level 7**, the first miner and the first bomber to come after 5:00 come as **Elites**, if no Elite Miner or Elite Bomber has come yet (since 0.15.0 the night no longer forces a miner or bomber to spawn, so a night may have neither) |
-| Jockeys | Same chance, rolled separately: a second mob from anything this level has unlocked rides the spawned one (each rolls its own elite chance). Never a boss or lurker, and the rider never flies; since 0.14.0 bombers can be in one again. The rider comes on top of the cycle and counts toward the alive cap. Killing one leaves the other. **No jockeys on a flood moon.** See [Jockeys](mobs.md#intelligence) |
+| Jockeys | Same chance, rolled separately: the spawned mob gets a rider on top. **Since 0.16.4 the rider comes from tonight's mix**: half the time from tonight's goons, half from tonight's other mobs, each by tonight's percentages (all goons on a goons-only night like 1-01). Before, it could be anything this level had unlocked, so creepers and Lumberjacks rode in on 1-02. Each rolls its own elite chance. Never a boss or lurker, and the rider never flies; since 0.14.0 bombers can be in one again. The rider comes on top of the cycle and counts toward the alive cap. Killing one leaves the other. **No jockeys on a flood moon.** See [Jockeys](mobs.md#intelligence) |
 | Gear you need | Level 1: stone sword, leather to chainmail, bamboo spikes, cactus, potato cannons. Level 2: iron sword, chainmail. Level 5: diamond, Rare/Epic affixes, crossbow turrets, cannons, a revolver. Level 10: netherite, Legendary/Mythic, gun and chemical turrets |
 | Empty server | The clock stops while nobody is online, so nights don't pass unattended. |
 

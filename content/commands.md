@@ -98,7 +98,7 @@ All 20 obstacles are different. **First test runs** (wave 3, two runs each, no p
 
 - `/cs boss` (or `/cs boss list`) lists the bosses. `/cs boss <name> [wave [distance]]` (names tab-complete) spawns one on the spawn ring on your side of the crystal, or `distance` blocks out (8 to 128).
 - `wave` (1 to 10) picks which wave's boss health and damage it gets. Without it a wave boss gets its own wave's, and the test-only bosses wave 1's.
-- It's an ordinary siege boss: the crystal is its target, it has a purple boss bar, it drops no loot and adds nothing to the pot, what it summons counts as its own, and `/cs clear` removes it.
+- It's an ordinary siege boss: the crystal is its target, it has a health bar (its own mod's, or our purple one if it has none; see [Bosses](mobs.md#bosses)), it drops no loot and adds nothing to the pot, what it summons counts as its own, and `/cs clear` removes it.
 
 | `/cs boss` name | Boss | In the game |
 |---|---|---|

@@ -27,7 +27,7 @@ Boss: Sir Pumpkinhead.
 
 Boss: the Siege Ram.
 
-- **Threats:** Diggers (miners), tunnelers that come up from below, Lumberjacks (builders) that pillar up walls and bridge gaps, riggers that put ladders on your walls and then hit the crystal with their swords, aquifers that put out fire and lava, and the Siege Ram. A Merchant drains your Team Emeralds.
+- **Threats:** Diggers (miners), tunnelers that come up from below, Lumberjacks (builders) that pillar up walls and bridge gaps, riggers that put ladders on your walls and then hit the crystal with their swords, and the Siege Ram. A Merchant drains your Team Emeralds.
 - **Crystal HP:** about 800.
 - **Gear:** iron sword, chainmail to iron armour, mostly Common and Uncommon from Wave Bags, plus wave 1's Boss Bag: a Legendary or Mythic piece and a Rare-or-better one each.
 - **Kits by now:** more Potato cannons, plus bamboo spikes and cactus from trap supplies.

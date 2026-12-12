@@ -2,6 +2,70 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.16.4",
+      "title": "Server build 0.16.4",
+      "date": "2026-12-11",
+      "summary": [
+        "**Live since December 11, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
+        "**Level 1 is back to its original mix:** creepers first come on **1-03** and Lumberjacks on **1-04** again. **Jockey riders now come only from tonight's mix**, so no more creepers or Lumberjacks riding in on 1-02. Crystal Keepers sell a **Full heal** (expensive; not during a Chud Night or a campaign wave). Mod bosses show **one health bar** instead of two. The **aquifer is gone**, bags and traders give **half as many oak logs**, and **baby zombies are rarer** (5% of zombies, was 15%)."
+      ],
+      "sections": [
+        {
+          "title": "Level 1 nights",
+          "items": [
+            "**Creepers come from 1-03 and Lumberjacks from 1-04 again**, as in the original level 1 table: 1-03 is **70% Digger, 30% creeper**; 1-04 is **30% Digger, 30% creeper, 40% Lumberjack** (0.16.1 had made both nights Diggers only). Their \"New Bomber\" and \"New Builder\" chat lines come on those nights again. 1-01, 1-02 and 1-05 onwards are unchanged. See [Level 1](chud-nights.md#level-1).",
+            "In our simulations (no walls) 1-03 brings about 442 mobs instead of 425 and 1-04 about 463 instead of 426, but the damage to the crystal is about the same: creepers blow up and are gone, so cycles come round faster. Behind walls nothing changed."
+          ]
+        },
+        {
+          "title": "Jockeys",
+          "items": [
+            "**Why creepers and Lumberjacks showed up on 1-02:** they were **riders**. A jockey's rider used to be picked from everything the level had unlocked, so on level 1 any mount could carry a creeper or a Lumberjack, even on 1-01 and 1-02.",
+            "**In Chud Nights the rider now comes from tonight's mix:** half the time from tonight's goons, half the time from tonight's other mobs, each by tonight's percentages. On a night with only goons (1-01) it's a goon on a goon; on 1-02 riders are goons or Diggers. Mobs that can't ride (flyers, lurkers, tunnelers) are skipped and the rest of their mix takes their share.",
+            "**How often a mob comes as a jockey didn't change** (1% per tier, ×4 on a blood moon), and the mount is tonight's mob as before. A rider is an extra mob on top of the cycle; in our simulations that's about 4–5 riders on a level 1 night (14–18 on a blood moon).",
+            "**Campaign waves and gates are unchanged:** their riders still come from anything the level has unlocked. Flood moons still have no jockeys. See [Jockeys](mobs.md#intelligence)."
+          ]
+        },
+        {
+          "title": "Crystal Keeper: Full heal",
+          "items": [
+            "**A new offer at the top of every Crystal Keeper's shop:** **Full heal** (a glistering melon) brings the crystal back to its full max HP. It doesn't raise max HP.",
+            "**Price:** the missing HP at that keeper's Reinforce rate (its tier and its Reinforce deal), **plus 25%**, rounded up, at least 5 Team Emeralds. No stock limit. The shop shows the price.",
+            "**It's expensive:** from half HP a fair keeper asks about **1,740 at Tier 1** (375 HP missing of 750), about 2,000 at Tier 5 and about 2,460 at Tier 10; from three quarters about 870, 1,000 and 1,230. A generous keeper asks as little as half that, a greedy one up to twice as much. A won Chud Night pays 10 + 4 × level. Reinforce gives the same HP for less and raises max HP too, so a full heal is best for a small top-up. See [Crystal Keeper](crystal.md#crystal-keeper).",
+            "**Not during a Chud Night or a campaign wave:** it's greyed out with the reason in red while the crystal is full, during a Chud Night (\"No full heal during a Chud Night. Come back at dawn.\") and while a campaign wave is starting (vote or countdown) or running. The crystal's own regeneration is unchanged."
+          ]
+        },
+        {
+          "title": "Boss bars",
+          "items": [
+            "**One health bar per boss:** bosses from other mods that have their own bar now show only that one (before, our purple bar came on top): the Netherite Monstrosity, Ignis, the Harbinger, Maledictus, the Invoker, Lord Pumpkinhead and the Dead King, and the test bosses from Cataclysm and Mowzie's Mobs.",
+            "**Sir Pumpkinhead, the Siege Ram and Krampus keep our purple bar**: they have none of their own.",
+            "A mod's own bar shows only to players near the boss; ours showed to everyone online."
+          ]
+        },
+        {
+          "title": "Mobs",
+          "items": [
+            "**The aquifer is gone** from the game: it's no longer in campaign waves 2, 5 and 7 (the last place it came), `/cs mobs`, `/cs spawn` or the debug book. Wave 2 has 135 enemies instead of 138, wave 5 203 instead of 209 and wave 7 125 instead of 130. See [Inactive mobs](mobs.md#inactive-mobs).",
+            "**Baby zombies are rarer:** 5% of zombies instead of 15%.",
+            "The **\"New Bomber: Creeper, …\"** chat lines for a new kind of mob are no longer bold; the colours stay."
+          ]
+        },
+        {
+          "title": "Loot",
+          "items": [
+            "**Half as many oak logs:** every oak log roll in Goon, Wave and Boss Bags gives half as many (Tier 1 **8–16**, was 16–32; Tier 9 12–24, was 24–47). How often you get them is unchanged. **A trader's oak log trade gives half as many too.** See [Loot bags](loot-bags.md#whats-inside)."
+          ]
+        },
+        {
+          "title": "Not changed",
+          "items": [
+            "The flood moon, riggers and plunderers, the other nights' mixes, the other loot, Reinforce, Amplify and the crystal's regeneration."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.16.3",
       "title": "Server build 0.16.3",
       "date": "2026-12-11",

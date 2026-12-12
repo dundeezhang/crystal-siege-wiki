@@ -7,7 +7,7 @@ One handcrafted wave per level, each ending with a boss. A wave starts from the 
 - **Gate Pearls** work during a wave (since 0.14.0); a gate's mobs aren't the wave's, so a won wave leaves them and a gate still running keeps running (see [Gate pearls](loot-bags.md#gate-pearls)).
 - **The title** shows "Campaign Wave N" and the wave's name; the full brief is in chat.
 - **Stragglers** glow two minutes after the last group spawns.
-- **Bosses** show a health bar under the crystal's.
+- **Bosses** show a health bar under the crystal's: their own mod's bar if they have one, else our purple one (since 0.16.4, one bar per boss; see [Bosses](mobs.md#bosses)).
 
 **Started during a Chud Night?** (Not possible on a blood or flood moon since 0.16.0.) That night ends at once (its chuds vanish, no rewards, no penalty) and doesn't resume. When the wave ends, won or lost, it's the next morning and Chud Nights start again at N-01 (of the next level if you won).
 
@@ -18,17 +18,17 @@ One handcrafted wave per level, each ending with a boss. A wave starts from the 
 | # | Wave | Boss | Enemies | Mobs in the wave |
 |---|---|---|---|---|
 | 1 | First Contact | Sir Pumpkinhead (164 HP, teleports) | 74 | Zombies, skeletons, spiders, a maggot swarm, Diggers, creepers, witches, snipers |
-| 2 | Diggers and Rams | The Siege Ram (338 HP ravager that wrecks walls) | 138 | Zombies, maggots, Diggers, tunnelers, creepers, Lumberjacks that pillar and bridge, aquifers, riggers, snipers, a Merchant |
+| 2 | Diggers and Rams | The Siege Ram (338 HP ravager that wrecks walls) | 135 | Zombies, maggots, Diggers, tunnelers, creepers, Lumberjacks that pillar and bridge, riggers, snipers, a Merchant |
 | 3 | Frost and Fang | Krampus (306 HP) | 144 | Hunters (savagers, endermen, alchemists), zombies, skeletons, spiders, koboletons, phantoms, tunnelers, creepers, Door Knight taunters, defusers |
 | 4 | Iron Tide | The Invoker (331 HP, magic-immune, projectile shield) | 135 | The first **Jammer** and **Wall Wrecker**, demomen, vindicators, savagers, vexes, medics, witches, Diggers, creepers, zombies, snipers |
-| 5 | The Monstrosity | Netherite Monstrosity (855 HP, fair telegraphed slam) | 209 | Ghasts, siamese, engineers, illusioners, blazes, shulkers, a Wall Wrecker, Diggers, creepers, koboletons, zombies, witches, aquifers |
+| 5 | The Monstrosity | Netherite Monstrosity (855 HP, fair telegraphed slam) | 203 | Ghasts, siamese, engineers, illusioners, blazes, shulkers, a Wall Wrecker, Diggers, creepers, koboletons, zombies, witches |
 | 6 | Harvest of Heads | Lord Pumpkinhead (1,016 HP; horse, lord, head) | 165 | **Dread hounds, jammed machines** (a Jammer), ropers, persecutors, archivists, cave spiders, vindicators, ghasts, Door Knights, creepers, zombies, skeletons, snipers, Merchants |
-| 7 | Ignition | Ignis (731 HP, fire phases) | 130 | Husks, wither skeletons, inquisitors, Wall Wreckers, demomen, firecallers, blazes, railgunners, provokers, aquifers, endermen, koboletons |
+| 7 | Ignition | Ignis (731 HP, fire phases) | 125 | Husks, wither skeletons, inquisitors, Wall Wreckers, demomen, firecallers, blazes, railgunners, provokers, endermen, koboletons |
 | 8 | Steel Rain | The Harbinger (673 HP, flies, missiles and lasers) | 189 | Jammers, Wall Wreckers, phantom creepers, inquisitors, engineers, railgunners, bulwarks, provokers, vexes, persecutors, ghasts, wither skeletons, husks, strays |
 | 9 | Curse of the Deep | Maledictus (767 HP, leaps) | 184 | Jammers, a big siamese horde, dread hounds, defusers, medics, illusioners, alchemists, bulwarks, firecallers, phantoms, ghasts, Wall Wreckers, wither skeletons, husks, Merchants |
 | 10 | The Dead King | The Dead King (963 HP, flies in phase two) | 330 | Everything: Jammers, Wall Wreckers, phantom creepers, dread hounds, ropers, railgunners, persecutors, shulkers, bulwarks, provokers, inquisitors, wither skeletons, husks, strays, koboletons, ghasts, Merchants: the biggest horde |
 
-The Enemies column is each wave's count as of 0.12.0 (counts went up then, when mobs got fixed stats); groups that split (siamese, phantom creepers) add summons that aren't counted. **Since 0.12.3, waves 3 and 4 have savagers and waves 6, 9 and 10 dread hounds** (they swapped places, see [Mobs](mobs.md#late-game-replacements)). Wave 3's callout now reads "Savagers go for players and traders within 32 blocks before the crystal.", and wave 6 is briefed as "Dread hounds, jammed machines and the three-stage Lord Pumpkinhead".
+The Enemies column is each wave's count as of 0.12.0 (counts went up then, when mobs got fixed stats), less the aquifers taken out in 0.16.4 (waves 2, 5 and 7 had 138, 209 and 130); groups that split (siamese, phantom creepers) add summons that aren't counted. **Since 0.12.3, waves 3 and 4 have savagers and waves 6, 9 and 10 dread hounds** (they swapped places, see [Mobs](mobs.md#late-game-replacements)). Wave 3's callout now reads "Savagers go for players and traders within 32 blocks before the crystal.", and wave 6 is briefed as "Dread hounds, jammed machines and the three-stage Lord Pumpkinhead".
 
 `/wave list` prints the same list in game. Operators can start any wave with `/wave <n>`, **with no vote**: it goes straight to the 10-second countdown and then plays like a normal campaign wave at that number (night, rewards). It's refused in the same cases as a normal start (the crystal was hit in the last 10 seconds, or a wave is already starting or running). The level only moves up when n is this level's wave. The rewards are wave n's: Tier n bags and 40 + 40 × n Team Emeralds, while bags from kills during it are your level's tier.
 
