@@ -2,6 +2,48 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.16.3",
+      "title": "Server build 0.16.3",
+      "date": "2026-12-11",
+      "summary": [
+        "**Live since December 11, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
+        "**Climbers fixed:** riggers no longer stand at the foot of a ladder under an overhang, and plunderers walk up their own staircase and step off the top instead of falling off it or stacking cobblestone. **No more mobs holding snowballs**, and siege zombies no longer turn into drowned. Riggers now get over walls they used to be stuck under, so walled bases are a little weaker against them. See [Mobs](mobs.md)."
+      ],
+      "sections": [
+        {
+          "title": "Riggers",
+          "items": [
+            "**Smart and elite riggers pick a wall that works** before they hang a ladder: the ladder has to reach the top of the wall with room to stand up there, with no overhang or lip above it, and they must be able to walk to it. They look within 6 blocks, then 12, and walk there. So **an overhang no longer stops them**: they find a stretch of wall without one. Every elite is smart, and some normal riggers roll smart too (see [Intelligence](mobs.md#intelligence)).",
+            "**Normal riggers** still hang a ladder where they stand, but now give up on one that isn't working: after **3 seconds without getting higher** (1 second if it was blocked from the start), or 20 seconds on one ladder. Then they step off and look for a better wall the way a smart rigger does. A rigger tries **at most 4 ladders** and still keeps up to 2 that work; if it finds no wall it can climb, it stops building and fights.",
+            "**Climbing really climbs:** a rigger on its ladder goes straight up without wandering off it or turning to hit things, and gets onto the wall top at the end instead of sliding back down. It takes no fall damage stepping over. Elite riggers used to stall a little way up every ladder; that's fixed too. A player within reach still makes it drop off and fight, as before."
+          ]
+        },
+        {
+          "title": "Plunderers",
+          "items": [
+            "**Plunderers walk up their own staircase** the normal way and step off the top onto the wall, instead of being pushed sideways off the 1-wide steps. They plan the staircase **straight toward the crystal**.",
+            "**No more cobblestone on your wall top:** a plunderer at the top of its staircase walks forward off the wall instead of filling the gap ahead of it with cobblestone. It still bridges over lava, fire and pits.",
+            "**Plunderers pillar much later:** only after **15 seconds** stuck at a wall with no staircase (it was half a second). So a plunderer at your wall builds stairs, not a cobblestone pillar.",
+            "**No more wandering off:** riggers and plunderers no longer take random strolls that pulled them off their ladders and stairs."
+          ]
+        },
+        {
+          "title": "Snowballs and mob gear",
+          "items": [
+            "**No mob holds a snowball any more**, in either hand. Siege mobs are checked every second for anything throwable (snowballs, eggs, ender pearls, eyes of ender, TNT, fire charges, flint and steel and other projectile items), and it's taken away; they can't pick items up. Arrows, tridents and splash and lingering potions are left alone, so archers, the drowned with tridents and the alchemist work as before.",
+            "**The same goes for every hostile mob in the overworld**, not only siege mobs.",
+            "**Siege mobs no longer change into other mobs:** a siege zombie stays a zombie in water instead of becoming a drowned, and a husk doesn't become a zombie. Before, the new mob wasn't a siege mob any more, nothing checked its hands, and it could pick up and hold a snowball."
+          ]
+        },
+        {
+          "title": "Not changed",
+          "items": [
+            "Ropers and their ropes, the flood moon, loot bags and the crystal."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.16.2",
       "title": "Server build 0.16.2",
       "date": "2026-12-11",
