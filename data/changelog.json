@@ -2,6 +2,58 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.16.2",
+      "title": "Server build 0.16.2",
+      "date": "2026-12-11",
+      "summary": [
+        "**Live since December 11, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
+        "**Flood moon tuning:** the sea is smaller and rises more slowly, so it lags much less, but its mobs now come up just inside the water's edge, closer to the crystal, so **flood moons are harder**. Lionfish no longer tag along with deepling anglers on a lead. See [Flood moon](chud-nights.md#flood-moon)."
+      ],
+      "sections": [
+        {
+          "title": "The sea",
+          "items": [
+            "**Smaller:** the sea now reaches **36 blocks from the crystal on level 1 and 4 more each level** (40 on level 2, 56 on level 6, **72 on level 10**), and rises **75 blocks over the crystal's bedrock pad**. Before, it went out to the spawn ring's outer edge (108 blocks on level 10) and 100 blocks above the crystal. From level 2 the sea is smaller than the spawn ring.",
+            "**Slower:** it rises over about **30 seconds** instead of 10, steadily rather than a layer at a time. Draining at dawn takes about 6 seconds on level 1 and 18 on level 10.",
+            "**Much less lag:** at level 10 the sea is about a third of its old size (about 1.2 million blocks of water instead of 3.7 million), and on our test server the rise and drain cost the server about a fifth of what they did. The odd short hitch can still happen. See [Known limits](known-limits.md).",
+            "The flood moon's chat line now says how high and how far out the sea really goes, and that the chuds come from the sea floor near its edge."
+          ]
+        },
+        {
+          "title": "The mobs",
+          "items": [
+            "**Flood moon mobs now come up from the sea floor 2 to 8 blocks inside the water's edge** (28–34 blocks from the crystal on level 1, 64–70 on level 10), not from the spawn ring. The night's \"Chuds come from the red ring\" line says so on a flood moon.",
+            "**So flood moons are harder:** the mobs swim a shorter way (about 65 blocks instead of 100 on level 10). In our simulations a flood moon is now harder than a night with no walls on every level from 2 to 10; on level 10, N-10 did about 70% more damage to the crystal than in 0.16.0. Rewards, chances and the mob mixes are unchanged.",
+            "**Turrets can shoot them sooner:** from level 2 they appear (mostly) inside the red ring, where turrets aim, instead of having to cross it.",
+            "**The deepling warlock** keeps out near the flood's edge on the sea floor, instead of at the spawn ring.",
+            {
+              "text": "**Lionfish fixed:** in 0.16.0 every deepling angler came with a lionfish of its own on a lead. That lionfish was a wild mob: it stayed after dawn, dropped loot, and left a lead item when it broke free.",
+              "items": [
+                "Anglers now come alone. Lionfish come only from the flood mix, as normal siege mobs: they vanish with every clear, drop no items, and give double experience on a flood moon like the other mobs.",
+                "Leftover lionfish from 0.16.0 are removed when their area loads.",
+                "Any siege mob found on a lead loses it, and no lead drops."
+              ]
+            },
+            "**No more wild skeletons from spider jockeys:** the same hole let the rare vanilla spider jockey's skeleton come along with a siege spider as a wild mob. That's closed too."
+          ]
+        },
+        {
+          "title": "Operators",
+          "items": [
+            "**`/cs floodmoon`** makes the next Chud Night a flood moon (in 0.16.0 and 0.16.1 this was `/cs flood` alone). **`/cs floodmoon status`** shows its water, or, with none up, what a flood moon would do at the current level: how far out and how high, how fast it rises and where the mobs come from.",
+            "**`/cs flood`** alone (or `/cs flood status`) shows the boss-test flood's status and help again. `/cs flood <depth> [radius]` and `/cs unflood` are unchanged.",
+            "**`/cs areareset`** now covers the whole level 10 area: **120 blocks by default** (was 48), up to 160 (was 128), and up to 80 blocks above the ground (was 64), so it also clears flood moon water. The default takes about 18 seconds, and the done message says how long it took. See [Commands](commands.md)."
+          ]
+        },
+        {
+          "title": "Not changed",
+          "items": [
+            "Flood moon chances, rewards and mob mixes, the normal nights, loot bags and the crystal."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.16.1",
       "title": "Server build 0.16.1",
       "date": "2026-12-11",

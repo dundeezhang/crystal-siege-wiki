@@ -159,7 +159,7 @@ On a [flood moon](chud-nights.md#flood-moon) (since 0.16.0) your whole base is u
 | Open Modular Turrets grenade (a lob) | 3 | 4 |
 
 - **The trident is the best ranged weapon under water**, and the wind charge isn't slowed at all. Tridents come in bag gear from Tier 5 (see [Gear in bags](loot-bags.md#gear-in-bags)).
-- **Turrets still fire:** a potato cannon and a crossbow turret each did 40 damage in 20 seconds (2 per second) to a target 8 blocks away in the sea. But their shots fly about 2.4 times shorter, so their real reach is much less than the 15 blocks they have in air.
+- **Turrets still fire:** a potato cannon and a crossbow turret each did 40 damage in 20 seconds (2 per second) to a target 8 blocks away in the sea. But their shots fly about 2.4 times shorter, so their real reach is much less than the 15 blocks they have in air. Since 0.16.2 flood moon mobs come up just inside the water's edge, which from level 2 is (mostly) inside the red ring, so turrets can aim at them as soon as they appear.
 
 **Explosions break no blocks** under water: TNT broke 0 of 3 stone blocks in water against 2–3 in air, and a siege creeper 0 of 3 cobblestone against 3. They still hurt about as much (TNT: 34 damage in water, 30 in air). So bombers can't blow holes in your walls on a flood moon, and neither can your own TNT or cannons.
 

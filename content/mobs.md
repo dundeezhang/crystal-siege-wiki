@@ -58,7 +58,7 @@ In a test with the crystal inside an obsidian ring with one weak spot on the far
 
 **Creepers at a player** (since 0.14.0) are stricter than vanilla's, so you can't set one off on purpose and step back: one going for you only starts to swell within **2 blocks** of you (vanilla 3) and stops again once you're more than **3.5 blocks** away or out of sight (vanilla 7). While it's after a player it doesn't blow up on walls, roofs or when boxed in. At the crystal, walls and anything else it swells as vanilla's (3 / 7). **Flint and steel and fire charges don't light any creeper.**
 
-**Jockeys:** some mobs arrive with a rider: a second mob from anything this level has unlocked, even mobs tonight's roster hasn't reached yet. Neither is ever a boss or a lurker (so no snipers), the rider never flies, and a tunneler carries no rider; a flyer can carry one. **Since 0.14.0 bombers are back in jockeys**, as riders and mounts (a creeper on a hunter, say). Each rolls its own elite chance, and killing one leaves the other fighting as a normal mob. The chance is the same as the elite chance (1% per tier, so 10% at tier 10; ×4 on a blood moon). Mobs with weight 0 (maggots, aquifers, the [flood moon mobs](#flood-moon-mobs)) are never in one, and a flood moon has no jockeys at all.
+**Jockeys:** some mobs arrive with a rider: a second mob from anything this level has unlocked, even mobs tonight's roster hasn't reached yet. Neither is ever a boss or a lurker (so no snipers), the rider never flies, and a tunneler carries no rider; a flyer can carry one. **Since 0.14.0 bombers are back in jockeys**, as riders and mounts (a creeper on a hunter, say). Each rolls its own elite chance, and killing one leaves the other fighting as a normal mob. The chance is the same as the elite chance (1% per tier, so 10% at tier 10; ×4 on a blood moon). Mobs with weight 0 (maggots, aquifers, the [flood moon mobs](#flood-moon-mobs)) are never in one, and a flood moon has no jockeys at all. **Since 0.16.2 no siege mob brings an extra mob of its own when it spawns:** before, the rare vanilla spider jockey's skeleton (and the flood moon angler's lionfish) came along as wild mobs that clears didn't remove and that dropped loot. A siege mob found on a lead loses it, and no lead drops.
 
 - **A creeper or phantom creeper that blows up** in a jockey leaves the other one as a normal mob (the blast never hurts siege mobs).
 - **Splitting mobs** (siamese, phantom creepers) come apart from their partner when they split, and the halves and copies never ride or carry anything.
@@ -174,20 +174,22 @@ Since 0.16.0. These come **only on a [flood moon](chud-nights.md#flood-moon)** (
 | Mob | Looks like | Class | Levels | HP | Dmg | Armour | Cost | Notes |
 |---|---|---|---|---|---|---|---|---|
 | `drowned` | Drowned | Goon | 2–10 | 20 (80) | 3 (6) | gear | 1 | 15% hold a **trident** (the mob's weapon; it doesn't drop) |
-| `lionfish` | Lionfish (Cataclysm) | Goon | 2–10 | 12 (48) | 2 (4) | none | 1 | Small and fast |
+| `lionfish` | Lionfish (Cataclysm) | Goon | 2–10 | 12 (48) | 2 (4) | none | 1 | Small and fast. Since 0.16.2 lionfish come only from the flood mix, as ordinary siege mobs (in 0.16.0 every angler also brought one on a lead) |
 | `deepling` | Deepling (Cataclysm) | Goon | 4–10 | 26 (104) | 4 (8) | none | 2 | |
 | `guardian` | Guardian | Support | 2–10 | 30 (120) | 6 (12) | none | 4 | **Tether:** the nearest non-Support siege mob within 12 blocks gets **Strength II, Resistance I and Speed I** for as long as both live; a line of glowing particles shows the link. Kill the guardian to break it |
 | `elder_guardian` | Elder guardian | Support | 6–10 | 80 (320) | 8 (16) | none | 15 | **Mining Fatigue III** on players within 50 blocks (vanilla's curse), gone as soon as no elder guardian is alive |
 | `deepling_priest` | Deepling priest (Cataclysm) | Support | 5–10 | 45 (180) | 3 (6) | none | 6 | Heals nearby mobs, like the medic |
-| `deepling_angler` | Deepling angler (Cataclysm) | Hunter | 2–10 | 30 (120) | 4 (8) | none | 4 | Goes for players |
+| `deepling_angler` | Deepling angler (Cataclysm) | Hunter | 2–10 | 30 (120) | 4 (8) | none | 4 | Goes for players. Comes alone since 0.16.2 (no lionfish on a lead) |
 | `deepling_brute` | Deepling brute (Cataclysm) | Brute | 4–10 | 60 (240) | 5 (10) | none | 6 | |
 | `coral_golem` | Coral golem (Cataclysm) | Brute | 7–10 | 100 (400) | 9 (18) | none | 10 | |
 | `coralssus` | Coralssus (Cataclysm) | Brute | 9–10 | 160 (640) | 10 (20) | none | 15 | The biggest flood mob |
-| `deepling_warlock` | Deepling warlock (Cataclysm) | Lurker | 6–10 | 45 (180) | 4 (8) | none | 7 | Ranged caster that stays out at the ring |
+| `deepling_warlock` | Deepling warlock (Cataclysm) | Lurker | 6–10 | 45 (180) | 4 (8) | none | 7 | Ranged caster that stays out near the flood's edge, on the sea floor (since 0.16.2; it kept to the spawn ring before) |
 
 - **Guardians, elder guardians and deepling priests swim in:** they stop to shoot wherever they are, so on a flood moon they're pushed toward the crystal until they're within about 12 blocks.
+- **Where they come from:** since 0.16.2, the sea floor 2 to 8 blocks inside the water's edge (64–70 blocks from the crystal on level 10), not the spawn ring. See [Flood moon](chud-nights.md#flood-moon).
+- **Every flood mob vanishes with every clear** (dawn, a lost night, an operator's clear), drops no items and gives double experience when killed on a flood moon. In 0.16.0 the lionfish an angler brought along was a wild mob: it stayed after dawn, dropped loot and left a lead when it broke free. Since 0.16.2 those leftovers are removed when their area loads.
 - **The guardian's tether and the elder guardian's Mining Fatigue** work with every siege mob around, not only the flood moon's own.
-- In a test, every flood mob spawned 18 blocks from the crystal under water came at least 5 blocks closer within 30 seconds, except the warlock, which stays at the ring.
+- In a test, every flood mob spawned 18 blocks from the crystal under water came at least 5 blocks closer within 30 seconds, except the warlock, which stays near the flood's edge.
 
 ## Late-game replacements
 

@@ -25,13 +25,14 @@
 | `/cs book` | The debug book: a page per class, each mob with links to spawn one, five, or one Elite (`/cs spawn <mob> 1`, `5` or `1 elite`); tools on the last page |
 | `/cs jockey [mount] [elite] [rider] [elite]` | Spawns a jockey where you stand, as test mobs like `/cs spawn` (since 0.14.0; mob names tab-complete). With no names, a random pair this level could roll; with only a mount, a random rider on it. Bosses and flying riders are refused. Example: `/cs jockey spider elite zombie` |
 | `/cs clear` | Removes chud and test mobs (jockeys from `/cs jockey` too), and the summons they left (siamese halves, phantom creeper copies, maggots) |
-| `/cs areareset [radius]` | Resets the area within the radius (48 blocks by default, 4 to 128) straight away (since 0.13.1 there's no confirm step; `confirm` at the end is still accepted). Refused during a Chud Night, a campaign wave or a gate, (since 0.13.3) while a flood or unflood runs, and (since 0.16.0) while a flood moon's water is still in the world |
+| `/cs areareset [radius]` | Resets the area within the radius (since 0.16.2 **120 blocks by default**, past the level 10 spawn ring, and 4 to 160; before, 48 and up to 128) straight away. Since 0.16.2 it clears up to 80 blocks above the ground (64 before), so it also clears flood moon water; the default takes about 18 seconds, and the done message says how long it took (since 0.13.1 there's no confirm step; `confirm` at the end is still accepted). Refused during a Chud Night, a campaign wave or a gate, (since 0.13.3) while a flood or unflood runs, and (since 0.16.0) while a flood moon's water is still in the world (since 0.16.2 the refusal points to `/cs floodmoon status`) |
 | `/cs lootdump` | Writes the full loot table (every drop of every bag at every tier, with its chance) as a spreadsheet file on the server; the same data is the [loot sheet](loot-bags.md#whats-inside) |
 | `/cs status` | Day or night, blood moon (since 0.16.0 also a running flood moon), level, difficulty (2-03), bag tier, ring, chuds alive, pot, emeralds, campaign, jammed |
 | `/cs difficulty <1.01–10.10>`, `/cs stage <n>`, `/cs nights <1–11>` | Set the Chud difficulty (typed as a decimal: 1.02 is shown as 1-02), the level (also bag tier and ring) or the night on this level (11: N-10 won, so the campaign wave is due). Since 0.15.0 nights run N-01 to N-10 (it was 1.00–10.15) |
 | `/cs cycles [debug]` | The current Chud Night's cycle clock: which cycle it's on, how many of each group have come, whether it's waiting for the alive cap, and why (since 0.15.0; see [Cycles](chud-nights.md#cycles)) |
-| `/cs bloodmoon` | Make the next Chud Night a blood moon (since 0.16.0 this cancels a flood moon set with `/cs flood`) |
-| `/cs flood` | Make the next Chud Night a [flood moon](chud-nights.md#flood-moon) (since 0.16.0; cancels a blood moon set with `/cs bloodmoon`). On level 1, which has no flood mobs, the night floods but sends level 1's normal mobs. `/cs flood status` shows the flood moon's water, then the test flood below |
+| `/cs bloodmoon` | Make the next Chud Night a blood moon (since 0.16.0 this cancels a flood moon set with `/cs floodmoon`) |
+| `/cs floodmoon` | Make the next Chud Night a [flood moon](chud-nights.md#flood-moon) (since 0.16.2; in 0.16.0 and 0.16.1 this was `/cs flood` alone). Cancels a blood moon set with `/cs bloodmoon`. On level 1, which has no flood mobs, the night floods but sends level 1's normal mobs |
+| `/cs floodmoon status` | The flood moon's water (since 0.16.2). With no water up, it says what a flood moon would do at the current level: how far out and how high the sea goes, how fast it rises and where its mobs come from |
 | `/wave <n>`, `/wave stop` | Start campaign wave n with **no vote**: the 10-second countdown, then a normal campaign wave at that number (night, rewards; the level only moves up when n is this level's wave). Refused while the crystal is under attack or a wave is starting or running. `/wave stop` stops it, and also ends a running Chud Night: its mobs and projectiles go, no bags, no Team Emeralds, no penalty, and it becomes morning (the night still counts) |
 | `/crystal heal`, `sethp <n>`, `setmax <hp>`, `invulnerable <true/false>`, `give`, `here`, `remove` | Crystal tools (`setmax` sets the max HP) |
 | `/skipday force` (or `/ready force`) | Skips the day at once, with no vote |
@@ -52,7 +53,7 @@
 | `/kit …`, `/survival`, `/creative`, `/spectate`, `/heal` | Testing kits and game modes. `/kit gear <rarity> loose` gives the nine gear pieces straight into your inventory instead of in a shulker box |
 | `/cs testbase`, `/cs testbase <name>` | Test bases for mob tests (see [Test bases](#test-bases)) |
 | `/cs boss`, `/cs boss <name> [wave [distance]]` | List the bosses, or spawn one to test (since 0.13.3; see [Testing bosses](#testing-bosses)) |
-| `/cs flood <depth> [radius]`, `/cs unflood` | Flood the arena around the crystal for the Leviathan, and drain it again (since 0.13.3; see [Testing bosses](#testing-bosses)). `/cs flood status` shows the status; since 0.16.0 `/cs flood` alone sets up a flood moon instead (above) |
+| `/cs flood <depth> [radius]`, `/cs unflood` | Flood the arena around the crystal for the Leviathan, and drain it again (since 0.13.3; see [Testing bosses](#testing-bosses)). `/cs flood` alone or `/cs flood status` shows the status and help (again since 0.16.2; in 0.16.0 and 0.16.1 `/cs flood` alone set up a flood moon, which is now `/cs floodmoon`) |
 
 **Spawning every mob type**, elites included (run where you stand, near the crystal):
 
@@ -93,7 +94,7 @@ All 20 obstacles are different. **First test runs** (wave 3, two runs each, no p
 
 ## Testing bosses
 
-`/cs boss` and `/cs flood <depth>` (operators, since 0.13.3) are for trying out bosses at the crystal. (`/cs flood` with no depth is different since 0.16.0: it makes the next Chud Night a flood moon.) **They change nothing in the game:** none of the extra bosses is in a wave, a Chud Night, a gate or a bag.
+`/cs boss` and `/cs flood <depth>` (operators, since 0.13.3) are for trying out bosses at the crystal. (The flood moon has its own command, `/cs floodmoon`.) **They change nothing in the game:** none of the extra bosses is in a wave, a Chud Night, a gate or a bag.
 
 - `/cs boss` (or `/cs boss list`) lists the bosses. `/cs boss <name> [wave [distance]]` (names tab-complete) spawns one on the spawn ring on your side of the crystal, or `distance` blocks out (8 to 128).
 - `wave` (1 to 10) picks which wave's boss health and damage it gets. Without it a wave boss gets its own wave's, and the test-only bosses wave 1's.
@@ -117,7 +118,7 @@ All 20 obstacles are different. **First test runs** (wave 3, two runs each, no p
 
 **The Leviathan** can't be hurt out of water and circles its target at range, so `/cs boss leviathan` is refused unless its spot is water, and then spawns it under the surface. Flood the arena first:
 
-- `/cs flood <depth> [radius]` fills a circle around the crystal with water up to `depth` (1 to 32) blocks above the crystal's floor. It says what it will do (the water level, the radius, about how many seconds, and that `/cs unflood` takes it away) and floods straight away; `confirm` at the end is still accepted. `/cs flood status` shows the status (since 0.16.0 `/cs flood` on its own sets up a flood moon instead).
+- `/cs flood <depth> [radius]` fills a circle around the crystal with water up to `depth` (1 to 32) blocks above the crystal's floor. It says what it will do (the water level, the radius, about how many seconds, and that `/cs unflood` takes it away) and floods straight away; `confirm` at the end is still accepted. `/cs flood` on its own or `/cs flood status` shows the status (since 0.16.2 again; the flood moon is `/cs floodmoon`).
 - The radius is the spawn ring's outer edge + 24 by default (60 blocks at level 1, 124 at level 9, 128 at level 10), or 8 to 128 if you give one. A 60-block flood takes about 9 s.
 - Only air, plants and flowing water become water, from the water level down to the first other block, so caves and roofed rooms stay dry. The crystal still works under water and takes no drowning damage.
 - Refused during a Chud Night, a campaign wave (or one starting), a gate, an area reset, another flood or unflood, while the arena is already flooded, and (since 0.16.0) while a flood moon's water is in the world.
