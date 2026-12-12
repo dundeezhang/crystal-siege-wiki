@@ -2,6 +2,74 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.16.0",
+      "title": "Server build 0.16.0",
+      "date": "2026-12-11",
+      "summary": [
+        "**Live since December 11, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
+        "**Flood moons.** From level 2 some Chud Nights are flood moons: the sea rises over your base, you breathe under water all night, and only water mobs come, swimming straight over your walls. Shots fly short, explosions break nothing and fire goes out. Win one for double Team Emeralds and double experience; lose one and the crystal keeps its max HP. See [Flood moon](chud-nights.md#flood-moon)."
+      ],
+      "sections": [
+        {
+          "title": "When a flood moon comes",
+          "items": [
+            "**From level 2, each Chud Night has a 5% chance to be a flood moon.** From level 6, one of every level's Chud Nights is a flood moon for sure: one of its 2nd to 8th nights, picked at random when the level starts.",
+            "**No warning:** you find out at nightfall, from a blue **FLOOD MOON** title, an aqua chat line, an eerie underwater sound and a blue **FLOOD MOON** line on the sidebar.",
+            "A night is never both a blood moon and a flood moon. Level 1 has no flood moons."
+          ]
+        },
+        {
+          "title": "The sea",
+          "items": [
+            "**The water rises over the whole base in about 10 seconds:** from the crystal's bedrock pad up to 100 blocks above the crystal, out to the spawn ring's outer edge (36 blocks from the crystal on level 1, 108 on level 10). Nothing under the pad changes.",
+            "**You can breathe under water all night.** When the night ends only that effect is taken away, so a Water Breathing potion you drank yourself keeps going.",
+            "**Your blocks stay.** Only air, flowing water and things like grass, snow layers and fire become water; torches, rails, redstone and the rest stay as dry pockets. The sea stands still and doesn't wash anything away.",
+            "**Lava turns to obsidian for good** (flowing lava to cobblestone), and lava you pour into the sea turns to obsidian too.",
+            "**Player corpses** don't float or sink in the water, and drop to the ground when it's gone.",
+            "**At dawn the water drains** in a few seconds (also when the night is lost). Water you had before (sources, waterlogged blocks) comes back, and everything you built during the night stays.",
+            "On high levels the sea is huge, so expect a short stutter at nightfall and at dawn."
+          ]
+        },
+        {
+          "title": "The mobs",
+          "items": [
+            "**Only water mobs come, and they swim**, so walls and moats don't stop them. No builders and no jockeys. Each night keeps its usual cycle, alive cap and mob gear; only which mobs come changes. The mix for each level is on [Chud Nights](chud-nights.md#flood-moon).",
+            "**Eleven new mobs** (see [Flood moon mobs](mobs.md#flood-moon-mobs)): **drowned** (some with tridents), **lionfish**, **deeplings**, **deepling anglers** that go for players, **deepling brutes**, **deepling priests** that heal other mobs, **deepling warlocks** that cast from the ring, **coral golems** from level 7 and the huge **coralssus** from level 9.",
+            "**Guardians** tether to the nearest other mob within 12 blocks and give it Strength II, Resistance I and Speed I while both live (a glowing line shows the link). **Elder guardians** (from level 6, rare) give everyone within 50 blocks Mining Fatigue III until the last one dies. Guardians, elder guardians and priests swim in to about 12 blocks from the crystal before they shoot.",
+            "Each new mob gets a chat line the first time it comes, like other new mobs."
+          ]
+        },
+        {
+          "title": "Your defenses under water",
+          "items": [
+            "**Shots fly much shorter:** in our tests arrows, guns, cannonballs and turret shots flew only a fifth to two-fifths as far in water as in air. The thrown trident is the least slowed (16 blocks against 28 in air), and wind charges aren't slowed at all.",
+            "**Turrets still fire**, but their shorter shots mean much less reach.",
+            "**Explosions break no blocks** under water, yours and the bombers' alike, though they still hurt.",
+            "**Fire goes out:** burning mobs are put out at once, and you can't light fire in water. No lava traps either.",
+            "**Spikes and cactus work as usual.** Dropped pointed dripstone does nothing. Full numbers on [Defenses](defenses.md#under-water-flood-moons)."
+          ]
+        },
+        {
+          "title": "Rewards",
+          "items": [
+            "**Win a flood moon** for the normal pot plus **double Team Emeralds** (52 instead of 26 on level 4).",
+            "**Siege mobs killed during a flood moon drop double experience** (summons still drop none).",
+            "**Losing one costs no max HP**, like a blood moon: the crystal reforms at 30% of the same max.",
+            "Elites come at the normal chance (no ×4 like a blood moon).",
+            "**How hard:** in our simulations a flood moon was much harder than a night behind walls, about as hard as a night with no walls at levels 7–10 and harder at levels 2–6. Nobody has played one in a real game yet."
+          ]
+        },
+        {
+          "title": "Other changes",
+          "items": [
+            "**No campaign wave from the crystal menu during a blood or flood moon.** The button and the vote say \"Not during a blood moon: survive it first.\" (or flood moon). The wave forced after N-10 isn't affected.",
+            "**A blood or flood moon now stays one after a server restart** in the middle of the night. Before, a restart forgot the blood moon.",
+            "Operators: **`/cs flood`** with nothing after it now makes the next Chud Night a flood moon (like `/cs bloodmoon`; each cancels the other). The boss-test flood is still `/cs flood <depth>`, and its status is now `/cs flood status`. The test flood and `/cs areareset` are refused while a flood moon's water is in the world. See [Commands](commands.md)."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.15.2",
       "title": "Server build 0.15.2",
       "date": "2026-12-11",

@@ -9,7 +9,7 @@ One handcrafted wave per level, each ending with a boss. A wave starts from the 
 - **Stragglers** glow two minutes after the last group spawns.
 - **Bosses** show a health bar under the crystal's.
 
-**Started during a Chud Night?** That night ends at once (its chuds vanish, no rewards, no penalty) and doesn't resume. When the wave ends, won or lost, it's the next morning and Chud Nights start again at N-01 (of the next level if you won).
+**Started during a Chud Night?** (Not possible on a blood or flood moon since 0.16.0.) That night ends at once (its chuds vanish, no rewards, no penalty) and doesn't resume. When the wave ends, won or lost, it's the next morning and Chud Nights start again at N-01 (of the next level if you won).
 
 **Win:** every player online gets **one Boss Bag**; participants also get a Wave Bag each and more by kills (players × ⌈wave ÷ 3⌉ extra Wave Bags, one Goon Bag per 10 kill points), and the team gets **40 + 40 × wave** Team Emeralds (since 0.12.4 there's no Keeper Egg for the top killer any more). Bags are the wave's tier (wave 1 = Tier 1). You move up a level: bag tier +1, spawn ring 8 blocks further out, Chud difficulty to N-01 of the new level. Beating wave 10 wins the game; Chud Nights carry on at Tier 10.
 
@@ -39,5 +39,5 @@ The Enemies column is each wave's count as of 0.12.0 (counts went up then, when 
 - Chat names who started it, with clickable **[Accept]** and **[Decline]** (or type `/vote yes` / `/vote no`). The starter's vote counts as accept.
 - **Voters** are the players online and not spectating when the vote starts.
 - **Skip day** passes with at least half the voters accepting **and** at least 2 accepts. Alone on the server, your own vote is enough.
-- **Campaign wave** needs **every** voter to accept.
+- **Campaign wave** needs **every** voter to accept. Since 0.16.0 it can't be started during a blood moon or a flood moon: the button and the vote say "Not during a blood moon: survive it first." (or flood moon).
 - The vote ends as soon as the result is certain, or fails after **30 seconds**. One vote at a time. The campaign wave forced after you win N-10, and an operator's `/wave <n>`, need no vote.

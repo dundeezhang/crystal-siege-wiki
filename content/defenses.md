@@ -38,7 +38,7 @@ Other blocks:
 - Natural stone counts as C, like bricks. Natural deepslate (deep underground) counts as deepslate, A.
 - Any other block, stone bricks included, uses its normal hardness.
 
-**Explosions** work like vanilla mob explosions for ordinary blocks: most are deleted and some drop as items. **Each broken block drops with a chance of 1 in the blast's power**: about a third for a creeper (3), 38% for a demoman (2.6), a quarter for TNT (4) and a fifth for an elite creeper (5). Since 0.13.1 that goes for every blast, TNT included: before, TNT and some other blasts dropped every block they broke. Mob blasts and your own explosives (TNT, bombs, cannons, IE high-explosive cartridges) **always break blocks**, whatever the server's mob griefing setting. **Fire goes out like normal fire** after a few seconds (it never burns forever). **Defense blocks always drop** when a blast destroys them: IE gun and chemical turrets, Supplementaries cannons, bamboo spikes, cactus, big dripleaf, and Open Modular Turrets bases and turrets. **IE turrets are safe from IE cartridge blasts** (since 0.12.2): a gun turret's own high-explosive rounds, or your high-explosive revolver shots, never destroy or knock loose an IE turret. Siege mobs' blasts still do. Pick them up quickly: items on the ground are destroyed by the next explosion, fire or lava. **Loot bags on the ground can't be destroyed and never despawn.**
+**Explosions** work like vanilla mob explosions for ordinary blocks: most are deleted and some drop as items. **Each broken block drops with a chance of 1 in the blast's power**: about a third for a creeper (3), 38% for a demoman (2.6), a quarter for TNT (4) and a fifth for an elite creeper (5). Since 0.13.1 that goes for every blast, TNT included: before, TNT and some other blasts dropped every block they broke. Mob blasts and your own explosives (TNT, bombs, cannons, IE high-explosive cartridges) **always break blocks**, whatever the server's mob griefing setting, except under water, where no blast breaks any (see [Under water](#under-water-flood-moons)). **Fire goes out like normal fire** after a few seconds (it never burns forever). **Defense blocks always drop** when a blast destroys them: IE gun and chemical turrets, Supplementaries cannons, bamboo spikes, cactus, big dripleaf, and Open Modular Turrets bases and turrets. **IE turrets are safe from IE cartridge blasts** (since 0.12.2): a gun turret's own high-explosive rounds, or your high-explosive revolver shots, never destroy or knock loose an IE turret. Siege mobs' blasts still do. Pick them up quickly: items on the ground are destroyed by the next explosion, fire or lava. **Loot bags on the ground can't be destroyed and never despawn.**
 
 **Builders cover your hazards:** Lumberjacks (with oak planks since 0.12.4), plunderers and engineers (with cobblestone) cover lava, fire, lit campfires and 3+ block drops on their path while their 32 blocks (64 for an Elite) last, so a lava moat or pit only stops a builder that has used up its blocks. Since 0.13.2 one that stops at a moat's edge covers the next block toward the crystal and steps onto it, one block at a time. In tests, Lumberjacks, plunderers and engineers crossed a 4-wide lava moat and a 4-wide, 3-deep pit.
 
@@ -136,6 +136,40 @@ Your own traps never damage the crystal (see [Crystal](crystal.md)). SecurityCra
 | Cannon (`supplementaries:cannon`; kit Tiers 3–7 with 16 cannonballs and 16 gunpowder) | Shoots anything: cannonballs, TNT, bombs, potions | Gunpowder (1 per power level per shot) | Shift-click or Maneuver to aim with a trajectory preview; fire with flint and steel, a gunpowder trail or redstone (2 s fuse, 3 s cooldown) | Cannonballs and TNT damage your base | Turn Table to sweep; clock for fixed fire |
 | Bomb / Blue Bomb (`bomb`, `bomb_blue`; ammo drops from Tier 4) | Contact blast, radius 2 / radius 3 + 5 fiery baby bombs | — | Throw, or fire from a cannon | Breaks only fragile blocks; blue bomb timing and dispenser use (unverified) | Into mobs held by soul sand |
 | Spring Launcher (`spring_launcher`; 2 at a time, 1% of a supplies roll at every tier since 0.13.0; Defusers take it apart) | Powered: flings entities on it; also relaunches anything falling 5+ blocks onto it | Redstone | On a choke point, triggered by plate or tripwire | Moves entities only | Launch into lava or dripstone |
+
+## Under water (flood moons)
+
+On a [flood moon](chud-nights.md#flood-moon) (since 0.16.0) your whole base is under water all night. Every mob swims, so **walls, moats and pits don't hold anyone**. Measured on a test server, the same thing in a test sea and in the air next to it:
+
+**Shots fly much shorter.** Distance flown in 0.75 seconds at the same launch speed:
+
+| Projectile | Under water | In air |
+|---|---|---|
+| Arrow | 5 blocks | 22 blocks |
+| IE revolver shot | 5 | 28 |
+| Supplementaries cannonball | 5 | 25 |
+| Slingshot | 5 | 26 |
+| IE railgun shot | 9 | 28 |
+| IE chemical thrower | 9 | 24 |
+| Snowball | 10 | 27 |
+| Open Modular Turrets shots (potato, arrow, bullet, disposable, rocket, plasma) | 10 | 23 |
+| Trident (thrown) | 16 | 28 |
+| Small fireball | 14 | 26–30 |
+| Wind charge | 30 | 30 |
+| Open Modular Turrets grenade (a lob) | 3 | 4 |
+
+- **The trident is the best ranged weapon under water**, and the wind charge isn't slowed at all. Tridents come in bag gear from Tier 5 (see [Gear in bags](loot-bags.md#gear-in-bags)).
+- **Turrets still fire:** a potato cannon and a crossbow turret each did 40 damage in 20 seconds (2 per second) to a target 8 blocks away in the sea. But their shots fly about 2.4 times shorter, so their real reach is much less than the 15 blocks they have in air.
+
+**Explosions break no blocks** under water: TNT broke 0 of 3 stone blocks in water against 2–3 in air, and a siege creeper 0 of 3 cobblestone against 3. They still hurt about as much (TNT: 34 damage in water, 30 in air). So bombers can't blow holes in your walls on a flood moon, and neither can your own TNT or cannons.
+
+**Fire and lava don't work:** a burning mob is put out at once, and you can't set fire in water (flint and steel, fire charges, the chemical thrower's flame). Lava poured into the sea turns to obsidian, and lava already in your base turns to obsidian (flowing lava to cobblestone) when the sea rises, for good.
+
+**Traps:**
+
+- **Cactus** and **bamboo spikes** work as usual: 5 and 15 damage in 3 seconds to a mob standing on them, the same as in air.
+- **Pointed dripstone** dropped on mobs does nothing: the water breaks its fall.
+- Magma, sweet berry bushes and cobwebs weren't measured properly under water.
 
 ## Cross-mod gotchas
 

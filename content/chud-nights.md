@@ -5,7 +5,7 @@ Every night (13000 to 23000, about 8 minutes) is a Chud Night once the game has 
 **Difficulty** reads **level-night**, from **1-01** to **10-10**: the first number is your level, the second the night, **N-01 to N-10** (since 0.15.0; before, it was N-00 to N-15 with 15 Chud Nights per level).
 
 - **Every level starts at N-01.** Survive a Chud Night and you go one up (N-10 stays N-10); fail one and you go one down (N-01 stays N-01).
-- **The campaign wave is forced on the night after you win N-10.** Beating N-10 means you're ready for it. Losing N-10 doesn't force it (you drop to N-09), so a team that keeps losing is never pushed into the wave. You can still start the wave yourself from the crystal menu at any time before that.
+- **The campaign wave is forced on the night after you win N-10.** Beating N-10 means you're ready for it. Losing N-10 doesn't force it (you drop to N-09), so a team that keeps losing is never pushed into the wave. You can still start the wave yourself from the crystal menu at any time before that, except during a blood moon or a flood moon (since 0.16.0: survive it first).
 - **Win the campaign wave:** the next level, at N-01. **Lose it:** back to N-01 of your level.
 - **The sidebar** shows where you are and the top of the level, e.g. **2-03 / 2-10**. When 3 or fewer wins are left, it adds **Wins to campaign** 3, 2, 1; once N-10 is won, **Next night: Campaign Wave N (forced)** with a countdown. The crystal menu's campaign button says "Forced once 2-10 is won" and how many more wins that takes.
 - **Games from before 0.15.0** were converted once: each step moved up one (1-02 became 1-03, never past N-10), and a team that had already played its 15 Chud Nights has the campaign wave due.
@@ -62,6 +62,8 @@ Each level has **one goon mix and one mix of other mobs for all ten nights**, fr
 
 Every level has a theme, for example level 8 **Sky siege**, level 9 **Iron wall** and level 10 **Everything at once**. A cycle on levels 2 to 10 holds about as much mob health, counted in the time a team needs to kill it, as level 1's cycle on the same night. About 70% of it is goons.
 
+On a [flood moon](#flood-moon) the night keeps its cycle, alive cap and mob gear, but the mobs come from the level's water-mob mixes instead.
+
 ## Mob gear
 
 Since 0.15.0, in Chud Nights, mobs that can wear armour (the "gear" mobs on [Mobs](mobs.md#every-mob), never bosses) spawn bare and then roll the level's **gear chance** for armour and a weapon. **Vanilla items only**: no armour or weapons from other mods.
@@ -84,9 +86,9 @@ The first time a kind of mob comes in a Chud Night this game, everyone gets a li
 |---|---|
 | Spawn ring | 28–36 blocks from the crystal on level 1, moving 8 blocks out per level (100–108 at level 10) |
 | Stats | Fixed per mob (since 0.12.0): health and damage don't change with the level or night. Elites have 4× health and 2× damage |
-| Elites | **1% per tier** (1% at tier 1, 10% at tier 10); ×4 on a blood moon (40% at tier 10). You hear an ominous trial-spawner sound where an elite appears, up to about 48 blocks away (once per group). |
+| Elites | **1% per tier** (1% at tier 1, 10% at tier 10); ×4 on a blood moon (40% at tier 10), the normal chance on a flood moon. You hear an ominous trial-spawner sound where an elite appears, up to about 48 blocks away (once per group). |
 | Elite guarantees | From **level 2**, every Chud Night has at least one Elite by 7:00. From **level 7**, the first miner and the first bomber to come after 5:00 come as **Elites**, if no Elite Miner or Elite Bomber has come yet (since 0.15.0 the night no longer forces a miner or bomber to spawn, so a night may have neither) |
-| Jockeys | Same chance, rolled separately: a second mob from anything this level has unlocked rides the spawned one (each rolls its own elite chance). Never a boss or lurker, and the rider never flies; since 0.14.0 bombers can be in one again. The rider comes on top of the cycle and counts toward the alive cap. Killing one leaves the other. See [Jockeys](mobs.md#intelligence) |
+| Jockeys | Same chance, rolled separately: a second mob from anything this level has unlocked rides the spawned one (each rolls its own elite chance). Never a boss or lurker, and the rider never flies; since 0.14.0 bombers can be in one again. The rider comes on top of the cycle and counts toward the alive cap. Killing one leaves the other. **No jockeys on a flood moon.** See [Jockeys](mobs.md#intelligence) |
 | Gear you need | Level 1: stone sword, leather to chainmail, bamboo spikes, cactus, potato cannons. Level 2: iron sword, chainmail. Level 5: diamond, Rare/Epic affixes, crossbow turrets, cannons, a revolver. Level 10: netherite, Legendary/Mythic, gun and chemical turrets |
 | Empty server | The clock stops while nobody is online, so nights don't pass unattended. |
 
@@ -95,7 +97,7 @@ The first time a kind of mob comes in a Chud Night this game, everyone gets a li
 **Since 0.15.0 nights are much busier and harder.** The next cycle comes as fast as you kill (the e%), so you never get ahead of a night. In our simulations of a team fighting at the crystal:
 
 - A night brings about 1.5 to 3 times as many mobs as before: on level 1 about 370 mobs at 1-01 and 520 at 1-10 (before: about 110 on the first night).
-- **Build walls.** With no walls, levels 1 to 3 were lost on every night from N-02 on (levels 1 and 2 even on N-01), and N-10 was lost on every level.
+- **Build walls** (they don't help on a [flood moon](#flood-moon), where every mob swims). With no walls, levels 1 to 3 were lost on every night from N-02 on (levels 1 and 2 even on N-01), and N-10 was lost on every level.
 - With walls, the crystal held through N-06 on every level from 4 up, and through N-02 on levels 1 to 3. N-10 was still lost on levels 1 to 7 and held on levels 8 to 10.
 - These are simulations, not real games (they leave out jockeys, summons and splitting mobs); the numbers will be tuned after playtests.
 
@@ -104,13 +106,50 @@ The first time a kind of mob comes in a Chud Night this game, everyone gets a li
 **If the crystal survived:**
 
 1. **The pot pays out.** Each player who was within 100 blocks of the crystal for at least half the night is a participant. **Each participant gets as many Wave Bags as the night's number** (since 0.15.0): 1 for N-01, 5 for N-05, 10 for N-10, so 2-06 gives six Tier 2 bags each. A level won straight through, 1 to 10, is 55 Wave Bags each. **Goon Bags**, one per 12 kill points (a kill is 1 point, an elite 3; the remainder carries to the next night), are split by kill points (since 0.9.3): each participant gets bags × (their points + 2) ÷ everyone's (points + 2), rounded down, and any leftover bags go to whoever was closest to the next one (exact ties at random). Example: 5 Goon Bags at 35 vs 28 kills is always 3 and 2. Only last hits count as your points; turret and trap kills help the team pot but nobody's own points.
-2. **Team Emeralds:** 10 + 4 × level (doubled on a blood moon).
+2. **Team Emeralds:** 10 + 4 × level (doubled on a blood moon or a flood moon).
 3. Traders restock.
 
 Bags from the pot are the current **tier** (level 1 = Tier 1, after the first campaign wave Tier 2, …). Kill credit goes to whoever lands the **finishing blow**. Turret, trap and lava kills still add to the pot (more Goon Bags), but not to anyone's share.
 
-**If the crystal breaks,** the night fails at once and it becomes the next morning: the chuds retreat, the pot is lost (Goon and Elite Bags that dropped during the fight are yours to keep), the crystal loses 20% of its max HP and reforms at 30% of the new max (see [Crystal](crystal.md)), and difficulty drops a step (never below N-01). **A failed blood moon doesn't cost max HP** (since 0.12.5): the crystal reforms at 30% of the same max; everything else is the same.
+**If the crystal breaks,** the night fails at once and it becomes the next morning: the chuds retreat, the pot is lost (Goon and Elite Bags that dropped during the fight are yours to keep), the crystal loses 20% of its max HP and reforms at 30% of the new max (see [Crystal](crystal.md)), and difficulty drops a step (never below N-01). **A failed blood moon doesn't cost max HP** (since 0.12.5), and neither does a failed flood moon (since 0.16.0): the crystal reforms at 30% of the same max; everything else is the same.
 
 ## Blood moon
 
 Each Chud Night has a **5%** chance to be a blood moon: a large BLOOD MOON title, a chat announcement (with the Elite chance for your tier) and a sidebar line. **Elite and jockey chances are ×4** (4% each at tier 1, 40% at tier 10), so expect Elite Bags from kills. Surviving pays the normal pot plus **double Team Emeralds**. Losing one doesn't lower the crystal's max HP (since 0.12.5), unlike an ordinary failed night. The moon itself stays white (see Known limits).
+
+A night is never both a blood moon and a flood moon. **Since 0.16.0 a blood or flood moon stays one after a server restart** in the middle of the night (before, a restart forgot the blood moon). You can't start a campaign wave from the crystal menu during either: the button and the vote say "Not during a blood moon: survive it first." (or flood moon).
+
+## Flood moon
+
+**Since 0.16.0.** From **level 2**, each Chud Night has a **5%** chance to be a flood moon, and from **level 6** one of every level's Chud Nights is a flood moon for sure: one of its 2nd to 8th nights, picked at random when the level starts. There's no warning beforehand: you find out at nightfall.
+
+**The night:** a blue **FLOOD MOON** title, an aqua chat line explaining it, an eerie underwater sound and a blue **FLOOD MOON** line on the sidebar. Then **the sea rises**: in about 10 seconds water fills every open block from the crystal's bedrock pad up to **100 blocks above the crystal**, over a circle out to the spawn ring's outer edge (36 blocks from the crystal on level 1, 108 on level 10). Everything under the pad stays as it was.
+
+- **You can breathe under water all night** (Water Breathing, refreshed every second). At the end only this effect goes; a Water Breathing potion you drank yourself keeps running.
+- **Your blocks stay.** Only air, flowing water and things like grass, snow layers and fire become water. Torches, rails, redstone and other blocks you placed stay put (as dry pockets in the water), and the sea stands still: it doesn't flow or wash anything away.
+- **Lava turns to stone for good:** lava sources become obsidian and flowing lava cobblestone, and lava you pour into the sea during the night turns to obsidian too. So no lava traps or moats on a flood moon.
+- **Corpses stay put:** a player's corpse in the water doesn't float or sink, and drops to the ground when the water is gone.
+- **At dawn the water drains**, top down, in a few seconds (also when the night fails or is stopped). Water that was there before the flood (your water sources, waterlogged slabs and stairs) comes back. Blocks you placed during the night stay.
+
+**The mobs: only water mobs, and they swim.** No builders, no jockeys. Walls and moats don't hold a flood moon: every mob swims over them. Mobs come from the spawn ring at the sea floor, in the night's usual cycles (same cycle, alive cap and mob gear as a normal night at that difficulty), drawn from the level's flood mixes. The mobs and what they do are on [Mobs](mobs.md#flood-moon-mobs).
+
+| Level | Goons | Other mobs |
+|---|---|---|
+| 1 | none: level 1 has no flood moons | none |
+| 2 | drowned 80%, lionfish 20% | guardian 70%, deepling angler 30% |
+| 3 | drowned 70%, lionfish 30% | guardian 55%, deepling angler 45% |
+| 4 | drowned 55%, lionfish 25%, deepling 20% | guardian 45%, deepling angler 35%, deepling brute 20% |
+| 5 | drowned 50%, lionfish 20%, deepling 30% | guardian 35%, deepling angler 25%, deepling brute 30%, deepling priest 10% |
+| 6 | drowned 45%, lionfish 20%, deepling 35% | guardian 30%, deepling angler 22%, deepling brute 25%, deepling priest 15%, deepling warlock 5%, elder guardian 3% |
+| 7 | drowned 45%, lionfish 20%, deepling 35% | guardian 25%, deepling angler 18%, deepling brute 22%, deepling priest 12%, deepling warlock 10%, coral golem 10%, elder guardian 3% |
+| 8 | drowned 40%, lionfish 20%, deepling 40% | guardian 22%, deepling angler 16%, deepling brute 22%, deepling priest 12%, deepling warlock 12%, coral golem 12%, elder guardian 4% |
+| 9 | drowned 35%, lionfish 20%, deepling 45% | guardian 20%, deepling angler 15%, deepling brute 20%, deepling priest 12%, deepling warlock 12%, coral golem 12%, coralssus 5%, elder guardian 4% |
+| 10 | drowned 30%, lionfish 20%, deepling 50% | guardian 18%, deepling angler 14%, deepling brute 20%, deepling priest 12%, deepling warlock 13%, coral golem 13%, coralssus 6%, elder guardian 4% |
+
+**Your defenses under water:** arrows, guns and turret shots fly much shorter, explosions break no blocks, fire goes out and lava turns to obsidian. Turrets still fire. Melee, spikes and cactus work as usual. Details on [Defenses](defenses.md#under-water-flood-moons).
+
+**Rewards:** the normal pot, plus **double Team Emeralds** at dawn (52 instead of 26 on level 4), and siege mobs killed during a flood moon drop **double experience** (summons still drop none). Elites come at the normal chance (not ×4 like a blood moon). **Losing one costs no max HP**, like a blood moon: the crystal reforms at 30% of the same max.
+
+**How hard:** in our simulations a flood moon was much harder than a night behind walls, since walls hold nobody. On levels 2 to 6 it was as hard as a night with no walls or harder; on levels 7 to 10 about the same as a night with no walls. The simulations leave out the weaker weapons under water and the guardians' boost, so the real night is probably harder still. Nobody has played one in a real game yet.
+
+**Lag:** on high levels the sea is big (about 3.7 million blocks of water at level 10), so expect a short stutter at nightfall and at dawn while it rises and drains.
