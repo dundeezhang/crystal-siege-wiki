@@ -2,6 +2,27 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.15.2",
+      "title": "Server build 0.15.2",
+      "date": "2026-12-11",
+      "summary": [
+        "**Live since December 11, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
+        "**A higher-tier Crystal Keeper is a little better again.** Since 0.14.0 a Tier 1 keeper sold the most HP per emerald all game; now each tier up gives a bit more, so a new keeper from a later wave is never a worse buy than your old ones. See [Crystal Keeper](crystal.md#crystal-keeper)."
+      ],
+      "sections": [
+        {
+          "title": "Crystal Keepers",
+          "items": [
+            "**HP per emerald now rises with the keeper's tier:** a fair keeper gives 0.27 HP per emerald at Tier 1, 0.01 more each tier up, to 0.36 at Tier 10 (it was 0.95 at Tier 1 falling to 0.275 at Tier 10). Each keeper's deal (×0.5 to ×2) multiplies it as before, and existing keepers keep their tier and use the new rate.",
+            "**Reinforce** (still 30 emeralds) gives +8 max HP at Tiers 1–2, +9 at Tiers 3–5, +10 at Tiers 6–8 and +11 at Tiers 9–10 for a fair deal (was +29 at Tier 1 down to +8 at Tier 10). Its \"Grows with this keeper's tier\" line is true again.",
+            "**Amplify** (+5% of max HP) costs more early and less late: a fair Tier 1 keeper asks 141 emeralds at 750 max HP (was 40), a fair Tier 10 keeper 198 at 1,414 (was 259). The 10-emerald minimum is still there but only matters for a very small crystal.",
+            "**The keeper's shop** adds \"Higher-tier keepers give a little more.\" under its \"A fair keeper: … HP per emerald at Tier N\" line.",
+            "**What it means for you:** low-tier keepers are no longer worth guarding above all else, and each egg from a later wave is a small upgrade. If the team spends about a third of its emeralds on the crystal, by our estimate it ends up 3–7% under the recommended max HP before waves 2–8 and about on it by waves 9–10. The recommended HP itself, crystal damage, deals, prices of Reinforce and stock are unchanged. Real games haven't tested the new rates yet."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.15.1",
       "title": "Server build 0.15.1",
       "date": "2026-12-11",
