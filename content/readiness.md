@@ -4,7 +4,7 @@ What a team of four should have before each campaign wave: crystal HP, gear, def
 
 ## How to read this
 
-- **Team** means 4 players. With fewer players the waves stay the same size, so each of you needs to bring more.
+- **Team** means 4 players. With fewer players the campaign waves stay the same size, so each of you needs to bring more. (Since 0.16.8 Chud Nights do get smaller for a smaller team, but campaign waves don't; see [Team size](chud-nights.md#team-size).)
 - **Gear:** the material follows the tier. Since 0.13.0 Wave Bag gear has the same rarity odds at every tier (mostly Common and Uncommon), so your best pieces come from **Boss Bags**: every won wave gives each player one with a Legendary or Mythic piece and a Rare-to-Mythic one. Elite Bags add a piece each, often Epic or better. You don't need every piece to be that good, but most of the team should be close.
 - **Crystal HP** is the max HP we suggest before the wave. The sidebar shows it, and you can raise it at the Crystal Keeper.
 - **Kits** are the defense kits a team usually has rolled by then. Most kits get used up during Chud Nights, so keep some in reserve for the wave.

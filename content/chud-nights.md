@@ -14,7 +14,7 @@ Every non-boss mob has fixed health and damage at every level and night (see [Mo
 
 ## Cycles
 
-Since 0.15.0 a night spawns in **cycles** (before, it spent a spawn budget over the night). Each night has one cycle, written **a/b/c/d/e**, that repeats until spawning stops:
+Since 0.15.0 a night spawns in **cycles** (before, it spent a spawn budget over the night). Each night has one cycle, written **a/b/c/d/e**, that repeats until spawning stops. The tables on this page are the numbers for **4 players**; since 0.16.8 a smaller team gets fewer mobs (see [Team size](#team-size)):
 
 | | |
 |---|---|
@@ -27,27 +27,53 @@ Since 0.15.0 a night spawns in **cycles** (before, it spent a spawn budget over 
 - **The idea:** the goons set off your traps and soak up your fire, then the stronger mobs come in to do the real damage.
 - **Every mob is a fresh random pick** from the night's mix. A 20% skeleton chance can give no skeleton in a cycle, or ten.
 - Mobs come a moment apart (to spare the server), each anywhere in the ring.
-- **Alive cap:** a new cycle only starts while fewer mobs than the level's cap are alive (50 on level 1), and then it comes in full, even if that takes it over the cap. A mob that rolls a jockey brings its rider on top. Summons (maggots, siamese halves, Elite Goon copies…) count toward the cap.
-- **The number of players doesn't change the night** (since 0.15.0; before, more players meant more mobs), so a bigger team has an easier night and a smaller one a harder one.
+- **Alive cap:** a new cycle only starts while fewer mobs than the level's cap are alive (50 on level 1 for 4 players), and then it comes in full, even if that takes it over the cap. A mob that rolls a jockey brings its rider on top. Summons (maggots, siamese halves, Elite Goon copies…) count toward the cap.
+- **The team size is set when the game starts** (since 0.16.8) and scales a, b and the alive cap; see [Team size](#team-size). Players joining or leaving later don't change it.
 
-Example, **1-10** (50/15/1/100/80): the night starts with nobody alive, so the full cycle of 65 comes (50 goons, then 15 others a second later). The next 65 come once 80% of those are dead, or after 100 seconds if fewer than 50 are alive then, whichever is first.
+Example, **1-10** for 4 players (50/15/1/100/80): the night starts with nobody alive, so the full cycle of 65 comes (50 goons, then 15 others a second later). The next 65 come once 80% of those are dead, or after 100 seconds if fewer than 50 are alive then, whichever is first. For 1 player the same night is 20/6/1/100/80 with an alive cap of 20.
+
+### Team size
+
+**Since 0.16.8 the number of mobs in a Chud Night follows the size of your team.** (From 0.15.0 to 0.16.7 every team got the 4-player numbers, so a small team had a much harder night.)
+
+- **The team size is set when an operator starts the game:** `/start game` and `/start game again` count the players online at that moment, and `/start game reset` counts them when the reset is confirmed and keeps the number for the fresh world. An operator can also pick the size: `/start game <n>`, `/start game again <n>` or `/start game reset <n>` (1 to 8), whoever is online. See [Commands](commands.md).
+- **Players joining or leaving later don't change it.** The start message says it in a second line, for example "Mob counts set for 3 players (x2): the players online at the start." (or "chosen by an operator").
+- **An operator can change it during a game** with `/cs players <n>`. It applies from the next cycle: a cycle already running keeps its numbers.
+- **What scales:** only the goons (a), the other mobs (b) and the alive cap. Each becomes **40%** of the table for 1 player, **60%** for 2, **80%** for 3 and the full table for 4, rounded to the nearest whole mob, never below 1 (a 0 stays 0: 1-01 still has no other mobs). Teams of 5 or more get more than the table: 120% for 5 up to 180% for 8. The "x" in the chat message is the same rule written another way: x1 for 1 player, x1.5 for 2, x2 for 3, x2.5 for 4 (the table), going up by 0.5 per player.
+- **What doesn't:** the timings (c, d, e), the mob mixes, the elite and jockey chances, the elite guarantees, mob gear, the pot and other rewards, campaign waves and gates, the spawn ring and the mobs' AI. It applies on every Chud Night: normal, blood moon and flood moon.
+- **The game already running on the server keeps the 4-player numbers** (a game started before 0.16.8 counts as 4 players) until an operator changes it with `/cs players` or starts a new game.
+
+| Level | Alive cap for 1 / 2 / 3 / 4 players | N-01 a/b for 1 · 2 · 3 · 4 | N-05 a/b for 1 · 2 · 3 · 4 | N-10 a/b for 1 · 2 · 3 · 4 |
+|---|---|---|---|---|
+| 1 | 20 / 30 / 40 / 50 | 4/0 · 6/0 · 8/0 · 10/0 | 8/3 · 12/4 · 16/6 · 20/7 | 20/6 · 30/9 · 40/12 · 50/15 |
+| 2 | 22 / 33 / 44 / 55 | 4/1 · 6/2 · 8/2 · 10/3 | 12/4 · 18/6 · 24/8 · 30/10 | 30/8 · 44/13 · 59/17 · 74/21 |
+| 3 | 24 / 36 / 48 / 60 | 5/2 · 7/2 · 10/3 · 12/4 | 13/4 · 20/6 · 26/8 · 33/10 | 33/9 · 49/13 · 66/18 · 82/22 |
+| 4 | 26 / 39 / 52 / 65 | 5/1 · 8/2 · 10/2 · 13/3 | 14/4 · 20/5 · 27/7 · 34/9 | 34/8 · 51/11 · 68/15 · 85/19 |
+| 5 | 28 / 42 / 56 / 70 | 5/1 · 8/2 · 10/2 · 13/3 | 14/4 · 20/5 · 27/7 · 34/9 | 34/8 · 51/11 · 68/15 · 85/19 |
+| 6 | 28 / 42 / 56 / 70 | 5/2 · 7/2 · 10/3 · 12/4 | 14/4 · 20/6 · 27/8 · 34/10 | 34/8 · 50/12 · 67/16 · 84/20 |
+| 7 | 30 / 45 / 60 / 75 | 5/2 · 7/2 · 10/3 · 12/4 | 13/4 · 19/7 · 26/9 · 32/11 | 32/9 · 49/14 · 65/18 · 81/23 |
+| 8 | 30 / 45 / 60 / 75 | 5/2 · 7/2 · 10/3 · 12/4 | 13/4 · 19/7 · 26/9 · 32/11 | 32/9 · 49/14 · 65/18 · 81/23 |
+| 9 | 32 / 48 / 64 / 80 | 5/2 · 7/2 · 10/3 · 12/4 | 6/1 · 10/2 · 13/2 · 16/3 | 33/9 · 49/13 · 66/18 · 82/22 |
+| 10 | 32 / 48 / 64 / 80 | 5/2 · 7/2 · 10/3 · 12/4 | 6/1 · 10/2 · 13/2 · 16/3 | 32/9 · 49/14 · 65/18 · 81/23 |
+
+Level 1's other nights are in its table below. `/cs players` shows tonight's numbers for your team next to the table's.
 
 ### Level 1
 
-Goons: **50% zombie, 30% spider, 20% skeleton**. Alive cap **50**. Mob gear: 10% chance, quality 1 (see [Mob gear](#mob-gear)). New mobs join night by night (in bold):
+Goons: **50% zombie, 30% spider, 20% skeleton**. Alive cap **50** (20 / 30 / 40 for 1 / 2 / 3 players). Mob gear: 10% chance, quality 1 (see [Mob gear](#mob-gear)). New mobs join night by night (in bold):
 
-| Night | Cycle a/b/c/d/e | Other mobs |
-|---|---|---|
-| 1-01 | 10/0/0/30/80 | none, goons only |
-| 1-02 | 15/2/5/30/80 | **100% Digger** |
-| 1-03 | 20/3/5/30/70 | 70% Digger, **30% creeper** |
-| 1-04 | 20/5/5/30/70 | 30% Digger, 30% creeper, **40% Lumberjack** |
-| 1-05 | 20/7/5/30/70 | 30% Digger, 30% creeper, 20% Lumberjack, **20% witch** |
-| 1-06 | 25/7/5/30/70 | 30% Digger, 20% creeper, 20% Lumberjack, 10% witch, **20% Merchant** |
-| 1-07 | 30/9/7/40/70 | 20% Digger, 20% creeper, 20% Lumberjack, 20% witch, 10% Merchant, **10% savager** |
-| 1-08 | 30/10/7/40/70 | 20% Digger, 20% creeper, 20% Lumberjack, 20% witch, 5% Merchant, 5% savager, **10% sniper** |
-| 1-09 | 10/2/2/10/50 | 20% Digger, 25% creeper, 20% Lumberjack, 20% witch, 5% Merchant, 5% savager, 5% sniper |
-| 1-10 | 50/15/1/100/80 | as 1-09 |
+| Night | Cycle a/b/c/d/e (4 players) | a/b for 1 · 2 · 3 players | Other mobs |
+|---|---|---|---|
+| 1-01 | 10/0/0/30/80 | 4/0 · 6/0 · 8/0 | none, goons only |
+| 1-02 | 15/2/5/30/80 | 6/1 · 9/1 · 12/2 | **100% Digger** |
+| 1-03 | 20/3/5/30/70 | 8/1 · 12/2 · 16/2 | 70% Digger, **30% creeper** |
+| 1-04 | 20/5/5/30/70 | 8/2 · 12/3 · 16/4 | 30% Digger, 30% creeper, **40% Lumberjack** |
+| 1-05 | 20/7/5/30/70 | 8/3 · 12/4 · 16/6 | 30% Digger, 30% creeper, 20% Lumberjack, **20% witch** |
+| 1-06 | 25/7/5/30/70 | 10/3 · 15/4 · 20/6 | 30% Digger, 20% creeper, 20% Lumberjack, 10% witch, **20% Merchant** |
+| 1-07 | 30/9/7/40/70 | 12/4 · 18/5 · 24/7 | 20% Digger, 20% creeper, 20% Lumberjack, 20% witch, 10% Merchant, **10% savager** |
+| 1-08 | 30/10/7/40/70 | 12/4 · 18/6 · 24/8 | 20% Digger, 20% creeper, 20% Lumberjack, 20% witch, 5% Merchant, 5% savager, **10% sniper** |
+| 1-09 | 10/2/2/10/50 | 4/1 · 6/1 · 8/2 | 20% Digger, 25% creeper, 20% Lumberjack, 20% witch, 5% Merchant, 5% savager, 5% sniper |
+| 1-10 | 50/15/1/100/80 | 20/6 · 30/9 · 40/12 | as 1-09 |
 
 Since 0.16.4 creepers first come on 1-03 and Lumberjacks on 1-04 again, as in the original table (in 0.16.1 to 0.16.3 those two nights brought only Diggers, and both first came on 1-05). 1-09 is the odd one: small cycles that come every 10 seconds, or as soon as half are dead.
 
@@ -62,7 +88,7 @@ Each level has **one goon mix and one mix of other mobs for all ten nights**, fr
 
 Every level has a theme, for example level 8 **Sky siege**, level 9 **Iron wall** and level 10 **Everything at once**. A cycle on levels 2 to 10 holds about as much mob health, counted in the time a team needs to kill it, as level 1's cycle on the same night. About 70% of it is goons.
 
-On a [flood moon](#flood-moon) the night keeps its cycle, alive cap and mob gear, but the mobs come from the level's water-mob mixes instead.
+On a [flood moon](#flood-moon) the night keeps its cycle, alive cap (scaled for your team size) and mob gear, but the mobs come from the level's water-mob mixes instead.
 
 ## Mob gear
 
@@ -104,6 +130,7 @@ The first time a kind of mob comes in a Chud Night this game, everyone gets a li
 - **Build walls** (they don't help on a [flood moon](#flood-moon), where every mob swims). With no walls, levels 1 to 3 were lost on every night from N-02 on (levels 1 and 2 even on N-01), and N-10 was lost on every level.
 - With walls, N-01 held on every level and N-05 on every level from 4 up (lost on levels 1 to 3). N-10 was lost on levels 1 to 9 and held only on level 10.
 - **Since 0.16.7 nights are harder from level 2 on**, because the spawn ring is closer (see [Other rules](#other-rules)): mobs walk 4 blocks less at level 2 and 36 less at level 10 (about 66 blocks instead of 102), so they reach the crystal sooner. In our simulations open nights N-05 to N-10 did about 1.3 to 2 times the damage of 0.16.6 on most levels, and walled N-10 on levels 8 and 9 went from holding to falling. Level 1 and N-01 nights are unchanged.
+- **Since 0.16.8 a smaller team gets fewer mobs** (see [Team size](#team-size)). In our simulations, which give each player the same damage, 2 and 3 players came out close to 4 players on most nights. **1 player is still clearly harder than 4**, though much easier than the full 4-player night would be alone: one player has a quarter of a team's damage but faces 40% of its mobs. Where 4 players held, 1 player often didn't (for example a walled 4-05). The simulations have no turrets, traps or repairs, so they probably make one player look worse off than they are.
 - These are simulations, not real games (they leave out jockeys, summons and splitting mobs); the numbers will be tuned after playtests.
 
 ## Dawn

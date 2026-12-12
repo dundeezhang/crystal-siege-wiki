@@ -2,6 +2,47 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.16.8",
+      "title": "Server build 0.16.8",
+      "date": "2026-12-12",
+      "summary": [
+        "**Live since December 12, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
+        "**Chud Nights now send fewer mobs to a smaller team.** The team size is set when the game starts, from the players online then: 1 player gets **40%** of the goons, other mobs and alive cap, 2 players **60%**, 3 players **80%** and 4 players the same numbers as before. **The game already running on the server stays at the 4-player numbers** until an operator changes it. See [Team size](chud-nights.md#team-size)."
+      ],
+      "sections": [
+        {
+          "title": "Team size",
+          "items": [
+            "**Set once, when the game starts.** `/start game` and `/start game again` count the players online at that moment; `/start game reset` counts them when the reset is confirmed and keeps the number for the fresh world. Players joining or leaving later don't change it, so start the game when everyone who's playing is on.",
+            "**The start message has a second line** saying which team size was set, for example \"Mob counts set for 3 players (x2): the players online at the start.\" (\"chosen by an operator\" when an operator picked it).",
+            "**Fewer mobs for a smaller team.** Each night's goons (a), other mobs (b) and the level's alive cap become 40% for 1 player, 60% for 2, 80% for 3 and the full table for 4, rounded to the nearest whole mob and never below 1 (a group of 0 stays 0). Teams of 5 or more get more than before: 120% for 5 up to 180% for 8. The \"x\" in chat is the same rule: x1 for 1 player up to x2.5 for 4.",
+            "**Examples for 1 player:** 1-01 is 4 goons a cycle instead of 10 with an alive cap of 20 instead of 50; 1-10 is 20 goons and 6 others instead of 50 and 15; 5-05 is 14 and 4 instead of 34 and 9, cap 28 instead of 70; 10-10 is 32 and 9 instead of 81 and 23, cap 32 instead of 80. Every level's numbers for 1 to 4 players are on [Chud Nights](chud-nights.md#team-size).",
+            "**Every Chud Night** uses it: normal nights, blood moons and flood moons."
+          ]
+        },
+        {
+          "title": "How hard",
+          "items": [
+            "In our simulations, which give each player the same damage, **2 and 3 players** came out close to a 4-player team on most nights. **1 player is still clearly harder than 4**, though much easier than a full 4-player night alone: one player has a quarter of the team's damage but faces 40% of its mobs. The simulations have no turrets, traps or repairs, so they probably make one player look worse off than they are. These are simulations, not real games; the numbers may change after playtests."
+          ]
+        },
+        {
+          "title": "Operators",
+          "items": [
+            "**Pick the team size yourself** with `/start game <n>`, `/start game again <n>`, `/start game reset <n>` or `/start game reset confirm <n>` (1 to 8), whoever is online. A number given with the first `/start game reset` is kept for the confirm.",
+            "**`/cs players`** shows the team size, its multiplier and tonight's goons, other mobs and alive cap next to the 4-player numbers. **`/cs players <n>`** (1 to 8) changes it during a game; it applies when the next cycle begins, and a cycle already running keeps its numbers.",
+            "`/cs status` shows \"mob counts for N players (xM)\", and `/cs cycles` shows the cycle and alive cap scaled for the team size. See [Commands](commands.md)."
+          ]
+        },
+        {
+          "title": "Not changed",
+          "items": [
+            "The cycles' timings, mob mixes, elite and jockey chances, elite guarantees, mob gear, the pot and other rewards, loot bags, campaign waves and gates, the spawn ring and the mobs' AI. A game started before 0.16.8, like the one on the server now, plays exactly as in 0.16.7 until an operator sets a team size."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.16.7",
       "title": "Server build 0.16.7",
       "date": "2026-12-12",
