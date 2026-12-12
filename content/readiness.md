@@ -60,7 +60,7 @@ Boss: the Invoker.
 
 Boss: the Netherite Monstrosity.
 
-- **Threats:** ghasts whose fireballs blow holes in walls, blazes, siamese skeletons that split into two halves that keep coming, engineers that shoot the crystal (since 0.13.2), illusioners that blind you, shulkers, a Wall Wrecker. A big group of zombies comes at 90 s.
+- **Threats:** ghasts whose fireballs blow holes in walls, blazes, siamese skeletons that split into two halves that keep coming, engineers that shoot the crystal (since 0.13.2) and, since 0.16.5, hide behind sand and wall themselves into sand forts within 12 blocks of it (see [Engineers](mobs.md#engineers)), illusioners that blind you, shulkers, a Wall Wrecker. A big group of zombies comes at 90 s.
 - **Crystal HP:** about 1,000.
 - **Gear:** diamond, with four Legendary or Mythic pieces each from Boss Bags.
 - **Kits by now:** a few Crossbow turrets and cannons. Gun turrets and the Revolver start at Tier 5, so your first Gun turret is possible (it needs a redstone signal: bring a lever).
@@ -95,7 +95,7 @@ Boss: the Harbinger, which flies. **Untested in real play; very dangerous to the
 - **Threats:** **two Jammers** (machines off about 40% of the time until both die), engineers that shoot the crystal from the start (since 0.13.2; before, they never hit it), Wall Wreckers that get through corners, inquisitors, railgunners, phantom creepers (hitting one splits it into two creepers), bulwarks (flamethrowers, 9-block reach), vexes, persecutors, ghasts that fly in.
 - **Crystal HP:** about 1,230.
 - **Gear:** netherite, seven Boss Bags each by now. Bows or guns for the Harbinger.
-- **Plan:** hunt both Jammers. The Harbinger flies, so walls don't stop it: in test runs it did almost all of the crystal's damage. Bring ranged weapons, stand under cover from its missiles, and put the whole team on it as soon as it arrives. **Since 0.13.2 the crystal takes damage from early on:** in simulated runs behind deepslate walls the first hit came at about 30 s and the crystal lost about twice as much as on 0.13.0, so kill the engineers as they arrive.
+- **Plan:** hunt both Jammers. The Harbinger flies, so walls don't stop it: in test runs it did almost all of the crystal's damage. Bring ranged weapons, stand under cover from its missiles, and put the whole team on it as soon as it arrives. **Since 0.13.2 the crystal takes damage from early on:** in simulated runs behind deepslate walls the first hit came at about 30 s and the crystal lost about twice as much as on 0.13.0, so kill the engineers as they arrive. Since 0.16.5 they stop within 12 blocks of the crystal in sand forts open toward it: hit them from the crystal's side, or blast the sand.
 
 ## Wave 9: Curse of the Deep
 

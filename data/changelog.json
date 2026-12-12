@@ -2,6 +2,58 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.16.5",
+      "title": "Server build 0.16.5",
+      "date": "2026-12-11",
+      "summary": [
+        "**Live since December 11, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
+        "**The engineer is reworked:** no shield, slower, and it no longer runs about. It walks to a spot with a clear shot, **hides behind sand cover** while you can see it, **peeks out to shoot** a player it's fighting, and **walls itself into a sand fort** to shoot the crystal. Nothing else changed."
+      ],
+      "sections": [
+        {
+          "title": "Engineer: moving and shooting",
+          "items": [
+            "**No shield:** engineers no longer carry one and no longer strafe round you with it raised. They hold the revolver.",
+            "**Slower:** speed **0.25** (a skeleton's), was 0.35, the fastest shooter in the roster. It walks in until it has a **clear shot within 12 blocks**, then stops there.",
+            "**Firing rhythm:** **bursts of 4 shots** 1–2 s apart, then a 9–13 s pause (before: 6–9 s of strafing, then a burst). Against a player it's fighting: bursts of 2, then 3–5 s back in hiding. Its ammunition is unchanged (mostly Casull, sometimes dragon's breath or a firework round).",
+            "**No more stepping aside after every hit on a mob:** it holds fire while another siege mob is in its line of fire, and only after 3 s of that steps 2 blocks aside (before: it walked 4 blocks aside each time it hit a mob). Skeletons and other shooters still step aside as before.",
+            "**Moats:** an engineer that can already shoot the crystal from outside a moat stands there and shoots instead of crossing. It still bridges moats and pits when your walls block its shot. See [Defenses](defenses.md#siege-hardness)."
+          ]
+        },
+        {
+          "title": "Engineer: cover and forts",
+          "items": [
+            "**It stays behind its cover:** when a player within 24 blocks can see it, it raises its 3-wide, 2-high sand cover toward them (as before) and **stays put** behind it. Only when a player sees it again from another side does it act: another cover toward them (at most one every **8 s**, was 15 s) or a walk to a spot within 6 blocks nobody watching can see.",
+            "**It moves on** once no player has been within 24 blocks for 5 s, or after 30 s unseen with nothing to shoot, and takes cover again when next seen.",
+            "**Close fights:** against a player it's fighting (one who came close or hurt it) it keeps cover between you, **steps out, fires 2 shots and ducks back**. It never runs at you or leaves its cover. With no sand left it stands and shoots.",
+            "**Forts:** with a clear shot at the crystal and no player watching, it builds **10 sand**, 2 high, on its left, right, back and back corners, **open toward the crystal**, and shoots from inside as long as the shot stays clear.",
+            "**Sand limit:** **24 sand per engineer (36 Elite)** for cover and forts together. Never in the crystal's no-block zone, in water or lava. Explosions and pickaxes break the sand as usual: in tests one TNT-strength blast at a fort broke all 10. Its pillars and bridges are still cobblestone, 32 blocks (64 Elite).",
+            "See [Engineers](mobs.md#engineers)."
+          ]
+        },
+        {
+          "title": "What it means for you",
+          "items": [
+            "**About the same damage, harder to hit:** in tests two engineers walking in at the crystal hit it **32 times a minute**, as before. Against a player standing 12 blocks in front of it, an engineer did about the same damage as before (about 250 a minute) but was **out of that player's sight about 80% of the time** (before: never).",
+            "In simulated waves with no walls and no players: wave 5 (3 engineers) did about as much damage to the crystal as before, within the usual spread; on wave 8 (8 engineers) the crystal lost less, because the engineers stand still in their forts within the team's reach.",
+            "**How to deal with it:** come at it from another side than its cover, or break the sand. A fort is open toward the crystal, so defenders near the crystal can shoot straight in."
+          ]
+        },
+        {
+          "title": "Operators",
+          "items": [
+            "**`/cs engineers`:** one line per engineer: what it's doing (approaching, holding cover, hiding, fighting a player, in a fort), its target, distance and clear shot, sand used, shots, covers, forts, moves and peeks. See [Commands](commands.md)."
+          ]
+        },
+        {
+          "title": "Not changed",
+          "items": [
+            "The engineer's HP, damage, levels and waves; the Bulwark keeps its shield; every other mob, the nights, the loot and the crystal."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.16.4",
       "title": "Server build 0.16.4",
       "date": "2026-12-11",
