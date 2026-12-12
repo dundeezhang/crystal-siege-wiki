@@ -11,7 +11,7 @@ One handcrafted wave per level, each ending with a boss. A wave starts from the 
 
 **Started during a Chud Night?** (Not possible on a blood or flood moon since 0.16.0.) That night ends at once (its chuds vanish, no rewards, no penalty) and doesn't resume. When the wave ends, won or lost, it's the next morning and Chud Nights start again at N-01 (of the next level if you won).
 
-**Win:** every player online gets **one Boss Bag**; participants also get a Wave Bag each and more by kills (players × ⌈wave ÷ 3⌉ extra Wave Bags, one Goon Bag per 10 kill points), and the team gets **40 + 40 × wave** Team Emeralds (since 0.12.4 there's no Keeper Egg for the top killer any more). Bags are the wave's tier (wave 1 = Tier 1). You move up a level: bag tier +1, spawn ring 8 blocks further out, Chud difficulty to N-01 of the new level. Beating wave 10 wins the game; Chud Nights carry on at Tier 10.
+**Win:** every player online gets **one Boss Bag**; participants also get a Wave Bag each and more by kills (players × ⌈wave ÷ 3⌉ extra Wave Bags, one Goon Bag per 10 kill points), and the team gets **40 + 40 × wave** Team Emeralds (since 0.12.4 there's no Keeper Egg for the top killer any more). Bags are the wave's tier (wave 1 = Tier 1). You move up a level: bag tier +1, spawn ring 4 blocks further out (8 before 0.16.7; 64–72 blocks at level 10), Chud difficulty to N-01 of the new level. Beating wave 10 wins the game; Chud Nights carry on at Tier 10.
 
 **Loss:** it becomes the next morning and the pot is lost. The crystal keeps its max HP and reforms at **30% of max**. Chud difficulty goes back to the start of your level (for example 3-07 → 3-01), so the wave is forced again only once you win N-10.
 

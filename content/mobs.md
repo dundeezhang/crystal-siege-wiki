@@ -48,7 +48,7 @@ In a test with the crystal inside an obsidian ring with one weak spot on the far
 
 **Ranged mobs that hit another mob step aside** (since 0.12.3): when an archer's or shooter's shot hits another siege mob, it stops shooting, walks about 4 blocks to one side and picks a target again within 2 seconds. Snipers, railgunners, flyers, shulkers, bosses and riders don't do this, and since 0.16.5 neither do engineers: they hold fire while a mob is in the way (see [Engineers](#engineers)).
 
-**Mobs far out always come in** (since 0.13.2): a siege mob that spawns beyond the area the server keeps moving around players (on later levels the ring is about 100 blocks out) no longer stands frozen there; it keeps moving and comes in.
+**Mobs far out always come in** (since 0.13.2): a siege mob that spawns beyond the area the server keeps moving around players (before 0.16.7 the ring was about 100 blocks out on later levels; about 70 now) no longer stands frozen there; it keeps moving and comes in.
 
 **No mob rides a phantom** (since 0.16.1): another mod's flying mounts, which looked like phantoms with a mob such as a maggot on top, no longer come with siege mobs, and a mob already on one is taken off it. Real phantoms only come from level 3.
 
@@ -196,13 +196,13 @@ Since 0.16.0. These come **only on a [flood moon](chud-nights.md#flood-moon)** (
 | `deepling_brute` | Deepling brute (Cataclysm) | Brute | 4–10 | 60 (240) | 5 (10) | none | 6 | |
 | `coral_golem` | Coral golem (Cataclysm) | Brute | 7–10 | 100 (400) | 9 (18) | none | 10 | |
 | `coralssus` | Coralssus (Cataclysm) | Brute | 9–10 | 160 (640) | 10 (20) | none | 15 | The biggest flood mob |
-| `deepling_warlock` | Deepling warlock (Cataclysm) | Lurker | 6–10 | 45 (180) | 4 (8) | none | 7 | Ranged caster that stays out near the flood's edge, on the sea floor (since 0.16.2; it kept to the spawn ring before) |
+| `deepling_warlock` | Deepling warlock (Cataclysm) | Lurker | 6–10 | 45 (180) | 4 (8) | none | 7 | Ranged caster that keeps to the spawn ring like every lurker, on the sea floor under the flood (since 0.16.7; in 0.16.2 to 0.16.6 it kept near the flood's edge) |
 
 - **Guardians, elder guardians and deepling priests swim in:** they stop to shoot wherever they are, so on a flood moon they're pushed toward the crystal until they're within about 12 blocks.
-- **Where they come from:** since 0.16.2, the sea floor 2 to 8 blocks inside the water's edge (64–70 blocks from the crystal on level 10), not the spawn ring. See [Flood moon](chud-nights.md#flood-moon).
+- **Where they come from:** since 0.16.7, the sea floor in the red spawn ring (64–72 blocks from the crystal on level 10), like a normal night's mobs. In 0.16.2 to 0.16.6 they came from a band 2 to 8 blocks inside the water's edge (64–70 on level 10). See [Flood moon](chud-nights.md#flood-moon).
 - **Every flood mob vanishes with every clear** (dawn, a lost night, an operator's clear), drops no items and gives double experience when killed on a flood moon. In 0.16.0 the lionfish an angler brought along was a wild mob: it stayed after dawn, dropped loot and left a lead when it broke free. Since 0.16.2 those leftovers are removed when their area loads.
 - **The guardian's tether and the elder guardian's Mining Fatigue** work with every siege mob around, not only the flood moon's own.
-- In a test, every flood mob spawned 18 blocks from the crystal under water came at least 5 blocks closer within 30 seconds, except the warlock, which stays near the flood's edge.
+- In a test, every flood mob spawned 18 blocks from the crystal under water came at least 5 blocks closer within 30 seconds, except the warlock, which goes back to the spawn ring.
 
 ## Late-game replacements
 

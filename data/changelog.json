@@ -2,6 +2,64 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.16.7",
+      "title": "Server build 0.16.7",
+      "date": "2026-12-12",
+      "summary": [
+        "**Live since December 12, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
+        "**The red spawn ring moves out only 4 blocks per level** instead of 8 (**64–72 blocks** from the crystal at level 10 instead of 100–108), so mobs reach your base sooner and **nights are harder from level 2 on**. The flood moon's sea reaches the ring's outer edge again, and its mobs come up from the sea floor in the ring. **Check your builds** near the old ring: they may be in the red ring now. See [Other rules](chud-nights.md#other-rules)."
+      ],
+      "sections": [
+        {
+          "title": "The spawn ring",
+          "items": [
+            "**4 blocks further out per campaign wave won, instead of 8.** It's still 8 blocks wide and still 28–36 blocks out on level 1. Then: 32–40 on level 2, 36–44 on level 3, 40–48 on level 4, 44–52 on level 5, **48–56 on level 6**, 52–60 on level 7, 56–64 on level 8, 60–68 on level 9 and **64–72 on level 10** (before: 36–44, 44–52, … up to 100–108).",
+            "Everything that uses the ring follows it: the red dust, the no-build and no-dig rule, where workstations and Blueprints can go, where turrets fire (between the crystal and the ring), where lurkers and shulkers stay, where tunnelers start digging, and where Chud Night mobs, campaign wave groups and gate waves from the ring appear.",
+            "The chat line when you move up a level says where the ring is now (for example \"the spawn ring moved out to 32-40 blocks\"), and `/cs status` shows it.",
+            {
+              "text": "**Your world changes at once.** The ring isn't saved anywhere, so on a world past level 1 the new, closer ring applies as soon as the server runs 0.16.7. Builds just inside the old ring can now be in the red ring or outside its inner edge:",
+              "items": [
+                "Blocks now in the red ring can't be placed or broken by players (so you can't take down your own wall there), and mobs spawn on top of whatever stands there.",
+                "Turrets outside the new inner edge stop shooting until you move them in.",
+                "Workstations already placed outside the new inner edge stay where they are; the rule only applies when you place one.",
+                "Operators can move or remove blocks in creative."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Harder nights",
+          "items": [
+            "Mobs walk a shorter way at every level from 2: 4 blocks less on level 2, 36 less on level 10 (about 66 blocks instead of 102). They reach your walls and the crystal sooner, so normal Chud Nights and campaign waves are harder.",
+            "In our simulations, N-01 nights stay harmless and level 1 is unchanged. From level 2 the rest got harder, most on levels 4 to 8 and on late nights: open nights N-05 to N-10 did about 1.3 to 2 times the damage to the crystal, and on levels 8 and 9 a walled N-10 went from holding to falling. The cycles and alive caps are the same, but since the next cycle comes as you kill, faster fights bring more mobs in a night. These are simulations, not real games. See [How hard](chud-nights.md#how-hard)."
+          ]
+        },
+        {
+          "title": "Flood moon",
+          "items": [
+            "**The sea reaches the red ring's outer edge again**: the same size as in 0.16.2 (36 blocks on level 1, 56 on level 6, 72 on level 10), as high (75 blocks over the crystal's pad) and as fast. Now the whole ring is under water. After wave 10 is won the sea keeps following the ring (76 blocks; it stopped at 72 before).",
+            "**Flood moon mobs come up from the sea floor in the red ring**, like normal night mobs, instead of a band 2 to 8 blocks inside the water's edge. They start about 1 block further out than in 0.16.2 to 0.16.6, so in our simulations flood moons came out 1–3% easier. Your turrets shoot them once they've crossed the ring's inner edge.",
+            "**The deepling warlock** keeps to the spawn ring like every lurker, on the sea floor, instead of near the flood's edge.",
+            "The flood moon's announcement says the water reaches the red ring's outer edge and the chuds come up from the sea floor in the ring; the night's line says \"Chuds come up from the sea floor in the red ring\". The warlock's intro says it comes from the spawn ring, under the flood."
+          ]
+        },
+        {
+          "title": "Operators",
+          "items": [
+            "**`/cs areareset`** now defaults to **96 blocks** (the level 10 ring's outer edge plus 24; was 120) and takes about 11 seconds instead of 18. The maximum stays 160. See [Commands](commands.md).",
+            "**`/cs flood`** (the boss-test flood) defaults to the ring's outer edge plus 24 as before, so now 60 blocks at level 1 to 96 at level 10 (was up to 128).",
+            "`/cs stage` shows the new ring, and `/cs floodmoon status` says the flood's mobs spawn on the sea floor in the spawn ring (\"64-72 blocks out\" at level 10; it said \"64-70\" before)."
+          ]
+        },
+        {
+          "title": "Not changed",
+          "items": [
+            "Mobs, mob mixes, cycles, alive caps, rewards, chances, loot bags and the crystal. The flood moon's chances, mixes and rewards. Level 1 is exactly as before."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.16.6",
       "title": "Server build 0.16.6",
       "date": "2026-12-12",

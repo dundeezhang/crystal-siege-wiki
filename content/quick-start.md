@@ -19,7 +19,7 @@
 **Tips:**
 
 - The 5×5×3 space around the crystal must stay empty; the level just below it (where the 3×3 bedrock pad is) is free, so you can floor the area.
-- Don't build in the **red ring**: mobs spawn there and nobody can place or break blocks inside it (a refused block stays in your hand; Blueprints skip it and Fill Balls never fill it). Build inside it (your base) or beyond it.
+- Don't build in the **red ring**: mobs spawn there and nobody can place or break blocks inside it (a refused block stays in your hand; Blueprints skip it and Fill Balls never fill it). Build inside it (your base) or beyond it. The ring moves **4 blocks out** each time you win a campaign wave (28–36 blocks from the crystal at level 1, 64–72 at level 10), so leave room: blocks the ring moves onto can't be placed or broken any more.
 - **Workstations from bags** (Enchanting Table, Salvaging Table, Reforging Table and the other Apotheosis tables) can only be placed **inside the red ring**, at any height: keep them safe near the crystal.
 - Mobs head for the crystal but turn on you if you hit them close up or walk right next to them (see [Mobs](mobs.md)).
 - Kill **Merchants** and **Jammers** fast: they drain emeralds or make your turrets cut out, and hide in the ring behind other lurkers.
