@@ -12,6 +12,7 @@
 | `/emeralds` | Team Emerald balance |
 | `/bag odds <kind> [tier]` | What a bag can give (kinds: goon, wave, elite, boss; Trader Egg and Keeper Egg chances listed separately; `/bag odds boss 10` shows the Tier 10 Boss Bag's single book). `/bag` on its own shows help |
 | `/wave list`, `/wave status` | The ten campaign waves; progress of the running one |
+| `/tiers` | The wall materials' letter tiers, F Dirt up to S Obsidian (since 0.15.1; see [Siege hardness](defenses.md#siege-hardness)). Operators also have `/cs tiers` |
 
 **Operators only:**
 

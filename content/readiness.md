@@ -40,7 +40,7 @@ Boss: Krampus.
 
 - **Threats:** savagers that leap at players and traders within 32 blocks before they go for the crystal (since 0.12.3; before, this wave had dread hounds in their place), endermen and alchemists, defusers that disarm traps and spikes, phantoms, tunnelers, Door Knights that soak half the damage aimed at mobs near them.
 - **Crystal HP:** about 860.
-- **Gear:** iron, with two Boss Bags each by now (two Legendary or Mythic pieces). Shields help against the savagers. Bags and kills should have taken you to about experience level 30 by this wave (our estimate): enough for Epic reforging and a full enchanting table.
+- **Gear:** iron, with two Boss Bags each by now (two Legendary or Mythic pieces). Shields help against the savagers. Since 0.15.1 bags give experience from Tier 1, so bags alone should have taken you to about experience level 30 when level 3 started and about 40 by this wave, before spending any (our estimate; kills add more): enough for Epic reforging and level 30 enchants as soon as you have an Enchanting Table (from Tier 3 bags).
 - **Kits by now:** your Potato cannons, possibly a Crossbow turret or a cannon (from Tier 3). Spikes from trap supplies, and any cactus left from Tiers 1–2 (it no longer drops from Tier 3).
 - **Blueprints:** about 22: 9 oak, 8 cobblestone, 4 brick, 1 concrete.
 - **Plan:** defusers walk up to your traps and take them apart, so kill them on the way in and lean on swords and turrets. Kill the Door Knights first or every other mob takes half damage. Stick together when the savagers arrive.

@@ -6,17 +6,24 @@ In the real game these come from loot bags (see [Loot bags](loot-bags.md)). **De
 
 ## Siege hardness
 
-Each wall material has a **siege hardness**: how long miners take to dig it, how long a Wall Wrecker rams it (since 0.12.4; before, every block took 1.5 s) and how well it stands up to explosions. Siege mobs (miners, wreckers, builders) and explosions use these numbers; your own mining speed is unchanged. There is one block per tier, so a wall is easy to read at a glance:
+Each wall material has a **siege hardness**: how long miners take to dig it, how long a Wall Wrecker rams it (since 0.12.4; before, every block took 1.5 s) and how well it stands up to explosions. Siege mobs (miners, wreckers, builders) and explosions use these numbers; your own mining speed is unchanged. There is one block per tier, so a wall is easy to read at a glance. **Since 0.15.1 the tiers are letters**, from **F** (dirt) up to **S** (obsidian), so they don't get mixed up with bag tiers (which keep their numbers). Blueprints and Fill Balls show the letter in their tooltip ("Obsidian: S-tier material, stronger than deepslate"), and `/tiers` lists them in game. Plain blocks (a stack of obsidian) don't show a letter.
 
 | Tier | Block | Siege hardness | Miner dig time | Wall Wrecker ram time | Survives an explosion |
 |---|---|---|---|---|---|
-| 1 | Dirt | 0.5 | under 1 s | under 1 s | never |
-| 2 | Oak (planks and logs) | 2 | ≈ 3 s | 1.5 s | never |
-| 3 | Cobblestone | 3 | ≈ 4.5 s | 2 s | never |
-| 4 | **Bricks** (the red ones) | 4.5 | ≈ 7 s | 2.75 s | 20% |
-| 5 | **White concrete** | 7 | ≈ 10.5 s | 4 s | 50% |
-| 6 | **Deepslate** (and deepslate bricks) | 11 | ≈ 16.5 s | 6 s | 75% |
-| 7 | Obsidian | 50 | Elite miners only | 10 s (Elite Wreckers only) | always, except the 2-block core of an elite bomber's blast (3 blocks for the elite phantom creeper, whose blast also breaks every tiered block it reaches) |
+| **F** | Dirt | 0.5 | under 1 s | under 1 s | never |
+| **E** | Oak (planks and logs) | 2 | ≈ 3 s | 1.5 s | never |
+| **D** | Cobblestone | 3 | ≈ 4.5 s | 2 s | never |
+| **C** | **Bricks** (the red ones) | 4.5 | ≈ 7 s | 2.75 s | 20% |
+| **B** | **White concrete** | 7 | ≈ 10.5 s | 4 s | 50% |
+| **A** | **Deepslate** (and deepslate bricks) | 11 | ≈ 16.5 s | 6 s | 75% |
+| **S** | Obsidian | 50 | Elite miners only | 10 s (Elite Wreckers only) | always, except the 2-block core of an elite bomber's blast (3 blocks for the elite phantom creeper, whose blast also breaks every tiered block it reaches) |
+
+**The first time you get bricks or better** (the block, its stairs or slabs, a Blueprint or a Fill Ball, from a bag, a trader or anywhere), chat tells you how strong it is, once per material (since 0.15.1):
+
+- "Bricks: C-tier material, stronger than cobblestone, the first wall that shrugs off some blasts."
+- "White Concrete: B-tier material, stronger than bricks, half of all blasts leave it standing."
+- "Deepslate: A-tier material, stronger than white concrete, three blasts in four leave it standing."
+- "Obsidian: S-tier material, stronger than deepslate, strongest of all."
 
 Since 0.11.0, IE concrete is plain **white concrete** everywhere (bags, Blueprints, Fill Balls), and it's **softer than deepslate**, the second-strongest material. Concrete you already built got softer too.
 
@@ -28,7 +35,7 @@ Other blocks:
 
 - Stairs, slabs and walls count as their material wherever they're placed (brick stairs, slabs and walls count as bricks; deepslate brick ones as deepslate).
 - Oak doors, fences, logs and ladders count as oak. But since 0.12.4 **any wooden door** is no barrier to melee mobs that fit through a 1×2 doorway: they break it the moment they walk into it (see [Mobs](mobs.md#intelligence)). Use iron doors, which still hold.
-- Natural stone counts as tier 4, like bricks. Natural deepslate (deep underground) counts as deepslate, tier 6.
+- Natural stone counts as C, like bricks. Natural deepslate (deep underground) counts as deepslate, A.
 - Any other block, stone bricks included, uses its normal hardness.
 
 **Explosions** work like vanilla mob explosions for ordinary blocks: most are deleted and some drop as items. **Each broken block drops with a chance of 1 in the blast's power**: about a third for a creeper (3), 38% for a demoman (2.6), a quarter for TNT (4) and a fifth for an elite creeper (5). Since 0.13.1 that goes for every blast, TNT included: before, TNT and some other blasts dropped every block they broke. Mob blasts and your own explosives (TNT, bombs, cannons, IE high-explosive cartridges) **always break blocks**, whatever the server's mob griefing setting. **Fire goes out like normal fire** after a few seconds (it never burns forever). **Defense blocks always drop** when a blast destroys them: IE gun and chemical turrets, Supplementaries cannons, bamboo spikes, cactus, big dripleaf, and Open Modular Turrets bases and turrets. **IE turrets are safe from IE cartridge blasts** (since 0.12.2): a gun turret's own high-explosive rounds, or your high-explosive revolver shots, never destroy or knock loose an IE turret. Siege mobs' blasts still do. Pick them up quickly: items on the ground are destroyed by the next explosion, fire or lava. **Loot bags on the ground can't be destroyed and never despawn.**

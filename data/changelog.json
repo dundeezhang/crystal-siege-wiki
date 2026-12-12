@@ -2,6 +2,60 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.15.1",
+      "title": "Server build 0.15.1",
+      "date": "2026-12-11",
+      "summary": [
+        "**Live since December 11, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
+        "**Loot, Blueprints and wall tiers.** Bags give experience from Tier 1, so you can enchant at about level 30 as soon as the Enchanting Table turns up at Tier 3. Wall materials get letter tiers, **F** (dirt) up to **S** (obsidian). Blueprints are blue sheets and build whatever fits. Workstations only go down inside the red spawn ring. From Tier 5 one gear piece in ten is a trident, and salvaging Legendary gear also gives godforged pearls."
+      ],
+      "sections": [
+        {
+          "title": "Experience from Tier 1",
+          "items": [
+            "**Every bag gives experience when you open it from Tier 1** (it started at Tier 3). Tier 1: Goon 24, Wave 60, Elite 120, Boss 240 points; Tier 2: 27, 68, 135, 270. Tier 3 and up are unchanged (30, 75, 150, 300 at Tier 3).",
+            "By our estimate, bags alone take each player to about **level 30 by the end of level 2**, so the first Enchanting Table (from Tier 3 bags) can do a level 30 enchant straight away, and to about level 40 by the end of level 3 if you spend nothing. Kills add more. See [Loot bags](loot-bags.md#whats-inside)."
+          ]
+        },
+        {
+          "title": "Letter tiers for wall materials",
+          "items": [
+            "**Wall materials now have letter tiers:** dirt **F**, oak **E**, cobblestone **D**, bricks **C**, white concrete **B**, deepslate **A**, obsidian **S**. Bag tiers keep their numbers. The strength of each is unchanged; see [Siege hardness](defenses.md#siege-hardness).",
+            "Blueprint and Fill Ball tooltips show the letter (\"Obsidian: S-tier material, stronger than deepslate\"), and so does the message when a Blueprint builds (\"Built: Obsidian (S-tier) Wall …\"). Item names and plain blocks are unchanged.",
+            "**The first time you get bricks or better** (the block, a shape of it, a Blueprint or a Fill Ball, from anywhere), chat tells you how strong it is, for example \"Obsidian: S-tier material, stronger than deepslate, strongest of all.\" Once per player and material, and it's remembered across restarts and new games. If you already held bricks or better before this update, you get those lines once.",
+            "**New command `/tiers`** (everyone) lists the letters, F Dirt up to S Obsidian."
+          ]
+        },
+        {
+          "title": "Blueprints",
+          "items": [
+            "**A Blueprint builds whatever fits.** Every free spot is built, blocked spots are skipped, and the Blueprint is used up. Before, it needed at least half its blocks to fit. Only when nothing at all fits is it refused, and you keep it. Building over weaker blocks works as before. Check the preview first: red marks are spots that will be left empty.",
+            "**Blueprints are blue sheets now** (Immersive Engineering's blueprint look) instead of glinting paper. They still stack to 64. Blueprints in your inventory turn into the new look within a few seconds, with the same count and any name you gave them; old paper ones left in a chest still build."
+          ]
+        },
+        {
+          "title": "Workstations only inside the spawn ring",
+          "items": [
+            "**The workstations from bags can only be placed inside the red spawn ring** (in your base, at any height): the Salvaging Table, Gem Case, Enchanting Table, Enchanting Table of the Raven, Gem Cutting Table, Reforging Table, Enchantment Library and Augmenting Table. Anywhere else the placement is refused and you keep the item. Keep them safe near the crystal.",
+            "Workstations you already placed outside stay where they are. Ordinary crafting tables still go anywhere."
+          ]
+        },
+        {
+          "title": "Gear and salvage",
+          "items": [
+            "**Tridents in bag gear from Tier 5.** From Tier 5 every gear piece, in every bag kind and at any rarity, has a 1 in 10 chance to be a trident (the other nine kinds of piece go from 1 in 9 to 1 in 10 each). The chance of gear and its rarity odds are unchanged. See [Gear in bags](loot-bags.md#gear-in-bags).",
+            "**Salvaging Legendary gear also gives 1–2 godforged pearls**, on top of its 1–4 echo shards. Mythic salvage is unchanged (1–4 godforged pearls). See [Weapons](weapons.md#apotheosis-main-late-game-power)."
+          ]
+        },
+        {
+          "title": "On the wiki",
+          "items": [
+            "**The [loot sheet](loot-bags.md#whats-inside) is updated** (0.14.0 CSV): experience at Tiers 1–2, tridents from Tier 5, and the letter tiers in block, Blueprint and Fill Ball names. Every other chance and count is as in the 0.13.1 plan, which stays up for comparison."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.15.0",
       "title": "Server build 0.15.0",
       "date": "2026-12-11",

@@ -8,7 +8,8 @@
 
 ## The loot plans are in the game now
 
-**Since server build 0.13.0, loot bags roll straight from the 0.13.1 loot plan**, so these plans are no longer drafts: gems, sigils, rarity materials and Apotheosis's workstations are in the bags, blocks have their own part of the bag, and a roll gives the same amount in every bag kind. What bags give today is on [Loot bags](loot-bags.md#whats-inside), and the [changelog](changelog.md) lists every change.
+**Since server build 0.13.0, loot bags roll straight from the 0.13.1 loot plan** (since 0.15.1, its 0.14.0 update), so these plans are no longer drafts: gems, sigils, rarity materials and Apotheosis's workstations are in the bags, blocks have their own part of the bag, and a roll gives the same amount in every bag kind. What bags give today is on [Loot bags](loot-bags.md#whats-inside), and the [changelog](changelog.md) lists every change.
 
-- The **0.13.1 plan** is the current loot sheet: [spreadsheet (.xlsx)](/downloads/crystalsiege-loot-0.13.1-plan.xlsx) or [CSV](/downloads/crystalsiege-loot-0.13.1-plan.csv). Its numbers are the game's.
-- The earlier **0.13.0 plan**, which the 0.13.1 plan builds on, stays up for comparison: [spreadsheet (.xlsx)](/downloads/crystalsiege-loot-0.13.0-plan.xlsx) or [CSV](/downloads/crystalsiege-loot-0.13.0-plan.csv). Where they differ, the 0.13.1 plan is what the game does.
+- The **0.14.0 sheet** is the current loot sheet: [CSV](/downloads/crystalsiege-loot-0.14.0.csv). It's the 0.13.1 plan with server build 0.15.1's changes (experience at Tiers 1–2, tridents from Tier 5, letter tiers in the names). Its numbers are the game's.
+- The **0.13.1 plan** was the loot sheet from server build 0.13.0 to 0.15.0: [CSV](/downloads/crystalsiege-loot-0.13.1-plan.csv).
+- The earlier **0.13.0 plan**, which the 0.13.1 plan builds on, stays up for comparison: [CSV](/downloads/crystalsiege-loot-0.13.0-plan.csv). Where they differ, the newer sheet is what the game does.

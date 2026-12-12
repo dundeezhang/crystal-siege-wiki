@@ -50,7 +50,7 @@ test('search index covers every page and has no markup', () => {
 test('every /downloads/ link in the content points to a file in public/', () => {
   const links = new Set<string>()
   for (const d of [getHome(), ...getDocs()]) for (const m of d.html.matchAll(/href="(\/downloads\/[^"#?]+)"/g)) links.add(m[1])
-  assert.ok(links.has('/downloads/crystalsiege-loot-0.13.0-plan.xlsx') && links.has('/downloads/crystalsiege-loot-0.13.0-plan.csv'), 'planned page links the 0.13.0 loot plan')
-  assert.ok(links.has('/downloads/crystalsiege-loot-0.13.1-plan.xlsx') && links.has('/downloads/crystalsiege-loot-0.13.1-plan.csv'), 'planned page links the 0.13.1 loot plan')
+  assert.ok(links.has('/downloads/crystalsiege-loot-0.14.0.csv'), 'the current 0.14.0 loot sheet is linked')
+  assert.ok(links.has('/downloads/crystalsiege-loot-0.13.0-plan.csv') && links.has('/downloads/crystalsiege-loot-0.13.1-plan.csv'), 'planned page links the 0.13.0 and 0.13.1 loot plans')
   for (const l of links) assert.ok(fs.statSync(`public${decodeURI(l)}`).size > 0, `missing or empty public${l}`)
 })
