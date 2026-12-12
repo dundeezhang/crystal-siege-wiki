@@ -2,6 +2,46 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.16.6",
+      "title": "Server build 0.16.6",
+      "date": "2026-12-12",
+      "summary": [
+        "**Live since December 12, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
+        "**Clicks right next to the crystal now work.** You can place and break blocks, open chests and hit mobs beside or behind the Siege Crystal. Only a click on the crystal's middle opens its menu. The crystal looks exactly the same."
+      ],
+      "sections": [
+        {
+          "title": "Clicking near the crystal",
+          "items": [
+            "**Before:** the crystal's clickable box was 2 blocks wide, high and deep, reaching half a block past the crystal on every side. A click anywhere in it hit the crystal: a right-click with a block opened the crystal menu instead of placing it, and a punch said \"Right-click the crystal for its menu\" instead of breaking the block behind.",
+            {
+              "text": "**Now:** when something is behind the box, only the crystal's middle counts as the crystal: the sheep and the spinning crystal, **0.8 wide and 2 high**. A click anywhere else in the box goes to what's behind it:",
+              "items": [
+                "**Right-click** uses the item in your hand on that block, just as if the crystal weren't there: places a block, opens a chest, flips a lever, uses a Blueprint. The usual rules still apply (nothing can be placed in the [no-build zone](crystal.md) or the red spawn ring). Right-clicking a mob there works too.",
+                "**Left-click** hits the mob behind (cooldown, crits and enchantments as usual) or breaks the block: at once in creative, at normal mining speed in survival, with the crack showing."
+              ]
+            },
+            "A click on the crystal's middle, or on its outer edge with nothing within reach behind it (open sky), is a crystal click as before: right-click opens the crystal menu.",
+            "**Sword sweeps:** a weapon swing that hits a mob next to the crystal and the crystal in the same swing no longer also starts breaking the floor behind it or hits the mob twice."
+          ]
+        },
+        {
+          "title": "What you'll still see",
+          "items": [
+            "While your crosshair is over the old box, **no block outline shows** on the block behind, and HUD mods still name the \"End Crystal\". The click works anyway. The server can't change this.",
+            "**Mining through the box in survival:** the server can't tell whether you're holding the button, so one click keeps mining that block for as long as you keep looking at it. A tap and a hold both finish the block. Look away or change hotbar slot to stop.",
+            "From 3 to 4.5 blocks away, at a glancing angle, the game can still treat a click whose line crosses the crystal's box first as a miss. Step closer."
+          ]
+        },
+        {
+          "title": "Not changed",
+          "items": [
+            "The crystal's look, size, spin and sheep; how mobs target and damage it; its HP, health bar and regeneration; the crystal menu. Nothing changes in existing worlds. No balance numbers changed."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.16.5",
       "title": "Server build 0.16.5",
       "date": "2026-12-11",
