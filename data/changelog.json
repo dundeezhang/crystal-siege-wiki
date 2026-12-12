@@ -2,6 +2,53 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.16.1",
+      "title": "Server build 0.16.1",
+      "date": "2026-12-11",
+      "summary": [
+        "**Live since December 11, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
+        "**Early-night fixes** from the first games: the sidebar no longer shows the level's last step, turret kit bases start without power, no more phantoms with maggots riding them, mobs no longer wear gear far beyond their level (or modded gear), and level 1's third and fourth nights bring only Diggers."
+      ],
+      "sections": [
+        {
+          "title": "Sidebar and messages",
+          "items": [
+            "**The sidebar's Difficulty line shows only where you are**, e.g. **1-02** (it read \"1-02 / 1-10\"). **Wins to campaign** 3, 2, 1 still shows when the forced wave is close.",
+            "The crystal menu's campaign button says **\"Forced after enough Chud Night wins\"**, and gives the count only from 3 wins left (\"Forced after 2 more Chud Night wins\").",
+            "Chat and titles don't name the last step either: a new level says **\"Win enough Chud Nights and Campaign Wave N is forced\"**, the warning reads **\"The level's last Chud Night is won\"**, a lost campaign wave says it is forced again **\"after enough Chud Night wins\"**, and the forced wave starts with **\"Level N survived — the boss comes\"**. The warning one win before still names that night (\"Next is 1-10\")."
+          ]
+        },
+        {
+          "title": "Turrets",
+          "items": [
+            "**Open Modular Turret kit bases (Potato cannon, Crossbow turret) now start without power.** Before, a new kit base came charged for about a night. Put the kit's **generator** next to the base and give it fuel first: on 8 coal it fills a base in about 10 seconds. A kit base is still set up for you (always on, shoots mobs only). See [Defenses](defenses.md#turrets)."
+          ]
+        },
+        {
+          "title": "Mobs",
+          "items": [
+            "**No more phantoms with maggots riding them** on early nights. They came from another mod's flying mobs, which siege mobs no longer get; a mob already riding one is taken off it.",
+            "**Mob gear never goes past what the level's Chud Nights hand out**, on any siege mob or anything it leaves behind (maggots and other summons), in Chud Nights, campaign waves and gates. **Armour:** leather on levels 1–2, chainmail or gold 3–4, iron 5–6, diamond 7–8, netherite 9–10. **Swords, axes and tools:** wood, stone or gold on levels 1–3, iron 4–6, diamond 7–8, netherite 9–10. So **no iron before level 3 and no diamond before level 6**. Bows, crossbows and tridents aren't limited; Diggers and other miners keep their pickaxes (iron, diamond on elites) and riggers their golden swords. Bosses are unchanged. See [Mob gear](chud-nights.md#mob-gear).",
+            "**No modded or affixed gear on mobs:** armour from other mods and gear with Apotheosis affixes are taken off every siege mob and summon. Mobs from other mods still hold their own weapons (the engineer its revolver and shield).",
+            "How often mobs get gear and how good it is on each level didn't change."
+          ]
+        },
+        {
+          "title": "Level 1 nights",
+          "items": [
+            "**Nights 1-03 and 1-04 now bring only Diggers** besides the goons (1-03 was 70% Digger, 30% creeper; 1-04 30% Digger, 30% creeper, 40% Lumberjack). So **creepers and Lumberjacks first come on 1-05**, and so do their \"New Bomber\" and \"New Builder\" chat lines. 1-01, 1-02 and 1-05 onwards are unchanged. See [Level 1](chud-nights.md#level-1).",
+            "In our simulations those two nights bring a few fewer mobs (about 425 instead of 440 on 1-03, 425 instead of 465 on 1-04). Behind walls they are exactly as hard as before."
+          ]
+        },
+        {
+          "title": "Not changed",
+          "items": [
+            "Crystal Keeper rates, crystal damage, loot bags, the other nights' mixes and flood moons."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.16.0",
       "title": "Server build 0.16.0",
       "date": "2026-12-11",

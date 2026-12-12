@@ -7,7 +7,7 @@ Every night (13000 to 23000, about 8 minutes) is a Chud Night once the game has 
 - **Every level starts at N-01.** Survive a Chud Night and you go one up (N-10 stays N-10); fail one and you go one down (N-01 stays N-01).
 - **The campaign wave is forced on the night after you win N-10.** Beating N-10 means you're ready for it. Losing N-10 doesn't force it (you drop to N-09), so a team that keeps losing is never pushed into the wave. You can still start the wave yourself from the crystal menu at any time before that, except during a blood moon or a flood moon (since 0.16.0: survive it first).
 - **Win the campaign wave:** the next level, at N-01. **Lose it:** back to N-01 of your level.
-- **The sidebar** shows where you are and the top of the level, e.g. **2-03 / 2-10**. When 3 or fewer wins are left, it adds **Wins to campaign** 3, 2, 1; once N-10 is won, **Next night: Campaign Wave N (forced)** with a countdown. The crystal menu's campaign button says "Forced once 2-10 is won" and how many more wins that takes.
+- **The sidebar** shows where you are, e.g. **2-03** (since 0.16.1; before, it also showed the level's top, "2-03 / 2-10"). When 3 or fewer wins are left, it adds **Wins to campaign** 3, 2, 1; once N-10 is won, **Next night: Campaign Wave N (forced)** with a countdown. The crystal menu's campaign button says "Forced after enough Chud Night wins", and from 3 wins left how many more it takes.
 - **Games from before 0.15.0** were converted once: each step moved up one (1-02 became 1-03, never past N-10), and a team that had already played its 15 Chud Nights has the campaign wave due.
 
 Every non-boss mob has fixed health and damage at every level and night (see [Mobs](mobs.md)). A harder night sends **more** mobs, faster, and the mix gets tougher with the level: tougher mobs replace early ones from level 5 to 7 ([Late-game replacements](mobs.md#late-game-replacements)), more mobs wear better gear, and more mobs are smart.
@@ -40,16 +40,16 @@ Goons: **50% zombie, 30% spider, 20% skeleton**. Alive cap **50**. Mob gear: 10%
 |---|---|---|
 | 1-01 | 10/0/0/30/80 | none, goons only |
 | 1-02 | 15/2/5/30/80 | **100% Digger** |
-| 1-03 | 20/3/5/30/70 | 70% Digger, **30% creeper** |
-| 1-04 | 20/5/5/30/70 | 30% Digger, 30% creeper, **40% Lumberjack** |
-| 1-05 | 20/7/5/30/70 | 30% Digger, 30% creeper, 20% Lumberjack, **20% witch** |
+| 1-03 | 20/3/5/30/70 | 100% Digger |
+| 1-04 | 20/5/5/30/70 | 100% Digger |
+| 1-05 | 20/7/5/30/70 | 30% Digger, **30% creeper**, **20% Lumberjack**, **20% witch** |
 | 1-06 | 25/7/5/30/70 | 30% Digger, 20% creeper, 20% Lumberjack, 10% witch, **20% Merchant** |
 | 1-07 | 30/9/7/40/70 | 20% Digger, 20% creeper, 20% Lumberjack, 20% witch, 10% Merchant, **10% savager** |
 | 1-08 | 30/10/7/40/70 | 20% Digger, 20% creeper, 20% Lumberjack, 20% witch, 5% Merchant, 5% savager, **10% sniper** |
 | 1-09 | 10/2/2/10/50 | 20% Digger, 25% creeper, 20% Lumberjack, 20% witch, 5% Merchant, 5% savager, 5% sniper |
 | 1-10 | 50/15/1/100/80 | as 1-09 |
 
-1-09 is the odd one: small cycles that come every 10 seconds, or as soon as half are dead.
+Since 0.16.1 1-03 and 1-04 bring only Diggers (before, creepers came from 1-03 and Lumberjacks from 1-04), so creepers, Lumberjacks and witches all first come on 1-05. 1-09 is the odd one: small cycles that come every 10 seconds, or as soon as half are dead.
 
 ### Levels 2 to 10
 
@@ -71,10 +71,14 @@ Since 0.15.0, in Chud Nights, mobs that can wear armour (the "gear" mobs on [Mob
 | Level | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Gear chance | 10% | 15% | 20% | 25% | 30% | 35% | 40% | 45% | 50% | 60% |
+| Armour | leather | leather | chainmail | chainmail | iron | iron | diamond | diamond | netherite | netherite |
+| Sword or axe | stone | stone | stone | iron | iron | iron | diamond | diamond | netherite | netherite |
 
 Each level also has a **gear quality** from 1 to 10 (1 on level 1). Quality picks the material, armour from leather through chainmail, iron and diamond to netherite, and a sword or axe from stone through iron and diamond to netherite, and the chance of an enchantment: none at quality 1, always at 10 (enchanted as at an enchanting table, level 5 to 40). Diggers and other miners keep their pickaxes and riggers their golden swords.
 
 Campaign waves and Gate Pearls keep the gear they had before 0.15.0 (enchanted more often at higher levels: 5% a piece at level 1 up to 27.5% at level 10), but any armour or weapon from another mod is now taken off them too.
+
+**No gear better than the level's** (since 0.16.1): no siege mob, nor anything a siege mob leaves behind (maggots and other summons), wears armour or holds a sword, axe or tool better than that level's Chud Night gear, in Chud Nights, campaign waves and gates alike. Armour: leather on levels 1–2, chainmail or gold on 3–4, iron on 5–6, diamond on 7–8, netherite on 9–10. Swords, axes and tools: wood, stone or gold on levels 1–3, iron on 4–6, diamond on 7–8, netherite on 9–10. So there's **no iron before level 3 and no diamond before level 6**. Anything better is taken off at once, and gear is checked again every second. Bows, crossbows and tridents aren't limited, miners keep their pickaxes (iron, diamond on an Elite) and riggers their golden swords, and bosses keep their own gear. **Nothing modded or affixed**: armour from other mods and anything with Apotheosis affixes are taken off every siege mob and summon; a mob from another mod may still hold its own weapons (the engineer its revolver and shield).
 
 ## New mobs are announced
 

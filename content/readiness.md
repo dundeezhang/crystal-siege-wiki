@@ -9,7 +9,7 @@ What a team of four should have before each campaign wave: crystal HP, gear, def
 - **Crystal HP** is the max HP we suggest before the wave. The sidebar shows it, and you can raise it at the Crystal Keeper.
 - **Kits** are the defense kits a team usually has rolled by then. Most kits get used up during Chud Nights, so keep some in reserve for the wave.
 - **Blueprints** are the prebuilt walls from bags (counts are rough: about how many a team has collected by then). Better materials take longer for mobs to dig through and survive more blasts; oak is the weakest.
-- **Turrets:** there's no limit on how many fire at once; how many you have depends on your bags.
+- **Turrets:** there's no limit on how many fire at once; how many you have depends on your bags. Kit turret bases start without power (since 0.16.1), so keep coal for their generators.
 - A full team at the expected gear level kills about as fast as the wave spawns. If you are well under that, mobs pile up at the crystal.
 
 ## Wave 1: First Contact

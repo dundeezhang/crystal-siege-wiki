@@ -12,7 +12,7 @@
   - **Level N**.
   - One timer line: **Next night** with the time to dusk by day, **Chud Night** with the time to dawn at night; once N-10 is won, **Next night: Campaign Wave N (forced)** and **Starts in** a countdown; during a wave, **Campaign N** with what's left.
   - **Wins to campaign** 3, 2, 1 when the forced wave is close.
-  - **Difficulty** with the level's top, e.g. **1-02 / 1-10**, **BLOOD MOON** or **FLOOD MOON** when there is one, **Crystal** HP (green, yellow under attack, red under attack below 30%), **Team Emeralds**, and **PAUSED** while an operator has paused the game.
+  - **Difficulty**, e.g. **1-02** (where you are on the level; it no longer shows the level's top), **BLOOD MOON** or **FLOOD MOON** when there is one, **Crystal** HP (green, yellow under attack, red under attack below 30%), **Team Emeralds**, and **PAUSED** while an operator has paused the game.
   - Bags are always your level's tier.
 - **Tab list:** everyone's deaths.
 
