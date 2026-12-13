@@ -50,7 +50,7 @@ A percentage with several rolls is checked on each roll (see [Tiers](#tiers)). *
 
 **The Tier 10 Boss Bag** (from beating wave 10) holds only a written book: **"Thanks for playing"**. No gear, food, ammo or experience. `/bag odds boss 10` says so.
 
-**Food:** each food roll gives **bread** at Tiers 1–3 (6–10 at Tier 1), **cooked steak** at 4–6, **golden carrots** at 7–10. On top of that, **golden apples** are an extra chance from Tier 4, one a roll (Goon and Wave 1 roll, Elite and Boss 2; better at higher tiers and in better bags), and **enchanted golden apples** a small extra chance from Tier 7.
+**Food:** each food roll gives **bread** at Tiers 1–3 (2–3 a roll), **cooked steak** at 4–6 (1–2 or 1–3), **golden carrots** at 7–10 (1–3 or 2–3). Since 0.16.9 that is a quarter of what it was (bread was 6–10 at Tier 1, steak 5–10, golden carrots 6–12), so plan your food. On top of that, **golden apples** are an extra chance from Tier 4, one a roll (Goon and Wave 1 roll, Elite and Boss 2; better at higher tiers and in better bags), and **enchanted golden apples** a small extra chance from Tier 7.
 
 **Blocks** (each roll picks one; amounts +6% a tier): 32–64 cobblestone; 16–32 dirt or glass; 8–16 oak logs (half since 0.16.4, was 16–32); 24–48 **bricks** (the red ones), **white concrete** or **deepslate**; 4–8 obsidian at every tier. Glass is 5% of every block roll; the rest by tier (% of a block roll):
 
@@ -69,7 +69,7 @@ A percentage with several rolls is checked on each roll (see [Tiers](#tiers)). *
 
 **Supplies** (each roll picks one; no building blocks since 0.13.0):
 
-- **Metals:** iron, coal and redstone dust; gold and nether quartz from Tier 2, diamonds from Tier 3, **amethyst shards** from Tier 5 (2% of a roll), netherite scrap from Tier 6, a smithing template now and then from Tier 7. No modded ingots or parts (see the list below).
+- **Metals:** iron ingots, coal and redstone dust (iron ingots 6–11 a roll at Tier 1, 7–14 at Tier 5, 8–18 at Tier 10; about 30% fewer since 0.16.9, was 8–16, 10–20 and 12–25); gold and nether quartz from Tier 2, diamonds from Tier 3, **amethyst shards** from Tier 5 (2% of a roll), netherite scrap from Tier 6, a smithing template now and then from Tier 7. No modded ingots or parts (see the list below).
 - **Mob drops:** string, bones, leather and slimeballs; ender pearls and blaze rods from Tier 3, a few shulker shells from Tier 8.
 - **Traps:** pointed dripstone, cactus (with sand to place it on; Tiers 1–2 only), big dripleaf (Tiers 1–3 only), lava buckets from Tier 2, magma and soul sand at Tiers 2–5, cobwebs from Tier 4, and the **spring launcher** (2 of them, 1% of a roll at every tier).
 - **Bamboo spikes** in three kinds: plain, **poison** from Tier 2 and **harming II** from Tier 3, split evenly. Plain and poison come 4–8 at Tiers 1–2, 5–10 at 3–4, 6–12 at 5–6, 7–14 at 7–8 and 8–16 at 9–10; harming spikes half that.
@@ -91,8 +91,8 @@ A percentage with several rolls is checked on each roll (see [Tiers](#tiers)). *
 
 | Ammo | Tiers | Per roll |
 |---|---|---|
-| Arrows | 1–4 | 6–12 |
-| Potatoes | 1–2 | 8–16 |
+| Arrows | 1–4 | 4–7 (6–12 before 0.16.9) |
+| Potatoes | 1–2 | 16–32 (8–16 before 0.16.9) |
 | Crossbow bolts | 3–4 | 6–12 |
 | TNT | 2–6 | 1–2 |
 | Gunpowder | 3–6 | 4–8 |
@@ -238,7 +238,7 @@ So most of your Rare and better gear comes from Elite and Boss Bags: every won c
 ## Team Emeralds and Traders
 
 - **Team Emeralds** are shared by everyone (sidebar). Earned: surviving a Chud Night (10 + 4 × level, doubled on a blood or flood moon), winning a campaign wave (40 + 40 × wave), killing a Merchant (a fixed 10 + 4 × level). Any emerald that lands in your inventory (an emerald block counts 9) is removed and added to the balance 1:1.
-- **Trader Eggs** have a tier (since 0.12.4): the tier of the bag they came from, in the egg's name ("Tier 3 Trader Egg"). An older egg without a tier takes the current bag tier when you place it. Right-click a block to place a trader, named for its tier ("T3 trader: Rook", above its head and as its menu title), with **4 to 8 trades from its tier**. Its trades never change. Trades cost Team Emeralds; every purchase is announced ("X exchanged 12 Team Emeralds for 12× Iron Ingot"). Your balance is on the emerald button at the bottom of the trader menu (point at it). Stock refills every morning after a Chud Night (survived or failed) and after every campaign wave you win.
+- **Trader Eggs** have a tier (since 0.12.4): the tier of the bag they came from, in the egg's name ("Tier 3 Trader Egg"). An older egg without a tier takes the current bag tier when you place it. Right-click a block to place a trader, named for its tier ("T3 trader: Rook", above its head and as its menu title), with **4 to 8 trades from its tier**. Its trades never change. Trades cost Team Emeralds; every purchase is announced ("X exchanged 5 Team Emeralds for 9× Iron Ingot"). Your balance is on the emerald button at the bottom of the trader menu (point at it). Stock refills every morning after a Chud Night (survived or failed) and after every campaign wave you win.
 - **Beds:** every Trader and Keeper Egg comes with a **bed** of a random colour. A trader claims the **nearest free bed within 8 blocks** and stays within **4 blocks** of it. It sometimes tries to slip away, but never strays far from its bed. It **sleeps during Chud Nights and campaign waves**, and wakes for 10 s if a mob hits it. Breaking its bed frees it. **A trader without a bed** (since 0.12.5) wanders like a normal villager: nothing walks it back, it opens wooden doors and it can walk into danger. Give it a bed to keep it close.
 - Traders get a **random name** and wander like villagers near their bed. They can't be picked up. **They can be killed:** by mobs (siege mobs turn on them when close, like they do on players, Hunters go after them within 32 blocks, and **Vexes hunt them through walls**) and, since 0.12.4, by players, traps (cactus, spikes) and explosions, yours included. Falling, suffocating, crowding, drowning and freezing can't hurt them. Turrets never aim at them, but a turret shot can hit one that stands in the way, and an IE turret with **Neutrals** turned on shoots them.
 - **Keeper Eggs** place a **Crystal Keeper**, who sells crystal max HP at its own tier and the crystal's self-defense blast; every keeper has its own prices (see [Crystal](crystal.md#crystal-keeper)).
@@ -248,7 +248,7 @@ So most of your Rare and better gear comes from Elite and Boss Bags: every won c
 - **Trade 1** is always a building block (from the blocks part of the bags) and **trade 2** always ammo, both of the trader's tier.
 - **The other 2 to 6** are different goods that loot bags of that tier can give: metals, traps, mob drops, defense kits, enchanting (including the new shelves), **workstations** (the enchanting table of the Raven too), **sigils**, Blueprints, golden and enchanted golden apples, Gate Pearls, travel items and weapon kits. Each is picked about as often as bags of that tier give it, so metals and traps are common and weapons rare.
 - **Never sold:** gear and accessories, Trader and Keeper Eggs, gems, rarity materials, books, plain food, experience, Fill Balls and loot bags.
-- **One purchase** is what one roll in a bag gives. Weapon and defense kits come complete (the Cannon kit: a cannon, 16 cannonballs and 16 gunpowder), and barrels come with their fluid.
+- **One purchase** is what one roll in a bag gives (the middle of its range). Since 0.16.9 that means smaller arrow and iron offers and twice the potatoes, at the same prices: at Tier 1, 6 arrows (was 9), 24 potatoes (was 12) and 9 iron ingots (was 12); 11 iron ingots at Tier 5 (was 15) and 13 at Tier 10 (was 19). Weapon and defense kits come complete (the Cannon kit: a cannon, 16 cannonballs and 16 gunpowder), and barrels come with their fluid.
 - **Price** depends on the kind of good, how rare it is (rarer costs more, up to 4×), the tier (+15% per tier above 1) and the trader (±20% each).
 - **Stock:** 6 of a building block, 4 of ammo; anything else 4 if it costs up to 8, 3 up to 20, 2 up to 50 and 1 above that.
 - **Traders placed before 0.12.4** got a new set of trades under these rules the first time they loaded, keeping the tier of their old trades.

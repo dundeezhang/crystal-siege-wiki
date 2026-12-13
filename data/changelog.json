@@ -2,6 +2,42 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.16.9",
+      "title": "Server build 0.16.9",
+      "date": "2026-12-12",
+      "summary": [
+        "**Live since December 12, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
+        "**Loot bags give less food, fewer arrows and less iron, and twice the potatoes.** Food is a quarter of what it was, arrows about 40% fewer, iron ingots about 30% fewer, potatoes for potato cannons twice as many. How often each of them drops hasn't changed, only how many you get. Traders' arrow and iron offers shrink and their potato offer doubles, at the same prices. See [Loot bags](loot-bags.md)."
+      ],
+      "sections": [
+        {
+          "title": "Loot bags",
+          "notes": "The same in every bag kind (Goon, Wave, Elite and Boss Bags). Only the amount in each stack changed.",
+          "items": [
+            "**Food (a quarter):** bread is **2–3** a roll at Tiers 1–3 (was 6–10 at Tier 1), cooked steak **1–2 or 1–3** at Tiers 4–6 (was 5–9 or 5–10), golden carrots **1–3 or 2–3** at Tiers 7–10 (was 5–11 to 6–12). Golden apples and enchanted golden apples still come one at a time, as before.",
+            "**Arrows (about 40% fewer):** **4–7** a roll at Tiers 1–4 (was 6–12).",
+            "**Potatoes for potato cannons (twice as many):** **16–32** a roll at Tiers 1–2 (was 8–16).",
+            "**Iron ingots (about 30% fewer):** **6–11** a roll at Tier 1 (was 8–16), **7–14** at Tier 5 (was 10–20), **8–18** at Tier 10 (was 12–25), and in between at the other tiers.",
+            "**What a Wave Bag gives at Tier 1, on average:** about 5 food instead of 16, 11.5 arrows instead of 19, 21.6 potatoes instead of 10.8 and 7 iron ingots instead of 10. A Tier 1 Boss Bag: 7.5 food instead of 24, 19 arrows instead of 31.5, 36 potatoes instead of 18 and 28 iron ingots instead of 40.",
+            "**Per player over a level** (counting the Wave Bags and the Boss Bag from each campaign wave, our estimate): level 1 brings about 38 food instead of 120, 89 arrows instead of 145, 166 potatoes instead of 83 and 70 iron ingots instead of 99; level 5 about 114 food instead of 417 and 202 iron ingots instead of 289. **Food runs out much sooner**, so eat with care."
+          ]
+        },
+        {
+          "title": "Traders",
+          "items": [
+            "**One purchase follows the new drops:** at Tier 1 an arrow trade gives **6 arrows** (was 9), a potato trade **24 potatoes** (was 12) and an iron trade **9 iron ingots** (was 12); iron is **11** at Tier 5 (was 15) and **13** at Tier 10 (was 19).",
+            "**Prices and stock didn't change,** so arrows and iron cost more per item and potatoes less. Traders still don't sell plain food."
+          ]
+        },
+        {
+          "title": "Not changed",
+          "items": [
+            "How often anything drops, the number of rolls in each bag, and every other item. The **Potato cannon kit** still comes with 64 potatoes and the **Railgun kit** with 10 iron rods. Iron swords, axes and armour are gear and drop as before. Chud Nights, campaign waves, mobs and the crystal play exactly as in 0.16.8."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.16.8",
       "title": "Server build 0.16.8",
       "date": "2026-12-12",
