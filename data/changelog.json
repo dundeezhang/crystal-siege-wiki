@@ -2,6 +2,43 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.16.10",
+      "title": "Server build 0.16.10",
+      "date": "2026-12-13",
+      "summary": [
+        "**Live since December 13, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
+        "**Only the operators' boss test command changed.** Bosses spawned with `/cs boss` now fight with their own mod's health and damage and hit the crystal exactly as they would hit a player without armour, and **the Dead King and Tyros** can be spawned with it. Campaign waves, Chud Nights, `/cs spawn` and the debug book play exactly as in 0.16.9. See [Testing bosses](commands.md#testing-bosses)."
+      ],
+      "sections": [
+        {
+          "title": "/cs boss (operators)",
+          "notes": "Only bosses spawned with `/cs boss` change. The bosses you fight in campaign waves keep their wave numbers, shown on [Bosses](mobs.md#bosses).",
+          "items": [
+            "**Own health and damage:** a test boss now has the max health and attack damage its own mod gives it, not its wave's. The five wave bosses are weaker than in their waves: the Netherite Monstrosity **600** health and 25 attack damage (855 and 33.5 in wave 5), Ignis **450** and 14 (731 and 21), the Harbinger **390** and 9 (673 and 14.2), Maledictus **420** and 13 (767 and 21.6), and the Dead King **500** and 10 (963 and 17.4). The test-only bosses lose 2.5%: Umvuthi 150 and 2, Tongbi 140 and 10, Frostmaw 250 and 10, Ancient Remnant 450 and 25, Scylla 390 and 18, Ender Guardian 333 and 16.",
+            "**Health bonuses from other mods are taken off** (some mods add them as mobs appear), so the numbers above are what you fight. The boss's own mod's bonuses and potion effects stay.",
+            "**They still go for the crystal,** with the same targeting as before, and drop no loot.",
+            {
+              "text": "**They hit the crystal exactly as hard as they would hit a player without armour** (×1.5 on Hard, as before). Three things made some of their attacks hit it differently, and are fixed for test bosses:",
+              "items": [
+                "Many Cataclysm area attacks, and Umvuthi's sunstrike, do more to a target with more max health. They now do as much to the crystal as to a player with 20 health (before, less).",
+                "Beams and spells that hit many times a second hit the crystal every tick; now, as on a player, a new hit within half a second only does what it exceeds the last one by.",
+                "Projectiles that hit the crystal itself, not the sheep inside it, did a fixed 4–6 or nothing, and arrows a fixed amount. They now do what they would do to a player.",
+                "Damage that never grows with difficulty on a player (such as Cataclysm's EMP and abyssal burn) no longer grows on Hard against the crystal either."
+              ]
+            },
+            "**New: `/cs boss dead_king`** (wave 10's boss, ranged, flies in its second phase) **and `/cs boss tyros`**: Tyros is Iron's Spells' \"Echo of Tyros, First Flamebearer\", a test-only boss with 1,000 health and 10 attack damage. It shows only its own health bar, casts at the crystal and summons knights, which count as its own. Like the other test-only bosses it's also in `/cs spawn`, `/cs mobs` and the debug book as \"wave 0\".",
+            "**The command is now `/cs boss <name> [distance]`.** The wave argument is gone. The old form `/cs boss <name> <wave> <distance>` still works and says the wave is ignored, and so does a lone number under 8 (the shortest distance). The spawn message gives the boss's own health and attack damage."
+          ]
+        },
+        {
+          "title": "Not changed",
+          "items": [
+            "Campaign waves and their bosses, Chud Nights, gates, `/cs spawn`, the debug book, loot and the crystal's own numbers play exactly as in 0.16.9."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.16.9",
       "title": "Server build 0.16.9",
       "date": "2026-12-12",

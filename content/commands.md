@@ -54,7 +54,7 @@
 | `/cs pause`, `/cs resume` | Pause the game: the clock, all countdowns and the day cycle stop, siege mobs freeze and can't be hurt, the crystal can't be hurt, projectiles in the air vanish, turrets stop. The sidebar shows PAUSED; it survives a restart |
 | `/kit …`, `/survival`, `/creative`, `/spectate`, `/heal` | Testing kits and game modes. `/kit gear <rarity> loose` gives the nine gear pieces straight into your inventory instead of in a shulker box |
 | `/cs testbase`, `/cs testbase <name>` | Test bases for mob tests (see [Test bases](#test-bases)) |
-| `/cs boss`, `/cs boss <name> [wave [distance]]` | List the bosses, or spawn one to test (since 0.13.3; see [Testing bosses](#testing-bosses)) |
+| `/cs boss`, `/cs boss <name> [distance]` | List the bosses, or spawn one to test with its own mod's health and damage (since 0.13.3; see [Testing bosses](#testing-bosses)) |
 | `/cs flood <depth> [radius]`, `/cs unflood` | Flood the arena around the crystal for the Leviathan, and drain it again (since 0.13.3; see [Testing bosses](#testing-bosses)). `/cs flood` alone or `/cs flood status` shows the status and help (again since 0.16.2; in 0.16.0 and 0.16.1 `/cs flood` alone set up a flood moon, which is now `/cs floodmoon`) |
 
 **Spawning every mob type**, elites included (run where you stand, near the crystal):
@@ -98,25 +98,29 @@ All 20 obstacles are different. **First test runs** (wave 3, two runs each, no p
 
 `/cs boss` and `/cs flood <depth>` (operators, since 0.13.3) are for trying out bosses at the crystal. (The flood moon has its own command, `/cs floodmoon`.) **They change nothing in the game:** none of the extra bosses is in a wave, a Chud Night, a gate or a bag.
 
-- `/cs boss` (or `/cs boss list`) lists the bosses. `/cs boss <name> [wave [distance]]` (names tab-complete) spawns one on the spawn ring on your side of the crystal, or `distance` blocks out (8 to 128).
-- `wave` (1 to 10) picks which wave's boss health and damage it gets. Without it a wave boss gets its own wave's, and the test-only bosses wave 1's.
+- `/cs boss` (or `/cs boss list`) lists the bosses. `/cs boss <name> [distance]` (names tab-complete) spawns one on the spawn ring on your side of the crystal, or `distance` blocks out (8 to 128). The spawn message gives its health and attack damage.
+- **Since 0.16.10 it has its own mod's health and damage**, not a wave's, and health bonuses other mods add are taken off (its own mod's bonuses and potion effects stay). Wave bosses are weaker than in their waves (see the table); the test-only bosses are 2.5% weaker than before 0.16.10. Bosses in campaign waves keep their wave numbers (see [Bosses](mobs.md#bosses)).
+- **The wave argument is gone** (since 0.16.10). The old form `/cs boss <name> <wave> <distance>` still works and says the wave is ignored, and so does a lone number under 8. Before 0.16.10 `wave` (1 to 10) picked which wave's boss health and damage it got.
+- **It hits the crystal exactly as hard as it would hit a player without armour** (×1.5 on Hard). Since 0.16.10 that's true of its area attacks, beams and projectiles too: attacks that grow with the target's max health count the crystal as a player with 20, beams and spells can't hit it more often than they could hit you (a new hit within half a second does only what it exceeds the last one by), and projectiles that hit the crystal itself do what they'd do to a player (before, a fixed 4–6 or nothing).
 - It's an ordinary siege boss: the crystal is its target, it has a health bar (its own mod's, or our purple one if it has none; see [Bosses](mobs.md#bosses)), it drops no loot and adds nothing to the pot, what it summons counts as its own, and `/cs clear` removes it.
 
-| `/cs boss` name | Boss | In the game |
-|---|---|---|
-| `monstrosity` | Netherite Monstrosity (Cataclysm) | Wave 5's boss, unchanged |
-| `ignis` | Ignis (Cataclysm) | Wave 7's boss, unchanged |
-| `harbinger` | The Harbinger (Cataclysm) | Wave 8's boss, unchanged |
-| `maledictus` | Maledictus (Cataclysm) | Wave 9's boss, unchanged |
-| `umvuthi` | Umvuthi, the Sunbird (Mowzie's Mobs) | Test only; ranged, comes in to about 12 blocks |
-| `tongbi` | Tongbi, the Sculptor (Mowzie's Mobs) | Test only; ranged, comes in to about 12 blocks |
-| `frostmaw` | Frostmaw (Mowzie's Mobs) | Test only; kept awake |
-| `ancient_remnant` | Ancient Remnant (Cataclysm) | Test only |
-| `scylla` | Scylla (Cataclysm) | Test only |
-| `ender_guardian` | Ender Guardian (Cataclysm) | Test only |
-| `leviathan` | The Leviathan (Cataclysm) | Test only; **needs water** |
+| `/cs boss` name | Boss | In the game | Health, attack damage with `/cs boss` |
+|---|---|---|---|
+| `monstrosity` | Netherite Monstrosity (Cataclysm) | Wave 5's boss, unchanged | 600, 25 (wave 5: 855, 33.5) |
+| `ignis` | Ignis (Cataclysm) | Wave 7's boss, unchanged | 450, 14 (wave 7: 731, 21) |
+| `harbinger` | The Harbinger (Cataclysm) | Wave 8's boss, unchanged | 390, 9 (wave 8: 673, 14.2) |
+| `maledictus` | Maledictus (Cataclysm) | Wave 9's boss, unchanged | 420, 13 (wave 9: 767, 21.6) |
+| `dead_king` | The Dead King (Iron's Spells) | Wave 10's boss, unchanged; ranged, flies in its second phase (in `/cs boss` since 0.16.10) | 500, 10 (wave 10: 963, 17.4) |
+| `umvuthi` | Umvuthi, the Sunbird (Mowzie's Mobs) | Test only; ranged, comes in to about 12 blocks | 150, 2 |
+| `tongbi` | Tongbi, the Sculptor (Mowzie's Mobs) | Test only; ranged, comes in to about 12 blocks | 140, 10 |
+| `frostmaw` | Frostmaw (Mowzie's Mobs) | Test only; kept awake | 250, 10 |
+| `ancient_remnant` | Ancient Remnant (Cataclysm) | Test only | 450, 25 |
+| `scylla` | Scylla (Cataclysm) | Test only | 390, 18 |
+| `ender_guardian` | Ender Guardian (Cataclysm) | Test only | 333, 16 |
+| `leviathan` | The Leviathan (Cataclysm) | Test only; **needs water** | its own mod's |
+| `tyros` | Echo of Tyros, First Flamebearer (Iron's Spells) | Test only (since 0.16.10); ranged, its own health bar, summons knights that count as its own | 1,000, 10 |
 
-`/cs mobs` and the debug book list the test-only bosses as "wave 0" (no wave).
+`/cs mobs` and the debug book list the test-only bosses as "wave 0" (no wave), Tyros too since 0.16.10, and `/cs spawn` can spawn them too, but only `/cs boss` gives a boss its own mod's health and damage.
 
 **The Leviathan** can't be hurt out of water and circles its target at range, so `/cs boss leviathan` is refused unless its spot is water, and then spawns it under the surface. Flood the arena first:
 
