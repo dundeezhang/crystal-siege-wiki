@@ -2,6 +2,52 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.16.11",
+      "title": "Server build 0.16.11",
+      "date": "2026-12-13",
+      "summary": [
+        "**Live since December 13, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
+        "**The server now plays on Normal instead of Hard.** Mobs hit you and the crystal for two thirds of what they did (a zombie's 3 is 3, was 4.5), skeletons shoot half as often and miss more, spiders no longer spawn with potion effects, and hunger can't kill you any more. Campaign waves, Chud Nights, mob counts, the crystal's HP and loot are unchanged."
+      ],
+      "sections": [
+        {
+          "title": "Normal difficulty",
+          "items": [
+            "**Mobs hit the crystal ×1 instead of ×1.5:** a zombie's hit is 3 (was 4.5) and its critical hit 4.5 (was 6.75); a large ghast fireball that hits the crystal does 6 (was 9). See [Crystal](crystal.md).",
+            "**Mobs hit you for two thirds of what they did** (×1 instead of ×1.5 of their damage on [Mobs](mobs.md#every-mob)).",
+            "**Skeletons and strays shoot their bows every 2 seconds instead of every second,** and their arrows spread more, so more of them miss.",
+            "**Spiders no longer spawn with potion effects** (on Hard some came with Speed, Strength, Regeneration or Invisibility), and a cave spider's poison lasts 7 seconds instead of 15.",
+            "**Starving stops at half a heart:** an empty hunger bar no longer kills you.",
+            "A villager killed by a zombie turns into a zombie villager half the time instead of always.",
+            "Wild mobs (outside Chud Nights and waves) get armour and enchantments less often. Siege mobs get their gear from Crystal Siege's own rules, as before."
+          ]
+        },
+        {
+          "title": "How hard it is now",
+          "notes": "Nothing was retuned for Normal: these numbers are from our simulations, not real games.",
+          "items": [
+            "**Chud Nights:** every crystal hit in the night simulation is two thirds of what it was. Counting the nights where the crystal lost less than its recommended max HP (levels 1 to 10, nights N-01, N-05 and N-10, 30 in all), open bases went from 4 to 8 for 1 player and gained one for 2 to 4 players; walled bases held as many as before, and one more for 4 players. See [How hard](chud-nights.md#how-hard).",
+            "**Campaign waves:** in simulations of waves 3 and 6, the crystal lost about half as much at wave 3 and 40% less at wave 6. Mobs landed about 17% fewer hits on it, mostly from the slower skeletons, and each hit is smaller."
+          ]
+        },
+        {
+          "title": "Operators",
+          "items": [
+            "**`/difficulty` now stays after a restart.** Before, the server went back to Hard every time it started. `/difficulty normal` goes back to the default, and a `/start game reset` world starts on Normal. See [Commands](commands.md).",
+            "`/start game`'s Peaceful warning now says `/difficulty normal` (was `/difficulty hard`)."
+          ]
+        },
+        {
+          "title": "Not changed",
+          "items": [
+            "Campaign waves, Chud Nights, mob counts, mobs' own health and damage, the crystal's HP, Crystal Keeper prices and loot play exactly as in 0.16.10.",
+            "The sidebar's **Difficulty** (for example 1-01) is Crystal Siege's own night difficulty and is unchanged; only Minecraft's difficulty moved to Normal.",
+            "Zombies breaking wooden doors and calling reinforcements were Hard-only, but the game already handled both: siege mobs still walk through wooden doors, and zombies still bring no reinforcements."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.16.10",
       "title": "Server build 0.16.10",
       "date": "2026-12-13",
