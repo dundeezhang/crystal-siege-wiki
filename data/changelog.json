@@ -2,6 +2,48 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.16.12",
+      "title": "Server build 0.16.12",
+      "date": "2026-12-13",
+      "summary": [
+        "**Live since December 13, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
+        "**Chud Nights now run from sunset to sunrise:** a night starts once the whole sun has gone down and ends as soon as the first bit of it shows again. That makes a night **5 seconds shorter** (about 8:15 instead of 8:20) and a day 5 seconds longer. Operators also get **`/skipnight`**, which jumps a Chud Night to its last 5 seconds."
+      ],
+      "sections": [
+        {
+          "title": "Sunset to sunrise",
+          "items": [
+            "**A Chud Night starts about 2.5 seconds later** than before, when the last of the sun has sunk below the horizon, and **ends about 2.5 seconds earlier**, the moment the first sliver of sun comes up. A night is **495 seconds** (was 500) and a day **705 seconds** (was 700). See [Chud Nights](chud-nights.md).",
+            "**Spawning still stops 30 seconds before dawn,** so a night spawns for about 465 seconds instead of 470: about 1% fewer mobs. Mobs come just as fast as before; nothing else was retuned.",
+            "The \"horizon\" is the flat horizon at eye level. Standing on the ground, the edge of the land you can see sits a little lower, so the last sliver of sun can still show over it a few seconds after the night starts, and the first one a few seconds before dawn.",
+            "The sidebar's **Next night** and **Chud Night** countdowns, **Skip day** (chuds still come 5 seconds after the vote passes), `/skipday force` and **`/start game`** (the first Chud Night still comes 5 minutes later) all follow the new times. Blood and flood moons start with the night, as before.",
+            "**Turrets fire exactly as before.** An Open Modular Turret kit's power per shot was worked out from the length of the night; it is kept at the old number so the shorter night doesn't change it."
+          ]
+        },
+        {
+          "title": "/skipnight (operators)",
+          "items": [
+            "**`/skipnight` jumps a running Chud Night to 5 seconds before dawn.** Spawning has already stopped by then; chuds still out there stay and keep fighting, and the night ends normally at dawn: won or lost, with the pot, Team Emeralds and the usual messages.",
+            "Everyone hears a raid horn and reads \"*Name* skipped the Chud Night. Dawn comes in 5 seconds; chuds still out there keep fighting until then.\"",
+            "It's refused, and changes nothing, before `/start game`, while the game is paused, during a campaign wave or its countdown, while a Gate Pearl's waves are running, with no Chud Night going (\"There's no Chud Night to skip.\") and in the night's last 5 seconds. See [Commands](commands.md)."
+          ]
+        },
+        {
+          "title": "How hard it is now",
+          "notes": "From our simulations, not real games.",
+          "items": [
+            "**About 1% easier:** with 1 to 4 players, open and walled bases, levels 1 to 10 and nights N-01, N-05 and N-10, about 1% fewer mobs spawned and the crystal lost about 1% less. No night went from lost to held or the other way. See [How hard](chud-nights.md#how-hard)."
+          ]
+        },
+        {
+          "title": "Not changed",
+          "items": [
+            "Mob counts per cycle, alive caps, elite guarantees (an Elite by 7:00 still comes before spawning stops), rewards, campaign waves and gates play exactly as in 0.16.11. Campaign waves and gates run on their own timers."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.16.11",
       "title": "Server build 0.16.11",
       "date": "2026-12-13",

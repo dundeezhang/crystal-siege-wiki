@@ -39,6 +39,7 @@
 | `/wave <n>`, `/wave stop` | Start campaign wave n with **no vote**: the 10-second countdown, then a normal campaign wave at that number (night, rewards; the level only moves up when n is this level's wave). Refused while the crystal is under attack or a wave is starting or running. `/wave stop` stops it, and also ends a running Chud Night: its mobs and projectiles go, no bags, no Team Emeralds, no penalty, and it becomes morning (the night still counts) |
 | `/crystal heal`, `sethp <n>`, `setmax <hp>`, `invulnerable <true/false>`, `give`, `here`, `remove` | Crystal tools (`setmax` sets the max HP) |
 | `/skipday force` (or `/ready force`) | Skips the day at once, with no vote |
+| `/skipnight` | Jumps a running Chud Night to **5 seconds before dawn** (since 0.16.12). Spawning has stopped by then; chuds still out there keep fighting, and the night ends normally at dawn, won or lost, with its pot and Team Emeralds. Everyone hears a raid horn and reads who skipped it. Refused before `/start game`, while paused, during a campaign wave or its countdown, while a Gate Pearl's waves run, with no Chud Night going and in the night's last 5 seconds |
 | `/cs campaign start` | Same as `/campaign start` |
 | `/vote check` | Prints the vote decision table (who passes with how many accepts and declines) |
 | `/cs odds` | Elite and jockey chances per tier, normal and blood moon |
