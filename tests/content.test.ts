@@ -52,5 +52,6 @@ test('every /downloads/ link in the content points to a file in public/', () => 
   for (const d of [getHome(), ...getDocs()]) for (const m of d.html.matchAll(/href="(\/downloads\/[^"#?]+)"/g)) links.add(m[1])
   assert.ok(links.has('/downloads/crystalsiege-loot-0.14.0.csv'), 'the current 0.14.0 loot sheet is linked')
   assert.ok(links.has('/downloads/crystalsiege-loot-0.13.0-plan.csv') && links.has('/downloads/crystalsiege-loot-0.13.1-plan.csv'), 'planned page links the 0.13.0 and 0.13.1 loot plans')
+  assert.ok(links.has('/downloads/crystalsiege-nights-0.16.12.xlsx') && links.has('/downloads/crystalsiege-nights-0.16.12.csv'), 'Chud Nights links the nights sheet')
   for (const l of links) assert.ok(fs.statSync(`public${decodeURI(l)}`).size > 0, `missing or empty public${l}`)
 })

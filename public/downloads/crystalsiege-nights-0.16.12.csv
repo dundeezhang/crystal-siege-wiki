@@ -1,0 +1,111 @@
+level,row,night,cycle_values,goon_distribution,non_goon_distribution,flood_goon_distribution,flood_non_goon_distribution,equipment_chance_pct,equipment_quality,alive_cap,theme,team_1_player,team_2_players,team_3_players,team_4_players
+1,header,,,"50% zombie, 30% spider, 20% skeleton",by night,,,10,1,50,First steps: the specials come in one night at a time,20,30,40,50
+1,night,1-01,10/0/0/30/80,,none,,,,,,,4/0,6/0,8/0,10/0
+1,night,1-02,15/2/5/30/80,,100% digger,,,,,,,6/1,9/1,12/2,15/2
+1,night,1-03,20/3/5/30/70,,"70% digger, 30% creeper",,,,,,,8/1,12/2,16/2,20/3
+1,night,1-04,20/5/5/30/70,,"30% digger, 30% creeper, 40% lumberjack",,,,,,,8/2,12/3,16/4,20/5
+1,night,1-05,20/7/5/30/70,,"30% digger, 30% creeper, 20% lumberjack, 20% witch",,,,,,,8/3,12/4,16/6,20/7
+1,night,1-06,25/7/5/30/70,,"30% digger, 20% creeper, 20% lumberjack, 10% witch, 20% merchant",,,,,,,10/3,15/4,20/6,25/7
+1,night,1-07,30/9/7/40/70,,"20% digger, 20% creeper, 20% lumberjack, 20% witch, 10% merchant, 10% savager",,,,,,,12/4,18/5,24/7,30/9
+1,night,1-08,30/10/7/40/70,,"20% digger, 20% creeper, 20% lumberjack, 20% witch, 5% merchant, 5% savager, 10% sniper",,,,,,,12/4,18/6,24/8,30/10
+1,night,1-09,10/2/2/10/50,,"20% digger, 25% creeper, 20% lumberjack, 20% witch, 5% merchant, 5% savager, 5% sniper",,,,,,,4/1,6/1,8/2,10/2
+1,night,1-10,50/15/1/100/80,,"20% digger, 25% creeper, 20% lumberjack, 20% witch, 5% merchant, 5% savager, 5% sniper",,,,,,,20/6,30/9,40/12,50/15
+2,header,,,"50% zombie, 30% spider, 20% skeleton","18% digger, 10% tunneler, 20% creeper, 15% lumberjack, 10% witch, 8% rigger, 8% savager, 5% enderman, 4% sniper, 2% merchant","80% drowned, 20% lionfish","70% guardian, 30% deepling angler",15,2,55,"Tunnels and ladders: tunnelers, riggers and the first hunters",22,33,44,55
+2,night,2-01,10/3/0/35/70,,,,,,,,,4/1,6/2,8/2,10/3
+2,night,2-02,18/6/5/35/70,,,,,,,,,7/2,11/4,14/5,18/6
+2,night,2-03,25/8/5/35/70,,,,,,,,,10/3,15/5,20/6,25/8
+2,night,2-04,14/15/-4/31/60,,,,,,,,,6/6,8/9,11/12,14/15
+2,night,2-05,30/10/5/35/70,,,,,,,,,12/4,18/6,24/8,30/10
+2,night,2-06,35/11/5/35/70,,,,,,,,,14/4,21/7,28/9,35/11
+2,night,2-07,42/14/0/50/70,,,,,,,,,17/6,25/8,34/11,42/14
+2,night,2-08,44/14/7/45/70,,,,,,,,,18/6,26/8,35/11,44/14
+2,night,2-09,14/3/2/10/50,,,,,,,,,6/1,8/2,11/2,14/3
+2,night,2-10,74/21/1/100/80,,,,,,,,,30/8,44/13,59/17,74/21
+3,header,,,"40% zombie, 25% spider, 15% skeleton, 12% koboleton, 8% phantom","14% digger, 8% tunneler, 16% creeper, 12% lumberjack, 8% witch, 8% door knight, 6% defuser, 6% rigger, 8% savager, 5% enderman, 5% alchemist, 3% sniper, 1% merchant","70% drowned, 30% lionfish","55% guardian, 45% deepling angler",20,3,60,"Fast feet: runners and phantoms, defusers take your traps apart",24,36,48,60
+3,night,3-01,12/4/0/35/70,,,,,,,,,5/2,7/2,10/3,12/4
+3,night,3-02,21/7/5/35/70,,,,,,,,,8/3,13/4,17/6,21/7
+3,night,3-03,28/9/5/35/70,,,,,,,,,11/4,17/5,22/7,28/9
+3,night,3-04,17/16/-4/31/60,,,,,,,,,7/6,10/10,14/13,17/16
+3,night,3-05,33/10/0/39/70,,,,,,,,,13/4,20/6,26/8,33/10
+3,night,3-06,39/12/5/34/70,,,,,,,,,16/5,23/7,31/10,39/12
+3,night,3-07,65/5/3/60/85,,,,,,,,,26/2,39/3,52/4,65/5
+3,night,3-08,16/3/2/10/50,,,,,,,,,6/1,10/2,13/2,16/3
+3,night,3-09,49/15/7/44/70,,,,,,,,,20/6,29/9,39/12,49/15
+3,night,3-10,82/22/1/97/80,,,,,,,,,33/9,49/13,66/18,82/22
+4,header,,,"40% zombie, 25% spider, 15% skeleton, 12% koboleton, 8% phantom","10% digger, 6% tunneler, 3% wall wrecker, 10% creeper, 7% demoman, 8% lumberjack, 8% vindicator, 5% witch, 5% door knight, 4% defuser, 4% medic, 4% rigger, 6% savager, 4% enderman, 3% alchemist, 3% illusioner, 3% vex, 3% sniper, 2% blaze, 1% jammer, 1% merchant","55% drowned, 25% lionfish, 20% deepling","45% guardian, 35% deepling angler, 20% deepling brute",25,4,65,"Breach: the Wall Wrecker, demomen and brutes",26,39,52,65
+4,night,4-01,13/3/0/27/70,,,,,,,,,5/1,8/2,10/2,13/3
+4,night,4-02,22/6/5/27/70,,,,,,,,,9/2,13/4,18/5,22/6
+4,night,4-03,20/17/-4/29/60,,,,,,,,,8/7,12/10,16/14,20/17
+4,night,4-04,32/8/5/26/70,,,,,,,,,13/3,19/5,26/6,32/8
+4,night,4-05,34/9/0/30/70,,,,,,,,,14/4,20/5,27/7,34/9
+4,night,4-06,16/3/2/9/50,,,,,,,,,6/1,10/2,13/2,16/3
+4,night,4-07,49/13/7/33/70,,,,,,,,,20/5,29/8,39/10,49/13
+4,night,4-08,44/30/-8/39/60,,,,,,,,,18/12,26/18,35/24,44/30
+4,night,4-09,51/13/7/33/70,,,,,,,,,20/5,31/8,41/10,51/13
+4,night,4-10,85/19/1/73/80,,,,,,,,,34/8,51/11,68/15,85/19
+5,header,,,"38% zombie, 22% spider, 15% skeleton, 10% koboleton, 8% siamese, 7% phantom","8% digger, 6% tunneler, 3% wall wrecker, 9% creeper, 6% demoman, 3% ghast, 6% plunderer, 4% engineer, 7% vindicator, 5% witch, 5% door knight, 4% defuser, 4% medic, 4% rigger, 6% savager, 4% enderman, 3% alchemist, 3% illusioner, 3% vex, 2% sniper, 2% blaze, 1% jammer, 1% shulker, 1% merchant","50% drowned, 20% lionfish, 30% deepling","35% guardian, 25% deepling angler, 30% deepling brute, 10% deepling priest",30,5,70,"Siege engineers: plunderers, engineers, ghasts and shulkers",28,42,56,70
+5,night,5-01,13/3/0/24/70,,,,,,,,,5/1,8/2,10/2,13/3
+5,night,5-02,21/6/5/24/70,,,,,,,,,8/2,13/4,17/5,21/6
+5,night,5-03,29/8/0/27/70,,,,,,,,,12/3,17/5,23/6,29/8
+5,night,5-04,22/18/-4/27/60,,,,,,,,,9/7,13/11,18/14,22/18
+5,night,5-05,34/9/6/23/70,,,,,,,,,14/4,20/5,27/7,34/9
+5,night,5-06,56/3/3/41/85,,,,,,,,,22/1,34/2,45/2,56/3
+5,night,5-07,16/3/2/8/50,,,,,,,,,6/1,10/2,13/2,16/3
+5,night,5-08,50/14/8/30/70,,,,,,,,,20/6,30/8,40/11,50/14
+5,night,5-09,44/30/-8/35/60,,,,,,,,,18/12,26/18,35/24,44/30
+5,night,5-10,85/19/1/66/80,,,,,,,,,34/8,51/11,68/15,85/19
+6,header,,,"38% zombie, 22% cave spider, 15% skeleton, 10% koboleton, 8% siamese, 7% phantom","8% digger, 5% tunneler, 3% wall wrecker, 8% creeper, 6% demoman, 3% ghast, 5% plunderer, 4% engineer, 6% vindicator, 4% provoker, 4% door knight, 4% defuser, 3% medic, 3% archivist, 4% roper, 6% dread hound, 4% enderman, 3% alchemist, 3% illusioner, 3% vex, 3% persecutor, 2% sniper, 2% blaze, 1% firecaller, 1% jammer, 1% shulker, 1% merchant","45% drowned, 20% lionfish, 35% deepling","30% guardian, 22% deepling angler, 25% deepling brute, 15% deepling priest, 5% deepling warlock, 3% elder guardian",35,6,70,"The late roster arrives: cave spiders, provokers, ropers and dread hounds",28,42,56,70
+6,night,6-01,12/4/0/24/70,,,,,,,,,5/2,7/2,10/3,12/4
+6,night,6-02,21/6/5/23/70,,,,,,,,,8/2,13/4,17/5,21/6
+6,night,6-03,19/17/-4/24/60,,,,,,,,,8/7,11/10,15/14,19/17
+6,night,6-04,31/9/0/26/70,,,,,,,,,12/4,19/5,25/7,31/9
+6,night,6-05,34/10/6/23/70,,,,,,,,,14/4,20/6,27/8,34/10
+6,night,6-06,16/3/2/8/50,,,,,,,,,6/1,10/2,13/2,16/3
+6,night,6-07,49/14/8/29/70,,,,,,,,,20/6,29/8,39/11,49/14
+6,night,6-08,43/31/-8/33/60,,,,,,,,,17/12,26/19,34/25,43/31
+6,night,6-09,50/14/8/29/70,,,,,,,,,20/6,30/8,40/11,50/14
+6,night,6-10,84/20/1/64/80,,,,,,,,,34/8,50/12,67/16,84/20
+7,header,,,"38% husk, 22% cave spider, 15% stray, 10% koboleton, 8% siamese, 7% phantom","8% inquisitor, 5% tunneler, 3% wall wrecker, 8% phantom creeper, 6% demoman, 3% ghast, 5% plunderer, 4% engineer, 7% wither skeleton, 4% provoker, 4% bulwark, 4% defuser, 3% medic, 3% archivist, 4% roper, 6% dread hound, 4% enderman, 3% alchemist, 3% illusioner, 3% vex, 2% persecutor, 2% railgunner, 2% blaze, 1% firecaller, 1% jammer, 1% shulker, 1% merchant","45% drowned, 20% lionfish, 35% deepling","25% guardian, 18% deepling angler, 22% deepling brute, 12% deepling priest, 10% deepling warlock, 10% coral golem, 3% elder guardian",40,7,75,Husks and inquisitors: everything is tougher,30,45,60,75
+7,night,7-01,12/4/0/24/70,,,,,,,,,5/2,7/2,10/3,12/4
+7,night,7-02,20/7/5/24/70,,,,,,,,,8/3,12/4,16/6,20/7
+7,night,7-03,28/9/0/27/70,,,,,,,,,11/4,17/5,22/7,28/9
+7,night,7-04,19/21/-4/25/60,,,,,,,,,8/8,11/13,15/17,19/21
+7,night,7-05,32/11/6/23/70,,,,,,,,,13/4,19/7,26/9,32/11
+7,night,7-06,55/4/3/43/85,,,,,,,,,22/2,33/2,44/3,55/4
+7,night,7-07,16/3/2/8/50,,,,,,,,,6/1,10/2,13/2,16/3
+7,night,7-08,48/16/8/30/70,,,,,,,,,19/6,29/10,38/13,48/16
+7,night,7-09,39/34/-8/33/60,,,,,,,,,16/14,23/20,31/27,39/34
+7,night,7-10,81/23/1/67/80,,,,,,,,,32/9,49/14,65/18,81/23
+8,header,,,"32% husk, 20% cave spider, 15% stray, 10% koboleton, 8% siamese, 15% phantom","6% inquisitor, 5% tunneler, 3% wall wrecker, 8% phantom creeper, 5% demoman, 7% ghast, 5% plunderer, 4% engineer, 6% wither skeleton, 4% provoker, 3% bulwark, 3% defuser, 3% medic, 3% archivist, 3% roper, 5% dread hound, 4% enderman, 2% alchemist, 2% illusioner, 4% vex, 5% persecutor, 2% railgunner, 4% blaze, 1% firecaller, 1% jammer, 1% shulker, 1% merchant","40% drowned, 20% lionfish, 40% deepling","22% guardian, 16% deepling angler, 22% deepling brute, 12% deepling priest, 12% deepling warlock, 12% coral golem, 4% elder guardian",45,8,75,"Sky siege: phantoms, ghasts, blazes and persecutors",30,45,60,75
+8,night,8-01,12/4/0/21/70,,,,,,,,,5/2,7/2,10/3,12/4
+8,night,8-02,20/7/5/20/70,,,,,,,,,8/3,12/4,16/6,20/7
+8,night,8-03,18/19/-4/20/60,,,,,,,,,7/8,11/11,14/15,18/19
+8,night,8-04,30/10/0/23/70,,,,,,,,,12/4,18/6,24/8,30/10
+8,night,8-05,32/11/6/20/70,,,,,,,,,13/4,19/7,26/9,32/11
+8,night,8-06,16/3/2/8/50,,,,,,,,,6/1,10/2,13/2,16/3
+8,night,8-07,47/16/8/26/70,,,,,,,,,19/6,28/10,38/13,47/16
+8,night,8-08,68/5/3/36/85,,,,,,,,,27/2,41/3,54/4,68/5
+8,night,8-09,39/34/-8/28/60,,,,,,,,,16/14,23/20,31/27,39/34
+8,night,8-10,81/23/1/60/80,,,,,,,,,32/9,49/14,65/18,81/23
+9,header,,,"40% husk, 20% cave spider, 18% stray, 8% koboleton, 8% siamese, 6% phantom","10% inquisitor, 7% tunneler, 5% wall wrecker, 10% phantom creeper, 7% demoman, 3% ghast, 5% plunderer, 5% engineer, 8% wither skeleton, 4% provoker, 4% bulwark, 4% defuser, 3% medic, 2% archivist, 3% roper, 3% dread hound, 3% enderman, 2% alchemist, 2% illusioner, 2% vex, 1% persecutor, 2% railgunner, 1% blaze, 1% firecaller, 1% jammer, 1% shulker, 1% merchant","35% drowned, 20% lionfish, 45% deepling","20% guardian, 15% deepling angler, 20% deepling brute, 12% deepling priest, 12% deepling warlock, 12% coral golem, 5% coralssus, 4% elder guardian",50,9,80,"Iron wall: inquisitors, wreckers and phantom creepers in numbers",32,48,64,80
+9,night,9-01,12/4/0/20/70,,,,,,,,,5/2,7/2,10/3,12/4
+9,night,9-02,14/14/-4/19/60,,,,,,,,,6/6,8/8,11/11,14/14
+9,night,9-03,28/9/5/19/70,,,,,,,,,11/4,17/5,22/7,28/9
+9,night,9-04,30/10/0/22/70,,,,,,,,,12/4,18/6,24/8,30/10
+9,night,9-05,16/3/2/8/50,,,,,,,,,6/1,10/2,13/2,16/3
+9,night,9-06,39/12/6/19/70,,,,,,,,,16/5,23/7,31/10,39/12
+9,night,9-07,40/32/-10/31/60,,,,,,,,,16/13,24/19,32/26,40/32
+9,night,9-08,49/15/8/24/70,,,,,,,,,20/6,29/9,39/12,49/15
+9,night,9-09,69/5/3/34/85,,,,,,,,,28/2,41/3,55/4,69/5
+9,night,9-10,82/22/1/60/80,,,,,,,,,33/9,49/13,66/18,82/22
+10,header,,,"36% husk, 20% cave spider, 16% stray, 10% koboleton, 10% siamese, 8% phantom","8% inquisitor, 5% tunneler, 4% wall wrecker, 8% phantom creeper, 6% demoman, 4% ghast, 4% plunderer, 4% engineer, 7% wither skeleton, 4% provoker, 4% bulwark, 3% defuser, 3% medic, 3% archivist, 3% roper, 5% dread hound, 4% enderman, 3% alchemist, 3% illusioner, 3% vex, 3% persecutor, 3% railgunner, 2% blaze, 1% firecaller, 1% jammer, 1% shulker, 1% merchant","30% drowned, 20% lionfish, 50% deepling","18% guardian, 14% deepling angler, 20% deepling brute, 12% deepling priest, 13% deepling warlock, 13% coral golem, 6% coralssus, 4% elder guardian",60,10,80,Everything at once,32,48,64,80
+10,night,10-01,12/4/0/17/70,,,,,,,,,5/2,7/2,10/3,12/4
+10,night,10-02,21/7/0/19/70,,,,,,,,,8/3,13/4,17/6,21/7
+10,night,10-03,18/19/-4/17/60,,,,,,,,,7/8,11/11,14/15,18/19
+10,night,10-04,30/10/5/17/70,,,,,,,,,12/4,18/6,24/8,30/10
+10,night,10-05,16/3/2/8/50,,,,,,,,,6/1,10/2,13/2,16/3
+10,night,10-06,39/13/6/17/70,,,,,,,,,16/5,23/8,31/10,39/13
+10,night,10-07,39/33/-10/27/60,,,,,,,,,16/13,23/20,31/26,39/33
+10,night,10-08,69/5/3/30/85,,,,,,,,,28/2,41/3,55/4,69/5
+10,night,10-09,48/16/8/21/70,,,,,,,,,19/6,29/10,38/13,48/16
+10,night,10-10,81/23/1/60/80,,,,,,,,,32/9,49/14,65/18,81/23

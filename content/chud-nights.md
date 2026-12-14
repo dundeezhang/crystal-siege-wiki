@@ -58,6 +58,8 @@ Example, **1-10** for 4 players (50/15/1/100/80): the night starts with nobody a
 
 Level 1's other nights are in its table below. `/cs players` shows tonight's numbers for your team next to the table's.
 
+**Download every night:** the nights sheet has all 100 Chud Nights: each level's goon, other-mob and flood moon mixes, mob gear and alive cap, and every night's cycle a/b/c/d/e with a and b for 1 to 4 players: [spreadsheet (.xlsx)](/downloads/crystalsiege-nights-0.16.12.xlsx), one tab per level plus a read-me tab, or [CSV](/downloads/crystalsiege-nights-0.16.12.csv) (opens in any spreadsheet app). They're the game's own tables, so their numbers are the game's (server build 0.16.12).
+
 ### Level 1
 
 Goons: **50% zombie, 30% spider, 20% skeleton**. Alive cap **50** (20 / 30 / 40 for 1 / 2 / 3 players). Mob gear: 10% chance, quality 1 (see [Mob gear](#mob-gear)). New mobs join night by night (in bold):
