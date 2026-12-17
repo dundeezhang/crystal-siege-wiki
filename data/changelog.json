@@ -2,6 +2,47 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.17.1",
+      "title": "Server build 0.17.1",
+      "date": "2026-12-17",
+      "summary": [
+        "**Live since December 17, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
+        "**Three campaign bosses hit the crystal softer:** Scylla (wave 4) about 16% less, the Dead King (wave 5) about 19% less and Echo of Tyros (wave 10) about 42% less. Nothing else in the waves changes."
+      ],
+      "sections": [
+        {
+          "title": "Bosses",
+          "notes": [
+            "All on [Bosses](mobs.md#bosses)."
+          ],
+          "items": [
+            {
+              "text": "**We measured every boss at the crystal.** Each boss is meant to take the crystal on its own in about 100 seconds at the [recommended max HP](crystal.md) for its wave. Scylla, the Dead King and Tyros were faster than that (74 to 84 seconds), so their damage to the crystal went down:",
+              "items": [
+                "**Scylla:** ×1.9 → **×1.6** of its own damage.",
+                "**The Dead King:** ×0.8 → **×0.65**.",
+                "**Echo of Tyros:** ×1.2 → **×0.7**. **Its citadel keepers hit as hard as before**, and now do almost as much to the crystal as Tyros itself: kill them as they come."
+              ]
+            },
+            "The other bosses were already close (98 to 114 seconds) and stay as they were. **Umvuthi** (wave 1) is slower than the rest: its beam alone takes wave 1's crystal in about 3½ minutes, plus what its Umvuthana do.",
+            "Their health, their damage to you, and what they summon are unchanged."
+          ]
+        },
+        {
+          "title": "Downloads",
+          "items": [
+            "The [nights and waves spreadsheet](/downloads/crystalsiege-nights-0.17.0.xlsx) and the [waves CSV](/downloads/crystalsiege-waves-0.17.0.csv) show the three new crystal multipliers."
+          ]
+        },
+        {
+          "title": "Not changed",
+          "items": [
+            "Every wave's mobs, groups, cycles, schedule and boss health, Chud Nights, the crystal, loot and rewards play exactly as in 0.17.0. Campaign waves are still meant to be very hard without walls and turrets."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.17.0",
       "title": "Server build 0.17.0",
       "date": "2026-12-17",

@@ -257,18 +257,19 @@ These were in earlier builds and are no longer in the game: nothing spawns them 
 | 1 | Umvuthi, the Sunbird (`umvuthi`) | Mowzie's Mobs | 220 / 330 / 440 / 550 | ×0.5 | ×5 | its own theme |
 | 2 | Frostmaw (`frostmaw`) | Mowzie's Mobs | 360 / 540 / 720 / 900 | ×0.6 | ×1.2 | its own theme |
 | 3 | Ender Guardian (`ender_guardian`) | Cataclysm | 490 / 740 / 980 / 1,230 | ×0.65 | ×1.2 | its own theme |
-| 4 | Scylla (`scylla`) | Cataclysm | 750 / 1,130 / 1,500 / 1,880 | ×0.7 | ×1.9 | its own theme |
-| 5 | The Dead King (`dead_king`) | Iron's Spells | 960 / 1,440 / 1,920 / 2,400 | ×0.8 | ×0.8 | its own theme |
+| 4 | Scylla (`scylla`) | Cataclysm | 750 / 1,130 / 1,500 / 1,880 | ×0.7 | ×1.6 (×1.9 before 0.17.1) | its own theme |
+| 5 | The Dead King (`dead_king`) | Iron's Spells | 960 / 1,440 / 1,920 / 2,400 | ×0.8 | ×0.65 (×0.8 before 0.17.1) | its own theme |
 | 6 | The Invoker (`invoker`) | Illager Invasion | 1,210 / 1,820 / 2,420 / 3,030 | ×0.85 | ×1.5 | none (its mod has none) |
 | 7 | The Harbinger (`harbinger`) | Cataclysm | 1,700 / 2,550 / 3,400 / 4,250 | ×0.9 | ×1.7 | its own theme |
 | 8 | The Leviathan (`leviathan`) | Cataclysm | 2,070 / 3,110 / 4,140 / 5,180 | ×0.95 | ×1.6 | its own theme |
 | 9 | Ancient Remnant (`ancient_remnant`) | Cataclysm | 2,500 / 3,750 / 5,000 / 6,250 | ×1 | ×1.4 | its own theme |
-| 10 | Echo of Tyros, First Flamebearer (`tyros`) | Iron's Spells | 2,970 / 4,460 / 5,940 / 7,430 | ×1 | ×1.2 | its own theme |
+| 10 | Echo of Tyros, First Flamebearer (`tyros`) | Iron's Spells | 2,970 / 4,460 / 5,940 / 7,430 | ×1 | ×0.7 (×1.2 before 0.17.1) | its own theme |
 
 - **Health:** the 1-player number, +50% for each extra player, rounded to 10. It's set so that one player with the level's expected weapon needs about 45 seconds of hits at wave 1, up to about 108 seconds at wave 10; a bigger team has more health to get through but more players hitting.
 - **Above 1,024 health:** Minecraft can't give a mob more than 1,024 max health. A boss meant to have more gets 1,024 and takes proportionally less damage from every hit, so it takes exactly as many hits as its full health. Its health bar shows the real share left; the number you see in Jade or similar is out of 1,024.
 - **Damage to you:** that many times its own mod's damage, scaled to the armour the level allows (leather on wave 1, netherite on waves 9 and 10).
-- **Damage to the crystal:** set so that a boss on its own takes the crystal in about 100 seconds at the [recommended max HP](crystal.md) for its wave. What a boss summons (the Dead King's skeletons, the Invoker's vexes, Tyros's summons, Umvuthi's Umvuthana) does its own damage on top.
+- **Damage to the crystal:** set so that a boss on its own, with nobody fighting it, takes the crystal in about 100 seconds at the [recommended max HP](crystal.md) for its wave (98 to 114 seconds as measured on a test server). Umvuthi is the exception: its beam alone takes wave 1's crystal in about 3½ minutes. What a boss summons (the Dead King's skeletons, the Invoker's vexes, Tyros's citadel keepers, Umvuthi's Umvuthana) does its own damage on top, the same whatever the boss's multiplier: the Invoker's vexes do most of its damage to the crystal, and Tyros's keepers almost as much as Tyros itself.
+- **Since 0.17.1** Scylla hits the crystal about 16% softer, the Dead King about 19% and Tyros about 42%, after every boss's damage to the crystal was measured: those three took it in 74 to 84 seconds. Tyros's keepers hit as hard as before.
 - **The Commander** says where the boss comes from 5 seconds before it arrives ("[Commander] Umvuthi the Sunbird comes from the WEST in 5 seconds!"), with a raid horn and a portal cloud there. The boss spawns in the middle of the spawn ring with a portal cloud and the wither's spawn sound.
 - **Music:** a boss with a theme of its own plays it on the music channel, on a loop, while it lives; it stops when the boss dies or the wave ends. The Invoker has none. Turn up the Music slider to hear it.
 - **Umvuthi can't move.** It lands 24 blocks from the crystal, within reach of its **sun beam**, and stays there: it can't be pushed or knocked back (it's put back if anything moves it). It turns to the crystal and fires the beam at it 2 seconds after it lands and then about every 11.5 seconds, at any health, so go out and kill it. Its Umvuthana followers gather round the crystal.

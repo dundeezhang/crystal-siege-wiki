@@ -114,4 +114,4 @@ Boss: Echo of Tyros, First Flamebearer, who rises out of the ground at 1:00.
 - **Threats:** everything that's left after level 6, at the same chance each, in 60 small cycles: husks, strays, cave spiders, koboletons, siamese and phantoms, and 25 kinds of other mob from inquisitors and Wall Wreckers to Jammers, phantom creepers and shulkers. **Elites and jockeys come at 20%** (1 in 5).
 - **Crystal HP:** about 1,400.
 - **Gear:** netherite, nine Boss Bags each: a Legendary or Mythic piece in most slots.
-- **Plan:** this is the longest fight: about 1.8 times level 10's toughest Chud Night, and Tyros comes early, while the cycles keep coming. Use every turret you have, the best walls you have, and stockpile kits during the nights before.
+- **Plan:** this is the longest fight: about 1.8 times level 10's toughest Chud Night, and Tyros comes early, while the cycles keep coming. Use every turret you have, the best walls you have, and stockpile kits during the nights before. Kill Tyros's citadel keepers as they come: they do almost as much damage to the crystal as Tyros itself.

@@ -97,7 +97,7 @@ wave,row,time,mob,count,where,elite,team_1_player,team_2_players,team_3_players,
 4,alive_cap,,,,,,52,78,104,130,twice the level's Chud Night cap
 4,special,,,,,,,,,,elite and jockey chance 4%
 4,boss_hp,,scylla,1,,,750,1130,1500,1880,Scylla
-4,boss_damage,,scylla,,,,,,,,"x0.70 its own damage to players, x1.90 to the crystal (every team size)"
+4,boss_damage,,scylla,,,,,,,,"x0.70 its own damage to players, x1.60 to the crystal (every team size)"
 4,boss_music,,scylla,,,,,,,,"cataclysm:scylla_music (219.2 s, looped)"
 4,spawn,0:10,rigger,5,one random direction,,2,3,4,5,
 4,spawn,0:20,tunneler,5,one random direction,,2,3,4,5,
@@ -126,7 +126,7 @@ wave,row,time,mob,count,where,elite,team_1_player,team_2_players,team_3_players,
 5,alive_cap,,,,,,56,84,112,140,twice the level's Chud Night cap
 5,special,,,,,,,,,,elite and jockey chance 5%
 5,boss_hp,,dead_king,1,,,960,1440,1920,2400,The Dead King
-5,boss_damage,,dead_king,,,,,,,,"x0.80 its own damage to players, x0.80 to the crystal (every team size)"
+5,boss_damage,,dead_king,,,,,,,,"x0.80 its own damage to players, x0.65 to the crystal (every team size)"
 5,boss_music,,dead_king,,,,,,,,its own mod plays it
 5,spawn,0:00,plunderer,8,spread over all four directions,,3,5,6,8,
 5,spawn,0:15,persecutor,4,one random direction,,2,2,3,4,
@@ -327,7 +327,7 @@ wave,row,time,mob,count,where,elite,team_1_player,team_2_players,team_3_players,
 10,alive_cap,,,,,,64,96,128,160,twice the level's Chud Night cap
 10,special,,,,,,,,,,elite and jockey chance 20%
 10,boss_hp,,tyros,1,,,2970,4460,5940,7430,"Echo of Tyros, First Flamebearer"
-10,boss_damage,,tyros,,,,,,,,"x1.00 its own damage to players, x1.20 to the crystal (every team size)"
+10,boss_damage,,tyros,,,,,,,,"x1.00 its own damage to players, x0.70 to the crystal (every team size)"
 10,boss_music,,tyros,,,,,,,,its own mod plays it
 10,spawn,1:00,BOSS tyros,1,one random direction,,1,1,1,1,
 10,totals,,,,,,481,721,961,1201,enemies: guaranteed + cycles (riders and summons not counted)
