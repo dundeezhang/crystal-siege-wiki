@@ -2,6 +2,69 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.16.13",
+      "title": "Server build 0.16.13",
+      "date": "2026-12-17",
+      "summary": [
+        "**Live since December 17, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
+        "**New mobs arrive at different levels:** endermen and shulkers on level 3, koboletons and alchemists on level 4, the Wall Wrecker, demomen and persecutors on level 5, and engineers, illusioners, Jammers and vexes on level 6, where inquisitors, bulwarks and railgunners also take over from Diggers, Door Knights and snipers. The savager is now an **always-angry wild wolf**, dread hounds are weaker and the archivist is gone. **Guardians no longer attack: their beam makes the strongest mob they can see very hard to kill, so kill the guardian first.** A phantom creeper that blows up **knocks out every turret for 10 seconds**, jammed machines **glow light blue**, and Team Emeralds turn **red** while a Merchant is alive."
+      ],
+      "sections": [
+        {
+          "title": "When mobs first come",
+          "notes": "In Chud Nights, gates and jockeys. Every level's mix is on [Chud Nights](chud-nights.md#levels-2-to-10).",
+          "items": [
+            "**Level 3:** endermen (from level 2 before) and shulkers (from level 5 before) arrive. Koboletons and alchemists no longer come on level 3. New theme: \"Teleporters and shells: endermen, shulkers and phantoms; defusers take your traps apart\".",
+            "**Level 4:** koboletons and alchemists arrive. The Wall Wrecker, demomen, illusioners, vexes and Jammers no longer come on level 4; more vindicators, alchemists, creepers and Diggers instead. New theme: \"Brutes and runners: vindicators, koboletons and alchemists\".",
+            "**Level 5:** the Wall Wrecker, demomen and persecutors (from level 6 before) arrive. Engineers, illusioners, vexes and Jammers no longer come on level 5; more demomen and plunderers instead. New theme: \"Breach: the Wall Wrecker, demomen, plunderers and persecutors\".",
+            "**Level 6:** engineers, illusioners, Jammers and vexes arrive, and **inquisitors, bulwarks and railgunners replace Diggers, Door Knights and snipers** (a level earlier than before; Diggers and snipers now stop at level 5, Door Knights come on levels 3 to 5). New theme: \"The late roster arrives: inquisitors, bulwarks, railgunners, engineers and jammers\".",
+            "**Level 2** has no endermen any more: more tunnelers and wolves instead. Levels 7 to 10 only lost the archivist.",
+            "Campaign waves keep their own mobs, so some still bring a mob before the level it now first comes on in Chud Nights.",
+            "**The nights sheet hasn't been updated yet:** its cycles, alive caps and gear still hold, but use [the mixes on Chud Nights](chud-nights.md#levels-2-to-10) for levels 2 to 10."
+          ]
+        },
+        {
+          "title": "Mobs",
+          "items": [
+            "**The savager is now a wolf:** Minecraft's own wild wolf, always angry (red eyes) and impossible to tame (a bone does nothing), with **15 health** (20 before) and the same 5 damage, on levels 2 to 5 and from 1-07. Its new-mob line in chat calls it the **wolf**. It hunts players, Traders and Crystal Keepers within 32 blocks like every hunter, then goes for the crystal; it ignores sheep and rabbits, and siege skeletons no longer run away from it. See [Mobs](mobs.md#every-mob).",
+            "**Dread hounds have 30 health** (40 before). Damage is still 7.",
+            "**The archivist is gone** from Chud Nights, gates and campaign wave 6. Any left in a world from before vanish when their area loads.",
+            {
+              "text": "**Guardians no longer attack** (flood moons, and anywhere else one turns up). Instead their own beam is a **tether**:",
+              "items": [
+                "It locks onto the siege mob it can see within 12 blocks with the **most health**, so a coralssus or coral golem first, and switches as soon as a stronger one comes into sight or it loses sight of its mob. Never a Support mob, a summon or a boss.",
+                "That mob gets **Resistance III** (it takes only 40% of the damage), **Regeneration III** (about 1.7 health a second), **Strength III** (+9 damage) and Speed I for as long as the beam holds. Before, the nearest mob got Strength II, Resistance I and Speed I, and the guardian also shot its own 6-damage beam at you or the crystal.",
+                "**Kill the guardian first:** it has 30 health and no longer fights back (its spikes still hurt when you hit it). Elder guardians are unchanged: they still attack and give Mining Fatigue."
+              ]
+            },
+            "**A phantom creeper that blows up knocks out every turret for 10 seconds:** IE gun and chemical turrets and Open Modular Turrets, anywhere on the map. Those turrets glow orange, and everyone reads \"A phantom creeper's blast knocked out every turret for 10 s!\". Another blast starts the 10 seconds again. The two creepers a hit phantom creeper splits into don't do it, and neither does one that's killed or split before it goes off, so hit phantom creepers early. Tesla coils, pistons, dispensers and droppers keep working. See [Splitting mobs](mobs.md#splitting-mobs)."
+          ]
+        },
+        {
+          "title": "Seeing what's happening",
+          "items": [
+            "**Jammed machines glow light blue:** every turret, tesla coil, piston, dispenser or dropper a Jammer has cut out gets a glowing box that every player can see through walls. It flickers with the jamming and goes out within a second of the last Jammer dying. The Jammers themselves still have no marker.",
+            "**Team Emeralds turn red and bold on the sidebar while any Merchant is alive,** so you know one is draining them. Green again once every Merchant is gone.",
+            "`/cs spawn wolf` and `/cs spawn savager` both spawn the wolf (operators)."
+          ]
+        },
+        {
+          "title": "How hard it is now",
+          "notes": "From our simulations, not real games.",
+          "items": [
+            "**Levels 3 and 4 are easier, level 5 a little harder, level 6 harder.** Most level-3 and level-4 nights did about 5–20% less damage to the crystal, and 4-01 and a walled 4-05 far less, since the Wall Wrecker, demomen, Jammers, vexes and illusioners left; 3-01 did a little more for 2 to 4 players, with endermen and shulkers in. Level 5 did about 2–5% more and level 6 about 5–15% more (the inquisitor has 2.5 times the Digger's health, the bulwark 1.5 times the Door Knight's). Levels 7 to 10 moved by less than 4%. See [How hard](chud-nights.md#how-hard).",
+            "**Flood moons depend on the guardians.** Left alive, a guardian made flood moons 1.5 to 4 times as damaging to the crystal in our simulations. A team that killed each guardian first took only 0–15% more than in 0.16.12."
+          ]
+        },
+        {
+          "title": "Not changed",
+          "items": [
+            "Cycles, alive caps, mob gear, elite chances, rewards, the crystal and loot play exactly as in 0.16.12. Campaign waves and their bosses are unchanged, except that wave 6 has no archivists and the savagers in waves 3 and 4 are wolves."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.16.12",
       "title": "Server build 0.16.12",
       "date": "2026-12-13",

@@ -38,18 +38,18 @@ Boss: the Siege Ram.
 
 Boss: Krampus.
 
-- **Threats:** savagers that leap at players and traders within 32 blocks before they go for the crystal (since 0.12.3; before, this wave had dread hounds in their place), endermen and alchemists, defusers that disarm traps and spikes, phantoms, tunnelers, Door Knights that soak half the damage aimed at mobs near them.
+- **Threats:** wolves (the savager; since 0.16.13 a wild wolf, always angry, 15 HP) that hunt players and traders within 32 blocks before they go for the crystal, endermen and alchemists, defusers that disarm traps and spikes, phantoms, tunnelers, Door Knights that soak half the damage aimed at mobs near them.
 - **Crystal HP:** about 860.
-- **Gear:** iron, with two Boss Bags each by now (two Legendary or Mythic pieces). Shields help against the savagers. Since 0.15.1 bags give experience from Tier 1, so bags alone should have taken you to about experience level 30 when level 3 started and about 40 by this wave, before spending any (our estimate; kills add more): enough for Epic reforging and level 30 enchants as soon as you have an Enchanting Table (from Tier 3 bags).
+- **Gear:** iron, with two Boss Bags each by now (two Legendary or Mythic pieces). Shields help against the wolves. Since 0.15.1 bags give experience from Tier 1, so bags alone should have taken you to about experience level 30 when level 3 started and about 40 by this wave, before spending any (our estimate; kills add more): enough for Epic reforging and level 30 enchants as soon as you have an Enchanting Table (from Tier 3 bags).
 - **Kits by now:** your Potato cannons, possibly a Crossbow turret or a cannon (from Tier 3). Spikes from trap supplies, and any cactus left from Tiers 1–2 (it no longer drops from Tier 3).
 - **Blueprints:** about 22: 9 oak, 8 cobblestone, 4 brick, 1 concrete.
-- **Plan:** defusers walk up to your traps and take them apart, so kill them on the way in and lean on swords and turrets. Kill the Door Knights first or every other mob takes half damage. Stick together when the savagers arrive.
+- **Plan:** defusers walk up to your traps and take them apart, so kill them on the way in and lean on swords and turrets. Kill the Door Knights first or every other mob takes half damage. Stick together when the wolves arrive.
 
 ## Wave 4: Iron Tide
 
 Boss: the Invoker.
 
-- **Threats:** a **Jammer** (your machines cut out about a quarter of the time while it lives), miners, snipers, vindicators, demomen that blast walls, savagers, vexes that go for your traders, the first Wall Wrecker. The Invoker is immune to magic and blocks projectiles while it is shielded.
+- **Threats:** a **Jammer** (your machines cut out about a quarter of the time while it lives), miners, snipers, vindicators, demomen that blast walls, wolves, vexes that go for your traders, the first Wall Wrecker. The Invoker is immune to magic and blocks projectiles while it is shielded.
 - **Crystal HP:** about 930.
 - **Gear:** diamond starts here. Three Boss Bags each by now, so three Legendary or Mythic pieces.
 - **Kits by now:** plenty of spikes, your Potato cannons, a Crossbow turret or two and maybe a cannon.
@@ -71,7 +71,7 @@ Boss: the Netherite Monstrosity.
 
 Boss: Lord Pumpkinhead, in three stages.
 
-- **Threats:** dread hounds (fast, 40 HP), a Jammer, ropers that rope your walls and climb them, persecutors, archivists, vindicators, ghasts, Door Knights, Merchants.
+- **Threats:** dread hounds (fast, 30 HP since 0.16.13), a Jammer, ropers that rope your walls and climb them, persecutors, vindicators, ghasts, Door Knights, Merchants.
 - **Crystal HP:** about 1,070.
 - **Gear:** diamond, five Legendary or Mythic pieces each, plus what Elite Bags gave.
 - **Kits by now:** 4 or more turrets are realistic: Crossbow turrets, cannons and Gun turrets (from Tier 5).

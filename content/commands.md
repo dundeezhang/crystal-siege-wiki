@@ -73,7 +73,7 @@
 /cs spawn dead_king 1
 ```
 
-Replace the name with any mob from the [Mobs](mobs.md#every-mob) tables and the count with up to 30. Since 0.13.2 the Digger and the Lumberjack spawn as `digger` and `lumberjack`; their old names `miner` and `builder` still work. There's no difficulty to pick: every mob has fixed stats, bosses included. The debug book (`/cs book`) gives clickable links for every mob at once. Bosses have no Elite form.
+Replace the name with any mob from the [Mobs](mobs.md#every-mob) tables and the count with up to 30. Since 0.13.2 the Digger and the Lumberjack spawn as `digger` and `lumberjack`; their old names `miner` and `builder` still work. Since 0.16.13 the wolf spawns as `wolf` or `savager`. There's no difficulty to pick: every mob has fixed stats, bosses included. The debug book (`/cs book`) gives clickable links for every mob at once. Bosses have no Elite form.
 
 ## Test bases
 

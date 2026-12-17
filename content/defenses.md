@@ -2,7 +2,7 @@
 
 In the real game these come from loot bags (see [Loot bags](loot-bags.md)). **Defense kits** in bags contain everything needed to use the defense at once, except fuel for the generator (use coal from bags or other furnace fuel): a gun turret comes with Casull rounds and a generator; a cannon with cannonballs and gunpowder. **IE turret kits have no lever**: give the turret a redstone signal yourself (see [Immersive Engineering](#immersive-engineering)). Open Modular Turret kit bases start without power (since 0.16.1; before, they came charged for about a night), so place the generator and fuel it first. The full list of kits and their tiers is on [Loot bags](loot-bags.md#whats-inside). Operators can still use `/kit defenses` to test (Open Modular Turrets aren't in it). Creative players are immune to damage, so test in survival.
 
-**Watch for Jammers** (see [Mobs](mobs.md)): while one is alive, IE turrets, Open Modular Turrets, pistons, dispensers and droppers cut out at random (25% of the time with one, more with several). **Defusers** head for the crystal and take apart any trap or input device that comes within 2 blocks of them on the way (one a second; they give up on one they can't reach in 5 s), Defusers also break any **redstone dust** they walk over. **Aquifers** put out fire and turn lava into cobblestone.
+**Watch for Jammers** (see [Mobs](mobs.md)): while one is alive, IE turrets and tesla coils, Open Modular Turrets, pistons, dispensers and droppers cut out at random (25% of the time with one, more with several). Since 0.16.13 a machine that's cut out **glows light blue** through walls while it's off. **Phantom creepers** (from level 7): since 0.16.13 one that blows up knocks out **every turret for 10 seconds** (they glow orange); hit it first, and it splits into two creepers whose blasts don't (see [Splitting mobs](mobs.md#splitting-mobs)). **Defusers** head for the crystal and take apart any trap or input device that comes within 2 blocks of them on the way (one a second; they give up on one they can't reach in 5 s), Defusers also break any **redstone dust** they walk over.
 
 ## Siege hardness
 
@@ -71,7 +71,7 @@ Defenses that fire on their own (Open Modular Turrets), from bag kits only. They
 | Attack | Fires potatoes | Fires bolts (not arrows) |
 | Damage per second (measured) | about 1.4 | about 1.6 |
 | Ammo | Potatoes in the base | Bolts in the base |
-| Stopped by | Jammers (it cuts out about 25% of the time with one Jammer, more with several) | Jammers (cut out) |
+| Stopped by | Jammers (it cuts out about 25% of the time with one Jammer, more with several); a phantom creeper's blast (10 s, since 0.16.13) | Jammers (cut out); a phantom creeper's blast (10 s) |
 
 For comparison, one player with a stone sword does about 4. The Disposable turret and Turret pair kits are gone (0.11.0).
 
