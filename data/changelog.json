@@ -2,6 +2,96 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.17.0",
+      "title": "Server build 0.17.0",
+      "date": "2026-12-17",
+      "summary": [
+        "**Live since December 17, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
+        "**All ten campaign waves are new, each with a new boss.** A wave now sends a fixed number of cycles from its own mob mixes, like a Chud Night, plus a handcrafted schedule of groups from set directions: rings of snipers or shulkers, wolf packs, escorts behind the boss. Up to **twice a Chud Night's mobs** can be alive at once, waves and boss health **grow and shrink with your team size**, Elites and jockeys can come in any wave, and the Commander only speaks to say where the boss is coming from, 5 seconds before it arrives. **Wave 8 floods the arena**, and wave 10 throws every late mob at you with 20% Elites and jockeys. See [Campaign waves](waves.md)."
+      ],
+      "sections": [
+        {
+          "title": "How a wave works now",
+          "notes": [
+            "Everything here is on [Campaign waves](waves.md#how-a-wave-works)."
+          ],
+          "items": [
+            "**Cycles:** each wave has its own goon mix, other-mob mix and cycle (a/b/c/d/e, as on [Chud Nights](chud-nights.md#cycles)), repeated a fixed number of times (4 to 10 on most waves, 60 small ones on wave 10). Then no more cycles come.",
+            "**Scheduled groups:** a handcrafted list of groups that's the same every time you play the wave. Each group comes together from one random compass direction, unless it's a ring around the spawn ring, one per direction, or a set that never shares a direction; escorts spawn behind the boss, a few blocks further out. Some come with every cycle (wave 3's Door Knights and witches, wave 9's Elite escorts).",
+            "**Alive cap:** twice the level's Chud Night cap (100 for 4 players on wave 1, 160 on waves 9 and 10; it was 100 on every wave). A new cycle only starts below it, but **scheduled groups come on time however many are alive**.",
+            "**Team size:** the waves follow the same [team size](chud-nights.md#team-size) as Chud Nights. Every group and cycle is smaller for 1 to 3 players (about 40%, 60% and 80%) and bigger for 5 or more; the number of groups stays the same. Before, every team got the same wave.",
+            "**Elites and jockeys** can come on any spawn, scheduled ones too: 1% each per tier, **20% on wave 10**. A jockey's rider is any kind of mob already seen in this wave, each at the same chance. Wave 8 has no jockeys.",
+            "**Gear:** wave mobs now wear the same gear as that level's Chud Night mobs (before, the old campaign gear, enchanted more often at higher levels).",
+            "**The Commander says one thing:** \"[Commander] *Boss* comes from the *DIRECTION* in 5 seconds!\", with a raid horn and a portal cloud where it will appear. Its old callouts of other groups are gone.",
+            "**A wave is won** once everything has been sent and killed. The rewards are unchanged."
+          ]
+        },
+        {
+          "title": "The ten waves",
+          "notes": [
+            "Every mob, group and number for each wave is on [Campaign waves](waves.md#the-ten-waves) and in the new [nights and waves spreadsheet](/downloads/crystalsiege-nights-0.17.0.xlsx) (one tab per wave; also as [CSV](/downloads/crystalsiege-waves-0.17.0.csv)); what to bring is on [Ready for wave N?](readiness.md)."
+          ],
+          "items": [
+            "**1 New Dawn** (beginners): spiders, zombies, skeletons, Diggers, creepers, Lumberjacks, witches, snipers, wolves. Boss: **Umvuthi, the Sunbird**.",
+            "**2 Piercing Cold** (ranged mobs and player killers): skeletons, **10 packs of 8 wolves**, **2 rings of 8 snipers**, riggers, Lumberjacks, tunnelers. Boss: **Frostmaw**.",
+            "**3 Iron Wall** (high health): zombies, Door Knights and witches with every cycle, **a ring of 10 shulkers**, defusers, endermen. Boss: **the Ender Guardian**.",
+            "**4 Eye of the Storm** (fast mobs): koboletons, phantoms, riggers and tunnelers in fives, vindicators, alchemists. Boss: **Scylla**.",
+            "**5 The Apocalypse** (undead): siamese, plunderers at the start, Wall Wreckers from every side, persecutors, demomen, ghasts. Boss: **the Dead King** (wave 10's boss before).",
+            "**6 Raider's Revenge** (illagers): **a ring of 8 ropers**, **2 rings of 8 shulkers**, vindicators, illusioners, vexes, 3 Jammers; the other mobs come before the goons. Boss: **the Invoker** (wave 4's boss before).",
+            "**7 Steel Rain** (flying mobs): phantoms, dozens of ghasts, **2 rings of 8 blazes**, Elite phantom creepers, 5 Jammers. Boss: **the Harbinger** (wave 8's boss before).",
+            "**8 Deep Cut** (the flood): **the arena floods** like a flood moon when the wave starts, the first mobs come 30 seconds later, and only water mobs come: two rings of 8 guardians, deeplings, coral golems, coralssus, Elite elder guardians. No Merchants, no jockeys. The water drains when the wave ends. Boss: **the Leviathan**.",
+            "**9 Immovable Wall** (even higher health): **125 Elites** for 4 players, with Elite provokers, bulwarks and medics coming with every cycle. Boss: **the Ancient Remnant**.",
+            "**10 Hell's Echo** (the strongest mobs): 60 cycles of every mob still around after level 6 at the same chance (no early mobs, no Merchants, no water mobs), **20% Elites and jockeys**. Boss: **Echo of Tyros, First Flamebearer**, at 1:00.",
+            "Gone with the old waves: Sir Pumpkinhead, the Siege Ram, Krampus, the Netherite Monstrosity, Lord Pumpkinhead, Ignis and Maledictus are in no wave any more, and no wave sends maggot groups."
+          ]
+        },
+        {
+          "title": "Bosses",
+          "notes": [
+            "All on [Bosses](mobs.md#bosses)."
+          ],
+          "items": [
+            "**Health grows by half for each extra player:** for example Umvuthi has 220 for 1 player and 550 for 4, Tyros 2,970 and 7,430. Damage stays the same for any team size. Before, every boss had one fixed health (164 up to 1,016).",
+            "**Health over 1,024:** Minecraft caps a mob's max health at 1,024, so a boss meant to have more shows 1,024 and takes proportionally less damage from each hit: it still takes as many hits as its full health. Its boss bar shows the real share left.",
+            "**Each boss has its own damage:** to you, ×0.5 (Umvuthi) up to ×1 (the Ancient Remnant and Tyros) of its own mod's damage; to the crystal, ×0.8 (the Dead King) up to **×5 (Umvuthi)**, set so that a boss alone takes the crystal in about 100 seconds at the recommended max HP. What a boss summons does its own damage on top. Before, bosses hit the crystal exactly as hard as they hit you.",
+            "**Umvuthi can't move:** it lands 24 blocks from the crystal and stays there, and turns its **sun beam** on the crystal about every 11.5 seconds, from 2 seconds after it lands, at any health. Go out and kill it.",
+            "**Tyros rises out of the ground** with its own animation, and Frostmaw wakes up when it arrives. Every boss spawns in the middle of the spawn ring with a portal cloud and the wither's spawn sound.",
+            "**Boss music:** most bosses play their own mod's theme on a loop while they live, on the music channel, and it stops when they die or the wave ends. The Invoker has none."
+          ]
+        },
+        {
+          "title": "Operators",
+          "items": [
+            "**New: `/wave boss <n> [players]`** sends wave n's boss on its own as a test wave, with the Commander's call, the spawn, its music and its health for that many players. See [Commands](commands.md).",
+            "`/wave status` also shows the alive cap and which cycle the wave is on."
+          ]
+        },
+        {
+          "title": "Downloads",
+          "items": [
+            "**New spreadsheet:** the nights sheet now has the campaign waves too, an overview tab and one tab per wave, and it's up to date again: the [spreadsheet](/downloads/crystalsiege-nights-0.17.0.xlsx) and [CSV](/downloads/crystalsiege-nights-0.17.0.csv) on [Chud Nights](chud-nights.md#cycles) now have 0.16.13's level mixes and the wolf."
+          ]
+        },
+        {
+          "title": "How hard it is now",
+          "notes": [
+            "From our simulations, not real games."
+          ],
+          "items": [
+            "**Campaign waves are meant to be nearly impossible without defenses.** With no walls or turrets every wave was lost at every team size, the crystal falling 20–45 seconds in (35–72 seconds with walls alone).",
+            "With walls, turrets and spikes the simulations still lost most waves, but they're pessimistic: the same model loses Chud Nights that players win. Most waves hold about half the mob health of their level's toughest Chud Night, packed into 3 to 6 minutes, plus the boss. **Waves 9 and 10 are far bigger:** wave 9 has more than level 9's whole N-10 night, and wave 10 about 1.8 times level 10's.",
+            "Nobody has played the new waves yet. They're a first pass and will be tuned after playtests, waves 9 and 10 first."
+          ]
+        },
+        {
+          "title": "Not changed",
+          "items": [
+            "Chud Nights, blood and flood moons, gates, the crystal, loot, wave rewards, votes and starting a wave play exactly as in 0.16.13."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.16.13",
       "title": "Server build 0.16.13",
       "date": "2026-12-17",

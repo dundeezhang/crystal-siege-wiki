@@ -40,7 +40,7 @@ Example, **1-10** for 4 players (50/15/1/100/80): the night starts with nobody a
 - **Players joining or leaving later don't change it.** The start message says it in a second line, for example "Mob counts set for 3 players (x2): the players online at the start." (or "chosen by an operator").
 - **An operator can change it during a game** with `/cs players <n>`. It applies from the next cycle: a cycle already running keeps its numbers.
 - **What scales:** only the goons (a), the other mobs (b) and the alive cap. Each becomes **40%** of the table for 1 player, **60%** for 2, **80%** for 3 and the full table for 4, rounded to the nearest whole mob, never below 1 (a 0 stays 0: 1-01 still has no other mobs). Teams of 5 or more get more than the table: 120% for 5 up to 180% for 8. The "x" in the chat message is the same rule written another way: x1 for 1 player, x1.5 for 2, x2 for 3, x2.5 for 4 (the table), going up by 0.5 per player.
-- **What doesn't:** the timings (c, d, e), the mob mixes, the elite and jockey chances, the elite guarantees, mob gear, the pot and other rewards, campaign waves and gates, the spawn ring and the mobs' AI. It applies on every Chud Night: normal, blood moon and flood moon.
+- **What doesn't:** the timings (c, d, e), the mob mixes, the elite and jockey chances, the elite guarantees, mob gear, the pot and other rewards, gates, the spawn ring and the mobs' AI. It applies on every Chud Night: normal, blood moon and flood moon. **Since 0.17.0 campaign waves follow the same team size**, with their own rules (see [Campaign waves](waves.md#how-a-wave-works)).
 - **The game already running on the server keeps the 4-player numbers** (a game started before 0.16.8 counts as 4 players) until an operator changes it with `/cs players` or starts a new game.
 
 | Level | Alive cap for 1 / 2 / 3 / 4 players | N-01 a/b for 1 · 2 · 3 · 4 | N-05 a/b for 1 · 2 · 3 · 4 | N-10 a/b for 1 · 2 · 3 · 4 |
@@ -58,7 +58,7 @@ Example, **1-10** for 4 players (50/15/1/100/80): the night starts with nobody a
 
 Level 1's other nights are in its table below. `/cs players` shows tonight's numbers for your team next to the table's.
 
-**Download every night:** the nights sheet has all 100 Chud Nights: each level's goon, other-mob and flood moon mixes, mob gear and alive cap, and every night's cycle a/b/c/d/e with a and b for 1 to 4 players: [spreadsheet (.xlsx)](/downloads/crystalsiege-nights-0.16.12.xlsx), one tab per level plus a read-me tab, or [CSV](/downloads/crystalsiege-nights-0.16.12.csv) (opens in any spreadsheet app). They're the game's own tables, so their numbers are the game's (server build 0.16.12). **The sheet hasn't been updated for 0.16.13 yet:** its cycles, alive caps and mob gear still hold, but the goon and other-mob mixes of levels 2 to 10 changed and the savager is now the wolf. Until a new sheet is up, use [the mixes below](#levels-2-to-10).
+**Download every night:** the nights sheet has all 100 Chud Nights: each level's goon, other-mob and flood moon mixes, mob gear and alive cap, and every night's cycle a/b/c/d/e with a and b for 1 to 4 players: [spreadsheet (.xlsx)](/downloads/crystalsiege-nights-0.17.0.xlsx), one tab per level plus a read-me tab, or [CSV](/downloads/crystalsiege-nights-0.17.0.csv) (opens in any spreadsheet app). Since 0.17.0 the spreadsheet also has the [campaign waves](waves.md), an overview tab and one tab per wave ([waves CSV](/downloads/crystalsiege-waves-0.17.0.csv)). They're the game's own tables, so their numbers are the game's (server build 0.17.0, with the level mixes of 0.16.13).
 
 ### Level 1
 
@@ -90,7 +90,7 @@ Each level has **one goon mix and one mix of other mobs for all ten nights**, fr
 
 Every level has a theme, for example level 8 **Sky siege**, level 9 **Iron wall** and level 10 **Everything at once**. A cycle on levels 2 to 10 holds about as much mob health, counted in the time a team needs to kill it, as level 1's cycle on the same night. About 70% of it is goons.
 
-**The mixes** (since 0.16.13; the [nights sheet](#cycles) still has 0.16.12's). Gates and jockeys draw from the same mobs a level has, so they follow. Water mobs on a flood moon come from the [flood mixes](#flood-moon) instead.
+**The mixes** (since 0.16.13; also in the [nights sheet](#cycles)). Gates and jockeys draw from the same mobs a level has, so they follow. Water mobs on a flood moon come from the [flood mixes](#flood-moon) instead.
 
 | Level | Theme | Goons | Other mobs |
 |---|---|---|---|
@@ -120,7 +120,7 @@ Since 0.15.0, in Chud Nights, mobs that can wear armour (the "gear" mobs on [Mob
 
 Each level also has a **gear quality** from 1 to 10 (1 on level 1). Quality picks the material, armour from leather through chainmail, iron and diamond to netherite, and a sword or axe from stone through iron and diamond to netherite, and the chance of an enchantment: none at quality 1, always at 10 (enchanted as at an enchanting table, level 5 to 40). Diggers and other miners keep their pickaxes and riggers their golden swords.
 
-Campaign waves and Gate Pearls keep the gear they had before 0.15.0 (enchanted more often at higher levels: 5% a piece at level 1 up to 27.5% at level 10), but any armour or weapon from another mod is now taken off them too.
+**Campaign waves** use the same gear as the level's Chud Nights since 0.17.0. Gate Pearls keep the gear they had before 0.15.0 (enchanted more often at higher levels: 5% a piece at level 1 up to 27.5% at level 10), but any armour or weapon from another mod is taken off them too.
 
 **No gear better than the level's** (since 0.16.1): no siege mob, nor anything a siege mob leaves behind (maggots and other summons), wears armour or holds a sword, axe or tool better than that level's Chud Night gear, in Chud Nights, campaign waves and gates alike. Armour: leather on levels 1–2, chainmail or gold on 3–4, iron on 5–6, diamond on 7–8, netherite on 9–10. Swords, axes and tools: wood, stone or gold on levels 1–3, iron on 4–6, diamond on 7–8, netherite on 9–10. So there's **no iron before level 3 and no diamond before level 6**. Anything better is taken off at once, and gear is checked again every second. Bows, crossbows and tridents aren't limited, miners keep their pickaxes (iron, diamond on an Elite) and riggers their golden swords, and bosses keep their own gear. **Nothing modded or affixed**: armour from other mods and anything with Apotheosis affixes are taken off every siege mob and summon; a mob from another mod may still hold its own weapons (the engineer its revolver and shield).
 
