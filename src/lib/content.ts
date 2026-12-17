@@ -40,7 +40,7 @@ export type ChangeItem = string | { text: string; ordered?: boolean; items: Chan
 
 export interface ChangeSection {
   title?: string
-  notes?: string[]
+  notes?: string[] // one paragraph each; a lone string is read as one paragraph (see paragraphs())
   items: ChangeItem[]
 }
 
@@ -114,13 +114,20 @@ function itemsMarkdown(items: ChangeItem[], ordered: boolean, indent: string): s
     .join('\n')
 }
 
+/** Paragraph lists from the JSON. A bare string must stay one paragraph: iterating it with for...of would split it
+ *  into one paragraph per character (the "one letter per line" changelog bug). */
+export function paragraphs(v: string | string[] | undefined): string[] {
+  if (v === undefined) return []
+  return typeof v === 'string' ? [v] : v
+}
+
 /** One changelog entry as Markdown: "## Title (Month D, YYYY)", summary paragraphs, sections with lists. */
 export function entryMarkdown(e: ChangeEntry): string {
   const parts = [`## ${e.title} (${formatDate(e.date)})`]
-  for (const p of e.summary ?? []) parts.push(p)
+  for (const p of paragraphs(e.summary)) parts.push(p)
   for (const s of e.sections) {
     if (s.title) parts.push(`### ${s.title}`)
-    for (const n of s.notes ?? []) parts.push(n)
+    for (const n of paragraphs(s.notes)) parts.push(n)
     if (s.items.length) parts.push(itemsMarkdown(s.items, false, ''))
   }
   return parts.join('\n\n')

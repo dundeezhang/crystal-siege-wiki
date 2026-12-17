@@ -12,7 +12,9 @@
       "sections": [
         {
           "title": "When mobs first come",
-          "notes": "In Chud Nights, gates and jockeys. Every level's mix is on [Chud Nights](chud-nights.md#levels-2-to-10).",
+          "notes": [
+            "In Chud Nights, gates and jockeys. Every level's mix is on [Chud Nights](chud-nights.md#levels-2-to-10)."
+          ],
           "items": [
             "**Level 3:** endermen (from level 2 before) and shulkers (from level 5 before) arrive. Koboletons and alchemists no longer come on level 3. New theme: \"Teleporters and shells: endermen, shulkers and phantoms; defusers take your traps apart\".",
             "**Level 4:** koboletons and alchemists arrive. The Wall Wrecker, demomen, illusioners, vexes and Jammers no longer come on level 4; more vindicators, alchemists, creepers and Diggers instead. New theme: \"Brutes and runners: vindicators, koboletons and alchemists\".",
@@ -50,7 +52,9 @@
         },
         {
           "title": "How hard it is now",
-          "notes": "From our simulations, not real games.",
+          "notes": [
+            "From our simulations, not real games."
+          ],
           "items": [
             "**Levels 3 and 4 are easier, level 5 a little harder, level 6 harder.** Most level-3 and level-4 nights did about 5–20% less damage to the crystal, and 4-01 and a walled 4-05 far less, since the Wall Wrecker, demomen, Jammers, vexes and illusioners left; 3-01 did a little more for 2 to 4 players, with endermen and shulkers in. Level 5 did about 2–5% more and level 6 about 5–15% more (the inquisitor has 2.5 times the Digger's health, the bulwark 1.5 times the Door Knight's). Levels 7 to 10 moved by less than 4%. See [How hard](chud-nights.md#how-hard).",
             "**Flood moons depend on the guardians.** Left alive, a guardian made flood moons 1.5 to 4 times as damaging to the crystal in our simulations. A team that killed each guardian first took only 0–15% more than in 0.16.12."
@@ -93,7 +97,9 @@
         },
         {
           "title": "How hard it is now",
-          "notes": "From our simulations, not real games.",
+          "notes": [
+            "From our simulations, not real games."
+          ],
           "items": [
             "**About 1% easier:** with 1 to 4 players, open and walled bases, levels 1 to 10 and nights N-01, N-05 and N-10, about 1% fewer mobs spawned and the crystal lost about 1% less. No night went from lost to held or the other way. See [How hard](chud-nights.md#how-hard)."
           ]
@@ -129,7 +135,9 @@
         },
         {
           "title": "How hard it is now",
-          "notes": "Nothing was retuned for Normal: these numbers are from our simulations, not real games.",
+          "notes": [
+            "Nothing was retuned for Normal: these numbers are from our simulations, not real games."
+          ],
           "items": [
             "**Chud Nights:** every crystal hit in the night simulation is two thirds of what it was. Counting the nights where the crystal lost less than its recommended max HP (levels 1 to 10, nights N-01, N-05 and N-10, 30 in all), open bases went from 4 to 8 for 1 player and gained one for 2 to 4 players; walled bases held as many as before, and one more for 4 players. See [How hard](chud-nights.md#how-hard).",
             "**Campaign waves:** in simulations of waves 3 and 6, the crystal lost about half as much at wave 3 and 40% less at wave 6. Mobs landed about 17% fewer hits on it, mostly from the slower skeletons, and each hit is smaller."
@@ -163,7 +171,9 @@
       "sections": [
         {
           "title": "/cs boss (operators)",
-          "notes": "Only bosses spawned with `/cs boss` change. The bosses you fight in campaign waves keep their wave numbers, shown on [Bosses](mobs.md#bosses).",
+          "notes": [
+            "Only bosses spawned with `/cs boss` change. The bosses you fight in campaign waves keep their wave numbers, shown on [Bosses](mobs.md#bosses)."
+          ],
           "items": [
             "**Own health and damage:** a test boss now has the max health and attack damage its own mod gives it, not its wave's. The five wave bosses are weaker than in their waves: the Netherite Monstrosity **600** health and 25 attack damage (855 and 33.5 in wave 5), Ignis **450** and 14 (731 and 21), the Harbinger **390** and 9 (673 and 14.2), Maledictus **420** and 13 (767 and 21.6), and the Dead King **500** and 10 (963 and 17.4). The test-only bosses lose 2.5%: Umvuthi 150 and 2, Tongbi 140 and 10, Frostmaw 250 and 10, Ancient Remnant 450 and 25, Scylla 390 and 18, Ender Guardian 333 and 16.",
             "**Health bonuses from other mods are taken off** (some mods add them as mobs appear), so the numbers above are what you fight. The boss's own mod's bonuses and potion effects stay.",
@@ -200,7 +210,9 @@
       "sections": [
         {
           "title": "Loot bags",
-          "notes": "The same in every bag kind (Goon, Wave, Elite and Boss Bags). Only the amount in each stack changed.",
+          "notes": [
+            "The same in every bag kind (Goon, Wave, Elite and Boss Bags). Only the amount in each stack changed."
+          ],
           "items": [
             "**Food (a quarter):** bread is **2–3** a roll at Tiers 1–3 (was 6–10 at Tier 1), cooked steak **1–2 or 1–3** at Tiers 4–6 (was 5–9 or 5–10), golden carrots **1–3 or 2–3** at Tiers 7–10 (was 5–11 to 6–12). Golden apples and enchanted golden apples still come one at a time, as before.",
             "**Arrows (about 40% fewer):** **4–7** a roll at Tiers 1–4 (was 6–12).",
@@ -882,7 +894,9 @@
         },
         {
           "title": "Mob costs and health",
-          "notes": "Costs are what a mob takes out of a Chud Night's spawn budget. Cheaper spiders and cave spiders and no more maggots from the ring mean early nights bring about 6% more mob health for the same budget.",
+          "notes": [
+            "Costs are what a mob takes out of a Chud Night's spawn budget. Cheaper spiders and cave spiders and no more maggots from the ring mean early nights bring about 6% more mob health for the same budget."
+          ],
           "items": [
             "**Cheaper:** spider 1 (was 1.5), cave spider 2 (was 2.6), ghast 5 (was 8), Door Knight 4 (was 5), defuser 3 (was 4), sniper 3 (was 4).",
             "**Dearer:** stray 2.5 (was 2.25), plunderer 4 (was 3), vindicator 5 (was 4), wither skeleton 8 (was 6), provoker 6 (was 5), bulwark 8 (was 7), railgunner 8 (was 7).",
