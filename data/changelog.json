@@ -2,6 +2,34 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.17.2",
+      "title": "Server build 0.17.2",
+      "date": "2026-12-19",
+      "summary": [
+        "**Live since December 19, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
+        "**Diggers and inquisitors no longer get stuck on the bedrock pyramid under the crystal.** When a block covered a step, they used to stand at the step for good; now they mine their way up and keep going to the crystal."
+      ],
+      "sections": [
+        {
+          "title": "Mobs",
+          "notes": [
+            "On [Mobs](mobs.md#intelligence)."
+          ],
+          "items": [
+            "**Miners climb the bedrock pyramid:** the crystal sits on a pyramid of bedrock whose sides are 1-high steps. A Digger or inquisitor that reached a step with a block over it (dirt left on the steps, a roof or a tunnel over the pyramid) couldn't dig the bedrock and never looked higher, so it stood there for the rest of the night. Now it mines the block over its own head and the block over the step, climbs up, and carries on to the crystal. Elites and dumb Diggers do it too. **Covering the pyramid's steps no longer keeps miners off the crystal.**",
+            "Only bedrock steps start this climb, and you can't place bedrock, so **miners dig through your walls exactly as before**: same routes, same speed, same blocks they can and can't break.",
+            "**Wall Wreckers can still get stuck** on covered pyramid steps; that's not fixed yet (see [Known limits](known-limits.md)). **Tunnelers** were never stuck there: they pillar straight up at the pyramid, as before."
+          ]
+        },
+        {
+          "title": "Not changed",
+          "items": [
+            "Every mob's health, damage, speed and spawn levels, the waves, Chud Nights, the crystal, loot and rewards play exactly as in 0.17.1."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.17.1",
       "title": "Server build 0.17.1",
       "date": "2026-12-17",
