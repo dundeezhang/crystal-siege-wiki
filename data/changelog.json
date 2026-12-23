@@ -2,6 +2,105 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.17.5",
+      "title": "Server build 0.17.5",
+      "date": "2026-12-22",
+      "summary": [
+        "**Live since December 22, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
+        "**Siege mobs only break what was built.** They can no longer break the world's own blocks (the ground, stone, sand, trees, ores, plants), but everything you build, and everything mobs build, breaks exactly as before. Bombers still hurt you but leave no craters, Diggers and Wall Wreckers go round or over hills instead of through them, and **tunnelers still tunnel**."
+      ],
+      "sections": [
+        {
+          "title": "What mobs can break",
+          "notes": [
+            "On [Mobs](mobs.md#what-mobs-can-break) and [Siege hardness](defenses.md#siege-hardness)."
+          ],
+          "items": [
+            "**The world's own blocks are off limits to siege mobs**, like bedrock: natural stone, deepslate, dirt and grass, sand, gravel, clay, ores, logs and leaves, flowers and plants, snow and ice, terracotta, sandstone, the nether's ground and the like, where the world put them.",
+            "**Everything built is breakable as before:** every block a player places (by hand or with a Create deployer), every Blueprint and Fill Ball block, and every block a mob places (Lumberjack planks, cobblestone pillars and bridges, tunneler dirt, sniper pillars, ladders, staircases, engineer sand, ropes). A dirt or stone wall you place now is built, so mobs break it.",
+            "**Crafted blocks are always built**, whoever placed them and whenever: planks, cobblestone, bricks, concrete, glass, wool, obsidian, deepslate bricks and their stairs, slabs and walls, turrets and machines.",
+            "Siege hardness, dig and ram times, and what each mob may break among built blocks (obsidian, the elite rules) are unchanged: **built walls are exactly as strong as before.**"
+          ]
+        },
+        {
+          "title": "Bombers",
+          "items": [
+            "**No more craters.** A siege mob's blast (creepers, phantom creepers, demomen, ghast fireballs, elite and boss blasts, and TNT a creeper set off) hurts players and wrecks defenses as before, but only removes built blocks: the ground under and around it stays whole.",
+            "In our test a creeper beside a plank wall took the planks out, while the grass under it and a natural stone wall behind it were untouched; before, it left a 2-deep crater and blew an arch through the stone.",
+            "**Your own explosives are unchanged:** TNT you light, cannons and IE high-explosive rounds still blow holes in anything."
+          ]
+        },
+        {
+          "title": "Diggers, Wall Wreckers and brutes",
+          "items": [
+            "**Diggers, inquisitors and Wall Wreckers go round or over hills** instead of digging through them. Their route planner treats natural ground like a wall it can't break, and on the arena's plains a way round is rarely far.",
+            "**Miners climb natural steps:** the 0.17.2 bedrock-pyramid climb now works on any 1-high natural step. When a built block sits on top of the step (dirt, a roof), a Digger or inquisitor mines it and climbs. In a test, a miner climbed four covered natural steps in 9–10 s; the old build dug straight through them in 34 s.",
+            "Elite Brutes and Elite Builders no longer break natural blocks in their way either.",
+            "**Wall Wreckers no longer trample leaves** by walking into them; their ram still breaks built blocks, leaves you placed included."
+          ]
+        },
+        {
+          "title": "Tunnelers",
+          "items": [
+            "**Tunnelers still dig natural ground**: their shaft, tunnel and climb to the surface work as before. Digging under your walls is their whole job. Built blocks in their way they treat as before."
+          ]
+        },
+        {
+          "title": "Defusers",
+          "items": [
+            "**Defusers only take apart traps you placed.** A wild sweet berry bush, cactus, pointed dripstone or magma block is left alone."
+          ]
+        },
+        {
+          "title": "Walls from before the update",
+          "notes": [
+            "On [Siege hardness](defenses.md#natural-and-built-blocks)."
+          ],
+          "items": [
+            "The game can only tell placed blocks from natural ones from this update on. For blocks already standing, it goes by what the block is, and for some by where it stands:",
+            {
+              "text": "**Still breakable, as before:**",
+              "items": [
+                "Anything crafted (plank, cobblestone, brick, concrete, deepslate brick walls and so on).",
+                "Deepslate walls (deepslate only counts as natural deep underground, below y 8).",
+                "Oak log walls (logs only count as natural under a tree's leaves).",
+                "Magma and pointed dripstone traps (natural only below y 50 in the overworld) and soul sand or soul soil traps (never natural in the overworld)."
+              ]
+            },
+            {
+              "text": "**Now mob-proof, until you break them and place them again:**",
+              "items": [
+                "Walls of **dirt** (including old dirt Fill Ball patches) or of stone, sand, gravel or terracotta you placed by hand.",
+                "**Cactus traps** and the sand under them.",
+                "A log wall built right under a tree's leaves."
+              ]
+            },
+            "Breaking a block and placing it again marks it as built, so to make an old dirt wall count, rebuild it."
+          ]
+        },
+        {
+          "title": "What it means",
+          "items": [
+            "**No more pits around your base:** bombers used to crater the ground, and the pits slowed mobs and made them fall. Hills can't be dug through, so mobs walk round or climb them.",
+            "In our wave simulations (wave 5, with wreckers, demomen, creepers, miners and tunnelers against a cobblestone wall) the crystal took about the same damage as before, and blasts broke about 4.5 times fewer blocks. We expect nights and waves to be about as hard as before; that hasn't been shown either way yet (see [Known limits](known-limits.md))."
+          ]
+        },
+        {
+          "title": "For operators",
+          "items": [
+            "**`/cs placed`** shows how many blocks are marked as built; `/cs placed check <pos>` says whether a block counts as natural or built, and why; `/cs placed mark <from> <to>` marks a box as built (`/setblock` and `/fill` don't mark); `/cs placed rule off` / `on` switches the rule off until the next restart, for a before/after look. See [Commands](commands.md).",
+            "`/cs areareset` clears the marks in its radius: the fresh ground it lays is natural."
+          ]
+        },
+        {
+          "title": "Not changed",
+          "items": [
+            "Every mob's health, damage, speed and spawns, siege hardness, the waves, Chud Nights, the crystal and loot play exactly as in 0.17.4."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.17.4",
       "title": "Server build 0.17.4",
       "date": "2026-12-22",

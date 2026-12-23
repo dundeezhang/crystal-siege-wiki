@@ -6,7 +6,7 @@ In the real game these come from loot bags (see [Loot bags](loot-bags.md)). **De
 
 ## Siege hardness
 
-Each wall material has a **siege hardness**: how long miners take to dig it, how long a Wall Wrecker rams it (since 0.12.4; before, every block took 1.5 s) and how well it stands up to explosions. Siege mobs (miners, wreckers, builders) and explosions use these numbers; your own mining speed is unchanged. There is one block per tier, so a wall is easy to read at a glance. **Since 0.15.1 the tiers are letters**, from **F** (dirt) up to **S** (obsidian), so they don't get mixed up with bag tiers (which keep their numbers). Blueprints and Fill Balls show the letter in their tooltip ("Obsidian: S-tier material, stronger than deepslate"), and `/tiers` lists them in game. Plain blocks (a stack of obsidian) don't show a letter.
+Each wall material has a **siege hardness**: how long miners take to dig it, how long a Wall Wrecker rams it (since 0.12.4; before, every block took 1.5 s) and how well it stands up to explosions. Siege mobs (miners, wreckers, builders) and explosions use these numbers; your own mining speed is unchanged. **Since 0.17.5 siege mobs only break built blocks**: the world's own ground is off limits to them (see [Natural and built blocks](#natural-and-built-blocks)). There is one block per tier, so a wall is easy to read at a glance. **Since 0.15.1 the tiers are letters**, from **F** (dirt) up to **S** (obsidian), so they don't get mixed up with bag tiers (which keep their numbers). Blueprints and Fill Balls show the letter in their tooltip ("Obsidian: S-tier material, stronger than deepslate"), and `/tiers` lists them in game. Plain blocks (a stack of obsidian) don't show a letter.
 
 | Tier | Block | Siege hardness | Miner dig time | Wall Wrecker ram time | Survives an explosion |
 |---|---|---|---|---|---|
@@ -35,14 +35,25 @@ Other blocks:
 
 - Stairs, slabs and walls count as their material wherever they're placed (brick stairs, slabs and walls count as bricks; deepslate brick ones as deepslate).
 - Oak doors, fences, logs and ladders count as oak. But since 0.12.4 **any wooden door** is no barrier to melee mobs that fit through a 1×2 doorway: they break it the moment they walk into it (see [Mobs](mobs.md#intelligence)). Use iron doors, which still hold.
-- Natural stone counts as C, like bricks. Natural deepslate (deep underground) counts as deepslate, A.
+- Stone counts as C, like bricks, and deepslate deep underground as A. Since 0.17.5 that only matters for stone you placed, for tunnelers (the only mobs that dig natural ground) and for your own explosives: other siege mobs can't break natural stone at all.
 - Any other block, stone bricks included, uses its normal hardness.
 
-**Explosions** work like vanilla mob explosions for ordinary blocks: most are deleted and some drop as items. **Each broken block drops with a chance of 1 in the blast's power**: about a third for a creeper (3), 38% for a demoman (2.6), a quarter for TNT (4) and a fifth for an elite creeper (5). Since 0.13.1 that goes for every blast, TNT included: before, TNT and some other blasts dropped every block they broke. Mob blasts and your own explosives (TNT, bombs, cannons, IE high-explosive cartridges) **always break blocks**, whatever the server's mob griefing setting, except under water, where no blast breaks any (see [Under water](#under-water-flood-moons)). **Fire goes out like normal fire** after a few seconds (it never burns forever). **Defense blocks always drop** when a blast destroys them: IE gun and chemical turrets, Supplementaries cannons, bamboo spikes, cactus, big dripleaf, and Open Modular Turrets bases and turrets. **IE turrets are safe from IE cartridge blasts** (since 0.12.2): a gun turret's own high-explosive rounds, or your high-explosive revolver shots, never destroy or knock loose an IE turret. Siege mobs' blasts still do. Pick them up quickly: items on the ground are destroyed by the next explosion, fire or lava. **Loot bags on the ground can't be destroyed and never despawn.**
+**Explosions** work like vanilla mob explosions for ordinary blocks: most are deleted and some drop as items. **Each broken block drops with a chance of 1 in the blast's power**: about a third for a creeper (3), 38% for a demoman (2.6), a quarter for TNT (4) and a fifth for an elite creeper (5). Since 0.13.1 that goes for every blast, TNT included: before, TNT and some other blasts dropped every block they broke. Mob blasts and your own explosives (TNT, bombs, cannons, IE high-explosive cartridges) **always break blocks**, whatever the server's mob griefing setting (since 0.17.5 a siege mob's blast only breaks built blocks, so it leaves no crater in the ground), except under water, where no blast breaks any (see [Under water](#under-water-flood-moons)). **Fire goes out like normal fire** after a few seconds (it never burns forever). **Defense blocks always drop** when a blast destroys them: IE gun and chemical turrets, Supplementaries cannons, bamboo spikes, cactus, big dripleaf, and Open Modular Turrets bases and turrets. **IE turrets are safe from IE cartridge blasts** (since 0.12.2): a gun turret's own high-explosive rounds, or your high-explosive revolver shots, never destroy or knock loose an IE turret. Siege mobs' blasts still do. Pick them up quickly: items on the ground are destroyed by the next explosion, fire or lava. **Loot bags on the ground can't be destroyed and never despawn.**
 
 **Builders cover your hazards:** Lumberjacks (with oak planks since 0.12.4), plunderers and engineers (with cobblestone) cover lava, fire, lit campfires and 3+ block drops on their path while their 32 blocks (64 for an Elite) last, so a lava moat or pit only stops a builder that has used up its blocks. Since 0.13.2 one that stops at a moat's edge covers the next block toward the crystal and steps onto it, one block at a time. In tests, Lumberjacks, plunderers and engineers crossed a 4-wide lava moat and a 4-wide, 3-deep pit. **Since 0.16.5 an engineer that already has a clear shot at the crystal within 12 blocks stops and shoots instead** (see [Engineers](mobs.md#engineers)), so a moat close to the crystal doesn't keep it out of range: walls that block its shot from outside do.
 
-**Repairs:** Fill Balls patch craters and tunnels during the day, and Blueprints drop a finished wall or tower in one click (see [Loot bags](loot-bags.md#building-items)).
+**Repairs:** Fill Balls patch holes, tunnels and craters during the day, and Blueprints drop a finished wall or tower in one click (see [Loot bags](loot-bags.md#building-items)).
+
+### Natural and built blocks
+
+Since 0.17.5 siege mobs only break what was **built**; the world's own blocks are **natural** and off limits to them, like bedrock. Tunnelers are the one exception: they still dig through natural ground. The full lists are on [What mobs can break](mobs.md#what-mobs-can-break).
+
+- **Everything you place from now on is built**, whatever it is (dirt and stone too), and so are Blueprint and Fill Ball blocks and every block a mob places. Crafted blocks (planks, cobblestone, bricks, concrete, obsidian, deepslate bricks, glass and so on) are always built.
+- **Blocks from before 0.17.5** have no record of who placed them, so the game goes by what they are and, for a few, where they stand:
+  - **Still breakable:** crafted blocks; **deepslate** (natural only deep underground, below y 8); **logs** (natural only under a tree's own leaves); **magma and pointed dripstone** (natural only below y 50 in the overworld); **soul sand and soul soil** (never natural in the overworld). So old deepslate, log, cobblestone and plank walls and old magma, dripstone and soul sand traps work as before.
+  - **Now mob-proof:** old walls of **dirt** (old dirt Fill Ball patches too) or of stone, sand, gravel or terracotta you placed by hand; old **cactus traps** and the sand under them (defusers leave them alone too); an old log wall right under a tree's leaves.
+  - **To make an old block count as built, break it and place it again.**
+- **Bombers leave no craters** in natural ground, and Diggers, inquisitors and Wall Wreckers walk round or climb natural hills instead of digging through them. Built walls are exactly as strong as before.
 
 ### Explosions and defenses
 
@@ -108,7 +119,7 @@ For comparison, one player with a stone sword does about 4. **The Potato cannon 
 | Trap supply | How to use it |
 |---|---|
 | Bamboo spikes (4–8 at Tier 1, up to 8–16 at Tier 10) | See [Bamboo spikes](#bamboo-spikes) |
-| Cactus (Tiers 1–2, comes with sand) | Place the sand, then the cactus on it: it hurts anything that walks into it. Since 0.12.5 it only drops at Tiers 1–2 |
+| Cactus (Tiers 1–2, comes with sand) | Place the sand, then the cactus on it: it hurts anything that walks into it. Since 0.12.5 it only drops at Tiers 1–2. A cactus trap from before 0.17.5 counts as natural: defusers and blasts leave it be until you replace it |
 | Big dripleaf (Tiers 1–3) | Tilts and drops whatever stands on it |
 | Pointed dripstone, cobwebs, magma, soul sand, lava buckets | As in vanilla |
 
