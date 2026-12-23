@@ -2,6 +2,76 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.17.8",
+      "title": "Server build 0.17.8",
+      "date": "2026-12-23",
+      "summary": [
+        "**Live since December 23, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
+        "**Loot bags are far less cluttered.** Wave, Elite and Boss Bags now give fewer, bigger stacks: supplies and ammo come in fewer rolls with bigger amounts (about the same in total), there are fewer loose blocks and many more **Blueprints** instead, Fill Balls are halved, and identical items from one bag land as one stack. By our estimate that's a quarter to half fewer stacks per Wave, Elite or Boss Bag. Goon Bags change less, and traders don't change at all."
+      ],
+      "sections": [
+        {
+          "title": "Blueprints instead of loose blocks",
+          "notes": [
+            "On [Loot bags](loot-bags.md#building-items) and [Readiness](readiness.md)."
+          ],
+          "items": [
+            "**Goon Bag:** a Blueprint 40% of the time (was 5%).",
+            "**Wave Bag:** **2 copies of the same Blueprint** 85% of the time (was one, 15%).",
+            "**Boss Bag:** **always 2–3 copies of the same Blueprint** (was one, 35% of the time).",
+            "**Elite Bag:** unchanged, one Blueprint 25% of the time (it never gave blocks, so it lost none).",
+            "Copies are the same design and material, in one stack. Which design and material you get follows the same odds as before.",
+            "**Fewer block rolls:** a Goon Bag has a 50% chance of 1 block roll (was 2), a Wave Bag 1 (was 3), a Boss Bag 2 (was 5). Each roll gives the same blocks and amounts as before.",
+            "Counting the blocks a Blueprint places (15 for a Wall up to 105 for a Big Wall), a bag gives about 12% fewer wall blocks than before from Tier 3 on, and a little more at Tiers 1–2. Over a campaign a team of four has about 10× as many Blueprints by each wave (about 40 by wave 1, 245 by wave 3, 585 by wave 5) and 7–10% fewer wall blocks in total from wave 5 on (our estimate).",
+            "Blueprints are fixed shapes, so you have fewer loose blocks for building your own."
+          ]
+        },
+        {
+          "title": "Supplies",
+          "notes": [
+            "On [Loot bags](loot-bags.md#whats-inside)."
+          ],
+          "items": [
+            "**Fewer supply rolls:** Wave Bag 2 (was 3), Elite Bag 3 (was 6), Boss Bag 5 (was 12). Goon Bags unchanged (1).",
+            "**Bigger amounts a roll** to make up for it: about **1.5×** in a Wave Bag, **2×** in an Elite Bag and **2.4×** in a Boss Bag. Iron ingots at Tier 5, for example: 7–14 in a Goon Bag (unchanged), 11–21 Wave, 15–29 Elite, 18–35 Boss (all were 7–14). Spring launchers: 2, 3, 4 and 5.",
+            "**Lava buckets** don't stack, so they still come one at a time but more often: at Tier 5 5.25% of a supply roll in a Wave Bag, 7% Elite, 8.4% Boss (all were 3.5%). The other supplies are a little less likely and a little bigger to match.",
+            "On average a bag gives about as much of every supply as before."
+          ]
+        },
+        {
+          "title": "Ammo",
+          "notes": [
+            "On [Loot bags](loot-bags.md#whats-inside)."
+          ],
+          "items": [
+            "**Fewer ammo rolls:** Wave Bag 2 (was 3), Elite Bag 2 (was 4), Boss Bag 3 (was 5). Goon Bags unchanged (2).",
+            "**Bigger stacks a roll:** about **1.5×** in a Wave Bag, **2×** in an Elite Bag and **1.7×** in a Boss Bag. Casull cartridges, for example: 4–8 in a Goon Bag (unchanged), 6–12 Wave, 8–16 Elite, 7–13 Boss. Barrels of ethanol and biodiesel: 1–2 in a Wave or Boss Bag, 2 in an Elite Bag (was 1). Every roll still fits in one stack.",
+            "Which ammo a roll gives at each tier is unchanged. On average a bag gives about as much of every kind as before; TNT, blue bombs and netherite rods come out about 11% ahead in Wave Bags, and barrels about 10% behind in Boss Bags."
+          ]
+        },
+        {
+          "title": "Fill Balls",
+          "items": [
+            "**Half as many:** every Wave Bag from Tier 2 now has **4** dirt Fill Balls (was 8), every Boss Bag **8** (was 16)."
+          ]
+        },
+        {
+          "title": "Opening a bag",
+          "items": [
+            "**Identical items land as one stack**, as many as fit in a stack: two bread rolls, two golden apple rolls, or a turret kit's bolts and an ammo roll's bolts now come out together. Nothing is lost."
+          ]
+        },
+        {
+          "title": "Unchanged",
+          "items": [
+            "Food, gems, experience, gear, defense kits, weapon kits, enchanting, workstations, sigils, Trader and Keeper Eggs, Gate Pearls, waystones, rarity materials, accessories, the Tier 10 Boss Bag's book, and a Goon Bag's supplies and ammo.",
+            "**Traders:** the same goods, amounts, prices and stock as before.",
+            "The [loot sheet](/downloads/crystalsiege-loot-0.14.0.csv) at the same link has the new numbers."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.17.7",
       "title": "Server build 0.17.7",
       "date": "2026-12-23",

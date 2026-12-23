@@ -8,7 +8,7 @@ What a team of four should have before each campaign wave: crystal HP, gear, def
 - **Gear:** the material follows the tier. Since 0.13.0 Wave Bag gear has the same rarity odds at every tier (mostly Common and Uncommon), so your best pieces come from **Boss Bags**: every won wave gives each player one with a Legendary or Mythic piece and a Rare-to-Mythic one. Elite Bags add a piece each, often Epic or better. You don't need every piece to be that good, but most of the team should be close.
 - **Crystal HP** is the max HP we suggest before the wave. The sidebar shows it, and you can raise it at the Crystal Keeper.
 - **Kits** are the defense kits a team usually has rolled by then. Most kits get used up during Chud Nights, so keep some in reserve for the wave.
-- **Blueprints** are the prebuilt walls from bags (counts are rough: about how many a team has collected by then). Better materials take longer for mobs to dig through, survive more blasts and, since 0.17.7, take longer for a melee crowd to hit down (see [Block health](defenses.md#block-health)); oak is the weakest.
+- **Blueprints** are the prebuilt walls from bags (counts are rough: about how many a team has collected by then from Wave and Boss Bags). **Since 0.17.8 bags give about 10× as many Blueprints** and far fewer loose blocks, so most of your walls now come as Blueprints; counting the blocks they place, a team has about as many wall blocks as before (7–10% fewer from wave 5 on, more at wave 1). Better materials take longer for mobs to dig through, survive more blasts and, since 0.17.7, take longer for a melee crowd to hit down (see [Block health](defenses.md#block-health)); oak is the weakest.
 - **Turrets:** there's no limit on how many fire at once; how many you have depends on your bags. Kit turret bases start without power (since 0.16.1), so keep coal for their generators.
 - **Every boss** says where it comes from 5 seconds before it arrives (the Commander's line in chat, a raid horn and a portal cloud). Use those seconds to get there. A boss on its own takes the recommended crystal HP in about 100 seconds, so kill it fast.
 - Up to **twice a Chud Night's alive cap** can be out at once, and scheduled groups come on time however many are alive, so mobs pile up quickly if you fall behind.
@@ -21,7 +21,7 @@ Boss: Umvuthi, the Sunbird. It stands still 24 blocks out and burns the crystal 
 - **Crystal HP:** 750 or more.
 - **Gear:** stone sword or axe, leather to chainmail, a bow for the snipers. Mostly Common and Uncommon, the odd Rare.
 - **Kits by now:** a Crossbow turret (the Tier 1–2 kit since 0.17.4; it replaced the Potato cannon), plus bamboo spikes and cactus from trap supplies. Bolts for it drop as ammo at Tiers 1–2. Since 0.17.6 one Crossbow turret does about as much damage as one player with a stone sword, but its 64 bolts last under two minutes of shooting, so keep the spare bolts.
-- **Blueprints:** 3–4, about half oak and half cobblestone. Two Walls or a Big Wall where the mobs come thickest is plenty.
+- **Blueprints:** about 40: 24 oak, 17 cobblestone (3–4 before 0.17.8). Enough for Walls on every side the mobs come from, with Big Walls where they come thickest.
 - **Plan:** fight at the crystal, but when the Commander names Umvuthi's direction, send players out: it doesn't move, it hits the crystal hard (×5) with a beam about every 11.5 seconds. Its 20 spiders climb walls. One player goes out to the snipers. Witches buff the mobs around them, so kill them first. Kill the Merchant fast.
 
 ## Wave 2: Piercing Cold
@@ -32,7 +32,7 @@ Boss: Frostmaw.
 - **Crystal HP:** about 800.
 - **Gear:** iron sword, chainmail to iron armour, mostly Common and Uncommon from Wave Bags, plus wave 1's Boss Bag: a Legendary or Mythic piece and a Rare-or-better one each.
 - **Kits by now:** more Crossbow turrets, plus bamboo spikes and cactus from trap supplies.
-- **Blueprints:** about 12: 6 oak, 5 cobblestone, 1 brick.
+- **Blueprints:** about 125: 63 oak, 51 cobblestone, 11 brick.
 - **Plan:** this wave is about you, not just the crystal: stick together against the wolf packs, and wear the best armour you have against the arrows and sniper bolts. Clear the sniper rings a few at a time. Ladders and pillars get over a single wall, so put walls a few blocks out and watch them.
 
 ## Wave 3: Iron Wall
@@ -43,7 +43,7 @@ Boss: the Ender Guardian.
 - **Crystal HP:** about 860.
 - **Gear:** iron, with two Boss Bags each by now (two Legendary or Mythic pieces). Since 0.15.1 bags give experience from Tier 1, so bags alone should have taken you to about experience level 30 when level 3 started and about 40 by this wave, before spending any (our estimate; kills add more): enough for Epic reforging and level 30 enchants as soon as you have an Enchanting Table (from Tier 3 bags).
 - **Kits by now:** your Crossbow turrets, possibly your first Gun turret or a cannon (both from Tier 3; the Gun turret needs a redstone signal: bring a lever, cobblestone + stick). Spikes from trap supplies, and any cactus left from Tiers 1–2 (it no longer drops from Tier 3).
-- **Blueprints:** about 22: 9 oak, 8 cobblestone, 4 brick, 1 concrete.
+- **Blueprints:** about 245: 101 oak, 94 cobblestone, 39 brick, 11 concrete.
 - **Plan:** kill the Door Knights first or every other mob takes half damage. Defusers walk up to your traps and take them apart, so kill them on the way in and lean on swords and turrets. The shulkers stay in the ring; take them out between cycles. Endermen teleport to players.
 
 ## Wave 4: Eye of the Storm
@@ -54,7 +54,7 @@ Boss: Scylla.
 - **Crystal HP:** about 930.
 - **Gear:** diamond starts here. Three Boss Bags each by now, so three Legendary or Mythic pieces.
 - **Kits by now:** plenty of spikes, your Crossbow turrets, a Gun turret or two and maybe a cannon. By our numbers one Gun turret (about 17 damage a second) does more damage than one player at this tier.
-- **Blueprints:** about 36: 11 oak, 12 cobblestone, 8 brick, 3–4 concrete, maybe a deepslate one.
+- **Blueprints:** about 400: 129 oak, 140 cobblestone, 81 brick, 35 concrete, 12 deepslate.
 - **Plan:** koboletons are the fastest mobs on foot: have spikes and walls in place before the cycles start. Riggers and tunnelers come in groups of 5, so watch for ladders on one side and holes coming up from below.
 
 ## Wave 5: The Apocalypse
@@ -65,7 +65,7 @@ Boss: the Dead King, who flies in phase two.
 - **Crystal HP:** about 1,000.
 - **Gear:** diamond, with four Legendary or Mythic pieces each from Boss Bags.
 - **Kits by now:** Crossbow turrets, a few Gun turrets and cannons. Chemical turrets and the Revolver start at Tier 5, so your first Chemical turret is possible (like the Gun turret it needs a redstone signal: bring a lever). Since 0.17.6 it's the strongest turret on a single mob, about 21 damage a second, and its spray hits every mob in its cone; fire-immune mobs and rain stop it.
-- **Blueprints:** brick and concrete are common now, with some deepslate and your first obsidian (from level 5).
+- **Blueprints:** about 585: 139 oak, 182 cobblestone, 136 brick, 78 concrete, 39 deepslate and your first 10 obsidian (from level 5).
 - **Plan:** the Wall Wreckers come from all four sides, so every wall needs watching; use deepslate where demomen blast (each block survives a blast 75% of the time, concrete 50%). Shoot ghasts and persecutors down early. Walls won't stop the Dead King once it flies, so keep ranged weapons ready, and kill the skeletons it summons.
 
 ## Wave 6: Raider's Revenge
@@ -86,7 +86,7 @@ Boss: the Harbinger, which flies.
 - **Crystal HP:** about 1,150.
 - **Gear:** netherite starts here, though your best pieces may still be earlier tiers' Legendaries until new ones drop. Fire resistance helps.
 - **Kits by now:** Gun turrets, cannons and a Chemical turret or two.
-- **Blueprints:** deepslate walls are stronger than concrete ones (concrete got softer in 0.11.0). That matters against the ghasts' fireballs.
+- **Blueprints:** about 1,060, with 215 concrete, 160 deepslate and 67 obsidian among them. Deepslate walls are stronger than concrete ones (concrete got softer in 0.11.0). That matters against the ghasts' fireballs.
 - **Plan:** walls barely matter here: bring bows, crossbows and guns, and roofs to stand under. Hit phantom creepers early so they split before they blow (the split copies don't knock out turrets). Hunt the Jammers. The Harbinger flies, so put the whole team on it as soon as it arrives.
 
 ## Wave 8: Deep Cut
