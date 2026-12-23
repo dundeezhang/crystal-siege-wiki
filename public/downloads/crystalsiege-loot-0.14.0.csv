@@ -1033,6 +1033,7 @@ wave,1,blueprint,85.0000,1,blueprint,blueprint:tower:oak,Blueprint: Oak Tower (E
 wave,1,blueprint,85.0000,1,blueprint,blueprint:tower:cobblestone,Blueprint: Cobblestone Tower (D-tier),2,5.0000,4.2500
 wave,1,blueprint,85.0000,1,blueprint,blueprint:big_wall:oak,Blueprint: Oak Big Wall (E-tier),2,5.0000,4.2500
 wave,1,blueprint,85.0000,1,blueprint,blueprint:big_wall:cobblestone,Blueprint: Cobblestone Big Wall (D-tier),2,3.5000,2.9750
+wave,1,repair trowel,3.0000,1,repair trowel,crystalsiege:repair_trowel,Repair Trowel (mends blocks mobs have damaged; 250 uses),1,100.0000,3.0000
 wave,2,food,100.0000,2,food,minecraft:bread,Bread,2-3,100.0000,100.0000
 wave,2,supplies,100.0000,2,metals,minecraft:iron_ingot,Iron Ingot,9-18,24.2846,42.6718
 wave,2,supplies,100.0000,2,metals,minecraft:coal,Coal,12-26,15.2026,28.0940
@@ -1099,6 +1100,7 @@ wave,2,blueprint,85.0000,1,blueprint,blueprint:big_wall:cobblestone,Blueprint: C
 wave,2,blueprint,85.0000,1,blueprint,blueprint:big_wall:bricks,Blueprint: Bricks Big Wall (C-tier),2,1.4000,1.1900
 wave,2,gate pearl,8.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 2),1,80.0000,6.4000
 wave,2,gate pearl,8.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 2),1,20.0000,1.6000
+wave,2,repair trowel,3.0000,1,repair trowel,crystalsiege:repair_trowel,Repair Trowel (mends blocks mobs have damaged; 250 uses),1,100.0000,3.0000
 wave,3,food,100.0000,2,food,minecraft:bread,Bread,2-3,100.0000,100.0000
 wave,3,supplies,100.0000,2,metals,minecraft:iron_ingot,Iron Ingot,9-20,22.3490,39.7032
 wave,3,supplies,100.0000,2,metals,minecraft:coal,Coal,14-27,14.7680,27.3551
@@ -1182,6 +1184,7 @@ wave,3,blueprint,85.0000,1,blueprint,blueprint:big_wall:bricks,Blueprint: Bricks
 wave,3,blueprint,85.0000,1,blueprint,blueprint:big_wall:concrete,Blueprint: White Concrete Big Wall (B-tier),2,0.9000,0.7650
 wave,3,gate pearl,8.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 3),1,70.0000,5.6000
 wave,3,gate pearl,8.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 3),1,30.0000,2.4000
+wave,3,repair trowel,3.0000,1,repair trowel,crystalsiege:repair_trowel,Repair Trowel (mends blocks mobs have damaged; 250 uses),1,100.0000,3.0000
 wave,4,food,100.0000,2,food,minecraft:cooked_beef,Steak,1-2,100.0000,100.0000
 wave,4,golden apple,7.5000,1,food,minecraft:golden_apple,Golden Apple,1,100.0000,7.5000
 wave,4,supplies,100.0000,2,metals,minecraft:iron_ingot,Iron Ingot,9-20,22.4847,39.9138
@@ -1281,6 +1284,7 @@ wave,4,blueprint,85.0000,1,blueprint,blueprint:big_wall:concrete,Blueprint: Whit
 wave,4,blueprint,85.0000,1,blueprint,blueprint:big_wall:deepslate,Blueprint: Deepslate Big Wall (A-tier),2,0.7000,0.5950
 wave,4,gate pearl,8.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 4),1,70.0000,5.6000
 wave,4,gate pearl,8.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 4),1,30.0000,2.4000
+wave,4,repair trowel,3.0000,1,repair trowel,crystalsiege:repair_trowel,Repair Trowel (mends blocks mobs have damaged; 250 uses),1,100.0000,3.0000
 wave,5,food,100.0000,2,food,minecraft:cooked_beef,Steak,1-3,100.0000,100.0000
 wave,5,golden apple,15.0000,1,food,minecraft:golden_apple,Golden Apple,1,100.0000,15.0000
 wave,5,supplies,100.0000,2,metals,minecraft:iron_ingot,Iron Ingot,11-21,21.0119,37.6088
@@ -1403,6 +1407,7 @@ wave,5,blueprint,85.0000,1,blueprint,blueprint:big_wall:obsidian,Blueprint: Obsi
 wave,5,gate pearl,8.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 5),1,70.0000,5.6000
 wave,5,gate pearl,8.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 5),1,30.0000,2.4000
 wave,5,weapon,3.3000,1,weapon,weapon:revolver,Revolver (1× Revolver + 16× Casull Cartridge),1 kit,100.0000,3.3000
+wave,5,repair trowel,3.0000,1,repair trowel,crystalsiege:repair_trowel,Repair Trowel (mends blocks mobs have damaged; 250 uses),1,100.0000,3.0000
 wave,6,food,100.0000,2,food,minecraft:cooked_beef,Steak,1-3,100.0000,100.0000
 wave,6,golden apple,22.5000,1,food,minecraft:golden_apple,Golden Apple,1,100.0000,22.5000
 wave,6,supplies,100.0000,2,metals,minecraft:iron_ingot,Iron Ingot,11-23,22.7793,40.3696
@@ -1524,6 +1529,7 @@ wave,6,gate pearl,8.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 6),1,70.
 wave,6,gate pearl,8.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 6),1,30.0000,2.4000
 wave,6,weapon,3.3000,1,weapon,weapon:revolver,Revolver (1× Revolver + 16× Casull Cartridge),1 kit,60.0000,1.9800
 wave,6,weapon,3.3000,1,weapon,weapon:heavy_plated_shield,Heavy Plated Shield (1× Shield),1 kit,40.0000,1.3200
+wave,6,repair trowel,3.0000,1,repair trowel,crystalsiege:repair_trowel,Repair Trowel (mends blocks mobs have damaged; 250 uses),1,100.0000,3.0000
 wave,7,food,100.0000,2,food,minecraft:golden_carrot,Golden Carrot,1-3,100.0000,100.0000
 wave,7,golden apple,30.0000,1,food,minecraft:golden_apple,Golden Apple,1,100.0000,30.0000
 wave,7,enchanted golden apple,1.5000,1,food,minecraft:enchanted_golden_apple,Enchanted Golden Apple,1,100.0000,1.5000
@@ -1647,6 +1653,7 @@ wave,7,gate pearl,8.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 7),1,30.0000
 wave,7,weapon,3.3000,1,weapon,weapon:revolver,Revolver (1× Revolver + 16× Casull Cartridge),1 kit,40.0000,1.3200
 wave,7,weapon,3.3000,1,weapon,weapon:heavy_plated_shield,Heavy Plated Shield (1× Shield),1 kit,30.0000,0.9900
 wave,7,weapon,3.3000,1,weapon,weapon:chemical_thrower,"Chemical Thrower (1× Chemthrower, comes lit + 1× Barrel of Ethanol, full 12,000 mB)",1 kit,30.0000,0.9900
+wave,7,repair trowel,3.0000,1,repair trowel,crystalsiege:repair_trowel,Repair Trowel (mends blocks mobs have damaged; 250 uses),1,100.0000,3.0000
 wave,8,food,100.0000,2,food,minecraft:golden_carrot,Golden Carrot,2-3,100.0000,100.0000
 wave,8,golden apple,37.5000,1,food,minecraft:golden_apple,Golden Apple,1,100.0000,37.5000
 wave,8,enchanted golden apple,3.0000,1,food,minecraft:enchanted_golden_apple,Enchanted Golden Apple,1,100.0000,3.0000
@@ -1771,6 +1778,7 @@ wave,8,weapon,3.3000,1,weapon,weapon:revolver,Revolver (1× Revolver + 16× Casu
 wave,8,weapon,3.3000,1,weapon,weapon:heavy_plated_shield,Heavy Plated Shield (1× Shield),1 kit,25.0000,0.8250
 wave,8,weapon,3.3000,1,weapon,weapon:chemical_thrower,"Chemical Thrower (1× Chemthrower, comes lit + 1× Barrel of Ethanol, full 12,000 mB)",1 kit,25.0000,0.8250
 wave,8,weapon,3.3000,1,weapon,weapon:railgun,Railgun (1× Railgun + 10× Stick Iron + 1× Charging Station + 1× Generator),1 kit,20.0000,0.6600
+wave,8,repair trowel,3.0000,1,repair trowel,crystalsiege:repair_trowel,Repair Trowel (mends blocks mobs have damaged; 250 uses),1,100.0000,3.0000
 wave,9,food,100.0000,2,food,minecraft:golden_carrot,Golden Carrot,2-3,100.0000,100.0000
 wave,9,golden apple,45.0000,1,food,minecraft:golden_apple,Golden Apple,1,100.0000,45.0000
 wave,9,enchanted golden apple,4.5000,1,food,minecraft:enchanted_golden_apple,Enchanted Golden Apple,1,100.0000,4.5000
@@ -1890,6 +1898,7 @@ wave,9,weapon,3.3000,1,weapon,weapon:revolver,Revolver (1× Revolver + 16× Casu
 wave,9,weapon,3.3000,1,weapon,weapon:heavy_plated_shield,Heavy Plated Shield (1× Shield),1 kit,25.0000,0.8250
 wave,9,weapon,3.3000,1,weapon,weapon:chemical_thrower,"Chemical Thrower (1× Chemthrower, comes lit + 1× Barrel of Ethanol, full 12,000 mB)",1 kit,25.0000,0.8250
 wave,9,weapon,3.3000,1,weapon,weapon:railgun,Railgun (1× Railgun + 10× Stick Iron + 1× Charging Station + 1× Generator),1 kit,20.0000,0.6600
+wave,9,repair trowel,3.0000,1,repair trowel,crystalsiege:repair_trowel,Repair Trowel (mends blocks mobs have damaged; 250 uses),1,100.0000,3.0000
 wave,10,food,100.0000,2,food,minecraft:golden_carrot,Golden Carrot,2-3,100.0000,100.0000
 wave,10,golden apple,52.5000,1,food,minecraft:golden_apple,Golden Apple,1,100.0000,52.5000
 wave,10,enchanted golden apple,6.0000,1,food,minecraft:enchanted_golden_apple,Enchanted Golden Apple,1,100.0000,6.0000
@@ -1998,6 +2007,7 @@ wave,10,weapon,3.3000,1,weapon,weapon:revolver,Revolver (1× Revolver + 16× Cas
 wave,10,weapon,3.3000,1,weapon,weapon:heavy_plated_shield,Heavy Plated Shield (1× Shield),1 kit,25.0000,0.8250
 wave,10,weapon,3.3000,1,weapon,weapon:chemical_thrower,"Chemical Thrower (1× Chemthrower, comes lit + 1× Barrel of Ethanol, full 12,000 mB)",1 kit,25.0000,0.8250
 wave,10,weapon,3.3000,1,weapon,weapon:railgun,Railgun (1× Railgun + 10× Stick Iron + 1× Charging Station + 1× Generator),1 kit,20.0000,0.6600
+wave,10,repair trowel,3.0000,1,repair trowel,crystalsiege:repair_trowel,Repair Trowel (mends blocks mobs have damaged; 250 uses),1,100.0000,3.0000
 elite,1,food,100.0000,2,food,minecraft:bread,Bread,2-3,100.0000,100.0000
 elite,1,supplies,100.0000,3,metals,minecraft:iron_ingot,Iron Ingot,12-22,27.5000,61.8922
 elite,1,supplies,100.0000,3,metals,minecraft:coal,Coal,16-32,20.0000,48.8000
@@ -2037,6 +2047,7 @@ elite,1,blueprint,25.0000,1,blueprint,blueprint:tower:oak,Blueprint: Oak Tower (
 elite,1,blueprint,25.0000,1,blueprint,blueprint:tower:cobblestone,Blueprint: Cobblestone Tower (D-tier),1,5.0000,1.2500
 elite,1,blueprint,25.0000,1,blueprint,blueprint:big_wall:oak,Blueprint: Oak Big Wall (E-tier),1,5.0000,1.2500
 elite,1,blueprint,25.0000,1,blueprint,blueprint:big_wall:cobblestone,Blueprint: Cobblestone Big Wall (D-tier),1,3.5000,0.8750
+elite,1,repair trowel,6.0000,1,repair trowel,crystalsiege:repair_trowel,Repair Trowel (mends blocks mobs have damaged; 250 uses),1,100.0000,6.0000
 elite,2,food,100.0000,2,food,minecraft:bread,Bread,2-3,100.0000,100.0000
 elite,2,supplies,100.0000,3,metals,minecraft:iron_ingot,Iron Ingot,12-25,23.9692,56.0490
 elite,2,supplies,100.0000,3,metals,minecraft:coal,Coal,16-35,15.0051,38.5986
@@ -2101,6 +2112,7 @@ elite,2,blueprint,25.0000,1,blueprint,blueprint:big_wall:cobblestone,Blueprint: 
 elite,2,blueprint,25.0000,1,blueprint,blueprint:big_wall:bricks,Blueprint: Bricks Big Wall (C-tier),1,1.4000,0.3500
 elite,2,gate pearl,15.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 2),1,70.0000,10.5000
 elite,2,gate pearl,15.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 2),1,30.0000,4.5000
+elite,2,repair trowel,6.0000,1,repair trowel,crystalsiege:repair_trowel,Repair Trowel (mends blocks mobs have damaged; 250 uses),1,100.0000,6.0000
 elite,3,food,100.0000,2,food,minecraft:bread,Bread,2-3,100.0000,100.0000
 elite,3,supplies,100.0000,3,metals,minecraft:iron_ingot,Iron Ingot,12-27,21.9979,52.5410
 elite,3,supplies,100.0000,3,metals,minecraft:coal,Coal,19-37,14.5361,37.5765
@@ -2182,6 +2194,7 @@ elite,3,blueprint,25.0000,1,blueprint,blueprint:big_wall:bricks,Blueprint: Brick
 elite,3,blueprint,25.0000,1,blueprint,blueprint:big_wall:concrete,Blueprint: White Concrete Big Wall (B-tier),1,0.9000,0.2250
 elite,3,gate pearl,15.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 3),1,70.0000,10.5000
 elite,3,gate pearl,15.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 3),1,30.0000,4.5000
+elite,3,repair trowel,6.0000,1,repair trowel,crystalsiege:repair_trowel,Repair Trowel (mends blocks mobs have damaged; 250 uses),1,100.0000,6.0000
 elite,4,food,100.0000,2,food,minecraft:cooked_beef,Steak,1-2,100.0000,100.0000
 elite,4,golden apple,10.0000,2,food,minecraft:golden_apple,Golden Apple,1,100.0000,19.0000
 elite,4,supplies,100.0000,3,metals,minecraft:iron_ingot,Iron Ingot,12-27,22.0694,52.6714
@@ -2278,6 +2291,7 @@ elite,4,blueprint,25.0000,1,blueprint,blueprint:big_wall:concrete,Blueprint: Whi
 elite,4,blueprint,25.0000,1,blueprint,blueprint:big_wall:deepslate,Blueprint: Deepslate Big Wall (A-tier),1,0.7000,0.1750
 elite,4,gate pearl,15.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 4),1,70.0000,10.5000
 elite,4,gate pearl,15.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 4),1,30.0000,4.5000
+elite,4,repair trowel,6.0000,1,repair trowel,crystalsiege:repair_trowel,Repair Trowel (mends blocks mobs have damaged; 250 uses),1,100.0000,6.0000
 elite,5,food,100.0000,2,food,minecraft:cooked_beef,Steak,1-3,100.0000,100.0000
 elite,5,golden apple,20.0000,2,food,minecraft:golden_apple,Golden Apple,1,100.0000,36.0000
 elite,5,supplies,100.0000,3,metals,minecraft:iron_ingot,Iron Ingot,15-29,20.6238,49.9884
@@ -2396,6 +2410,7 @@ elite,5,blueprint,25.0000,1,blueprint,blueprint:big_wall:obsidian,Blueprint: Obs
 elite,5,gate pearl,15.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 5),1,70.0000,10.5000
 elite,5,gate pearl,15.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 5),1,30.0000,4.5000
 elite,5,weapon,8.0000,1,weapon,weapon:revolver,Revolver (1× Revolver + 16× Casull Cartridge),1 kit,100.0000,8.0000
+elite,5,repair trowel,6.0000,1,repair trowel,crystalsiege:repair_trowel,Repair Trowel (mends blocks mobs have damaged; 250 uses),1,100.0000,6.0000
 elite,6,food,100.0000,2,food,minecraft:cooked_beef,Steak,1-3,100.0000,100.0000
 elite,6,golden apple,30.0000,2,food,minecraft:golden_apple,Golden Apple,1,100.0000,51.0000
 elite,6,supplies,100.0000,3,metals,minecraft:iron_ingot,Iron Ingot,15-31,22.3585,53.1961
@@ -2513,6 +2528,7 @@ elite,6,gate pearl,15.0000,1,gate pearl,gate:small,Small Gate Pearl (Tier 6),1,7
 elite,6,gate pearl,15.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 6),1,30.0000,4.5000
 elite,6,weapon,8.0000,1,weapon,weapon:revolver,Revolver (1× Revolver + 16× Casull Cartridge),1 kit,60.0000,4.8000
 elite,6,weapon,8.0000,1,weapon,weapon:heavy_plated_shield,Heavy Plated Shield (1× Shield),1 kit,40.0000,3.2000
+elite,6,repair trowel,6.0000,1,repair trowel,crystalsiege:repair_trowel,Repair Trowel (mends blocks mobs have damaged; 250 uses),1,100.0000,6.0000
 elite,7,food,100.0000,2,food,minecraft:golden_carrot,Golden Carrot,1-3,100.0000,100.0000
 elite,7,golden apple,40.0000,2,food,minecraft:golden_apple,Golden Apple,1,100.0000,64.0000
 elite,7,enchanted golden apple,2.0000,1,food,minecraft:enchanted_golden_apple,Enchanted Golden Apple,1,100.0000,2.0000
@@ -2633,6 +2649,7 @@ elite,7,gate pearl,15.0000,1,gate pearl,gate:big,Big Gate Pearl (Tier 7),1,30.00
 elite,7,weapon,8.0000,1,weapon,weapon:revolver,Revolver (1× Revolver + 16× Casull Cartridge),1 kit,40.0000,3.2000
 elite,7,weapon,8.0000,1,weapon,weapon:heavy_plated_shield,Heavy Plated Shield (1× Shield),1 kit,30.0000,2.4000
 elite,7,weapon,8.0000,1,weapon,weapon:chemical_thrower,"Chemical Thrower (1× Chemthrower, comes lit + 1× Barrel of Ethanol, full 12,000 mB)",1 kit,30.0000,2.4000
+elite,7,repair trowel,6.0000,1,repair trowel,crystalsiege:repair_trowel,Repair Trowel (mends blocks mobs have damaged; 250 uses),1,100.0000,6.0000
 elite,8,food,100.0000,2,food,minecraft:golden_carrot,Golden Carrot,2-3,100.0000,100.0000
 elite,8,golden apple,50.0000,2,food,minecraft:golden_apple,Golden Apple,1,100.0000,75.0000
 elite,8,enchanted golden apple,4.0000,1,food,minecraft:enchanted_golden_apple,Enchanted Golden Apple,1,100.0000,4.0000
@@ -2754,6 +2771,7 @@ elite,8,weapon,8.0000,1,weapon,weapon:revolver,Revolver (1× Revolver + 16× Cas
 elite,8,weapon,8.0000,1,weapon,weapon:heavy_plated_shield,Heavy Plated Shield (1× Shield),1 kit,25.0000,2.0000
 elite,8,weapon,8.0000,1,weapon,weapon:chemical_thrower,"Chemical Thrower (1× Chemthrower, comes lit + 1× Barrel of Ethanol, full 12,000 mB)",1 kit,25.0000,2.0000
 elite,8,weapon,8.0000,1,weapon,weapon:railgun,Railgun (1× Railgun + 10× Stick Iron + 1× Charging Station + 1× Generator),1 kit,20.0000,1.6000
+elite,8,repair trowel,6.0000,1,repair trowel,crystalsiege:repair_trowel,Repair Trowel (mends blocks mobs have damaged; 250 uses),1,100.0000,6.0000
 elite,9,food,100.0000,2,food,minecraft:golden_carrot,Golden Carrot,2-3,100.0000,100.0000
 elite,9,golden apple,60.0000,2,food,minecraft:golden_apple,Golden Apple,1,100.0000,84.0000
 elite,9,enchanted golden apple,6.0000,1,food,minecraft:enchanted_golden_apple,Enchanted Golden Apple,1,100.0000,6.0000
@@ -2870,6 +2888,7 @@ elite,9,weapon,8.0000,1,weapon,weapon:revolver,Revolver (1× Revolver + 16× Cas
 elite,9,weapon,8.0000,1,weapon,weapon:heavy_plated_shield,Heavy Plated Shield (1× Shield),1 kit,25.0000,2.0000
 elite,9,weapon,8.0000,1,weapon,weapon:chemical_thrower,"Chemical Thrower (1× Chemthrower, comes lit + 1× Barrel of Ethanol, full 12,000 mB)",1 kit,25.0000,2.0000
 elite,9,weapon,8.0000,1,weapon,weapon:railgun,Railgun (1× Railgun + 10× Stick Iron + 1× Charging Station + 1× Generator),1 kit,20.0000,1.6000
+elite,9,repair trowel,6.0000,1,repair trowel,crystalsiege:repair_trowel,Repair Trowel (mends blocks mobs have damaged; 250 uses),1,100.0000,6.0000
 elite,10,food,100.0000,2,food,minecraft:golden_carrot,Golden Carrot,2-3,100.0000,100.0000
 elite,10,golden apple,70.0000,2,food,minecraft:golden_apple,Golden Apple,1,100.0000,91.0000
 elite,10,enchanted golden apple,8.0000,1,food,minecraft:enchanted_golden_apple,Enchanted Golden Apple,1,100.0000,8.0000
@@ -2978,6 +2997,7 @@ elite,10,weapon,8.0000,1,weapon,weapon:revolver,Revolver (1× Revolver + 16× Ca
 elite,10,weapon,8.0000,1,weapon,weapon:heavy_plated_shield,Heavy Plated Shield (1× Shield),1 kit,25.0000,2.0000
 elite,10,weapon,8.0000,1,weapon,weapon:chemical_thrower,"Chemical Thrower (1× Chemthrower, comes lit + 1× Barrel of Ethanol, full 12,000 mB)",1 kit,25.0000,2.0000
 elite,10,weapon,8.0000,1,weapon,weapon:railgun,Railgun (1× Railgun + 10× Stick Iron + 1× Charging Station + 1× Generator),1 kit,20.0000,1.6000
+elite,10,repair trowel,6.0000,1,repair trowel,crystalsiege:repair_trowel,Repair Trowel (mends blocks mobs have damaged; 250 uses),1,100.0000,6.0000
 boss,1,food,100.0000,3,food,minecraft:bread,Bread,2-3,100.0000,100.0000
 boss,1,supplies,100.0000,5,metals,minecraft:iron_ingot,Iron Ingot,14-27,27.5000,79.9696
 boss,1,supplies,100.0000,5,metals,minecraft:coal,Coal,19-39,20.0000,67.2320

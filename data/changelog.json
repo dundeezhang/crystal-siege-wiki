@@ -2,6 +2,67 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.19.4",
+      "title": "Server build 0.19.4",
+      "date": "2026-12-23",
+      "summary": [
+        "**Live since December 23, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
+        "**A Repair Trowel to mend cracked walls.** Everyone gets one (players in the running game at their next login). Hold right-click on a block of your wall that mobs have damaged and it gets a little health back with each use. It slows a crowd down, but it won't hold a wall on its own."
+      ],
+      "sections": [
+        {
+          "title": "The Repair Trowel",
+          "notes": [
+            "On [Repair Trowel](defenses.md#repair-trowel) and [Block health](defenses.md#block-health)."
+          ],
+          "items": [
+            "**What it is:** an iron shovel with a gold **Repair Trowel** name and three lines of help in its tooltip. It has **250 uses**. A plain iron shovel doesn't repair anything.",
+            {
+              "text": "**How to use it:** right-click, or hold right-click, on a **block you built that mobs have damaged** (one with cracks):",
+              "items": [
+                "each use gives back **2.5% of the block's full health** (cobblestone, 90 health: +2.25), never past whole. When it's whole the cracks go;",
+                "**one use every half second** per player (holding right-click gives one about every 0.6 seconds); the trowel's hotbar icon shows the wait;",
+                "above your hotbar the block's new health shows in **green**, e.g. **Cobblestone 58/90 +2.3**, and **(repaired)** when it's whole, with the block's place sound and a few green sparkles;",
+                "each repair costs one use, and the last one breaks it like any worn-out tool."
+              ]
+            },
+            "**It does nothing, and costs no use,** on a block that isn't damaged and on the world's own (natural) blocks. It doesn't turn grass into a path; chests, doors and the like still open as normal.",
+            "**It isn't a weapon or a digging tool:** it digs like your bare hand (no use spent) and hits like a fist, and hitting a mob with it costs 2 uses, like any tool.",
+            "**A repair doesn't count as a hit:** a block still heals completely 15 seconds after the last **mob** hit, as before. Mobs pick the weakest spot of a wall as before, so a crowd may move to another block once you've repaired theirs."
+          ]
+        },
+        {
+          "title": "Where you get one",
+          "items": [
+            "**At the start:** everyone gets one at `/start game`, and anyone joining a started game for the first time, next to their Turret Bench. **In the game already running on the server, every player gets one at their next login.**",
+            "**From traders:** every trader sells one for **4 Team Emeralds**, in the slot before the Turret Bench, never sold out. Crystal Keepers don't sell it.",
+            "**From bags:** **3% of Wave Bags** and **6% of Elite Bags**, at every tier, at most one a bag. Goon and Boss Bags don't give it. With 11 Wave Bags a level, you'll find one about every 3 levels. The [loot sheet](loot-bags.md#whats-inside) has the new rows."
+          ]
+        },
+        {
+          "title": "How much it helps",
+          "items": [
+            "From our simulations, not real games. **One player repairing gives back about as much as 3 zombies take off a cobblestone wall** (4.5 health a second).",
+            "**Against a crowd of 4 on one hole, a repairer buys time but doesn't stop it:** a cobblestone hole falls to 4 zombies after about 2 minutes instead of 30 seconds, and to 4 husks after about 24 seconds instead of 15. Stone bricks (45 health, half of cobblestone) last 24 seconds instead of 15 against 4 zombies.",
+            "**Better blocks repair faster** (the repair is a share of the block's health), so one repairer keeps a bricks or white concrete hole closed against 4 zombies; then the 250 uses are what runs out.",
+            "**Don't stop shooting to repair.** On a level 25 night with 4 players behind cobblestone, the crystal took no damage with all four fighting, and nearly 3 times its health over the night with one of them repairing instead. A **spare** player repairing helped: a stone brick wall that opened 6 times with nobody repairing didn't open at all, though it used more than one trowel's 250 uses in the night."
+          ]
+        },
+        {
+          "title": "For operators",
+          "items": [
+            "**New:** `/cs trowel give [players]` gives a Repair Trowel; `/cs trowel damage <x y z> <health>` puts mob damage on a built block, for tests."
+          ]
+        },
+        {
+          "title": "Not changed",
+          "items": [
+            "How mobs hit walls, block health and healing, the moons, levels, bags (apart from the trowel) and everything else play as in 0.19.3."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.19.3",
       "title": "Server build 0.19.3",
       "date": "2026-12-23",

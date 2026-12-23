@@ -42,18 +42,18 @@ Other blocks:
 
 **Builders cover your hazards:** Lumberjacks (with oak planks since 0.12.4), plunderers and engineers (with cobblestone) cover lava, fire, lit campfires and 3+ block drops on their path while their 32 blocks (64 for an Elite) last, so a lava moat or pit only stops a builder that has used up its blocks. Since 0.13.2 one that stops at a moat's edge covers the next block toward the crystal and steps onto it, one block at a time. In tests, Lumberjacks, plunderers and engineers crossed a 4-wide lava moat and a 4-wide, 3-deep pit. **Since 0.16.5 an engineer that already has a clear shot at the crystal within 12 blocks stops and shoots instead** (see [Engineers](mobs.md#engineers)), so a moat close to the crystal doesn't keep it out of range: walls that block its shot from outside do.
 
-**Repairs:** Fill Balls patch holes, tunnels and craters during the day, and Blueprints drop a finished wall or tower in one click (see [Loot bags](loot-bags.md#building-items)).
+**Repairs:** Fill Balls patch holes, tunnels and craters during the day, and Blueprints drop a finished wall or tower in one click (see [Loot bags](loot-bags.md#building-items)). Since 0.19.4 a [Repair Trowel](#repair-trowel) mends blocks mobs have cracked, during the fight.
 
 ### Block health
 
 **Since 0.17.7 melee mobs break walls by hitting them.** When a wall holds up a zombie, spider, vindicator or other melee mob for 1.5 seconds, it starts hitting the wall, and every built block has **health**: 30 for each point of siege hardness (the table above). Which mobs do it, and how they choose a block, is on [Mobs hitting walls](mobs.md#mobs-hitting-walls).
 
-- **Wall blocks:** dirt 15, oak 60, cobblestone 90, bricks 135, white concrete 210, deepslate 330. Obsidian (1,500) only Elites can hit down. Stairs, slabs and walls count as their material.
+- **Wall blocks:** dirt 15, oak 60, cobblestone 90, bricks 135, white concrete 210, deepslate 330. Obsidian (1,500) only Elites can hit down. Stairs, slabs and walls count as their material. **Stone bricks** go by their normal hardness, like the other blocks below: 45, half of cobblestone.
 - **Weak blocks have 15**, whatever they're made of: glass and panes, fences and fence gates, wooden doors and trapdoors, wool, carpets, leaves, ladders and scaffolding. **Iron doors, iron trapdoors and iron bars have 90.**
 - **Other blocks** (machines, turrets, mod blocks): 30 for each point of their normal hardness, at most 1,500.
 - **Never:** bedrock and other unbreakable blocks, anything in the 5×5×3 space around the crystal, and natural blocks (see [Natural and built blocks](#natural-and-built-blocks)).
 - **A hit** does half the mob's attack damage, once a second. Elites hit twice as hard, and a mob's weapon and Strength count; the difficulty doesn't. A plain zombie (3 damage) does 1.5 a hit, so 60 hits, a minute, for one cobblestone block.
-- **Healing:** a block nobody has hit for **15 seconds** is whole again. A block that's broken, replaced or pushed starts fresh, every damaged block heals at dawn and at the end of a campaign wave, and a server restart heals every wall.
+- **Healing:** a block nobody has hit for **15 seconds** is whole again. A block that's broken, replaced or pushed starts fresh, every damaged block heals at dawn and at the end of a campaign wave, and a server restart heals every wall. Since 0.19.4 you can also mend a damaged block during the fight with a [Repair Trowel](#repair-trowel).
 - **You can see it:** a damaged block shows growing mining cracks to everyone within 32 blocks, and looking at it from within 6 blocks shows its health above your hotbar ("Cobblestone 61/90"). Each hit plays the block's hit sound (wood bangs, iron clangs).
 - **A block hit to pieces doesn't drop**, like one a miner digs out. **Defense blocks do:** turrets, cannons, spikes, dispensers, cactus, big dripleaf and the other blocks kits place drop with whatever was inside (a turret's ammo, a dispenser's arrows), as after a blast.
 
@@ -69,7 +69,29 @@ How long a wall lasts (one zombie on one block; four zombies on a 1×2 hole; fou
 | Deepslate (A) | 330 | 220 s | 110 s | 55 s |
 | Obsidian (S) | 1,500 | Elites only | Elites only | Elites only (4 Elite husks: about 125 s) |
 
-**What it means for your base:** a crowd gathers on the weakest, most damaged spot of a wall, so a wall is as strong as its weakest stretch. Kill the crowd at the wall or patch the damaged spot: a block heals 15 seconds after the last hit. In our night simulations with 4 players (no traps, turrets or repairs), a cobblestone wall first opened after about 3.5 minutes on table night 1-05 (level 15), about a minute on 5-10 (level 37) and about 3 minutes on 10-10 (level 50's last); bricks opened only on 5-10 (after 80 s); white concrete and deepslate held on those nights. In campaign wave 10 every material except deepslate opened within about a minute. Miners, tunnelers, Wall Wreckers and bombers are still faster through a wall than a crowd.
+**What it means for your base:** a crowd gathers on the weakest, most damaged spot of a wall, so a wall is as strong as its weakest stretch. Kill the crowd at the wall or patch the damaged spot: a block heals 15 seconds after the last hit, and a [Repair Trowel](#repair-trowel) slows a crowd down. In our night simulations with 4 players (no traps, turrets or repairs), a cobblestone wall first opened after about 3.5 minutes on table night 1-05 (level 15), about a minute on 5-10 (level 37) and about 3 minutes on 10-10 (level 50's last); bricks opened only on 5-10 (after 80 s); white concrete and deepslate held on those nights. In campaign wave 10 every material except deepslate opened within about a minute. Miners, tunnelers, Wall Wreckers and bombers are still faster through a wall than a crowd.
+
+### Repair Trowel
+
+**Since 0.19.4 everyone has a Repair Trowel** to mend wall blocks mobs have cracked, during the fight.
+
+- **What it is:** an iron shovel with a gold **Repair Trowel** name and three lines of help in its tooltip, with **250 uses**. A plain iron shovel doesn't repair.
+- **Getting one:** everyone gets one at `/start game`, or the first time they join a game that has already started (players already in the running game when 0.19.4 came got one at their next login). Every trader sells another for **4 Team Emeralds** (the slot before the [Turret Bench](#turret-bench); it never sells out; Crystal Keepers don't sell it), and **3% of Wave Bags** and **6% of Elite Bags** hold one, at every tier.
+- **Using it:** right-click, or hold right-click, on a **block you built that mobs have damaged** (one with cracks). Each use gives back **2.5% of the block's full health** (cobblestone: +2.25 of 90; deepslate: +8.25 of 330), never past whole, and once it's whole its cracks go. **One use every half second** per player; holding right-click gives one about every 0.6 seconds. The trowel's hotbar icon shows the wait.
+- **You see it:** above your hotbar the block's new health shows in **green** ("Cobblestone 58/90 +2.3", and "(repaired)" when it's whole), with the block's place sound and a few green sparkles.
+- **Uses:** each repair costs one, and the last one breaks the trowel like any worn-out tool. **It does nothing and costs nothing** on a block that isn't damaged or on the world's own (natural) blocks. It digs like your bare hand (no use spent) and hits like a fist; hitting a mob with it costs 2 uses, like any tool. It doesn't make paths on grass.
+- **A repair isn't a hit:** the block still heals completely 15 seconds after the last **mob** hit. Mobs pick a wall's weakest spot as before, so a crowd may move to another block once you've repaired theirs.
+
+**How much it helps** (from our simulations, not real games): one player repairing gives back 4.5 health a second on cobblestone, about what **3 zombies** take off it. So a repairer slows a crowd down but doesn't stop it on cobblestone or stone bricks. On better blocks the repair is bigger (it's a share of the block's health), and one repairer keeps a bricks or white concrete hole closed against 4 zombies, until the trowel's uses run out. One crowd of 4 on a 1×2 hole, one player repairing it full time:
+
+| Wall | Repair a second | 4 zombies | 4 husks | 4 wither skeletons | 4 Elite husks |
+|---|---|---|---|---|---|
+| Stone bricks (45) | 2.25 | 24 s (15 s without) | 9 s (8 s) | 7 s (6 s) | 4 s (4 s) |
+| Cobblestone (90) | 4.5 | 120 s (30 s) | 24 s (15 s) | 16 s (11 s) | 9 s (8 s) |
+| Bricks (135) | 6.75 | holds (45 s) | 51 s (23 s) | 29 s (17 s) | 16 s (11 s) |
+| White concrete (210) | 10.5 | holds (70 s) | 280 s (35 s) | 76 s (26 s) | 31 s (18 s) |
+
+**Don't stop shooting to repair.** On a simulated level 25 night with 4 players behind cobblestone, the crystal took no damage with all four fighting, and nearly 3 times its health over the night with one of them repairing instead: a player who repairs isn't shooting, and the missing shooter cost far more than the wall gained. A **spare** player repairing did help: a stone brick wall that opened 6 times that night with nobody repairing didn't open at all, though it took more than one trowel's 250 uses.
 
 ### Natural and built blocks
 

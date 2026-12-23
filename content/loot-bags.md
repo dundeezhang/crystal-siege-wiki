@@ -21,7 +21,7 @@ Every bag has a **tier**, the number of the **campaign wave you're heading for**
 
 ## What's inside
 
-**Download every drop:** the loot sheet lists every item each bag kind can give at every tier, with its chance per roll and per bag opened: [CSV](/downloads/crystalsiege-loot-0.14.0.csv) (opens in any spreadsheet app). **The bags roll straight from it**, so its numbers are the game's. It's the 0.13.1 plan with every loot change since: server build 0.15.1's (experience at Tiers 1–2, the trident in gear from Tier 5, the letter tiers in block, Blueprint and Fill Ball names), 0.16.9's smaller food, iron and arrow amounts, 0.17.4's earlier turrets, 0.17.8's fewer, bigger stacks and 0.19.0's Turret Parts in place of turret kits (updated December 23, 2026). The older sheets are still there for comparison: the [0.13.1 plan CSV](/downloads/crystalsiege-loot-0.13.1-plan.csv) (right from 0.13.0 to 0.15.0), [0.12.2 CSV](/downloads/crystalsiege-loot-0.12.2.csv) (right from 0.12.2 to 0.12.5, apart from 0.12.5's deepslate, sand, cactus and barrel changes) and the [0.11.0 spreadsheet (.xlsx)](/downloads/crystalsiege-loot-0.11.0.xlsx) and [CSV](/downloads/crystalsiege-loot-0.11.0.csv).
+**Download every drop:** the loot sheet lists every item each bag kind can give at every tier, with its chance per roll and per bag opened: [CSV](/downloads/crystalsiege-loot-0.14.0.csv) (opens in any spreadsheet app). **The bags roll straight from it**, so its numbers are the game's. It's the 0.13.1 plan with every loot change since: server build 0.15.1's (experience at Tiers 1–2, the trident in gear from Tier 5, the letter tiers in block, Blueprint and Fill Ball names), 0.16.9's smaller food, iron and arrow amounts, 0.17.4's earlier turrets, 0.17.8's fewer, bigger stacks, 0.19.0's Turret Parts in place of turret kits and 0.19.4's Repair Trowel (updated December 23, 2026). The older sheets are still there for comparison: the [0.13.1 plan CSV](/downloads/crystalsiege-loot-0.13.1-plan.csv) (right from 0.13.0 to 0.15.0), [0.12.2 CSV](/downloads/crystalsiege-loot-0.12.2.csv) (right from 0.12.2 to 0.12.5, apart from 0.12.5's deepslate, sand, cactus and barrel changes) and the [0.11.0 spreadsheet (.xlsx)](/downloads/crystalsiege-loot-0.11.0.xlsx) and [CSV](/downloads/crystalsiege-loot-0.11.0.csv).
 
 | | Goon | Wave | Elite | Boss |
 |---|---|---|---|---|
@@ -35,6 +35,7 @@ Every bag has a **tier**, the number of the **campaign wave you're heading for**
 | Gear (vanilla weapons and armour; see [Gear](#gear-in-bags)) | 10%: 1 standard piece | 50%: 1 standard piece | 1 standard piece, 50% a premium piece | 1 premium piece and 1 Legendary or Mythic |
 | Weapon kit (from Tier 5) | 0.8% | 3.3% | 8% | 16% |
 | **Turret Parts** (since 0.19.0; was a turret kit) | 10%: 8 | 25%: 8 | 50%: 12 | 90%: 16 |
+| **[Repair Trowel](defenses.md#repair-trowel)** (since 0.19.4, every tier) | none | 3% | 6% | none |
 | **Enchanting** (from Tier 3) | 10%, 2 rolls | 30%, 3 rolls | 50%, 4 rolls | 5 rolls |
 | **Each workstation** (from its tier, below) | 5% | 10% | 20% | 50% |
 | **Sigil** (from Tier 2) | 3% | 10% | 20% | 50% |
@@ -231,6 +232,7 @@ So most of your Rare and better gear comes from Elite and Boss Bags: every won c
 - **Trade 1** is always a building block (from the blocks part of the bags) and **trade 2** always ammo, both of the trader's tier.
 - **The other 2 to 6** are different goods that loot bags of that tier can give: metals, traps, mob drops, enchanting (including the new shelves), **workstations** (the enchanting table of the Raven too), **sigils**, Blueprints, golden and enchanted golden apples, Gate Pearls, travel items and weapon kits. Each is picked about as often as bags of that tier gave it before 0.17.8, so metals and traps are common and weapons rare.
 - **A Turret Bench** (since 0.19.0) in the last slot of every trader's shop: 10 Team Emeralds, never sold out (see [Turret Bench](defenses.md#turret-bench)).
+- **A Repair Trowel** (since 0.19.4) in the slot before it: 4 Team Emeralds, never sold out (see [Repair Trowel](defenses.md#repair-trowel)). Crystal Keepers don't sell it.
 - **Never sold:** turret kits and Turret Parts (since 0.19.0; a turret kit offer a trader had before is gone from its shop, and nobody is charged for it), gear and accessories, Trader and Keeper Eggs, gems, rarity materials, books, plain food, experience, Fill Balls and loot bags.
 - **Traders didn't change in 0.17.8:** the same goods, amounts, prices and stock as before bags got fewer, bigger stacks.
 - **One purchase** is what one roll in a Goon Bag gives (the middle of its range). Since 0.16.9 that means smaller arrow and iron offers at the same prices: at Tier 1, 6 arrows (was 9) and 9 iron ingots (was 12); 11 iron ingots at Tier 5 (was 15) and 13 at Tier 10 (was 19). Weapon kits come complete (the revolver with its ammo), and barrels come with their fluid.
@@ -240,7 +242,7 @@ So most of your Rare and better gear comes from Elite and Boss Bags: every won c
 
 | Example prices (Team Emeralds, before a trader's ±20%) | |
 |---|---|
-| Tier 1 | 48 cobblestone 3 (a Crossbow turret kit was 40 before 0.19.0; the Turret Bench is a fixed 10 at every trader) |
+| Tier 1 | 48 cobblestone 3 (a Crossbow turret kit was 40 before 0.19.0; the Turret Bench is a fixed 10 and the Repair Trowel a fixed 4 at every trader) |
 | Tier 5 | a sigil of socketing 14, a reforging table 16, a revolver 112 |
 | Tier 10 | 56 deepslate 5, the enchanting table of the Raven 23, a railgun 184, an enchanted golden apple 188 |
 
