@@ -25,3 +25,4 @@
 - Kill **Merchants** and **Jammers** fast: they drain emeralds or make your turrets cut out, and hide in the ring behind other lurkers.
 - Keep **Traders and Keepers** away from the walls, your traps and your explosives (they can be killed by players, traps and blasts too), and kill **Vexes** first: they fly through walls to reach them. Their eggs come with a bed: place it where you want them, since a trader stays within 4 blocks of its bed and sleeps through Chud Nights and campaign waves.
 - Patch holes during the day with **Fill Balls**, and use **Blueprints** for instant walls, floors, pillboxes and towers.
+- **Crowds hit walls down** (since 0.17.7): a zombie needs about a minute for one cobblestone block, four of them about 30 seconds for a hole. Better materials hold longer, a block heals 15 seconds after the last hit, and cracks show where a crowd is working (see [Block health](defenses.md#block-health)).

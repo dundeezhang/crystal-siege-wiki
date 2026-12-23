@@ -2,6 +2,93 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.17.7",
+      "title": "Server build 0.17.7",
+      "date": "2026-12-23",
+      "summary": [
+        "**Live since December 23, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
+        "**Every melee mob can now break your walls by hitting them.** Zombies, spiders, vindicators and the other melee mobs that a wall holds up start hitting it, and every built block has **health** by what it's made of: a zombie needs about a minute for one cobblestone block, a crowd of four about 30 seconds for a 1×2 hole. Better walls hold longer, a block nobody hits heals in 15 seconds, and you can watch the cracks grow. Turrets, cannons, spikes and dispensers that a crowd breaks drop with what was inside them, like after a creeper's blast."
+      ],
+      "sections": [
+        {
+          "title": "Who hits walls",
+          "notes": [
+            "On [Mobs hitting walls](mobs.md#mobs-hitting-walls)."
+          ],
+          "items": [
+            "**Melee siege mobs on foot**, Elites too: zombies, husks, spiders, cave spiders, maggots, koboletons, siamese, vindicators, wither skeletons, Door Knights, bulwarks, defusers, riggers, wolves, dread hounds, endermen, alchemists, and on a flood moon the drowned, lionfish, deeplings, anglers, deepling brutes and coral golems.",
+            "**Never:** ranged mobs (skeletons, strays, engineers, witches, provokers, medics, ropers, illusioners and the like), flyers, bombers (they have their blasts), builders (they build over walls), lurkers, bosses, and miners, tunnelers and Wall Wreckers, which keep their own, faster digging. A mob riding another doesn't hit: its mount does.",
+            "**When:** a mob starts hitting after a wall has held it up for **1.5 seconds**, when a built block stands between it and what it's after (the crystal, or the player it's hunting) and it's more than 3 blocks from it. A mob held up by other mobs, with the way ahead open, hits nothing.",
+            "**Where:** it looks at the blocks straight ahead and a little to either side and hits the **weakest spot**, the one with the least health left to clear for a hole it fits through (2 high, 3 for the biggest Elites). So a crowd gathers on your wall's weakest, most damaged spot.",
+            "**Only built blocks**, as since 0.17.5: never the world's own ground, never bedrock, nothing in the 5×5×3 space around the crystal, and obsidian only for Elites. A spot with any block the mob can't break is no way through, so it doesn't hit there at all.",
+            "**Wooden doors** still break the moment a door-sized melee mob walks into them, as since 0.12.4."
+          ]
+        },
+        {
+          "title": "Block health",
+          "notes": [
+            "On [Block health](defenses.md#block-health)."
+          ],
+          "items": [
+            "Every built block has **30 health per point of [siege hardness](defenses.md#siege-hardness)**, so the tiers keep their order: dirt 15, oak 60, cobblestone 90, bricks 135, white concrete 210, deepslate 330, obsidian 1,500 (Elites only).",
+            "**Weak blocks have 15**, whatever they're made of: glass and panes, fences and fence gates, wooden doors and trapdoors, wool, carpets, leaves, ladders and scaffolding. **Iron doors, iron trapdoors and iron bars have 90**, like cobblestone. Other blocks (machines, turrets, mod blocks) have 30 per point of their normal hardness, at most 1,500.",
+            "**A hit does half the mob's attack damage**, once a second. Elites hit twice as hard, and a mob's weapon and Strength count. Difficulty doesn't change it. A plain zombie (3 damage) takes 1.5 a hit: **60 hits, a minute, for one cobblestone block**.",
+            {
+              "text": "**How long it takes:** one zombie on one block; four zombies on a 1×2 hole; four husks or vindicators on a 1×2 hole.",
+              "items": [
+                "Dirt: 10 s; 3 s; 1 s.",
+                "Oak planks: 40 s; 20 s; 10 s.",
+                "Cobblestone: 60 s; 30 s; 15 s.",
+                "Bricks: 90 s; 45 s; 23 s.",
+                "White concrete: 140 s; 70 s; 35 s.",
+                "Deepslate: 220 s; 110 s; 55 s.",
+                "Obsidian: Elites only (four Elite husks: about 125 s)."
+              ]
+            },
+            "**Blocks heal:** a block nobody has hit for **15 seconds** is whole again. A block that's broken, replaced or pushed starts fresh, and every damaged block heals at dawn and at the end of a campaign wave. A server restart heals every wall.",
+            "**A broken block doesn't drop**, like a block a miner digs out, except defenses (below)."
+          ]
+        },
+        {
+          "title": "Seeing it",
+          "items": [
+            "**Cracks:** a damaged block shows the mining cracks, growing as it loses health, to every player within 32 blocks. Several mobs on one block show one crack. The crack goes when the block heals or breaks.",
+            "**Look at a damaged block** within 6 blocks and the bar above your hotbar shows its health, for example **\"Cobblestone 61/90\"**.",
+            "**Sounds:** each hit swings the mob's arm, plays the block's hit sound (a wooden block bangs like a zombie at a door, an iron one clangs) and throws a few crumbs."
+          ]
+        },
+        {
+          "title": "Defenses a crowd breaks",
+          "notes": [
+            "On [Explosions and defenses](defenses.md#explosions-and-defenses)."
+          ],
+          "items": [
+            "**Turrets, cannons, spikes, dispensers, cactus, big dripleaf and other defense blocks drop when mobs hit them to pieces**, with whatever was inside: the turret's ammo, the dispenser's arrows. That's the same as when a blast wrecks them. Plain wall blocks still break without dropping.",
+            "In our test a zombie broke a dispenser holding 5 arrows, and the dispenser and all 5 arrows lay on the ground where it stood."
+          ]
+        },
+        {
+          "title": "What it means",
+          "items": [
+            "**A wall no longer holds a crowd forever.** Before, melee mobs at a wall waited, walked round or waited for a wrecker, miner or creeper to open it. Now a crowd opens it too, and the bigger the crowd and the weaker the wall, the sooner.",
+            "**Better walls buy more time:** a wall of your level's material still buys real time, and a better one buys more. Patch damaged spots, or kill the crowd at the wall: a block heals 15 seconds after the last hit.",
+            "In our night simulations, with 4 players and the crowd hitting walls of one material (no traps, turrets or repairs, so on the pessimistic side): **cobblestone** first opened after about 3.5 minutes on level 1's N-05, about a minute on level 5's N-10 and about 3 minutes on level 10's N-10. **Bricks** never opened on level 1 or level 10 and opened after 80 s on level 5's N-10. **White concrete and deepslate** never opened on those nights. **Oak** opened first, after about 35 s on level 5's and level 10's N-10.",
+            "On level 5's N-10 with 4 players, the crystal took about 2.4 times the damage it took behind a cobblestone wall before this update, but about half of what it takes with no walls. Behind bricks it took about a quarter more than before, and behind concrete the same.",
+            "**Big late crowds open walls fast:** in campaign wave 10 every material except deepslate opened within about a minute (concrete after 52–55 s with 4 players, 78–104 s with 2). Waves 1–5 changed little behind cobblestone or better.",
+            "Miners, tunnelers, Wall Wreckers and bombers are unchanged, and still get through a wall faster than a crowd of goons.",
+            "In a test with 240 zombies hitting a wall, the block hits cost the server almost nothing.",
+            "These are simulations and tests on a server without players, not real games (see [Known limits](known-limits.md))."
+          ]
+        },
+        {
+          "title": "Not changed",
+          "items": [
+            "Siege hardness, dig and ram times, blast survival, which blocks count as built, every mob's health, damage and spawns, the waves, Chud Nights, the crystal and loot play exactly as in 0.17.6."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.17.6",
       "title": "Server build 0.17.6",
       "date": "2026-12-22",

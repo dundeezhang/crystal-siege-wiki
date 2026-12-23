@@ -2,7 +2,7 @@
 
 | Class | Goes for | Role | Elite ability |
 |---|---|---|---|
-| **Goon** | Crystal | Standard grunt | Summons up to 8 normal copies of itself around it, 5 s after it appears and then every 10 s. The copies have no armour and no weapon, and give no drops and no experience. Since 0.12.4 an Elite Skeleton's or Elite Stray's copies hold a plain bow and shoot (a stray's copies shoot Slowness arrows) |
+| **Goon** | Crystal | Standard grunt; since 0.17.7 melee goons hit walls that hold them up (see [Mobs hitting walls](#mobs-hitting-walls)) | Summons up to 8 normal copies of itself around it, 5 s after it appears and then every 10 s. The copies have no armour and no weapon, and give no drops and no experience. Since 0.12.4 an Elite Skeleton's or Elite Stray's copies hold a plain bow and shoot (a stray's copies shoot Slowness arrows) |
 | **Miner** | Crystal | Holds a pickaxe and digs through walls toward the crystal, about 1.5 s per point of **siege hardness** (cobblestone ≈ 4.5 s, bricks ≈ 7 s, white concrete ≈ 10.5 s, deepslate or deepslate bricks ≈ 16.5 s; see [Defenses](defenses.md#siege-hardness)); never obsidian. Since 0.17.5 only **built** blocks: it goes round or over natural ground (see [What mobs can break](#what-mobs-can-break)). **Tunnelers** go under walls instead | Digs twice as fast and **can dig obsidian** (diamond pickaxe) |
 | **Bomber** | Crystal | Explosions that break built blocks (since 0.17.5 never the natural ground, so no craters; see [What mobs can break](#what-mobs-can-break)): creepers blow up on the wall that blocks them, and since 0.14.0 they go for players by the aggro rules too (below), like every class; ghasts and demomen fire at the crystal even when a wall is in the way. Creeper blast 3, phantom creeper 5, demoman 2.6; damage to players grows with blast power. Since 0.12.3 a creeper **boxed in for 3 seconds** blows up where it is | Bigger blasts (creeper 5, phantom creeper 7, demoman 3.5) that **break obsidian** within 2 blocks (the elite phantom creeper within 3, and every tiered block in its blast) |
 | **Builder** | Crystal | Every builder bridges gaps and pillars up walls (32 blocks each: oak planks for the builder since 0.12.4, cobblestone for plunderers and engineers), covers lava, fire, lit campfires and drops of 3+ blocks on its path with them (one that stops at a moat's edge covers the next block toward the crystal and steps onto it, since 0.13.2), and each type has one extra trick (below). No builder places a block in the 2 blocks above a staircase step, so staircases stay walkable (since 0.13.2). Since 0.16.3 a plunderer pillars only after 15 s stuck with no staircase, and builders don't take random strolls off their stairs and ladders | Starts building almost as soon as it's stuck (normal builders wait 0.5 s), up to 64 blocks, and digs through any built non-obsidian block. Since 0.13.2 it checks for room over its (taller) head before it pillars, so it doesn't suffocate under an overhang |
@@ -20,7 +20,7 @@ Every siege mob shows only its class as its name when you look at it: "Goon", "E
 
 **No siege mob burns in daylight** (since 0.12.1; before, only gate mobs were sun-proof). Your fire, lava and campfires still work on them.
 
-**Smarter mobs:** siege mobs react almost instantly: no more standing still for seconds after hitting a wall or losing a target.
+**Smarter mobs:** siege mobs react almost instantly: no more standing still for seconds after hitting a wall or losing a target. Since 0.17.7 a melee mob that a wall holds up hits the wall down (see [Mobs hitting walls](#mobs-hitting-walls)).
 
 ## Intelligence
 
@@ -40,7 +40,7 @@ In a test with the crystal inside an obsidian ring with one weak spot on the far
 
 **Boxed-in creepers explode** (since 0.12.3): any creeper, of any intelligence and Elites included (unless it's after a player), that stays within 2 blocks of one spot for 3 seconds with a solid block beside it blows up there (jumping in place counts as staying). So a creeper penned in by your walls, or crowded at a gap, goes off at the wall instead of waiting.
 
-**Wooden doors don't stop melee mobs** (since 0.12.4): any melee siege mob small enough for a 1×2 doorway (zombies, husks, vindicators, piglins, cave spiders and the like) breaks a wooden door the moment it walks into it, and mobs walk at wooden doors as if they were open instead of going around. **Iron doors still hold.** Mobs too big for the doorway (spiders, wither skeletons, Wall Wreckers, most Elites), ranged mobs, flying mobs and lurkers don't break doors; Elite Brutes break doors anyway.
+**Wooden doors don't stop melee mobs** (since 0.12.4): any melee siege mob small enough for a 1×2 doorway (zombies, husks, vindicators, piglins, cave spiders and the like) breaks a wooden door the moment it walks into it, and mobs walk at wooden doors as if they were open instead of going around. **Iron doors still hold** against that (since 0.17.7 a crowd can hit one down like any other block: see [Mobs hitting walls](#mobs-hitting-walls)). Mobs too big for the doorway (spiders, wither skeletons, Wall Wreckers, most Elites), ranged mobs, flying mobs and lurkers don't break doors; Elite Brutes break doors anyway.
 
 **Planned digging:** normal and smart miners and wall wreckers pick the cheapest route to the crystal (by siege hardness) when they spawn and dig straight through without hesitating. They work the route out in small pieces over a few moments, so planning never slows the server. They only change plan if a player or villager distracts them, a block on their route changes (for example you swap in obsidian), or they're completely blocked. Tunnelers go under walls instead (see [Tunnelers](#tunnelers)).
 
@@ -58,6 +58,19 @@ In a test with the crystal inside an obsidian ring with one weak spot on the far
 - **Diggers, inquisitors and Wall Wreckers** plan their way round natural ground, or climb it, instead of digging through. Elite Brutes and Elite Builders don't break it either.
 - **Tunnelers are the exception:** they still dig their shaft, tunnel and climb through natural ground (see [Tunnelers](#tunnelers)).
 - **Blocks from before 0.17.5** go by what they are, and some by where they stand; an old dirt wall or cactus trap counts as natural (see [Natural and built blocks](defenses.md#natural-and-built-blocks)).
+
+### Mobs hitting walls
+
+**Since 0.17.7 every melee mob can break your walls by hitting them.** Before, a wall held a zombie until something else opened it; now a crowd held up at a wall hits it down. Each built block has **health** by its material (dirt 15, oak 60, cobblestone 90, bricks 135, white concrete 210, deepslate 330, obsidian 1,500; full list on [Block health](defenses.md#block-health)).
+
+- **Who:** melee siege mobs on foot, Elites too: zombies, husks, spiders, cave spiders, maggots, koboletons, siamese, vindicators, wither skeletons, Door Knights, bulwarks, defusers, riggers, wolves, dread hounds, endermen, alchemists, and the flood moon's drowned, lionfish, deeplings, anglers, deepling brutes and coral golems.
+- **Never:** ranged mobs (skeletons, strays, engineers, witches, provokers, medics, ropers, illusioners and the like), flyers, bombers (they have their blasts), builders (they build over walls), lurkers, bosses, harmless mobs, and miners, tunnelers and Wall Wreckers, which keep their own, faster digging. A mob riding another doesn't hit: its mount does.
+- **When:** after a wall has held it up for **1.5 seconds**, if a built block within reach stands between it and what it's after (the crystal, or the player it's hunting) and it's more than 3 blocks from that. Dumb mobs pressing straight at the crystal do it too. A mob held up by other mobs, with the way ahead open, hits nothing.
+- **Which block:** it looks straight ahead and a little to either side and picks the **weakest spot**: the one with the least health left to clear for a hole it fits through (2 high, 3 for the biggest Elites). So a crowd gathers on a wall's weakest, most damaged spot. A spot with a block it can't break (natural ground, bedrock, obsidian for a non-Elite) is no way through, and it doesn't hit there.
+- **How hard:** half the mob's attack damage, once a second. Elites hit twice as hard; weapons and Strength count. A plain zombie needs 60 hits, a minute, for one cobblestone block; four zombies open a 1×2 cobblestone hole in about 30 s, four husks or vindicators in about 15 s.
+- **Healing:** a block nobody hits for 15 seconds is whole again; dawn, the end of a campaign wave and a server restart heal everything.
+- **You see and hear it:** the mob swings, the block shows mining cracks (to everyone within 32 blocks) and plays its hit sound (wood bangs, iron clangs), and looking at a damaged block within 6 blocks shows its health above your hotbar ("Cobblestone 61/90").
+- **Drops:** a wall block hit to pieces drops nothing; a turret, cannon, spike, dispenser or other defense block drops with whatever was inside.
 
 **Ranged mobs that hit another mob step aside** (since 0.12.3): when an archer's or shooter's shot hits another siege mob, it stops shooting, walks about 4 blocks to one side and picks a target again within 2 seconds. Snipers, railgunners, flyers, shulkers, bosses and riders don't do this, and since 0.16.5 neither do engineers: they hold fire while a mob is in the way (see [Engineers](#engineers)).
 
@@ -89,7 +102,7 @@ In a test with the crystal inside an obsidian ring with one weak spot on the far
 
 **Blocks mobs place stay until you break them:** ladders, stairs, ropes, cover, oak planks and cobblestone no longer vanish after a while or at dawn.
 
-**Mining cracks** on your blocks clear as soon as a miner stops digging, the block changes or the miner dies.
+**Mining cracks** on your blocks clear as soon as a miner stops digging, the block changes or the miner dies. Cracks from melee hits (since 0.17.7) stay until the block heals, 15 seconds after the last hit, or breaks.
 
 **You can hear mobs digging** (since 0.12.2): every mob that digs (Diggers, inquisitors, tunnelers, Wall Wreckers, Elite Builders) plays the block's normal hit sound while it works, heard up to about 16 blocks away. An **Elite Miner breaking obsidian-class blocks** is much louder and lower, heard up to about 64 blocks away.
 

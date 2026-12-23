@@ -1,4 +1,4 @@
-**Defenses last until something breaks them.** Spikes and traps no longer wear out, and turrets have no upkeep: only a mob or a nearby explosion destroys them (see [Explosions and defenses](#explosions-and-defenses)). **Defusers** (see [Mobs](mobs.md)) are stronger to make up for it.
+**Defenses last until something breaks them.** Spikes and traps no longer wear out, and turrets have no upkeep: only a mob or a nearby explosion destroys them (see [Explosions and defenses](#explosions-and-defenses)). Since 0.17.7 a crowd of melee mobs can hit them to pieces too, and they drop with what's inside (see [Block health](#block-health)). **Defusers** (see [Mobs](mobs.md)) are stronger to make up for it.
 
 In the real game these come from loot bags (see [Loot bags](loot-bags.md)). **Defense kits** in bags contain everything needed to use the defense at once, except fuel for the generator (use coal from bags or other furnace fuel): a gun turret comes with Casull rounds and a generator; a cannon with cannonballs and gunpowder. **IE turret kits have no lever**: give the turret a redstone signal yourself (see [Immersive Engineering](#immersive-engineering)). Open Modular Turret kit bases start without power (since 0.16.1; before, they came charged for about a night), so place the generator and fuel it first. The full list of kits and their tiers is on [Loot bags](loot-bags.md#whats-inside). Operators can still use `/kit defenses` to test (Open Modular Turrets aren't in it). Creative players are immune to damage, so test in survival.
 
@@ -6,17 +6,17 @@ In the real game these come from loot bags (see [Loot bags](loot-bags.md)). **De
 
 ## Siege hardness
 
-Each wall material has a **siege hardness**: how long miners take to dig it, how long a Wall Wrecker rams it (since 0.12.4; before, every block took 1.5 s) and how well it stands up to explosions. Siege mobs (miners, wreckers, builders) and explosions use these numbers; your own mining speed is unchanged. **Since 0.17.5 siege mobs only break built blocks**: the world's own ground is off limits to them (see [Natural and built blocks](#natural-and-built-blocks)). There is one block per tier, so a wall is easy to read at a glance. **Since 0.15.1 the tiers are letters**, from **F** (dirt) up to **S** (obsidian), so they don't get mixed up with bag tiers (which keep their numbers). Blueprints and Fill Balls show the letter in their tooltip ("Obsidian: S-tier material, stronger than deepslate"), and `/tiers` lists them in game. Plain blocks (a stack of obsidian) don't show a letter.
+Each wall material has a **siege hardness**: how long miners take to dig it, how long a Wall Wrecker rams it (since 0.12.4; before, every block took 1.5 s), how well it stands up to explosions and, since 0.17.7, how much **health** it has when melee mobs hit it (see [Block health](#block-health)). Siege mobs (miners, wreckers, builders, melee crowds) and explosions use these numbers; your own mining speed is unchanged. **Since 0.17.5 siege mobs only break built blocks**: the world's own ground is off limits to them (see [Natural and built blocks](#natural-and-built-blocks)). There is one block per tier, so a wall is easy to read at a glance. **Since 0.15.1 the tiers are letters**, from **F** (dirt) up to **S** (obsidian), so they don't get mixed up with bag tiers (which keep their numbers). Blueprints and Fill Balls show the letter in their tooltip ("Obsidian: S-tier material, stronger than deepslate"), and `/tiers` lists them in game. Plain blocks (a stack of obsidian) don't show a letter.
 
-| Tier | Block | Siege hardness | Miner dig time | Wall Wrecker ram time | Survives an explosion |
-|---|---|---|---|---|---|
-| **F** | Dirt | 0.5 | under 1 s | under 1 s | never |
-| **E** | Oak (planks and logs) | 2 | ≈ 3 s | 1.5 s | never |
-| **D** | Cobblestone | 3 | ≈ 4.5 s | 2 s | never |
-| **C** | **Bricks** (the red ones) | 4.5 | ≈ 7 s | 2.75 s | 20% |
-| **B** | **White concrete** | 7 | ≈ 10.5 s | 4 s | 50% |
-| **A** | **Deepslate** (and deepslate bricks) | 11 | ≈ 16.5 s | 6 s | 75% |
-| **S** | Obsidian | 50 | Elite miners only | 10 s (Elite Wreckers only) | always, except the 2-block core of an elite bomber's blast (3 blocks for the elite phantom creeper, whose blast also breaks every tiered block it reaches) |
+| Tier | Block | Siege hardness | Health (since 0.17.7) | Miner dig time | Wall Wrecker ram time | Survives an explosion |
+|---|---|---|---|---|---|---|
+| **F** | Dirt | 0.5 | 15 | under 1 s | under 1 s | never |
+| **E** | Oak (planks and logs) | 2 | 60 | ≈ 3 s | 1.5 s | never |
+| **D** | Cobblestone | 3 | 90 | ≈ 4.5 s | 2 s | never |
+| **C** | **Bricks** (the red ones) | 4.5 | 135 | ≈ 7 s | 2.75 s | 20% |
+| **B** | **White concrete** | 7 | 210 | ≈ 10.5 s | 4 s | 50% |
+| **A** | **Deepslate** (and deepslate bricks) | 11 | 330 | ≈ 16.5 s | 6 s | 75% |
+| **S** | Obsidian | 50 | 1,500 (Elites only) | Elite miners only | 10 s (Elite Wreckers only) | always, except the 2-block core of an elite bomber's blast (3 blocks for the elite phantom creeper, whose blast also breaks every tiered block it reaches) |
 
 **The first time you get bricks or better** (the block, its stairs or slabs, a Blueprint or a Fill Ball, from a bag, a trader or anywhere), chat tells you how strong it is, once per material (since 0.15.1):
 
@@ -34,15 +34,42 @@ Since 0.11.0, IE concrete is plain **white concrete** everywhere (bags, Blueprin
 Other blocks:
 
 - Stairs, slabs and walls count as their material wherever they're placed (brick stairs, slabs and walls count as bricks; deepslate brick ones as deepslate).
-- Oak doors, fences, logs and ladders count as oak. But since 0.12.4 **any wooden door** is no barrier to melee mobs that fit through a 1×2 doorway: they break it the moment they walk into it (see [Mobs](mobs.md#intelligence)). Use iron doors, which still hold.
+- Oak doors, fences, logs and ladders count as oak. But since 0.12.4 **any wooden door** is no barrier to melee mobs that fit through a 1×2 doorway: they break it the moment they walk into it (see [Mobs](mobs.md#intelligence)). Use iron doors, which still hold against that; since 0.17.7 a crowd can still hit an iron door down like any block (90 health, the same as cobblestone).
 - Stone counts as C, like bricks, and deepslate deep underground as A. Since 0.17.5 that only matters for stone you placed, for tunnelers (the only mobs that dig natural ground) and for your own explosives: other siege mobs can't break natural stone at all.
 - Any other block, stone bricks included, uses its normal hardness.
 
-**Explosions** work like vanilla mob explosions for ordinary blocks: most are deleted and some drop as items. **Each broken block drops with a chance of 1 in the blast's power**: about a third for a creeper (3), 38% for a demoman (2.6), a quarter for TNT (4) and a fifth for an elite creeper (5). Since 0.13.1 that goes for every blast, TNT included: before, TNT and some other blasts dropped every block they broke. Mob blasts and your own explosives (TNT, bombs, cannons, IE high-explosive cartridges) **always break blocks**, whatever the server's mob griefing setting (since 0.17.5 a siege mob's blast only breaks built blocks, so it leaves no crater in the ground), except under water, where no blast breaks any (see [Under water](#under-water-flood-moons)). **Fire goes out like normal fire** after a few seconds (it never burns forever). **Defense blocks always drop** when a blast destroys them: IE gun and chemical turrets, Supplementaries cannons, bamboo spikes, cactus, big dripleaf, and Open Modular Turrets bases and turrets. **IE turrets are safe from IE cartridge blasts** (since 0.12.2): a gun turret's own high-explosive rounds, or your high-explosive revolver shots, never destroy or knock loose an IE turret. Siege mobs' blasts still do. Pick them up quickly: items on the ground are destroyed by the next explosion, fire or lava. **Loot bags on the ground can't be destroyed and never despawn.**
+**Explosions** work like vanilla mob explosions for ordinary blocks: most are deleted and some drop as items. **Each broken block drops with a chance of 1 in the blast's power**: about a third for a creeper (3), 38% for a demoman (2.6), a quarter for TNT (4) and a fifth for an elite creeper (5). Since 0.13.1 that goes for every blast, TNT included: before, TNT and some other blasts dropped every block they broke. Mob blasts and your own explosives (TNT, bombs, cannons, IE high-explosive cartridges) **always break blocks**, whatever the server's mob griefing setting (since 0.17.5 a siege mob's blast only breaks built blocks, so it leaves no crater in the ground), except under water, where no blast breaks any (see [Under water](#under-water-flood-moons)). **Fire goes out like normal fire** after a few seconds (it never burns forever). **Defense blocks always drop** when a blast destroys them (and, since 0.17.7, when a crowd hits them to pieces, with what's inside): IE gun and chemical turrets, Supplementaries cannons, bamboo spikes, cactus, big dripleaf, and Open Modular Turrets bases and turrets. **IE turrets are safe from IE cartridge blasts** (since 0.12.2): a gun turret's own high-explosive rounds, or your high-explosive revolver shots, never destroy or knock loose an IE turret. Siege mobs' blasts still do. Pick them up quickly: items on the ground are destroyed by the next explosion, fire or lava. **Loot bags on the ground can't be destroyed and never despawn.**
 
 **Builders cover your hazards:** Lumberjacks (with oak planks since 0.12.4), plunderers and engineers (with cobblestone) cover lava, fire, lit campfires and 3+ block drops on their path while their 32 blocks (64 for an Elite) last, so a lava moat or pit only stops a builder that has used up its blocks. Since 0.13.2 one that stops at a moat's edge covers the next block toward the crystal and steps onto it, one block at a time. In tests, Lumberjacks, plunderers and engineers crossed a 4-wide lava moat and a 4-wide, 3-deep pit. **Since 0.16.5 an engineer that already has a clear shot at the crystal within 12 blocks stops and shoots instead** (see [Engineers](mobs.md#engineers)), so a moat close to the crystal doesn't keep it out of range: walls that block its shot from outside do.
 
 **Repairs:** Fill Balls patch holes, tunnels and craters during the day, and Blueprints drop a finished wall or tower in one click (see [Loot bags](loot-bags.md#building-items)).
+
+### Block health
+
+**Since 0.17.7 melee mobs break walls by hitting them.** When a wall holds up a zombie, spider, vindicator or other melee mob for 1.5 seconds, it starts hitting the wall, and every built block has **health**: 30 for each point of siege hardness (the table above). Which mobs do it, and how they choose a block, is on [Mobs hitting walls](mobs.md#mobs-hitting-walls).
+
+- **Wall blocks:** dirt 15, oak 60, cobblestone 90, bricks 135, white concrete 210, deepslate 330. Obsidian (1,500) only Elites can hit down. Stairs, slabs and walls count as their material.
+- **Weak blocks have 15**, whatever they're made of: glass and panes, fences and fence gates, wooden doors and trapdoors, wool, carpets, leaves, ladders and scaffolding. **Iron doors, iron trapdoors and iron bars have 90.**
+- **Other blocks** (machines, turrets, mod blocks): 30 for each point of their normal hardness, at most 1,500.
+- **Never:** bedrock and other unbreakable blocks, anything in the 5×5×3 space around the crystal, and natural blocks (see [Natural and built blocks](#natural-and-built-blocks)).
+- **A hit** does half the mob's attack damage, once a second. Elites hit twice as hard, and a mob's weapon and Strength count; the difficulty doesn't. A plain zombie (3 damage) does 1.5 a hit, so 60 hits, a minute, for one cobblestone block.
+- **Healing:** a block nobody has hit for **15 seconds** is whole again. A block that's broken, replaced or pushed starts fresh, every damaged block heals at dawn and at the end of a campaign wave, and a server restart heals every wall.
+- **You can see it:** a damaged block shows growing mining cracks to everyone within 32 blocks, and looking at it from within 6 blocks shows its health above your hotbar ("Cobblestone 61/90"). Each hit plays the block's hit sound (wood bangs, iron clangs).
+- **A block hit to pieces doesn't drop**, like one a miner digs out. **Defense blocks do:** turrets, cannons, spikes, dispensers, cactus, big dripleaf and the other blocks kits place drop with whatever was inside (a turret's ammo, a dispenser's arrows), as after a blast.
+
+How long a wall lasts (one zombie on one block; four zombies on a 1×2 hole; four husks or vindicators on a 1×2 hole):
+
+| Block | Health | 1 zombie, one block | 4 zombies, 1×2 hole | 4 husks or vindicators, 1×2 hole |
+|---|---|---|---|---|
+| Dirt (F) | 15 | 10 s | 3 s | 1 s |
+| Oak planks (E) | 60 | 40 s | 20 s | 10 s |
+| Cobblestone (D) | 90 | 60 s | 30 s | 15 s |
+| Bricks (C) | 135 | 90 s | 45 s | 23 s |
+| White concrete (B) | 210 | 140 s | 70 s | 35 s |
+| Deepslate (A) | 330 | 220 s | 110 s | 55 s |
+| Obsidian (S) | 1,500 | Elites only | Elites only | Elites only (4 Elite husks: about 125 s) |
+
+**What it means for your base:** a crowd gathers on the weakest, most damaged spot of a wall, so a wall is as strong as its weakest stretch. Kill the crowd at the wall or patch the damaged spot: a block heals 15 seconds after the last hit. In our night simulations with 4 players (no traps, turrets or repairs), a cobblestone wall first opened after about 3.5 minutes on level 1's N-05, about a minute on level 5's N-10 and about 3 minutes on level 10's N-10; bricks opened only on level 5's N-10 (after 80 s); white concrete and deepslate held on those nights. In campaign wave 10 every material except deepslate opened within about a minute. Miners, tunnelers, Wall Wreckers and bombers are still faster through a wall than a crowd.
 
 ### Natural and built blocks
 
@@ -57,7 +84,7 @@ Since 0.17.5 siege mobs only break what was **built**; the world's own blocks ar
 
 ### Explosions and defenses
 
-A creeper, demoman or ghast blast **wrecks every defense within its reach**, and any defense standing on or attached to a block the blast blows away. Wrecked defenses always drop. Grab them before the next blast or fire gets them.
+A creeper, demoman or ghast blast **wrecks every defense within its reach**, and any defense standing on or attached to a block the blast blows away. Wrecked defenses always drop. Since 0.17.7 so does a defense a crowd of melee mobs hits to pieces, with whatever was inside it (see [Block health](#block-health)). Grab them before the next blast or fire gets them.
 
 | Blast | Wrecks defenses within |
 |---|---|
@@ -94,7 +121,7 @@ For comparison, one player with a stone sword does about 4, so **since 0.17.6 a 
 
 **Setting up an Open Modular Turret:** place the base, put the turret on top and the ammo in the base. A kit base is already set to shoot mobs only and is always on, but **since 0.16.1 it starts without power** (before, it came charged for about a night): put the kit's **generator** next to it and give it fuel before the night. On 8 coal the generator fills a base in about 10 seconds. Upgrades and addons aren't available.
 
-**Breaking:** a siege explosion right next to a turret destroys it and it drops. Mobs digging through your walls can dig out a turret's base and turret (like iron blocks); use a pickaxe to move your own turret.
+**Breaking:** a siege explosion right next to a turret destroys it and it drops. Since 0.17.7 so does a turret that melee mobs hit to pieces, with its ammo (see [Block health](#block-health)). Mobs digging through your walls can dig out a turret's base and turret (like iron blocks); use a pickaxe to move your own turret.
 
 ## Immersive Engineering
 
