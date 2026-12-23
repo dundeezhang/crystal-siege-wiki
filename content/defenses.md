@@ -79,12 +79,12 @@ Defenses that fire on their own (Open Modular Turrets), from bag kits only. They
 |---|---|---|
 | Kit (tiers) | None since 0.17.4 (was Tiers 1–2) | Tiers 1–2 (3–4 before 0.17.4): base, turret, 64 bolts, a generator |
 | Range | 15 blocks | 15 blocks |
-| Attack | Fires potatoes | Fires bolts (not arrows) |
-| Damage per second (measured) | about 1.4 | about 1.6 |
-| Ammo | Potatoes in the base (bags no longer give any) | Bolts in the base (bags give them at Tiers 1–2) |
+| Attack | Fires potatoes | Fires bolts (not arrows): 10 damage a bolt, a shot every 1.7 s (since 0.17.6; was 5 every 2.1 s) |
+| Damage per second (measured) | about 1.4 | about 4.3 (about 1.6 before 0.17.6) |
+| Ammo | Potatoes in the base (bags no longer give any) | Bolts in the base (bags give them at Tiers 1–2). The kit's 64 bolts last about 109 s of shooting |
 | Stopped by | Jammers (it cuts out about 25% of the time with one Jammer, more with several); a phantom creeper's blast (10 s, since 0.16.13) | Jammers (cut out); a phantom creeper's blast (10 s) |
 
-For comparison, one player with a stone sword does about 4. **The Potato cannon is gone from bags and traders since 0.17.4**, and so are potatoes: one you already placed keeps working and still counts as a defense block, but it only fires potatoes you still have. The Disposable turret and Turret pair kits are gone (0.11.0).
+For comparison, one player with a stone sword does about 4, so **since 0.17.6 a Crossbow turret is worth about one Tier 1 player** (it did about 1.6 before). Turrets placed before the update fire at the new rate too. **The Potato cannon is gone from bags and traders since 0.17.4**, and so are potatoes: one you already placed keeps working and still counts as a defense block, but it only fires potatoes you still have. The Disposable turret and Turret pair kits are gone (0.11.0).
 
 **The generator** (Open Modular Turrets) burns furnace fuel and powers the turret bases and IE turrets next to it. It only comes from bags, in the turret kits and with the Railgun; it can't be crafted.
 
@@ -104,6 +104,7 @@ For comparison, one player with a stone sword does about 4. **The Potato cannon 
 - **Power:** the gun and chemical turret kits come with a **generator**: place it next to the turret and give it furnace fuel. Bags no longer give wire coils or other IE parts.
 - **Redstone:** IE turrets fire **only while they get a redstone signal**. Since 0.12.2 their kits have **no lever**: put a lever (cobblestone + stick), a redstone torch or a block of redstone next to the turret. The bag says so in chat when one drops. Keep redstone dust away from the mobs' path: Defusers break dust they walk over.
 - **Safe from their own shots:** blasts from IE cartridges (the gun turret's high-explosive rounds, your HE revolver shots) never destroy an IE turret. Siege mobs' blasts still do.
+- **Damage (measured on one target):** the gun turret does about **17 a second** with Casull rounds (about 8.5 a cartridge, so a kit's 64 last a while). The chemical turret does about **21 a second** since 0.17.6 (about 4.7 before): a siege mob it sprays takes **4.5 times the fire damage** for the next 10 seconds, and its spray hits every mob in its cone. Its kit's barrel of ethanol (about 86 seconds of spray) does about 1,800 damage to one mob. Your own Chemical Thrower isn't boosted.
 - **Chemical turret:** one you place comes with **ignite already switched on**. Its kit has a barrel of ethanol and a fluid pipe for the fuel.
 - **Spent cartridges:** empty casings from gun turrets near players or the crystal are deleted automatically.
 
@@ -171,7 +172,7 @@ On a [flood moon](chud-nights.md#flood-moon) (since 0.16.0) your whole base is u
 | Open Modular Turrets grenade (a lob) | 3 | 4 |
 
 - **The trident is the best ranged weapon under water**, and the wind charge isn't slowed at all. Tridents come in bag gear from Tier 5 (see [Gear in bags](loot-bags.md#gear-in-bags)).
-- **Turrets still fire:** a potato cannon and a crossbow turret each did 40 damage in 20 seconds (2 per second) to a target 8 blocks away in the sea. But their shots fly about 2.4 times shorter, so their real reach is much less than the 15 blocks they have in air. Since 0.16.7 flood moon mobs come up from the sea floor in the red spawn ring, like a normal night's, so turrets shoot them once they've crossed the ring's inner edge.
+- **Turrets still fire:** a potato cannon and a crossbow turret each did 40 damage in 20 seconds (2 per second) to a target 8 blocks away in the sea (measured before 0.17.6 made the crossbow turret hit harder; not measured again under water). But their shots fly about 2.4 times shorter, so their real reach is much less than the 15 blocks they have in air. Since 0.16.7 flood moon mobs come up from the sea floor in the red spawn ring, like a normal night's, so turrets shoot them once they've crossed the ring's inner edge.
 
 **Explosions break no blocks** under water: TNT broke 0 of 3 stone blocks in water against 2–3 in air, and a siege creeper 0 of 3 cobblestone against 3. They still hurt about as much (TNT: 34 damage in water, 30 in air). So bombers can't blow holes in your walls on a flood moon, and neither can your own TNT or cannons.
 

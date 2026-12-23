@@ -20,7 +20,7 @@ Boss: Umvuthi, the Sunbird. It stands still 24 blocks out and burns the crystal 
 - **Threats:** mostly spiders, with zombies and skeletons; Diggers (miners), creepers, Lumberjacks (builders) and witches; 2 pairs of snipers on pillars, a pack of 5 wolves that hunt players, a Merchant, and 20 spiders and a witch behind the boss.
 - **Crystal HP:** 750 or more.
 - **Gear:** stone sword or axe, leather to chainmail, a bow for the snipers. Mostly Common and Uncommon, the odd Rare.
-- **Kits by now:** a Crossbow turret (the Tier 1–2 kit since 0.17.4; it replaced the Potato cannon), plus bamboo spikes and cactus from trap supplies. Bolts for it drop as ammo at Tiers 1–2.
+- **Kits by now:** a Crossbow turret (the Tier 1–2 kit since 0.17.4; it replaced the Potato cannon), plus bamboo spikes and cactus from trap supplies. Bolts for it drop as ammo at Tiers 1–2. Since 0.17.6 one Crossbow turret does about as much damage as one player with a stone sword, but its 64 bolts last under two minutes of shooting, so keep the spare bolts.
 - **Blueprints:** 3–4, about half oak and half cobblestone. Two Walls or a Big Wall where the mobs come thickest is plenty.
 - **Plan:** fight at the crystal, but when the Commander names Umvuthi's direction, send players out: it doesn't move, it hits the crystal hard (×5) with a beam about every 11.5 seconds. Its 20 spiders climb walls. One player goes out to the snipers. Witches buff the mobs around them, so kill them first. Kill the Merchant fast.
 
@@ -53,7 +53,7 @@ Boss: Scylla.
 - **Threats:** fast mobs: koboletons (half the goons), phantoms, riggers and tunnelers in groups of 5, vindicators and an Elite vindicator, alchemists, endermen, Diggers, creepers, Lumberjacks, 2 Merchants, and 20 koboletons and 3 witches behind the boss.
 - **Crystal HP:** about 930.
 - **Gear:** diamond starts here. Three Boss Bags each by now, so three Legendary or Mythic pieces.
-- **Kits by now:** plenty of spikes, your Crossbow turrets, a Gun turret or two and maybe a cannon. By our numbers one Gun turret does about as much damage as one player at this tier.
+- **Kits by now:** plenty of spikes, your Crossbow turrets, a Gun turret or two and maybe a cannon. By our numbers one Gun turret (about 17 damage a second) does more damage than one player at this tier.
 - **Blueprints:** about 36: 11 oak, 12 cobblestone, 8 brick, 3–4 concrete, maybe a deepslate one.
 - **Plan:** koboletons are the fastest mobs on foot: have spikes and walls in place before the cycles start. Riggers and tunnelers come in groups of 5, so watch for ladders on one side and holes coming up from below.
 
@@ -64,7 +64,7 @@ Boss: the Dead King, who flies in phase two.
 - **Threats:** undead: zombies, skeletons, siamese that split into two halves, koboletons, phantoms; **8 plunderers at the start** that build staircases over walls, 4 Wall Wreckers (one from each side), persecutors, demomen and an Elite demoman, ghasts, Door Knights, medics, witches, tunnelers, Diggers, 2 Merchants, and 20 siamese and 2 witches behind the boss.
 - **Crystal HP:** about 1,000.
 - **Gear:** diamond, with four Legendary or Mythic pieces each from Boss Bags.
-- **Kits by now:** Crossbow turrets, a few Gun turrets and cannons. Chemical turrets and the Revolver start at Tier 5, so your first Chemical turret is possible (like the Gun turret it needs a redstone signal: bring a lever).
+- **Kits by now:** Crossbow turrets, a few Gun turrets and cannons. Chemical turrets and the Revolver start at Tier 5, so your first Chemical turret is possible (like the Gun turret it needs a redstone signal: bring a lever). Since 0.17.6 it's the strongest turret on a single mob, about 21 damage a second, and its spray hits every mob in its cone; fire-immune mobs and rain stop it.
 - **Blueprints:** brick and concrete are common now, with some deepslate and your first obsidian (from level 5).
 - **Plan:** the Wall Wreckers come from all four sides, so every wall needs watching; use deepslate where demomen blast (each block survives a blast 75% of the time, concrete 50%). Shoot ghasts and persecutors down early. Walls won't stop the Dead King once it flies, so keep ranged weapons ready, and kill the skeletons it summons.
 

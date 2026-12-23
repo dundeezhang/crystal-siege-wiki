@@ -2,6 +2,61 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.17.6",
+      "title": "Server build 0.17.6",
+      "date": "2026-12-22",
+      "summary": [
+        "**Live since December 22, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
+        "**The early turrets hit much harder.** The **Crossbow turret** now does about as much damage as a player with a stone sword (about 2.7 times what it did), and the **Chemical turret**'s fire burns siege mobs **4.5 times** harder. The Gun turret is unchanged. Turrets you already placed get the new numbers too."
+      ],
+      "sections": [
+        {
+          "title": "Crossbow turret",
+          "notes": [
+            "On [Turrets](defenses.md#turrets)."
+          ],
+          "items": [
+            "**10 damage a bolt** (was 5): a zombie dies in two bolts.",
+            "**A shot every 1.7 seconds** (was 2.1), so it fires a little faster.",
+            "In our test it did **about 4.3 damage a second** to one target (was about 1.6), about what one player with a stone sword does.",
+            "**Its bolts run out sooner:** a kit's 64 bolts last about 109 seconds of shooting (was about 134), but they deal about 2.7 times the damage. Keep the bolts from Tier 1–2 ammo rolls for it.",
+            "It uses a little less power a shot, so a fully charged base still fires for about one night. Range (15 blocks) and one bolt a shot are unchanged."
+          ]
+        },
+        {
+          "title": "Chemical turret",
+          "notes": [
+            "On [Immersive Engineering](defenses.md#immersive-engineering)."
+          ],
+          "items": [
+            "**Its fire does 4.5 times the damage to siege mobs it sprays.** All its damage is fire (the spray's flame, then burning), and a mob it has sprayed takes ×4.5 fire damage for the next 10 seconds.",
+            "In our test it did **about 21 damage a second** to one target (was about 4.7). Its kit's barrel of ethanol (about 86 seconds of spray) now does about 1,800 damage to one mob (was about 420), and the spray still hits every mob in its cone.",
+            "**Your own Chemical Thrower is unchanged**, and so is fire on mobs the turret never sprayed. Rain and water still put the fire out, and fire-immune mobs still don't burn."
+          ]
+        },
+        {
+          "title": "Gun turret",
+          "items": [
+            "**Unchanged.** We measured it properly this time: about **17 damage a second** with Casull rounds (about 8.5 a cartridge). Our old figure of 10 was too low; that's how strong it already was in play."
+          ]
+        },
+        {
+          "title": "What it means",
+          "items": [
+            "Each turret is now worth about one player's weapon at the first tier it drops, and each later turret is a clear step up: Crossbow turret about 4 a second from Tier 1, Gun turret about 17 from Tier 3, Chemical turret about 21 from Tier 5.",
+            "In our campaign simulations of a walled base with four turrets and spikes, waves 1–7 go much better: wave 1 is held at every team size and a single player holds waves 1–7 in most runs. Bigger teams still lose most of waves 3–7 in the model, and waves 8–10 are still lost at every team size. These are simulations, not real games (see [Known limits](known-limits.md)).",
+            "Chud Nights are unchanged in our simulations, which don't model turrets."
+          ]
+        },
+        {
+          "title": "Not changed",
+          "items": [
+            "Turret range, ammo per shot, which tier gives which turret, the kits and loot, the generator, Jammers and the phantom creeper's turret blackout (they still stop turrets as before), and what turrets aim at. Every mob, the waves, Chud Nights, the crystal and weapons play exactly as in 0.17.5."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.17.5",
       "title": "Server build 0.17.5",
       "date": "2026-12-22",
