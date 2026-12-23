@@ -19,7 +19,8 @@ The rest:
 - **Enemies left** on the sidebar counts the mobs alive plus the ones still to come. Summons (maggots a mob leaves behind, siamese halves, phantom creeper copies, Elite Goon copies) don't count, and they vanish once the last other mob is dead and nothing is left to come, so the wave ends there. `/wave status` shows the kills, the mobs alive, the cap and which cycle the wave is on.
 - **Gate Pearls** work during a wave; a gate's mobs aren't the wave's, so a won wave leaves them and a gate still running keeps running (see [Gate pearls](loot-bags.md#gate-pearls)).
 - **The title** shows "Campaign Wave N" and the wave's name.
-- **Stragglers** glow two minutes after the last group spawns.
+- **The last mobs** (since 0.19.2): as soon as the wave has sent every group and cycle and **5 or fewer** of its mobs are alive, they **glow lime green** through walls and your sidebar shows how many are left and where the nearest one is, e.g. **Last 3: 29m SE** (see [The last mobs](chud-nights.md#the-last-mobs)). This count includes summons, so it can be higher than **Enemies left**. It goes away when the wave ends, the last one dies or more than 5 are alive again.
+- **Stragglers** also glow (white) two minutes after the last group spawns, however many are left, and chat says how many.
 - **Bosses** show their own health bar under the crystal's (see [Bosses](mobs.md#bosses)).
 
 **Started during a Chud Night?** (Not possible on a [moon](chud-nights.md#moons).) That night ends at once (its chuds vanish, no rewards, no penalty) and doesn't resume. When the wave ends, won or lost, it's the next morning and Chud Nights start again at L-01 (of the level after the wave if you won).

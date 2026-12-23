@@ -12,6 +12,7 @@
 - **Sidebar**, top to bottom:
   - **Level N**.
   - One timer line: **Next night** with the time to dusk by day, **Chud Night** with the time to dawn at night; once the wave's level's L-03 is won, **Next night: Campaign Wave N (forced)** and **Starts in** a countdown; during a wave, **Campaign N** with what's left.
+  - **Last 3: 29m SE** at the end of a night or wave (since 0.19.2): once nothing more is coming and 5 or fewer mobs are left, how many, and how far and which way the nearest one is from you. They also glow green through walls (see [The last mobs](chud-nights.md#the-last-mobs)).
   - **Wins to campaign** 3, 2, 1 when the forced wave is close.
   - **Difficulty**, e.g. **23-02** (level 23, its 2nd night), the moon when there is one (**SWARM MOON**, **THUNDER MOON**, **FLOOD MOON** or **GOLD MOON**), **Crystal** HP (green, yellow under attack, red under attack below 30%), **Team Emeralds** (red and bold while a Merchant is alive, since 0.16.13), and **PAUSED** while an operator has paused the game.
   - Bags are always your level's tier: the campaign wave you're heading for (Tier 1 on levels 1–5, Tier 2 on 6–10, …).

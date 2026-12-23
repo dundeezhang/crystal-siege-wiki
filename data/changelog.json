@@ -2,6 +2,54 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.19.2",
+      "title": "Server build 0.19.2",
+      "date": "2026-12-23",
+      "summary": [
+        "**Live since December 23, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
+        "**The last mobs of a night or wave now glow green, and your sidebar points you at them.** Once nothing more is coming and 5 or fewer enemies are left, you see them through walls and the sidebar shows, for example, **Last 3: 29m SE**."
+      ],
+      "sections": [
+        {
+          "title": "The last mobs",
+          "notes": [
+            "On [The last mobs](chud-nights.md#the-last-mobs) and [Campaign waves](waves.md)."
+          ],
+          "items": [
+            "**When they show:** once the night or wave has nothing more to send and **5 or fewer** of its mobs are alive. On a **Chud Night** that's after spawning stops, in the **last 30 seconds before dawn**. On a **campaign wave** it's as soon as every group and cycle has been sent, with no waiting.",
+            "**Each of them glows lime green:** you see its outline through walls. Green so it can't be mistaken for a thunder moon's charged mob, which glows white; a last mob that's also charged shows green.",
+            {
+              "text": "**A new sidebar line under the night or wave timer**, worked out for you alone:",
+              "items": [
+                "how many are left, how far the nearest one is from you in blocks (flat distance, ignoring height) and in which direction (N, NE, E, SE, S, SW, W or NW): **Last 3: 29m SE**;",
+                "**here** when you're within a block of it, and just **Last 3:** when you're in another dimension."
+              ]
+            },
+            "**It counts every mob the night or wave still has alive**, including stuck ones, mobs under water on a flood moon, riders and summons.",
+            "**It goes away** at dawn, when the night fails, when the wave ends (won, lost or stopped), when the last one dies, or if more than 5 are alive again."
+          ]
+        },
+        {
+          "title": "Campaign waves",
+          "items": [
+            "**The old straggler glow stays:** two minutes after the last spawn, every mob still alive in the wave glows (white) and chat says how many are left, however many that is. The green glow and the sidebar line come earlier, as soon as 5 or fewer are left."
+          ]
+        },
+        {
+          "title": "Your running game",
+          "items": [
+            "Nothing to do: it works from the next night or wave."
+          ]
+        },
+        {
+          "title": "Not changed",
+          "items": [
+            "Nights, moons, levels, mobs, campaign waves, the Turret Bench, bags and everything else play as in 0.19.1."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.19.1",
       "title": "Server build 0.19.1",
       "date": "2026-12-23",
