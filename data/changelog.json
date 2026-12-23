@@ -2,6 +2,88 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.20.1",
+      "title": "Server build 0.20.1",
+      "date": "2026-12-23",
+      "summary": [
+        "**Live since December 23, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download, no world reset.",
+        "**Crossbow turrets shoot arrows now, and crossbow bolts are gone.** Bags, traders and the Crossbow turret kit give arrows instead, about as many as arrows and bolts together before. Bolts you still have turn into arrows. **Your bow and your turrets now use the same arrows**, so keep some for both."
+      ],
+      "sections": [
+        {
+          "title": "Crossbow turrets take arrows",
+          "notes": [
+            "On [One ammo per turret](defenses.md#one-ammo-per-turret)."
+          ],
+          "items": [
+            "**Put plain arrows in the turret's base**, by hand, hopper or pipe. They're its only ammo: tipped and spectral arrows don't go in, because their effect would be lost.",
+            "**It hits as hard and as fast as before:** 10 damage a shot, one arrow every 1.7 seconds, 15 blocks of range. 64 arrows last about 109 seconds of shooting.",
+            "**The kit from the Turret Bench holds 64 arrows** instead of 64 bolts, at the same price (8 Turret Parts).",
+            "The Turret Bench, the turret item and the line above your hotbar say \"Ammo: Arrows only\"."
+          ]
+        },
+        {
+          "title": "Bolts you still have",
+          "items": [
+            "**They turn into arrows, one for one:** in a turret's base or your inventory within about a second, in a chest or other container when you open it. Turrets loaded with bolts keep firing.",
+            "**A trader that sold bolts** sells as many arrows instead, at the same price and with the same stock."
+          ]
+        },
+        {
+          "title": "Loot bags",
+          "notes": [
+            "On [Loot bags](loot-bags.md#whats-inside); the [loot sheet](/downloads/crystalsiege-loot-0.14.0.csv) is updated."
+          ],
+          "items": [
+            "**No more crossbow bolts.** They only dropped at Tiers 1–2, and arrows take their place there.",
+            "**Tier 1:** every ammo roll is arrows, 4–9 in a Goon Bag (was 70% arrows, 4–7, and 30% bolts, 6–12).",
+            "**Tier 2:** 90% arrows, 5–9 in a Goon Bag (was 50% arrows, 4–7, and 40% bolts, 6–12). TNT keeps its 10%.",
+            "**Better bags give bigger stacks, as before:** at Tier 1, 6–14 arrows a roll in a Wave Bag, 8–18 in an Elite Bag and 7–15 in a Boss Bag; at Tier 2, 8–13, 10–18 and 8–15.",
+            "**In all about the same:** a Tier 1 Wave Bag gives about 20 arrows, where it gave about 12 arrows and 8 bolts. No bag's total changes by more than about 2%.",
+            "Tiers 3–10 don't change: arrows drop up to Tier 4, and from Tier 5 bags give none."
+          ]
+        },
+        {
+          "title": "Traders",
+          "notes": [
+            "Traders placed from now on. Prices are in Team Emeralds, before a trader's ±20%. On [Team Emeralds and Traders](loot-bags.md#team-emeralds-and-traders)."
+          ],
+          "items": [
+            "**Tier 1 traders always sell arrows as their ammo trade:** 7 for 4 (was 6 for 3, or 9 bolts for 5).",
+            "**Tier 2:** arrows are 7 for 3 (was 6 for 4), and **TNT costs 10 for 2** (was 8).",
+            "A trader placed before keeps its trades and prices (only its bolts become arrows, see above)."
+          ]
+        },
+        {
+          "title": "What it means for you",
+          "items": [
+            "**Bows and turrets share one stock.** A team that shoots a lot can leave its turrets empty; one that shoots little can feed them longer than before. By our estimate, bags give a team of 4 about 640 arrows a night at levels 1–5 and 700 at levels 6–10. If your bows use as many as before, one Crossbow turret can shoot for about 7 and 11 minutes a night on the rest, about the same as with bolts.",
+            "**Crossbow turrets last longer into the game:** bolts stopped dropping after Tier 2, arrows drop up to Tier 4 (level 20).",
+            "**You can craft arrows**; bolts couldn't be made."
+          ]
+        },
+        {
+          "title": "Known limits",
+          "items": [
+            "The Crossbow turret item's own description may still say it shoots crossbow bolts, and the recipe viewer may still list the bolt. Those texts are in the client pack (see [Known limits](known-limits.md))."
+          ]
+        },
+        {
+          "title": "For operators",
+          "items": [
+            "`/cs give ammo bolt` is gone; use `/cs give ammo arrow`."
+          ]
+        },
+        {
+          "title": "Not changed",
+          "items": [
+            "Crossbow turret upgrades, power and unlock level.",
+            "The other turrets and their ammo, mobs, nights, moons, waves, gear and team upgrades play as in 0.20.0."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.20.0",
       "title": "Server build 0.20.0",
       "date": "2026-12-23",

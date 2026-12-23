@@ -16,8 +16,7 @@ goon,1,blocks,50.0000,1,blocks,minecraft:dirt,Dirt (F-tier),16-32,30.0000,15.000
 goon,1,blocks,50.0000,1,blocks,minecraft:oak_log,Oak Log (E-tier),8-16,40.0000,20.0000
 goon,1,blocks,50.0000,1,blocks,minecraft:cobblestone,Cobblestone (D-tier),32-64,25.0000,12.5000
 goon,1,blocks,50.0000,1,blocks,minecraft:glass,Glass,16-32,5.0000,2.5000
-goon,1,ammo,100.0000,2,ammo,minecraft:arrow,Arrow,4-7,70.0000,91.0000
-goon,1,ammo,100.0000,2,ammo,openmodularturrets:ammo_bolt,Crossbow Bolt,6-12,30.0000,51.0000
+goon,1,ammo,100.0000,2,ammo,minecraft:arrow,Arrow,4-9,100.0000,100.0000
 goon,1,experience,100.0000,1,experience,minecraft:experience,Experience points (given when the bag opens),24,100.0000,100.0000
 goon,1,gear standard,10.0000,1,gear,gear:common,Common gear (one of: stone_sword / stone_axe / bow / leather_helmet / leather_chestplate / leather_leggings / leather_boots),1,50.0000,5.0000
 goon,1,gear standard,10.0000,1,gear,gear:uncommon,Uncommon gear (one of: stone_sword / iron_axe / bow / crossbow / shield / chainmail_helmet / chainmail_chestplate / chainmail_leggings / chainmail_boots),1,30.0000,3.0000
@@ -62,8 +61,7 @@ goon,2,blocks,50.0000,1,blocks,minecraft:oak_log,Oak Log (E-tier),9-17,40.0000,2
 goon,2,blocks,50.0000,1,blocks,minecraft:cobblestone,Cobblestone (D-tier),34-68,30.0000,15.0000
 goon,2,blocks,50.0000,1,blocks,minecraft:bricks,Bricks (C-tier),25-51,5.0000,2.5000
 goon,2,blocks,50.0000,1,blocks,minecraft:glass,Glass,17-34,5.0000,2.5000
-goon,2,ammo,100.0000,2,ammo,minecraft:arrow,Arrow,4-7,50.0000,75.0000
-goon,2,ammo,100.0000,2,ammo,openmodularturrets:ammo_bolt,Crossbow Bolt,6-12,40.0000,64.0000
+goon,2,ammo,100.0000,2,ammo,minecraft:arrow,Arrow,5-9,90.0000,99.0000
 goon,2,ammo,100.0000,2,ammo,minecraft:tnt,TNT,1-2,10.0000,19.0000
 goon,2,experience,100.0000,1,experience,minecraft:experience,Experience points (given when the bag opens),27,100.0000,100.0000
 goon,2,gear standard,10.0000,1,gear,gear:common,Common gear (one of: stone_sword / iron_axe / bow / crossbow / shield / chainmail_helmet / chainmail_chestplate / chainmail_leggings / chainmail_boots),1,50.0000,5.0000
@@ -902,8 +900,7 @@ wave,1,blocks,100.0000,1,blocks,minecraft:dirt,Dirt (F-tier),16-32,30.0000,30.00
 wave,1,blocks,100.0000,1,blocks,minecraft:oak_log,Oak Log (E-tier),8-16,40.0000,40.0000
 wave,1,blocks,100.0000,1,blocks,minecraft:cobblestone,Cobblestone (D-tier),32-64,25.0000,25.0000
 wave,1,blocks,100.0000,1,blocks,minecraft:glass,Glass,16-32,5.0000,5.0000
-wave,1,ammo,100.0000,2,ammo,minecraft:arrow,Arrow,6-11,70.0000,91.0000
-wave,1,ammo,100.0000,2,ammo,openmodularturrets:ammo_bolt,Crossbow Bolt,9-18,30.0000,51.0000
+wave,1,ammo,100.0000,2,ammo,minecraft:arrow,Arrow,6-14,100.0000,100.0000
 wave,1,experience,100.0000,1,experience,minecraft:experience,Experience points (given when the bag opens),60,100.0000,100.0000
 wave,1,gear standard,50.0000,1,gear,gear:common,Common gear (one of: stone_sword / stone_axe / bow / leather_helmet / leather_chestplate / leather_leggings / leather_boots),1,50.0000,25.0000
 wave,1,gear standard,50.0000,1,gear,gear:uncommon,Uncommon gear (one of: stone_sword / iron_axe / bow / crossbow / shield / chainmail_helmet / chainmail_chestplate / chainmail_leggings / chainmail_boots),1,30.0000,15.0000
@@ -949,8 +946,7 @@ wave,2,blocks,100.0000,1,blocks,minecraft:oak_log,Oak Log (E-tier),9-17,40.0000,
 wave,2,blocks,100.0000,1,blocks,minecraft:cobblestone,Cobblestone (D-tier),34-68,30.0000,30.0000
 wave,2,blocks,100.0000,1,blocks,minecraft:bricks,Bricks (C-tier),25-51,5.0000,5.0000
 wave,2,blocks,100.0000,1,blocks,minecraft:glass,Glass,17-34,5.0000,5.0000
-wave,2,ammo,100.0000,2,ammo,minecraft:arrow,Arrow,6-11,50.0000,75.0000
-wave,2,ammo,100.0000,2,ammo,openmodularturrets:ammo_bolt,Crossbow Bolt,9-18,40.0000,64.0000
+wave,2,ammo,100.0000,2,ammo,minecraft:arrow,Arrow,8-13,90.0000,99.0000
 wave,2,ammo,100.0000,2,ammo,minecraft:tnt,TNT,2-3,10.0000,19.0000
 wave,2,experience,100.0000,1,experience,minecraft:experience,Experience points (given when the bag opens),68,100.0000,100.0000
 wave,2,gear standard,50.0000,1,gear,gear:common,Common gear (one of: stone_sword / iron_axe / bow / crossbow / shield / chainmail_helmet / chainmail_chestplate / chainmail_leggings / chainmail_boots),1,50.0000,25.0000
@@ -1803,8 +1799,7 @@ elite,1,supplies,100.0000,3,traps,minecraft:cactus,Cactus + Sand,8-16,5.0000,14.
 elite,1,supplies,100.0000,3,traps,minecraft:big_dripleaf,Big Dripleaf,8-16,5.0000,14.2625
 elite,1,supplies,100.0000,3,traps,supplementaries:bamboo_spikes,Bamboo Spikes,8-16,5.0000,14.2625
 elite,1,supplies,100.0000,3,traps,supplementaries:spring_launcher,Spring Launcher,4,1.0000,2.9701
-elite,1,ammo,100.0000,2,ammo,minecraft:arrow,Arrow,8-14,70.0000,91.0000
-elite,1,ammo,100.0000,2,ammo,openmodularturrets:ammo_bolt,Crossbow Bolt,12-24,30.0000,51.0000
+elite,1,ammo,100.0000,2,ammo,minecraft:arrow,Arrow,8-18,100.0000,100.0000
 elite,1,experience,100.0000,1,experience,minecraft:experience,Experience points (given when the bag opens),120,100.0000,100.0000
 elite,1,gear standard,100.0000,1,gear,gear:common,Common gear (one of: stone_sword / stone_axe / bow / leather_helmet / leather_chestplate / leather_leggings / leather_boots),1,50.0000,50.0000
 elite,1,gear standard,100.0000,1,gear,gear:uncommon,Uncommon gear (one of: stone_sword / iron_axe / bow / crossbow / shield / chainmail_helmet / chainmail_chestplate / chainmail_leggings / chainmail_boots),1,30.0000,30.0000
@@ -1849,8 +1844,7 @@ elite,2,supplies,100.0000,3,traps,minecraft:soul_sand,Soul Sand,16-35,2.4359,7.1
 elite,2,supplies,100.0000,3,traps,supplementaries:bamboo_spikes,Bamboo Spikes,8-17,1.4615,4.3207
 elite,2,supplies,100.0000,3,traps,supplementaries:bamboo_spikes_tipped@minecraft:long_poison,Poison Bamboo Spikes,8-17,1.4615,4.3207
 elite,2,supplies,100.0000,3,traps,supplementaries:spring_launcher,Spring Launcher,4,0.9744,2.8948
-elite,2,ammo,100.0000,2,ammo,minecraft:arrow,Arrow,8-14,50.0000,75.0000
-elite,2,ammo,100.0000,2,ammo,openmodularturrets:ammo_bolt,Crossbow Bolt,12-24,40.0000,64.0000
+elite,2,ammo,100.0000,2,ammo,minecraft:arrow,Arrow,10-18,90.0000,99.0000
 elite,2,ammo,100.0000,2,ammo,minecraft:tnt,TNT,2-4,10.0000,19.0000
 elite,2,experience,100.0000,1,experience,minecraft:experience,Experience points (given when the bag opens),135,100.0000,100.0000
 elite,2,gear standard,100.0000,1,gear,gear:common,Common gear (one of: stone_sword / iron_axe / bow / crossbow / shield / chainmail_helmet / chainmail_chestplate / chainmail_leggings / chainmail_boots),1,50.0000,50.0000
@@ -2688,8 +2682,7 @@ boss,1,blocks,100.0000,2,blocks,minecraft:dirt,Dirt (F-tier),16-32,30.0000,51.00
 boss,1,blocks,100.0000,2,blocks,minecraft:oak_log,Oak Log (E-tier),8-16,40.0000,64.0000
 boss,1,blocks,100.0000,2,blocks,minecraft:cobblestone,Cobblestone (D-tier),32-64,25.0000,43.7500
 boss,1,blocks,100.0000,2,blocks,minecraft:glass,Glass,16-32,5.0000,9.7500
-boss,1,ammo,100.0000,3,ammo,minecraft:arrow,Arrow,7-11,70.0000,97.3000
-boss,1,ammo,100.0000,3,ammo,openmodularturrets:ammo_bolt,Crossbow Bolt,10-20,30.0000,65.7000
+boss,1,ammo,100.0000,3,ammo,minecraft:arrow,Arrow,7-15,100.0000,100.0000
 boss,1,experience,100.0000,1,experience,minecraft:experience,Experience points (given when the bag opens),240,100.0000,100.0000
 boss,1,gear premium,100.0000,1,gear,gear:rare,Rare gear (one of: stone_sword / iron_axe / bow / crossbow / shield / chainmail_helmet / chainmail_chestplate / chainmail_leggings / chainmail_boots),1,30.0000,30.0000
 boss,1,gear premium,100.0000,1,gear,gear:epic,Epic gear (one of: stone_sword / iron_axe / bow / crossbow / shield / chainmail_helmet / chainmail_chestplate / chainmail_leggings / chainmail_boots),1,40.0000,40.0000
@@ -2734,8 +2727,7 @@ boss,2,blocks,100.0000,2,blocks,minecraft:oak_log,Oak Log (E-tier),9-17,40.0000,
 boss,2,blocks,100.0000,2,blocks,minecraft:cobblestone,Cobblestone (D-tier),34-68,30.0000,51.0000
 boss,2,blocks,100.0000,2,blocks,minecraft:bricks,Bricks (C-tier),25-51,5.0000,9.7500
 boss,2,blocks,100.0000,2,blocks,minecraft:glass,Glass,17-34,5.0000,9.7500
-boss,2,ammo,100.0000,3,ammo,minecraft:arrow,Arrow,7-11,50.0000,87.5000
-boss,2,ammo,100.0000,3,ammo,openmodularturrets:ammo_bolt,Crossbow Bolt,10-20,40.0000,78.4000
+boss,2,ammo,100.0000,3,ammo,minecraft:arrow,Arrow,8-15,90.0000,99.9000
 boss,2,ammo,100.0000,3,ammo,minecraft:tnt,TNT,2-3,10.0000,27.1000
 boss,2,experience,100.0000,1,experience,minecraft:experience,Experience points (given when the bag opens),270,100.0000,100.0000
 boss,2,gear premium,100.0000,1,gear,gear:rare,Rare gear (one of: iron_sword / iron_axe / bow / crossbow / shield / iron_helmet / iron_chestplate / iron_leggings / iron_boots),1,30.0000,30.0000

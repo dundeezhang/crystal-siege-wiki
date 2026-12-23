@@ -21,7 +21,7 @@ Every bag has a **tier**, the number of the **campaign wave you're heading for**
 
 ## What's inside
 
-**Download every drop:** the loot sheet lists every item each bag kind can give at every tier, with its chance per roll and per bag opened: [CSV](/downloads/crystalsiege-loot-0.14.0.csv) (opens in any spreadsheet app). **The bags roll straight from it**, so its numbers are the game's. It's the 0.13.1 plan with every loot change since: server build 0.15.1's (experience at Tiers 1–2, the trident in gear from Tier 5, the letter tiers in block, Blueprint and Fill Ball names), 0.16.9's smaller food, iron and arrow amounts, 0.17.4's earlier turrets, 0.17.8's fewer, bigger stacks, 0.19.0's Turret Parts in place of turret kits, 0.19.4's Repair Trowel and 0.19.7's removal of gems, the Gem Case, the Gem Cutting Table and the Sigils of Socketing and Withdrawal (updated December 23, 2026). The older sheets are still there for comparison: the [0.13.1 plan CSV](/downloads/crystalsiege-loot-0.13.1-plan.csv) (right from 0.13.0 to 0.15.0), [0.12.2 CSV](/downloads/crystalsiege-loot-0.12.2.csv) (right from 0.12.2 to 0.12.5, apart from 0.12.5's deepslate, sand, cactus and barrel changes) and the [0.11.0 spreadsheet (.xlsx)](/downloads/crystalsiege-loot-0.11.0.xlsx) and [CSV](/downloads/crystalsiege-loot-0.11.0.csv).
+**Download every drop:** the loot sheet lists every item each bag kind can give at every tier, with its chance per roll and per bag opened: [CSV](/downloads/crystalsiege-loot-0.14.0.csv) (opens in any spreadsheet app). **The bags roll straight from it**, so its numbers are the game's. It's the 0.13.1 plan with every loot change since: server build 0.15.1's (experience at Tiers 1–2, the trident in gear from Tier 5, the letter tiers in block, Blueprint and Fill Ball names), 0.16.9's smaller food, iron and arrow amounts, 0.17.4's earlier turrets, 0.17.8's fewer, bigger stacks, 0.19.0's Turret Parts in place of turret kits, 0.19.4's Repair Trowel, 0.19.7's removal of gems, the Gem Case, the Gem Cutting Table and the Sigils of Socketing and Withdrawal, and 0.20.1's arrows in place of crossbow bolts (updated December 23, 2026). The older sheets are still there for comparison: the [0.13.1 plan CSV](/downloads/crystalsiege-loot-0.13.1-plan.csv) (right from 0.13.0 to 0.15.0), [0.12.2 CSV](/downloads/crystalsiege-loot-0.12.2.csv) (right from 0.12.2 to 0.12.5, apart from 0.12.5's deepslate, sand, cactus and barrel changes) and the [0.11.0 spreadsheet (.xlsx)](/downloads/crystalsiege-loot-0.11.0.xlsx) and [CSV](/downloads/crystalsiege-loot-0.11.0.csv).
 
 | | Goon | Wave | Elite | Boss |
 |---|---|---|---|---|
@@ -90,8 +90,9 @@ A percentage with several rolls is checked on each roll (see [Tiers](#tiers)). *
 
 | Ammo | Tiers | Goon | Wave | Elite | Boss |
 |---|---|---|---|---|---|
-| Arrows | 1–4 | 4–7 (6–12 before 0.16.9) | 6–11 | 8–14 | 7–11 |
-| Crossbow bolts | 1–2 (3–4 before 0.17.4) | 6–12 | 9–18 | 12–24 | 10–20 |
+| Arrows (since 0.20.1) | 1 | 4–9 | 6–14 | 8–18 | 7–15 |
+| Arrows (since 0.20.1) | 2 | 5–9 | 8–13 | 10–18 | 8–15 |
+| Arrows (at Tiers 1–2 too before 0.20.1) | 3–4 | 4–7 (6–12 before 0.16.9) | 6–11 | 8–14 | 7–11 |
 | TNT | 2–6 | 1–2 | 2–3 | 2–4 | 2–3 |
 | Gunpowder | 3–6 | 4–8 | 6–12 | 8–16 | 7–13 |
 | Cannonballs | 3–6 | 3–6 | 5–9 | 6–12 | 5–10 |
@@ -108,8 +109,8 @@ A percentage with several rolls is checked on each roll (see [Tiers](#tiers)). *
 
 | Tier | Odds per ammo roll |
 |---|---|
-| 1 | arrows 70%, bolts 30% |
-| 2 | arrows 50%, bolts 40%, TNT 10% |
+| 1 | arrows 100% |
+| 2 | arrows 90%, TNT 10% |
 | 3 | arrows 50%, Casull 20%, TNT 10%, gunpowder 10%, cannonballs 10% |
 | 4 | arrows 35%, Casull 25%, TNT, gunpowder and cannonballs 10% each, bombs 5%, blue bombs 5% |
 | 5 | Casull 40%, armor-piercing 10%, ethanol 10%, TNT, gunpowder and cannonballs 10% each, bombs 5%, blue bombs 5% |
@@ -119,9 +120,11 @@ A percentage with several rolls is checked on each roll (see [Tiers](#tiers)). *
 | 9 | Casull 15%, armor-piercing 20%, buckshot 20%, high-explosive 15%, ethanol 10%, biodiesel 10%, netherite rods 5%, dragon's breath 5% |
 | 10 | Casull 10%, armor-piercing 10%, buckshot 10%, high-explosive 20%, ethanol 10%, biodiesel 20%, netherite rods 10%, dragon's breath 10% |
 
-**Each turret takes one ammo since 0.19.8** (see [One ammo per turret](defenses.md#one-ammo-per-turret)): bolts for Crossbow turrets, cannonballs for Cannons (gunpowder is their charge), Casull for Gun turrets, ethanol for Fire Turrets. Armor-piercing, buckshot, high-explosive and dragon's breath cartridges are for your revolver, biodiesel for your chemical thrower; bombs are thrown and TNT placed. What bags give didn't change. From Tier 9 Casull is less than half of the cartridges, so keep it for your Gun turrets.
+**No crossbow bolts since 0.20.1:** Crossbow turrets shoot arrows now, so arrows took the bolts' place at Tiers 1–2 (bolts were 30% of an ammo roll at Tier 1 and 40% at Tier 2, 6–12 in a Goon Bag). A bag gives about as many arrows as it gave arrows and bolts together: about 13 in a Goon Bag, 20 in a Wave Bag, 26 in an Elite Bag and 33 in a Boss Bag at Tier 1. **From Tier 5 bags give no arrows**, so save some or craft them. Bolts you still have turn into arrows (see [One ammo per turret](defenses.md#one-ammo-per-turret)).
 
-**Potatoes no longer drop** (since 0.17.4: they were potato cannon ammo at Tiers 1–2, and bolts took their place). Graphite electrodes no longer drop (netherite rods replace them). Fireworks, fire charges and spectral arrows don't drop.
+**Each turret takes one ammo since 0.19.8** (see [One ammo per turret](defenses.md#one-ammo-per-turret)): plain arrows for Crossbow turrets (your bow uses the same ones), cannonballs for Cannons (gunpowder is their charge), Casull for Gun turrets, ethanol for Fire Turrets. Armor-piercing, buckshot, high-explosive and dragon's breath cartridges are for your revolver, biodiesel for your chemical thrower; bombs are thrown and TNT placed. From Tier 9 Casull is less than half of the cartridges, so keep it for your Gun turrets.
+
+**Potatoes no longer drop** (since 0.17.4: they were potato cannon ammo at Tiers 1–2; crossbow bolts took their place, and since 0.20.1 arrows). Graphite electrodes no longer drop (netherite rods replace them). Fireworks, fire charges and spectral arrows don't drop.
 
 ### Turret Parts
 
@@ -235,14 +238,15 @@ So most of your Rare and better gear comes from Elite and Boss Bags: every won c
 - **A Repair Trowel** (since 0.19.4) in the slot before it: 4 Team Emeralds, never sold out (see [Repair Trowel](defenses.md#repair-trowel)). Crystal Keepers don't sell it.
 - **Never sold:** turret kits and Turret Parts (since 0.19.0; a turret kit offer a trader had before is gone from its shop, and nobody is charged for it), gear and accessories, Trader and Keeper Eggs, gems, rarity materials, books, plain food, experience, Fill Balls and loot bags. **Since 0.19.7 also no Gem Case, Gem Cutting Table, Sigil of Socketing or Sigil of Withdrawal** for traders placed from then on (a trader's trades never change, so one placed before keeps any such offer it has).
 - **Traders didn't change in 0.17.8:** the same goods, amounts, prices and stock as before bags got fewer, bigger stacks.
-- **One purchase** is what one roll in a Goon Bag gives (the middle of its range). Since 0.16.9 that means smaller arrow and iron offers at the same prices: at Tier 1, 6 arrows (was 9) and 9 iron ingots (was 12); 11 iron ingots at Tier 5 (was 15) and 13 at Tier 10 (was 19). Weapon kits come complete (the revolver with its ammo), and barrels come with their fluid.
+- **One purchase** is what one roll in a Goon Bag gives (the middle of its range). Since 0.16.9 that means smaller arrow and iron offers at the same prices: at Tier 1, 9 iron ingots (was 12); 11 iron ingots at Tier 5 (was 15) and 13 at Tier 10 (was 19). Weapon kits come complete (the revolver with its ammo), and barrels come with their fluid.
+- **Arrows and TNT since 0.20.1:** traders sell no crossbow bolts. A Tier 1 trader's ammo trade is always arrows, **7 for 4** Team Emeralds (it was 6 for 3, or 9 bolts for 5); at Tier 2 it's usually arrows, **7 for 3** (was 6 for 4), and sometimes TNT, 2 for **10** (was 8), all before the trader's ±20%. A trader placed before keeps its trades; if one was bolts, it now sells as many arrows at the same price.
 - **Price** depends on the kind of good, how rare it is (rarer costs more, up to 4×), the tier (+15% per tier above 1) and the trader (±20% each).
 - **Stock:** 6 of a building block, 4 of ammo; anything else 4 if it costs up to 8, 3 up to 20, 2 up to 50 and 1 above that.
 - **Traders placed before 0.12.4** got a new set of trades under these rules the first time they loaded, keeping the tier of their old trades.
 
 | Example prices (Team Emeralds, before a trader's ±20%) | |
 |---|---|
-| Tier 1 | 48 cobblestone 3 (a Crossbow turret kit was 40 before 0.19.0; the Turret Bench is a fixed 10 and the Repair Trowel a fixed 4 at every trader) |
+| Tier 1 | 48 cobblestone 3, 7 arrows 4 (a Crossbow turret kit was 40 before 0.19.0; the Turret Bench is a fixed 10 and the Repair Trowel a fixed 4 at every trader) |
 | Tier 5 | a reforging table 16, a revolver 112 |
 | Tier 10 | 56 deepslate 5, the enchanting table of the Raven 23, a railgun 184, an enchanted golden apple 188 |
 

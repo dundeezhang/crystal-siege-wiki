@@ -139,7 +139,7 @@ A turret opens at the first level of the bag tier it first dropped at as a kit (
 
 **The Fire Turret was called the Chemical turret before 0.19.9.** Only the name changed: its price, unlock level, upgrades, damage and ammo are the same, and so are the Fire Turrets you already placed. A turret item from before takes the new name when you log in with it in your inventory, or when it drops on the ground (one you named on an anvil keeps your name). **The block-info box at the top of the screen still says "Chemthrower Turret"** when you look at a placed one; the line above your hotbar says Fire Turret. Your handheld **Chemical Thrower** is a different item and keeps its name.
 
-**What each kit holds:** Crossbow turret: base, turret, 64 bolts, a generator. Cannon: a cannon, 16 cannonballs, 16 gunpowder. Gun turret: an IE gun turret, 64 Casull cartridges, a generator. Fire Turret: a Fire Turret, a barrel of ethanol, a fluid pipe, a generator. Gun turrets and Fire Turrets have **no lever**: chat reminds you when you build one.
+**What each kit holds:** Crossbow turret: base, turret, 64 arrows (64 bolts before 0.20.1), a generator. Cannon: a cannon, 16 cannonballs, 16 gunpowder. Gun turret: an IE gun turret, 64 Casull cartridges, a generator. Fire Turret: a Fire Turret, a barrel of ethanol, a fluid pipe, a generator. Gun turrets and Fire Turrets have **no lever**: chat reminds you when you build one.
 
 ### Upgrading turrets
 
@@ -152,19 +152,21 @@ A turret opens at the first level of the bag tier it first dropped at as a kit (
 
 ### One ammo per turret
 
-**Since 0.19.8 every turret takes exactly one kind of ammo:**
+**Since 0.19.8 every turret takes exactly one kind of ammo** (the Crossbow turret's is arrows since 0.20.1; it was crossbow bolts):
 
-| Turret | Its ammo | Refused since 0.19.8 |
+| Turret | Its ammo | Refused |
 |---|---|---|
-| **Crossbow turret** | Crossbow bolts in the base | Potatoes and any other Open Modular Turrets ammo (it only ever fired bolts, but its base took them) |
+| **Crossbow turret** | Plain arrows in the base (since 0.20.1; crossbow bolts before) | Tipped and spectral arrows (their effect would be lost), potatoes and any other Open Modular Turrets ammo |
 | **Cannon** | Cannonballs. **Gunpowder is still its charge**, in the other slot (how far it shoots) | TNT, bombs, blue bombs, potions, fire charges, arrows and anything else in the projectile slot |
 | **Gun turret** | Casull cartridges | Armor-piercing, buckshot, high-explosive, silver, dragon's breath, flare and every other cartridge |
 | **Fire Turret** | Ethanol | Biodiesel, creosote, plant oil, water, lava and every other fluid |
 
 - **Wrong ammo doesn't go in**, whichever way you try: hoppers and pipes keep it, a bucket isn't emptied into the Fire Turret, and in the Cannon's menu a wrong item stays on your cursor. Put into a Gun turret's or Crossbow turret base's menu by hand, it goes straight back into your inventory, with a line above your hotbar: "Gun turret: Ammo: Casull cartridges only — 4 items handed back."
-- **Your own weapons keep every ammo.** The revolver still fires every cartridge (a high-explosive shot right next to a turret flies as before), and the chemical thrower still burns biodiesel. So armor-piercing, buckshot, high-explosive and dragon's breath cartridges from bags are for your revolver now, and biodiesel for your chemical thrower; bombs are thrown and TNT placed. Bags give exactly what they gave before.
+- **Your own weapons keep every ammo.** The revolver still fires every cartridge (a high-explosive shot right next to a turret flies as before), and the chemical thrower still burns biodiesel. So armor-piercing, buckshot, high-explosive and dragon's breath cartridges from bags are for your revolver now, and biodiesel for your chemical thrower; bombs are thrown and TNT placed.
+- **Your bow and your Crossbow turrets share arrows** (since 0.20.1), so keep some for both. Tipped and spectral arrows are for your bow only.
+- **Crossbow bolts are gone** (since 0.20.1): no bag, trader or kit gives them. Bolts you still have turn into arrows, one for one: in a turret's base or your inventory within about a second, in a chest or other container when you open it.
 - **Turrets that already held other ammo** never fire it. Within a second it's taken out and kept for you inside the turret (a restart doesn't lose it), and **the next player who right-clicks the turret gets it back**, before its menu opens. A wrong fluid comes back as a barrel holding exactly that much ("3,000 mB of Biodiesel inside"). Potatoes left in a Crossbow turret's base come back when you open its menu. A base under an old Potato cannon still takes potatoes.
-- **Where you see it:** the Turret Bench shows each turret's ammo, locked or open ("Ammo: Casull cartridges only", "Ammo: Crossbow bolts only", "Ammo: Cannonballs only (gunpowder is its charge)", "Ammo: Ethanol only"), so does the turret a bench build gives you, and looking at a placed turret ends the line above your hotbar with it ("Gun turret Mk I — damage ×1.00 · … · Ammo: Casull cartridges only"). A Cannon from the bench no longer says "Can shoot anything".
+- **Where you see it:** the Turret Bench shows each turret's ammo, locked or open ("Ammo: Casull cartridges only", "Ammo: Arrows only", "Ammo: Cannonballs only (gunpowder is its charge)", "Ammo: Ethanol only"), so does the turret a bench build gives you, and looking at a placed turret ends the line above your hotbar with it ("Gun turret Mk I — damage ×1.00 · … · Ammo: Casull cartridges only"). A Cannon from the bench no longer says "Can shoot anything".
 
 **What it costs you:** a turret's damage on its own ammo is unchanged (a Gun turret about 17 a second on Casull, a Fire Turret about 21 on ethanol), and so are our simulations, which always counted those. What's gone is the boost from feeding turrets better ammo. Measured on one target:
 
@@ -186,11 +188,11 @@ Defenses that fire on their own (Open Modular Turrets), from the [Turret Bench](
 
 | | Potato cannon | Crossbow turret |
 |---|---|---|
-| Kit | None since 0.17.4 (was Tiers 1–2) | From the Turret Bench, 8 parts, from level 1 (since 0.19.0; before, bags at Tiers 1–2): base, turret, 64 bolts, a generator |
+| Kit | None since 0.17.4 (was Tiers 1–2) | From the Turret Bench, 8 parts, from level 1 (since 0.19.0; before, bags at Tiers 1–2): base, turret, 64 arrows, a generator |
 | Range | 15 blocks | 15 blocks |
-| Attack | Fires potatoes | Fires bolts (not arrows): 10 damage a bolt, a shot every 1.7 s (since 0.17.6; was 5 every 2.1 s) |
-| Damage per second (measured) | about 1.4 | about 4.3 (about 1.6 before 0.17.6) |
-| Ammo | Potatoes in the base (bags no longer give any) | Bolts in the base, its only ammo (since 0.19.8 the base refuses potatoes and other ammo; bags give bolts at Tiers 1–2). The kit's 64 bolts last about 109 s of shooting |
+| Attack | Fires potatoes | Fires arrows (since 0.20.1; bolts before, with the same damage and speed): 10 damage an arrow, a shot every 1.7 s (since 0.17.6; was 5 every 2.1 s). You can't pick its shots up |
+| Damage per second (measured) | about 1.4 | about 4.5 with arrows (average of six tests, 4.0 to 4.9; one test with bolts gave 4.3). About 1.6 before 0.17.6 |
+| Ammo | Potatoes in the base (bags no longer give any) | Plain arrows in the base, its only ammo (no tipped or spectral arrows, potatoes or other ammo). Bags give arrows at Tiers 1–4, and you can craft them. The kit's 64 arrows last about 109 s of shooting |
 | Stopped by | Jammers (it cuts out about 25% of the time with one Jammer, more with several); a phantom creeper's blast (10 s, since 0.16.13) | Jammers (cut out); a phantom creeper's blast (10 s) |
 
 For comparison, one player with a stone sword does about 4, so **since 0.17.6 a Crossbow turret is worth about one Tier 1 player** (it did about 1.6 before), and a Mk III one about 1.8 times that (see [Upgrading turrets](#upgrading-turrets)). Turrets placed before the update fire at the new rate too. **The Potato cannon is gone from bags and traders since 0.17.4**, and so are potatoes: one you already placed keeps working and still counts as a defense block, but it only fires potatoes you still have. The Disposable turret and Turret pair kits are gone (0.11.0).
