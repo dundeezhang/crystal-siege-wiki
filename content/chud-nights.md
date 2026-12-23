@@ -238,7 +238,7 @@ Bags from the pot are the current **tier**, the wave you're heading for (Tier 1 
 
 ## Moons
 
-**Since 0.19.1 moons are fixed, not random: one comes every 10 levels, always on the level's 2nd night (L-02).** Every team meets the same four, in this order:
+**Since 0.19.1 moons are fixed, not random: one comes every 10 levels, always on the level's 2nd night (L-02).** Every team meets the same five, in this order:
 
 | Night | Moon | What it does |
 |---|---|---|
@@ -246,10 +246,11 @@ Bags from the pot are the current **tier**, the wave you're heading for (Tier 1 
 | **20-02** | [Thunder moon](#thunder-moon) | A storm all night; lightning charges the mobs it lands near |
 | **30-02** | [Flood moon](#flood-moon) | The sea rises over your base; only water mobs, and they swim |
 | **40-02** | [Gold moon](#gold-moon) | Mobs in gold armour with more health; kills pay Team Emeralds, double pot |
+| **50-02** | [Blood moon](#blood-moon) | Elites ×4; Frenzy (chuds heal from their hits and speed up) and Undying (killed chuds may stand back up); since 0.19.3 |
 
-- **Level 50 has no moon**, and no other night is a moon. The 3rd night of a moon level is a normal night, so you get a night to recover and loot before the level's forced campaign wave.
+- **No other night is a moon** (in 0.19.1 and 0.19.2 level 50 had none; since 0.19.3 its 2nd night is the blood moon). The 3rd night of a moon level is a normal night, so you get a night to recover and loot before the level's forced campaign wave.
 - **Lose the moon and it comes back:** a lost moon night drops you to L-01 like any lost night, and winning L-01 brings L-02, the moon, again. A lost L-03 drops you to L-02, which is the moon again too.
-- **Every moon has** a title and one chat line at dusk saying what it does, a coloured sidebar line (**SWARM MOON** in red, **THUNDER MOON** in aqua, **FLOOD MOON** in blue, **GOLD MOON** in gold), **double Team Emeralds at dawn**, and **losing it costs no crystal max HP** (the crystal reforms at 30% of the same max). You can't start a campaign wave from the crystal menu during a moon: the button and the vote say "Not during a swarm moon: survive it first." (or the moon it is).
+- **Every moon has** a title and a chat line at dusk saying what it does (the blood moon three), a coloured sidebar line (**SWARM MOON** in red, **THUNDER MOON** in aqua, **FLOOD MOON** in blue, **GOLD MOON** in gold, **BLOOD MOON** in red), **double Team Emeralds at dawn**, and **losing it costs no crystal max HP** (the crystal reforms at 30% of the same max). You can't start a campaign wave from the crystal menu during a moon: the button and the vote say "Not during a swarm moon: survive it first." (or the moon it is).
 - **The sky itself doesn't change colour** (the server can't tint it; see [Known limits](known-limits.md)). The thunder moon's dark sky is a real storm.
 - **Before 0.19.1** moons were random: every night had a 5% chance of a blood moon and, from level 20, 5% of a flood moon, and levels 38, 43 and 48 each had a flood moon for sure on their 2nd or 3rd night.
 - A moon that was already running when 0.19.1 arrived finishes as it was; from the next night the schedule applies.
@@ -284,9 +285,23 @@ In our simulations the thunder moon was within a few points of a normal 20-02 (c
 
 ### Blood moon
 
-**Since 0.19.1 no level has a blood moon**; only an operator can call one (`/cs bloodmoon`). Before, every night had a 5% chance. A blood moon has a large BLOOD MOON title, a chat announcement (with tonight's Elite chance) and a sidebar line. **Elite and jockey chances are ×4** (4% each at mob level 1, 40% at mob level 10), so expect Elite Bags from kills. Surviving pays the normal pot plus **double Team Emeralds**, and losing one doesn't lower the crystal's max HP (since 0.12.5).
+**Since 0.19.3 the blood moon is level 50, night 2 (50-02)**, the last moon and the hardest night of the game. (In 0.19.1 and 0.19.2 no level had one; before 0.19.1 every night had a 5% chance.) An operator can also call one on any level with `/cs bloodmoon`; it has Frenzy and Undying too.
 
-A night is only ever one kind of moon. **Since 0.16.0 a moon stays one after a server restart** in the middle of the night (before, a restart forgot the blood moon).
+**At dusk:** a large **BLOOD MOON** title ("Frenzy and Undying · elites everywhere · difficulty 50-02"), three chat lines (one with tonight's Elite chance, one for Frenzy and one for Undying) and a red **BLOOD MOON** line on the sidebar. At dawn chat says how many chuds stood back up.
+
+- **Elite and jockey chances are ×4** (4% each at mob level 1, **40% at mob level 10**, which is level 50's; 10% on a normal night), so expect Elite Bags from kills.
+- **Frenzy, healing** (since 0.19.3): every hit a chud lands on something that isn't a chud (you, a Trader or Keeper, the crystal, any other living thing) **heals it for 25% of the damage it dealt** (a boss 5%), with a puff of red dust. Kill chuds before they reach the crystal: each hit there tops them up.
+- **Frenzy, speed** (since 0.19.3): **the chuds get faster as the night goes on.** The night's spawning time is split into 7 equal stretches: no bonus in the first, then **+5% speed more in each stretch, +30% in the last** (walking and flying). It goes when the night ends.
+- **Undying** (since 0.19.3): **a chud you kill has a 1 in 4 chance to fall and stand back up 1.5 seconds later** where it fell, with **half its max health and a red glowing outline** you see through walls.
+  - While it lies on its side it **can't be hurt** and does nothing.
+  - **Once per chud:** one that already stood back up dies for good.
+  - **Never a boss**, never a summon (an Elite Goon's copies, split halves and the like), and never a chud killed by the void or lava.
+  - **It counts as one kill:** the fall pays nothing (no kill point, no bag drop, no experience); the kill that finishes it counts once, like any kill.
+- Surviving pays the normal pot plus **double Team Emeralds**, and losing one doesn't lower the crystal's max HP (since 0.12.5). Lose it and you're back on 50-01, and winning that brings the blood moon again.
+
+**How hard** (simulations, not real games; the numbers aren't tuned yet): **4 players behind walls**, who held a normal 50-02 in all 20 runs, **lost the blood moon in 2 of 20**, with about a third of the crystal's health lost on average. With no walls, 4 players took about twice a normal 50-02's damage. **1 player** loses even a normal 50-02 in our simulations, and the blood moon does 3 to 6 times that. **Undying is most of it** (about a quarter of the chuds you kill get back up, nearly 300 a night for 4 players), then Frenzy's healing, then the speed. Since a chud that rises counts as one kill, the Goon Bags barely change.
+
+A night is only ever one kind of moon. **Since 0.16.0 a moon stays one after a server restart** in the middle of the night (before, a restart forgot the blood moon). On a blood moon the speed comes back within a second, and a chud that was lying down stands up 1.5 seconds after it loads.
 
 ### Flood moon
 

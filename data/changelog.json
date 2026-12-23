@@ -2,6 +2,67 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.19.3",
+      "title": "Server build 0.19.3",
+      "date": "2026-12-23",
+      "summary": [
+        "**Live since December 23, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
+        "**Level 50's 2nd night (50-02) is now a blood moon, with two new rules: Frenzy and Undying.** Chuds heal from the hits they land and get faster through the night, and a chud you kill may stand back up. It's the fifth and last moon, and the hardest night of the game."
+      ],
+      "sections": [
+        {
+          "title": "The level 50 blood moon",
+          "notes": [
+            "On [Blood moon](chud-nights.md#blood-moon) and [Moons](chud-nights.md#moons)."
+          ],
+          "items": [
+            "**50-02 is a blood moon.** 50-01 and 50-03 stay normal nights. Like every moon, losing it drops you to 50-01 and winning 50-01 brings it back.",
+            "**The old blood moon rules stay:** Elites and jockeys are **4× as likely** (40% at level 50 instead of 10%), surviving pays **double Team Emeralds** at dawn, and losing it costs **no crystal max HP**.",
+            {
+              "text": "**Frenzy:**",
+              "items": [
+                "every hit a chud lands on you, a Trader or Keeper, the crystal or any other living thing (not another chud) **heals it for 25% of the damage it dealt** (a boss 5%), with a puff of red dust;",
+                "**the chuds get faster as the night goes on:** the night's spawning time is split into 7 equal stretches, with no bonus in the first and **+5% more speed in each one after, up to +30%** in the last (flying mobs too). It goes when the night ends."
+              ]
+            },
+            {
+              "text": "**Undying:**",
+              "items": [
+                "a chud you kill has a **1 in 4 chance to fall and stand back up 1.5 seconds later** where it fell, with **half its max health and a red glowing outline** (you see it through walls);",
+                "while it lies on its side it **can't be hurt** and does nothing, so don't waste hits on it;",
+                "**once per chud:** one that already stood back up dies for good. **Never a boss**, never a summon (an Elite Goon's copies, split halves and the like), and never one killed by the void or lava;",
+                "**it counts as one kill:** the first fall pays nothing (no kill point, no bag drop, no experience); the kill that finishes it counts once, as a normal kill."
+              ]
+            },
+            "**At dusk:** the title **BLOOD MOON** / \"Frenzy and Undying · elites everywhere · difficulty 50-02\" and three chat lines explaining it. The sidebar shows **BLOOD MOON** in red, and the dawn line says how many chuds stood back up.",
+            "**A server restart** mid-night keeps it all: the speed comes back within a second, and a chud that was lying down stands up 1.5 seconds after it loads."
+          ]
+        },
+        {
+          "title": "How hard",
+          "items": [
+            "From our simulations, not real games; **the numbers aren't tuned yet**. The blood moon is the hardest night of the game, but not impossible: 4 players behind walls, who held a normal 50-02 in every run, lost the blood moon in 2 runs of 20 (losing about a third of the crystal's health on average). Alone, 50-02 is lost even as a normal night, and the blood moon does 3 to 6 times the damage.",
+            "**Undying is most of the difference** (about a quarter of the chuds you kill get back up: nearly 300 a night for 4 players), then Frenzy's healing, then the speed.",
+            "Kills barely change, since a chud that rises counts once, so expect about a normal night's Goon Bags."
+          ]
+        },
+        {
+          "title": "For operators",
+          "items": [
+            "`/cs bloodmoon` (any level) now gives a blood moon with Frenzy and Undying too. No other night has either.",
+            "`/cs moons` lists the level 50 blood moon.",
+            "**New:** `/cs undying always`, `never` or `normal` fixes the stand-up roll (every chud that may rise rises, none does, or the real 1 in 4), for tests and screenshots."
+          ]
+        },
+        {
+          "title": "Not changed",
+          "items": [
+            "The other moons, levels, mobs, campaign waves, the Turret Bench, bags and everything else play as in 0.19.2."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.19.2",
       "title": "Server build 0.19.2",
       "date": "2026-12-23",
