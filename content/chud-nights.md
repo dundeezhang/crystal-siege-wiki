@@ -208,7 +208,7 @@ The first time a kind of mob comes in a Chud Night this game, everyone gets a li
 
 **Since 0.19.2**, once spawning has stopped for the night (the **last 30 seconds before dawn**) and **5 or fewer** of the night's mobs are alive:
 
-- **Each of them glows lime green:** you see its outline through walls. (A thunder moon's charged mobs glow white; a last mob that's also charged shows green.)
+- **Each of them glows lime green:** you see its outline through walls. Lime wins over a [moon's](#moons) outline (since 0.19.6 a thunder moon's charged mobs glow light purple, white before; a last mob that's also charged shows green), but a blood moon chud that stood back up stays bright red.
 - **Your sidebar shows a line under the Chud Night timer**, e.g. **Last 3: 29m SE**: how many are left, then how far the nearest one is from **you** in blocks (flat distance, ignoring height) and its direction (N, NE, E, SE, S, SW, W or NW). Each player sees their own distance and direction. Within a block it says **here**; in another dimension just **Last 3:**.
 - It counts every mob the night still has alive: stuck ones, mobs under water on a flood moon, riders and summons too.
 - **It goes away** at dawn, when the night fails, when the last one dies, or if more than 5 are alive again.
@@ -250,8 +250,21 @@ Bags from the pot are the current **tier**, the wave you're heading for (Tier 1 
 
 - **No other night is a moon** (in 0.19.1 and 0.19.2 level 50 had none; since 0.19.3 its 2nd night is the blood moon). The 3rd night of a moon level is a normal night, so you get a night to recover and loot before the level's forced campaign wave.
 - **Lose the moon and it comes back:** a lost moon night drops you to L-01 like any lost night, and winning L-01 brings L-02, the moon, again. A lost L-03 drops you to L-02, which is the moon again too.
-- **Every moon has** a title and a chat line at dusk saying what it does (the blood moon three), a coloured sidebar line (**SWARM MOON** in red, **THUNDER MOON** in aqua, **FLOOD MOON** in blue, **GOLD MOON** in gold, **BLOOD MOON** in red), **double Team Emeralds at dawn**, and **losing it costs no crystal max HP** (the crystal reforms at 30% of the same max). You can't start a campaign wave from the crystal menu during a moon: the button and the vote say "Not during a swarm moon: survive it first." (or the moon it is).
-- **The sky itself doesn't change colour** (the server can't tint it; see [Known limits](known-limits.md)). The thunder moon's dark sky is a real storm.
+- **Every moon has** a title and a chat line at dusk saying what it does (the blood moon three), a coloured sidebar line (**SWARM MOON** in green, **THUNDER MOON** in purple, **FLOOD MOON** in blue, **GOLD MOON** in gold, **BLOOD MOON** in red; before 0.19.6 swarm was red and thunder aqua), **double Team Emeralds at dawn**, and **losing it costs no crystal max HP** (the crystal reforms at 30% of the same max). You can't start a campaign wave from the crystal menu during a moon: the button and the vote say "Not during a swarm moon: survive it first." (or the moon it is).
+- **Each moon has its own look** (since 0.19.6), from dusk until the night ends (dawn, a fallen crystal or a stopped night), then everything goes back to normal:
+
+| Moon | Bar at the top | Chuds' outline | Around you |
+|---|---|---|---|
+| Swarm (10-02) | green **SWARM MOON** | every chud **dark green** | green dust and spore motes |
+| Thunder (20-02) | purple **THUNDER MOON** | only charged chuds, **light purple** | the storm; sparks and purple dust on charged chuds |
+| Flood (30-02) | blue **FLOOD MOON** | none | rain all night, falling drops and bubbles |
+| Gold (40-02) | yellow **GOLD MOON** | every chud **gold** | gold sparkles and gold dust |
+| Blood (50-02) | red **BLOOD MOON** | every chud **dark red**, risen ones **bright red** | red dust and crimson spores; **red screen edges** |
+
+- **The bar drains from nightfall to dawn**, so it shows how long is left. Everyone in the overworld sees it; you lose it in another dimension and get it back when you return. Joining mid-moon you get the bar and outlines at once (the red edges within a second), and after a server restart mid-moon the look comes back by itself.
+- **On the blood, swarm and gold moons you see every chud's outline through walls, all night.** A mob shows one outline colour at a time: a risen blood moon chud's bright red first, then the [last mobs'](#the-last-mobs) lime green, then the moon's colour. Bosses never take a moon outline. Easiest to mix up: dark red and bright red on the blood moon, dark green and lime on the swarm moon.
+- **The blood moon's red screen edges need Fancy or Fabulous graphics** (Options > Video Settings); on Fast you see everything else but not the edges. They're clearest at dusk, near torches and in a lit base, and faint in full darkness.
+- **The sky itself doesn't change colour** (the server can't tint it; see [Known limits](known-limits.md)). The thunder moon's dark sky is a real storm, and the flood moon's rain is real rain.
 - **Before 0.19.1** moons were random: every night had a 5% chance of a blood moon and, from level 20, 5% of a flood moon, and levels 38, 43 and 48 each had a flood moon for sure on their 2nd or 3rd night.
 - A moon that was already running when 0.19.1 arrived finishes as it was; from the next night the schedule applies.
 
@@ -265,9 +278,10 @@ In our simulations the total health on the field is about the same as a normal n
 
 **Level 20, night 2 (20-02).** **A thunderstorm all night.** Every 2 to 4 seconds **a lightning bolt strikes inside the spawn ring**: half of them within 2 blocks of a siege mob, the rest anywhere. Bolts never land within 6 blocks of the crystal.
 
-- **Siege mobs within 3 blocks of a bolt are charged for 30 seconds: Strength I** (+3 damage on a melee hit), **Speed I and glowing** (you see their outline through walls).
+- **Siege mobs within 3 blocks of a bolt are charged for 30 seconds: Strength I** (+3 damage on a melee hit), **Speed I and glowing light purple** (you see their outline through walls; white before 0.19.6), with electric sparks and purple dust on them.
 - **You get hit too:** a player within 3 blocks of a bolt takes a lightning hit (5 damage, and you're set alight briefly). Stay inside your walls, near the crystal, or keep an eye on the sky.
 - **Bolts break nothing:** no fire, no blocks changed. Turrets, machines, traders and the crystal are never hit or stopped.
+- **The storm's own lightning is only for show** (since 0.19.6): besides the moon's bolts, the weather throws the odd natural bolt. It flashes and rumbles but starts no fire, changes no block and hits nothing. Before 0.19.6 those natural bolts were real and could set fires and charge creepers. A Channeling trident's bolt works as normal.
 - **The rain does what rain does:** the [Chemical turret](defenses.md#immersive-engineering)'s spray nearly goes out in rain. The dusk announcement reminds you.
 
 In our simulations the thunder moon was within a few points of a normal 20-02 (charged mobs mostly die before they reach the crystal: 1 player with no walls, 85% of the crystal's health lost against 102%). Its danger is to players outside and to walls. Players being struck aren't in the simulations.
@@ -287,7 +301,7 @@ In our simulations the thunder moon was within a few points of a normal 20-02 (c
 
 **Since 0.19.3 the blood moon is level 50, night 2 (50-02)**, the last moon and the hardest night of the game. (In 0.19.1 and 0.19.2 no level had one; before 0.19.1 every night had a 5% chance.) An operator can also call one on any level with `/cs bloodmoon`; it has Frenzy and Undying too.
 
-**At dusk:** a large **BLOOD MOON** title ("Frenzy and Undying · elites everywhere · difficulty 50-02"), three chat lines (one with tonight's Elite chance, one for Frenzy and one for Undying) and a red **BLOOD MOON** line on the sidebar. At dawn chat says how many chuds stood back up.
+**At dusk:** a large **BLOOD MOON** title ("Frenzy and Undying · elites everywhere · difficulty 50-02"), three chat lines (one with tonight's Elite chance, one for Frenzy and one for Undying) and a red **BLOOD MOON** line on the sidebar. At dawn chat says how many chuds stood back up. Since 0.19.6 there's also a red **BLOOD MOON** bar, every chud is outlined dark red through walls (risen ones bright red), red ash drifts around you and the screen edges turn red (see [Moons](#moons)).
 
 - **Elite and jockey chances are ×4** (4% each at mob level 1, **40% at mob level 10**, which is level 50's; 10% on a normal night), so expect Elite Bags from kills.
 - **Frenzy, healing** (since 0.19.3): every hit a chud lands on something that isn't a chud (you, a Trader or Keeper, the crystal, any other living thing) **heals it for 25% of the damage it dealt** (a boss 5%), with a puff of red dust. Kill chuds before they reach the crystal: each hit there tops them up.
@@ -307,7 +321,7 @@ A night is only ever one kind of moon. **Since 0.16.0 a moon stays one after a s
 
 **Since 0.16.0; since 0.19.1 it comes on level 30, night 2 (30-02)**, at mob level 4, and on no other night (before, see [Moons](#moons)). It works as it always has.
 
-**The night:** a blue **FLOOD MOON** title, an aqua chat line explaining it, an eerie underwater sound and a blue **FLOOD MOON** line on the sidebar. Then **the sea rises**: over about **30 seconds** (since 0.16.2; 10 seconds before) water fills every open block from the crystal's bedrock pad up to **75 blocks above the pad**, out to **the red spawn ring's outer edge**: 36 blocks from the crystal on levels 1–5 and 4 blocks further for each campaign wave won (40 blocks out on levels 6–10, 56 on 26–30, 72 on 46–50). Since 0.16.7 the sea and the ring line up again, so the whole ring is under water. (In 0.16.2 to 0.16.6 the sea was the same size but the ring was further out from level 2; in 0.16.0 and 0.16.1 the sea went out to the old ring's edge, 108 blocks at level 10, and 100 blocks above the crystal.) Everything under the pad stays as it was.
+**The night:** a blue **FLOOD MOON** title, an aqua chat line explaining it, an eerie underwater sound, a blue **FLOOD MOON** line on the sidebar and (since 0.19.6) a blue **FLOOD MOON** bar, rain all night and bubbles around you (see [Moons](#moons)). Then **the sea rises**: over about **30 seconds** (since 0.16.2; 10 seconds before) water fills every open block from the crystal's bedrock pad up to **75 blocks above the pad**, out to **the red spawn ring's outer edge**: 36 blocks from the crystal on levels 1–5 and 4 blocks further for each campaign wave won (40 blocks out on levels 6–10, 56 on 26–30, 72 on 46–50). Since 0.16.7 the sea and the ring line up again, so the whole ring is under water. (In 0.16.2 to 0.16.6 the sea was the same size but the ring was further out from level 2; in 0.16.0 and 0.16.1 the sea went out to the old ring's edge, 108 blocks at level 10, and 100 blocks above the crystal.) Everything under the pad stays as it was.
 
 - **You can breathe and see under water all night:** Water Breathing and, since 0.17.3, **Night Vision**, both topped up every second so they never blink. Under water you see the sea floor and the mobs instead of dark murk, and above it the night sea is lit. Night Vision only changes what you see. When the water drains, when you log out or when you go to another dimension, only these effects go; a Water Breathing or Night Vision potion you drank yourself keeps running. The same goes for campaign wave 8.
 - **Your blocks stay.** Only air, flowing water and things like grass, snow layers and fire become water. Torches, rails, redstone and other blocks you placed stay put (as dry pockets in the water), and the sea stands still: it doesn't flow or wash anything away.

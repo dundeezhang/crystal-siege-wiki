@@ -2,6 +2,71 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.19.6",
+      "title": "Server build 0.19.6",
+      "date": "2026-12-23",
+      "summary": [
+        "**Live since December 23, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
+        "**Every moon night now looks different.** Each moon has its own coloured bar at the top of the screen, its own colour of outline on the chuds and its own particles around you, and the blood moon reddens the edges of your screen. **On blood, swarm and gold moons you see every chud's outline through walls all night.** Everything goes back to normal at dawn."
+      ],
+      "sections": [
+        {
+          "title": "Each moon's look",
+          "notes": [
+            "On [Moons](chud-nights.md#moons)."
+          ],
+          "items": [
+            "**A bar at the top of the screen**, named after the moon and in its colour, **drains from nightfall to dawn**: red **BLOOD MOON**, green **SWARM MOON**, purple **THUNDER MOON**, blue **FLOOD MOON**, yellow **GOLD MOON**. Everyone in the overworld sees it; it goes when you leave for another dimension and comes back when you return.",
+            {
+              "text": "**What else each moon shows:**",
+              "items": [
+                "**Blood moon (50-02):** every chud is outlined **dark red**, and one that stood back up **bright red** (as before); red dust and crimson spores drift around you; **the edges of your screen turn red**.",
+                "**Swarm moon (10-02):** every chud is outlined **dark green**; green dust and spore motes drift around you. Its title and sidebar line are now **green** (they were red).",
+                "**Thunder moon (20-02):** the storm as before; a charged chud now glows **light purple** (it was white) and gives off electric sparks and purple dust. Its title and sidebar line are now **purple** (they were aqua). Other chuds aren't outlined.",
+                "**Flood moon (30-02):** **it now rains all night** (the dusk chat says so) and you see bubbles and falling drops around you. Chuds aren't outlined.",
+                "**Gold moon (40-02):** every chud is outlined **gold**; gold sparkles and gold dust drift around you."
+              ]
+            },
+            "**Outlines through walls:** on the blood, swarm and gold moons you can see every chud's outline through walls, all night. That's on purpose, and it makes them easier to find.",
+            "**The blood moon's red screen edges only show with Fancy or Fabulous graphics** (Options > Video Settings). On Fast you get everything else but not the red edges. They're clearest at dusk, near torches and in a lit base; on a dark night they're faint.",
+            "**At dawn** (or when the crystal falls, or an operator stops the night) the bar, the outlines, the particles, the rain and the red edges all go.",
+            "**If you join in the middle of a moon** you get the bar and the outlines at once, and the red edges within a second. After a server restart in the middle of a moon the look comes back by itself."
+          ]
+        },
+        {
+          "title": "Which outline is which",
+          "items": [
+            {
+              "text": "**A mob shows one outline colour at a time, the first of these that applies:**",
+              "ordered": true,
+              "items": [
+                "a blood moon chud that stood back up: **bright red**;",
+                "the last 1 to 5 mobs of a night or wave: **lime green** (see [The last mobs](chud-nights.md#the-last-mobs));",
+                "moon chuds: **dark red** (blood), **dark green** (swarm), **gold** (gold); a charged thunder chud: **light purple**;",
+                "the crystal's sheep and a campaign wave's leftovers after 2 minutes: **white**; machines cut out by a Jammer: **light blue**; turrets knocked out by a phantom creeper: **orange**."
+              ]
+            },
+            "**Bosses never take a moon outline.**",
+            "**The closest pairs** are a blood moon's dark red against a risen chud's bright red, and the swarm moon's dark green against the last mobs' lime."
+          ]
+        },
+        {
+          "title": "Fixes",
+          "items": [
+            "**The thunder moon's own weather lightning no longer starts fires.** Besides the moon's bolts, the storm's natural lightning used to be real: it could set fires and charge creepers. Now it only flashes and rumbles: no fire, no blocks changed, nothing hit. The moon's own bolts work as before (they charge mobs and hurt players near them), and a Channeling trident's bolt still works as normal.",
+            "**A possible disconnect on the blood moon is fixed:** a chud that stood back up while it was glowing as one of the last mobs could have disconnected every player later in the night. It now can't."
+          ]
+        },
+        {
+          "title": "Not changed",
+          "items": [
+            "**The sky itself still doesn't change colour** (the server can't tint it without a client mod).",
+            "What each moon does, the levels, mobs, bags and everything else play as in 0.19.5."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.19.5",
       "title": "Server build 0.19.5",
       "date": "2026-12-23",
