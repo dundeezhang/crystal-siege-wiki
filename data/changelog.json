@@ -2,6 +2,55 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.19.8",
+      "title": "Server build 0.19.8",
+      "date": "2026-12-23",
+      "summary": [
+        "**Live since December 23, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download, no world reset.",
+        "**Every turret now takes one kind of ammo:** Crossbow turrets bolts, Cannons cannonballs (gunpowder stays their charge), Gun turrets Casull cartridges, Chemical turrets ethanol. Your revolver and chemical thrower still take everything. **Turrets no longer get the boost from better ammo** (armor-piercing, high-explosive and dragon's breath rounds, biodiesel), so keep your Casull for the Gun turrets late in the game."
+      ],
+      "sections": [
+        {
+          "title": "One ammo per turret",
+          "notes": [
+            "On [One ammo per turret](defenses.md#one-ammo-per-turret)."
+          ],
+          "items": [
+            "**Crossbow turret: bolts only.** Its base now refuses potatoes and other Open Modular Turrets ammo (it never fired them anyway). A base under an old Potato cannon still takes potatoes.",
+            "**Cannon: cannonballs only** in the projectile slot: no more TNT, bombs, blue bombs, potions, fire charges or anything else. **Gunpowder is still its charge**, in the other slot.",
+            "**Gun turret: Casull cartridges only.** Armor-piercing, buckshot, high-explosive, silver, dragon's breath, flare and every other cartridge are refused.",
+            "**Chemical turret: ethanol only.** Biodiesel, creosote, plant oil, water, lava and every other fluid are refused.",
+            "**Wrong ammo doesn't go in** from a hopper, a pipe, a bucket or your hand. Put into a Gun turret's or Crossbow turret base's menu, it goes straight back into your inventory (\"Gun turret: Ammo: Casull cartridges only — 4 items handed back\"); in a Cannon's menu it stays on your cursor.",
+            "**Turrets that already held other ammo** never fire it. It's taken out within a second and kept inside the turret for you, even through a restart, and **the next player who right-clicks the turret gets it back**. A wrong fluid comes back in a barrel holding exactly that much (\"3,000 mB of Biodiesel inside\")."
+          ]
+        },
+        {
+          "title": "Where you see it",
+          "items": [
+            "The **Turret Bench** shows every turret's ammo, locked or open: \"Ammo: Crossbow bolts only\", \"Ammo: Cannonballs only (gunpowder is its charge)\", \"Ammo: Casull cartridges only\", \"Ammo: Ethanol only\". The turret a bench build gives you carries the same line, and a Cannon from the bench no longer says \"Can shoot anything\".",
+            "**Looking at a placed turret**, the line above your hotbar ends with its ammo.",
+            "The chat hint when you build a turret says it too (\"Casull cartridges go in the turret: they are its only ammo (other cartridges are for your own revolver)\")."
+          ]
+        },
+        {
+          "title": "What it means for you",
+          "items": [
+            "**A turret on its own ammo hits exactly as hard as before:** a Gun turret about 17 damage a second on Casull, a Chemical turret about 21 on ethanol.",
+            "**The better ammo no longer helps turrets.** Measured on one target, a Gun turret did about 20 a second on armor-piercing, 25 on high-explosive and 27 on dragon's breath, and a Chemical turret about 46 on biodiesel. Those now go in your own weapons only.",
+            "**Casull runs short late.** From Tier 9 bags give fewer Casull cartridges than the other cartridges together: by our estimate a team of 4 gets enough for about 45–65 seconds of one Gun turret's fire a night at Tiers 9–10, plus the 64 in every Gun turret kit and what traders sell. Ethanol stays plentiful.",
+            "**Your own weapons don't change:** the revolver fires every cartridge and the chemical thrower burns biodiesel as before. Bombs are thrown, TNT placed."
+          ]
+        },
+        {
+          "title": "Not changed",
+          "items": [
+            "**Loot bags and traders give exactly what they gave before**: no drop changed.",
+            "A turret's damage, range, upgrades and price, the Turret Bench, and everything else (mobs, nights, moons, waves, gear) play as in 0.19.7."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.19.7",
       "title": "Server build 0.19.7",
       "date": "2026-12-23",

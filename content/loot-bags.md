@@ -119,6 +119,8 @@ A percentage with several rolls is checked on each roll (see [Tiers](#tiers)). *
 | 9 | Casull 15%, armor-piercing 20%, buckshot 20%, high-explosive 15%, ethanol 10%, biodiesel 10%, netherite rods 5%, dragon's breath 5% |
 | 10 | Casull 10%, armor-piercing 10%, buckshot 10%, high-explosive 20%, ethanol 10%, biodiesel 20%, netherite rods 10%, dragon's breath 10% |
 
+**Each turret takes one ammo since 0.19.8** (see [One ammo per turret](defenses.md#one-ammo-per-turret)): bolts for Crossbow turrets, cannonballs for Cannons (gunpowder is their charge), Casull for Gun turrets, ethanol for Chemical turrets. Armor-piercing, buckshot, high-explosive and dragon's breath cartridges are for your revolver, biodiesel for your chemical thrower; bombs are thrown and TNT placed. What bags give didn't change. From Tier 9 Casull is less than half of the cartridges, so keep it for your Gun turrets.
+
 **Potatoes no longer drop** (since 0.17.4: they were potato cannon ammo at Tiers 1–2, and bolts took their place). Graphite electrodes no longer drop (netherite rods replace them). Fireworks, fire charges and spectral arrows don't drop.
 
 ### Turret Parts
