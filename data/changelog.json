@@ -2,6 +2,37 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.19.5",
+      "title": "Server build 0.19.5",
+      "date": "2026-12-23",
+      "summary": [
+        "**Live since December 23, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
+        "**Combat Roll's dash is off.** Pressing **R** no longer dashes you, for every player."
+      ],
+      "sections": [
+        {
+          "title": "Combat Roll's dash (R)",
+          "notes": [
+            "On [Weapons](weapons.md#everything-else) and [Known limits](known-limits.md)."
+          ],
+          "items": [
+            "**Pressing R does nothing now.** Before, it dashed you about 3 blocks (more with Longfooted), with one roll that came back after 4 seconds (up to 3 more with Multi-Roll on a helmet). It never made you invulnerable, so what you lose is the dash itself.",
+            "**The roll icon by your hotbar stays empty.** It stays empty after you die, respawn or change dimension too.",
+            "**The R key still shows in Controls** (Options > Controls > Key Binds, \"Combat Roll\"), and Combat Roll's own menus are still there. The mod stays in client pack 0.5.0, so you don't need to download anything; the key just does nothing.",
+            "**Combat Roll's enchantments are gone from the game's sources:** Multi-Roll, Longfooted and Acrobat no longer come from the enchanting table (Apothic Enchanting's included), random loot, villager trades or mob gear.",
+            "**Ones already on your gear stay on it, keep their name in the tooltip, and do nothing.** Multi-Roll doesn't give back a roll.",
+            "Bags, Traders and Apotheosis affixes never gave a roll, so they're unchanged."
+          ]
+        },
+        {
+          "title": "Not changed",
+          "items": [
+            "Better Combat's swings, the Repair Trowel, the moons, levels, mobs, bags and everything else play as in 0.19.4."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.19.4",
       "title": "Server build 0.19.4",
       "date": "2026-12-23",
