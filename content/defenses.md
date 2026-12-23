@@ -66,14 +66,14 @@ Defenses that fire on their own (Open Modular Turrets), from bag kits only. They
 
 | | Potato cannon | Crossbow turret |
 |---|---|---|
-| Kit (tiers) | Tiers 1–2: base, turret, potatoes, a generator | Tiers 3–4: base, turret, bolts, a generator |
+| Kit (tiers) | None since 0.17.4 (was Tiers 1–2) | Tiers 1–2 (3–4 before 0.17.4): base, turret, 64 bolts, a generator |
 | Range | 15 blocks | 15 blocks |
 | Attack | Fires potatoes | Fires bolts (not arrows) |
 | Damage per second (measured) | about 1.4 | about 1.6 |
-| Ammo | Potatoes in the base | Bolts in the base |
+| Ammo | Potatoes in the base (bags no longer give any) | Bolts in the base (bags give them at Tiers 1–2) |
 | Stopped by | Jammers (it cuts out about 25% of the time with one Jammer, more with several); a phantom creeper's blast (10 s, since 0.16.13) | Jammers (cut out); a phantom creeper's blast (10 s) |
 
-For comparison, one player with a stone sword does about 4. The Disposable turret and Turret pair kits are gone (0.11.0).
+For comparison, one player with a stone sword does about 4. **The Potato cannon is gone from bags and traders since 0.17.4**, and so are potatoes: one you already placed keeps working and still counts as a defense block, but it only fires potatoes you still have. The Disposable turret and Turret pair kits are gone (0.11.0).
 
 **The generator** (Open Modular Turrets) burns furnace fuel and powers the turret bases and IE turrets next to it. It only comes from bags, in the turret kits and with the Railgun; it can't be crafted.
 
@@ -89,6 +89,7 @@ For comparison, one player with a stone sword does about 4. The Disposable turre
 
 **Power basics:**
 
+- **Tiers:** since 0.17.4 the gun turret kit drops from **Tier 3** (was 5) and the chemical turret kit from **Tier 5** (was 7); Casull cartridges drop from Tier 3 and barrels of ethanol from Tier 5 (see [Loot bags](loot-bags.md#whats-inside)).
 - **Power:** the gun and chemical turret kits come with a **generator**: place it next to the turret and give it furnace fuel. Bags no longer give wire coils or other IE parts.
 - **Redstone:** IE turrets fire **only while they get a redstone signal**. Since 0.12.2 their kits have **no lever**: put a lever (cobblestone + stick), a redstone torch or a block of redstone next to the turret. The bag says so in chat when one drops. Keep redstone dust away from the mobs' path: Defusers break dust they walk over.
 - **Safe from their own shots:** blasts from IE cartridges (the gun turret's high-explosive rounds, your HE revolver shots) never destroy an IE turret. Siege mobs' blasts still do.

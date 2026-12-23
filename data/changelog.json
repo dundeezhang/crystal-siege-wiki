@@ -2,6 +2,83 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.17.4",
+      "title": "Server build 0.17.4",
+      "date": "2026-12-22",
+      "summary": [
+        "**Live since December 22, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
+        "**Turrets come two tiers earlier, and the Potato cannon is gone.** Tier 1–2 bags now give the **Crossbow turret** with bolts, the **Gun turret** drops from **Tier 3** (was 5) and the **Chemical turret** from **Tier 5** (was 7), each with its ammo. Potato cannons and potatoes no longer come from bags or traders; ones you already placed keep working."
+      ],
+      "sections": [
+        {
+          "title": "Defense kits",
+          "notes": [
+            "On [Loot bags](loot-bags.md#whats-inside) and [Turrets](defenses.md#turrets)."
+          ],
+          "items": [
+            "**Crossbow turret from Tier 1** (was Tier 3): it takes the Potato cannon's place as the Tier 1–2 kit, with 64 bolts and a generator. A bag's chance of holding a defense kit is unchanged (Goon 10%, Wave 25%, Elite 50%, Boss 90%).",
+            "**Gun turret from Tier 3** (was Tier 5). It still needs a redstone signal and its kit still has no lever: a lever is cobblestone + stick, and bags give cobblestone, oak logs and redstone dust from Tier 1. Fuel for its generator (coal, logs) drops from Tier 1 too.",
+            "**Chemical turret from Tier 5** (was Tier 7), with its own barrel of ethanol and fluid pipe as before.",
+            "**The Cannon is unchanged:** it's aimed and fired by hand, so it keeps Tiers 3–7 and the same odds at every tier.",
+            {
+              "text": "Which kit a bag gives, by tier:",
+              "items": [
+                "Tiers 1–2: Crossbow turret (was Potato cannon)",
+                "Tier 3: Cannon 20%, Gun turret 80% (was Crossbow turret 80%, Cannon 20%)",
+                "Tier 4: Cannon 30%, Gun turret 70% (was Crossbow turret 70%, Cannon 30%)",
+                "Tier 5: Cannon 50%, Gun turret 38%, Chemical turret 12% (was Cannon 50%, Gun turret 50%)",
+                "Tier 6: Cannon 30%, Gun turret 49%, Chemical turret 21% (was Cannon 30%, Gun turret 70%)",
+                "Tier 7: Cannon 20%, Gun turret 56%, Chemical turret 24% (was Cannon 20%, Gun turret 60%, Chemical turret 20%)",
+                "Tiers 8–10: unchanged (Gun turret 70%, Chemical turret 30%)"
+              ]
+            },
+            "Turrets' damage, range, fire rate, the generator, Jammers and the phantom creeper's turret blackout are all unchanged."
+          ]
+        },
+        {
+          "title": "Potato cannon removed",
+          "items": [
+            "**No more Potato cannon kits** from any bag or trader, and **no more potatoes** as ammo in any bag.",
+            "**Potato cannons you already placed keep working** and still count as defense blocks (they drop when a blast destroys them). They only fire potatoes you still have, so feed them what's left from old bags."
+          ]
+        },
+        {
+          "title": "Ammo",
+          "notes": [
+            "On [Loot bags](loot-bags.md#whats-inside)."
+          ],
+          "items": [
+            "Each turret's ammo now drops from its new first tier, in every bag kind:",
+            "**Tiers 1–2: crossbow bolts** (6–12 per roll) take the potatoes' place: 30% of an ammo roll at Tier 1, 40% at Tier 2.",
+            "**Tiers 3–4: Casull cartridges** (4–8) take the bolts' place: 20% at Tier 3, 25% at Tier 4. Bolts no longer drop at Tiers 3–4.",
+            "**Tiers 5–6: a full barrel of ethanol** is now 10% of an ammo roll, taken from Casull (Tier 5: 50% → 40%, Tier 6: 40% → 30%).",
+            "Tiers 7–10 are unchanged."
+          ]
+        },
+        {
+          "title": "Traders",
+          "items": [
+            "Traders sell what bags give, so the Tier 1–2 Potato cannon kit offer is now a **Crossbow turret kit** at the same price (about 40 Team Emeralds at Tier 1, 46 at Tier 2).",
+            "**Tier 3 traders can sell the Gun turret kit** (about 41 emeralds, 2 in stock; about 1 trader in 6 has it). The **Chemical turret kit** can appear from Tier 5 (about 107 emeralds). The Tier 5 Cannon kit got cheaper (about 52, was 64), and the Tier 5 Gun turret kit costs about 60 (was 64). Each trader adds its own ±20%."
+          ]
+        },
+        {
+          "title": "What it means",
+          "items": [
+            "**Early turrets are much stronger.** By our numbers one Gun turret out-damages one player at Tier 3 and about matches one at Tier 4; before, its first tier was 5, where a player already did more. A Wave Bag's expected turret damage at Tiers 3–4 is now about 6 times what it was.",
+            "At Tiers 5–6 it's a little lower than before, because the Chemical turret (weaker than the Gun turret) now takes part of the Gun turret's share.",
+            "In our wave simulations with turrets, waves 1–4 go noticeably better (the crystal takes far less damage); waves 5–10 and Chud Nights are unchanged in the model. None of this has been played yet (see [Known limits](known-limits.md))."
+          ]
+        },
+        {
+          "title": "Not changed",
+          "items": [
+            "Every mob, the waves, Chud Nights, the crystal, weapons and every other part of the loot play exactly as in 0.17.3."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.17.3",
       "title": "Server build 0.17.3",
       "date": "2026-12-22",

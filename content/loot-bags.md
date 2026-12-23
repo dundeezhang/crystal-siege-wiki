@@ -92,56 +92,56 @@ A percentage with several rolls is checked on each roll (see [Tiers](#tiers)). *
 | Ammo | Tiers | Per roll |
 |---|---|---|
 | Arrows | 1–4 | 4–7 (6–12 before 0.16.9) |
-| Potatoes | 1–2 | 16–32 (8–16 before 0.16.9) |
-| Crossbow bolts | 3–4 | 6–12 |
+| Crossbow bolts | 1–2 (3–4 before 0.17.4) | 6–12 |
 | TNT | 2–6 | 1–2 |
 | Gunpowder | 3–6 | 4–8 |
 | Cannonballs | 3–6 | 3–6 |
 | Bombs | 4–7 | 1–3 |
 | Blue bombs | 4–7 | 1–2 |
-| Casull cartridges | 5–10 | 4–8 |
+| Casull cartridges | 3–10 (5–10 before 0.17.4) | 4–8 |
 | Armor-piercing cartridges | 5–10 | 3–6 |
 | Buckshot cartridges | 6–10 | 3–6 |
 | High-explosive cartridges | 7–10 | 1–3 |
-| Barrel of ethanol | 7–10 | one full barrel, 12,000 mB |
+| Barrel of ethanol | 5–10 (7–10 before 0.17.4) | one full barrel, 12,000 mB |
 | Barrel of biodiesel | 8–10 | one full barrel, 12,000 mB |
 | Netherite rods (railgun ammo) | 9–10 | 1–2 |
 | Dragon's breath cartridges | 9–10 | 2–4 |
 
 | Tier | Odds per ammo roll |
 |---|---|
-| 1 | arrows 70%, potatoes 30% |
-| 2 | arrows 50%, potatoes 40%, TNT 10% |
-| 3 | arrows 50%, bolts 20%, TNT 10%, gunpowder 10%, cannonballs 10% |
-| 4 | arrows 35%, bolts 25%, TNT, gunpowder and cannonballs 10% each, bombs 5%, blue bombs 5% |
-| 5 | Casull 50%, armor-piercing 10%, TNT, gunpowder and cannonballs 10% each, bombs 5%, blue bombs 5% |
-| 6 | Casull 40%, armor-piercing 10%, buckshot 10%, TNT, gunpowder and cannonballs 10% each, bombs 5%, blue bombs 5% |
+| 1 | arrows 70%, bolts 30% |
+| 2 | arrows 50%, bolts 40%, TNT 10% |
+| 3 | arrows 50%, Casull 20%, TNT 10%, gunpowder 10%, cannonballs 10% |
+| 4 | arrows 35%, Casull 25%, TNT, gunpowder and cannonballs 10% each, bombs 5%, blue bombs 5% |
+| 5 | Casull 40%, armor-piercing 10%, ethanol 10%, TNT, gunpowder and cannonballs 10% each, bombs 5%, blue bombs 5% |
+| 6 | Casull 30%, armor-piercing 10%, buckshot 10%, ethanol 10%, TNT, gunpowder and cannonballs 10% each, bombs 5%, blue bombs 5% |
 | 7 | Casull 40%, armor-piercing 15%, buckshot 15%, high-explosive 10%, ethanol 10%, bombs 5%, blue bombs 5% |
 | 8 | Casull 30%, armor-piercing 20%, buckshot 20%, high-explosive 10%, ethanol 15%, biodiesel 5% |
 | 9 | Casull 15%, armor-piercing 20%, buckshot 20%, high-explosive 15%, ethanol 10%, biodiesel 10%, netherite rods 5%, dragon's breath 5% |
 | 10 | Casull 10%, armor-piercing 10%, buckshot 10%, high-explosive 20%, ethanol 10%, biodiesel 20%, netherite rods 10%, dragon's breath 10% |
 
-Graphite electrodes no longer drop (netherite rods replace them). Fireworks, fire charges and spectral arrows don't drop.
+**Potatoes no longer drop** (since 0.17.4: they were potato cannon ammo at Tiers 1–2, and bolts took their place). Graphite electrodes no longer drop (netherite rods replace them). Fireworks, fire charges and spectral arrows don't drop.
 
 **Defense kits** contain everything to use them at once. When a bag holds a kit, which one depends only on the tier (the same in every bag kind):
 
 | Tier | Kit |
 |---|---|
-| 1–2 | Potato cannon |
-| 3 | Crossbow turret 80%, Cannon 20% |
-| 4 | Crossbow turret 70%, Cannon 30% |
-| 5 | Cannon 50%, Gun turret 50% |
-| 6 | Cannon 30%, Gun turret 70% |
-| 7 | Cannon 20%, Gun turret 60%, Chemical turret 20% |
+| 1–2 | Crossbow turret |
+| 3 | Cannon 20%, Gun turret 80% |
+| 4 | Cannon 30%, Gun turret 70% |
+| 5 | Cannon 50%, Gun turret 38%, Chemical turret 12% |
+| 6 | Cannon 30%, Gun turret 49%, Chemical turret 21% |
+| 7 | Cannon 20%, Gun turret 56%, Chemical turret 24% |
 | 8–10 | Gun turret 70%, Chemical turret 30% |
 
 | Kit | What's in it |
 |---|---|
-| **Potato cannon** | turret base, turret, 64 potatoes, a generator |
 | **Crossbow turret** | turret base, turret, 64 bolts, a generator |
 | **Cannon** | a cannon, 16 cannonballs, 16 gunpowder |
 | **Gun turret** | an IE gun turret, 64 Casull cartridges, a generator. **No lever** |
 | **Chemical turret** | an IE chemical turret, a barrel of ethanol, a fluid pipe, a generator. **No lever** |
+
+Since 0.17.4 every turret comes two tiers earlier than before: the Crossbow turret from Tier 1 (was 3), the Gun turret from Tier 3 (was 5) and the Chemical turret from Tier 5 (was 7), and their ammo moved with them. The Cannon is aimed and fired by hand, so it kept its tiers and odds. **The Potato cannon kit is gone** from bags and traders; potato cannons you already placed keep working, but they need potatoes you still have (see [Turrets](defenses.md#turrets)).
 
 **IE turrets need a redstone signal** to fire, and their kits don't include a lever: put a lever (cobblestone + stick), a redstone torch or a block of redstone next to the turret. The bag reminds you in chat when one drops.
 
@@ -248,14 +248,14 @@ So most of your Rare and better gear comes from Elite and Boss Bags: every won c
 - **Trade 1** is always a building block (from the blocks part of the bags) and **trade 2** always ammo, both of the trader's tier.
 - **The other 2 to 6** are different goods that loot bags of that tier can give: metals, traps, mob drops, defense kits, enchanting (including the new shelves), **workstations** (the enchanting table of the Raven too), **sigils**, Blueprints, golden and enchanted golden apples, Gate Pearls, travel items and weapon kits. Each is picked about as often as bags of that tier give it, so metals and traps are common and weapons rare.
 - **Never sold:** gear and accessories, Trader and Keeper Eggs, gems, rarity materials, books, plain food, experience, Fill Balls and loot bags.
-- **One purchase** is what one roll in a bag gives (the middle of its range). Since 0.16.9 that means smaller arrow and iron offers and twice the potatoes, at the same prices: at Tier 1, 6 arrows (was 9), 24 potatoes (was 12) and 9 iron ingots (was 12); 11 iron ingots at Tier 5 (was 15) and 13 at Tier 10 (was 19). Weapon and defense kits come complete (the Cannon kit: a cannon, 16 cannonballs and 16 gunpowder), and barrels come with their fluid.
+- **One purchase** is what one roll in a bag gives (the middle of its range). Since 0.16.9 that means smaller arrow and iron offers at the same prices: at Tier 1, 6 arrows (was 9) and 9 iron ingots (was 12); 11 iron ingots at Tier 5 (was 15) and 13 at Tier 10 (was 19). Weapon and defense kits come complete (the Cannon kit: a cannon, 16 cannonballs and 16 gunpowder), and barrels come with their fluid.
 - **Price** depends on the kind of good, how rare it is (rarer costs more, up to 4×), the tier (+15% per tier above 1) and the trader (±20% each).
 - **Stock:** 6 of a building block, 4 of ammo; anything else 4 if it costs up to 8, 3 up to 20, 2 up to 50 and 1 above that.
 - **Traders placed before 0.12.4** got a new set of trades under these rules the first time they loaded, keeping the tier of their old trades.
 
 | Example prices (Team Emeralds, before a trader's ±20%) | |
 |---|---|
-| Tier 1 | 48 cobblestone 3, Potato cannon kit 40 |
+| Tier 1 | 48 cobblestone 3, Crossbow turret kit 40 |
 | Tier 5 | a sigil of socketing 14, a reforging table 16, a revolver 112 |
 | Tier 10 | 56 deepslate 5, the enchanting table of the Raven 23, a railgun 184, an enchanted golden apple 188 |
 

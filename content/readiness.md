@@ -20,7 +20,7 @@ Boss: Umvuthi, the Sunbird. It stands still 24 blocks out and burns the crystal 
 - **Threats:** mostly spiders, with zombies and skeletons; Diggers (miners), creepers, Lumberjacks (builders) and witches; 2 pairs of snipers on pillars, a pack of 5 wolves that hunt players, a Merchant, and 20 spiders and a witch behind the boss.
 - **Crystal HP:** 750 or more.
 - **Gear:** stone sword or axe, leather to chainmail, a bow for the snipers. Mostly Common and Uncommon, the odd Rare.
-- **Kits by now:** a Potato cannon (the Tier 1–2 kit), plus bamboo spikes and cactus from trap supplies.
+- **Kits by now:** a Crossbow turret (the Tier 1–2 kit since 0.17.4; it replaced the Potato cannon), plus bamboo spikes and cactus from trap supplies. Bolts for it drop as ammo at Tiers 1–2.
 - **Blueprints:** 3–4, about half oak and half cobblestone. Two Walls or a Big Wall where the mobs come thickest is plenty.
 - **Plan:** fight at the crystal, but when the Commander names Umvuthi's direction, send players out: it doesn't move, it hits the crystal hard (×5) with a beam about every 11.5 seconds. Its 20 spiders climb walls. One player goes out to the snipers. Witches buff the mobs around them, so kill them first. Kill the Merchant fast.
 
@@ -31,7 +31,7 @@ Boss: Frostmaw.
 - **Threats:** a skeleton-heavy horde, **10 packs of 8 wolves** that hunt players and traders, **2 rings of 8 snipers** around the ring, riggers that put ladders on your walls from every side, Lumberjacks that pillar and bridge, tunnelers that come up from below, Diggers, creepers, a Merchant, and 10 skeletons and a witch behind the boss.
 - **Crystal HP:** about 800.
 - **Gear:** iron sword, chainmail to iron armour, mostly Common and Uncommon from Wave Bags, plus wave 1's Boss Bag: a Legendary or Mythic piece and a Rare-or-better one each.
-- **Kits by now:** more Potato cannons, plus bamboo spikes and cactus from trap supplies.
+- **Kits by now:** more Crossbow turrets, plus bamboo spikes and cactus from trap supplies.
 - **Blueprints:** about 12: 6 oak, 5 cobblestone, 1 brick.
 - **Plan:** this wave is about you, not just the crystal: stick together against the wolf packs, and wear the best armour you have against the arrows and sniper bolts. Clear the sniper rings a few at a time. Ladders and pillars get over a single wall, so put walls a few blocks out and watch them.
 
@@ -42,7 +42,7 @@ Boss: the Ender Guardian.
 - **Threats:** a wall of zombies; Door Knights that soak half the damage aimed at mobs near them (8 more with every cycle), witches (4 more with every cycle), creepers, defusers that take your traps apart, endermen, **a ring of 10 shulkers** from the start, Diggers, a Merchant, and 10 endermen right after the boss.
 - **Crystal HP:** about 860.
 - **Gear:** iron, with two Boss Bags each by now (two Legendary or Mythic pieces). Since 0.15.1 bags give experience from Tier 1, so bags alone should have taken you to about experience level 30 when level 3 started and about 40 by this wave, before spending any (our estimate; kills add more): enough for Epic reforging and level 30 enchants as soon as you have an Enchanting Table (from Tier 3 bags).
-- **Kits by now:** your Potato cannons, possibly a Crossbow turret or a cannon (from Tier 3). Spikes from trap supplies, and any cactus left from Tiers 1–2 (it no longer drops from Tier 3).
+- **Kits by now:** your Crossbow turrets, possibly your first Gun turret or a cannon (both from Tier 3; the Gun turret needs a redstone signal: bring a lever, cobblestone + stick). Spikes from trap supplies, and any cactus left from Tiers 1–2 (it no longer drops from Tier 3).
 - **Blueprints:** about 22: 9 oak, 8 cobblestone, 4 brick, 1 concrete.
 - **Plan:** kill the Door Knights first or every other mob takes half damage. Defusers walk up to your traps and take them apart, so kill them on the way in and lean on swords and turrets. The shulkers stay in the ring; take them out between cycles. Endermen teleport to players.
 
@@ -53,7 +53,7 @@ Boss: Scylla.
 - **Threats:** fast mobs: koboletons (half the goons), phantoms, riggers and tunnelers in groups of 5, vindicators and an Elite vindicator, alchemists, endermen, Diggers, creepers, Lumberjacks, 2 Merchants, and 20 koboletons and 3 witches behind the boss.
 - **Crystal HP:** about 930.
 - **Gear:** diamond starts here. Three Boss Bags each by now, so three Legendary or Mythic pieces.
-- **Kits by now:** plenty of spikes, your Potato cannons, a Crossbow turret or two and maybe a cannon.
+- **Kits by now:** plenty of spikes, your Crossbow turrets, a Gun turret or two and maybe a cannon. By our numbers one Gun turret does about as much damage as one player at this tier.
 - **Blueprints:** about 36: 11 oak, 12 cobblestone, 8 brick, 3–4 concrete, maybe a deepslate one.
 - **Plan:** koboletons are the fastest mobs on foot: have spikes and walls in place before the cycles start. Riggers and tunnelers come in groups of 5, so watch for ladders on one side and holes coming up from below.
 
@@ -64,7 +64,7 @@ Boss: the Dead King, who flies in phase two.
 - **Threats:** undead: zombies, skeletons, siamese that split into two halves, koboletons, phantoms; **8 plunderers at the start** that build staircases over walls, 4 Wall Wreckers (one from each side), persecutors, demomen and an Elite demoman, ghasts, Door Knights, medics, witches, tunnelers, Diggers, 2 Merchants, and 20 siamese and 2 witches behind the boss.
 - **Crystal HP:** about 1,000.
 - **Gear:** diamond, with four Legendary or Mythic pieces each from Boss Bags.
-- **Kits by now:** a few Crossbow turrets and cannons. Gun turrets and the Revolver start at Tier 5, so your first Gun turret is possible (it needs a redstone signal: bring a lever).
+- **Kits by now:** Crossbow turrets, a few Gun turrets and cannons. Chemical turrets and the Revolver start at Tier 5, so your first Chemical turret is possible (like the Gun turret it needs a redstone signal: bring a lever).
 - **Blueprints:** brick and concrete are common now, with some deepslate and your first obsidian (from level 5).
 - **Plan:** the Wall Wreckers come from all four sides, so every wall needs watching; use deepslate where demomen blast (each block survives a blast 75% of the time, concrete 50%). Shoot ghasts and persecutors down early. Walls won't stop the Dead King once it flies, so keep ranged weapons ready, and kill the skeletons it summons.
 
@@ -75,7 +75,7 @@ Boss: the Invoker (immune to magic, blocks projectiles while shielded).
 - **Threats:** illagers: **a ring of 8 ropers** at the start that rope your walls and climb them, plunderers from every side 5 seconds later, **2 rings of 8 shulkers**, vindicators, illusioners that blind you, vexes that go for your traders, inquisitors, provokers, engineers that shoot the crystal from sand forts, railgunners, Wall Wreckers and demomen (Elite ones too), **3 Jammers**, 2 Merchants, and 10 vindicators and a provoker behind the boss.
 - **Crystal HP:** about 1,070.
 - **Gear:** diamond, five Legendary or Mythic pieces each, plus what Elite Bags gave.
-- **Kits by now:** 4 or more turrets are realistic: Crossbow turrets, cannons and Gun turrets (from Tier 5).
+- **Kits by now:** 4 or more turrets are realistic: Crossbow turrets, cannons, Gun turrets and maybe a Chemical turret.
 - **Plan:** the other mobs come **before** the goons in this wave's cycles. Hunt the Jammers or your machines cut out about half the time. Bring melee or explosives for the Invoker, and kill its vexes and summons: they do most of its damage to the crystal.
 
 ## Wave 7: Steel Rain
@@ -85,7 +85,7 @@ Boss: the Harbinger, which flies.
 - **Threats:** flying mobs: phantoms (70% of the goons), **ghasts** (30% of the other mobs, plus 20 in groups, 10 Elite ghasts and 10 behind the boss), **2 rings of 8 blazes**, vexes, persecutors, **5 Elite phantom creepers** (a full blast knocks out every turret for 10 seconds), dread hounds, wither skeletons, engineers, **5 Jammers**, 3 Merchants.
 - **Crystal HP:** about 1,150.
 - **Gear:** netherite starts here, though your best pieces may still be earlier tiers' Legendaries until new ones drop. Fire resistance helps.
-- **Kits by now:** your first Chemical turret is possible.
+- **Kits by now:** Gun turrets, cannons and a Chemical turret or two.
 - **Blueprints:** deepslate walls are stronger than concrete ones (concrete got softer in 0.11.0). That matters against the ghasts' fireballs.
 - **Plan:** walls barely matter here: bring bows, crossbows and guns, and roofs to stand under. Hit phantom creepers early so they split before they blow (the split copies don't knock out turrets). Hunt the Jammers. The Harbinger flies, so put the whole team on it as soon as it arrives.
 
