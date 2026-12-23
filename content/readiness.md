@@ -1,4 +1,4 @@
-What a team of four should have before each campaign wave: crystal HP, gear, defense kits, walls and a plan. It's a guide built from what the bags give out by each wave and from test runs on a server without players, not a rule. Wave numbers, bosses and rewards are on [Campaign waves](waves.md).
+What a team of four should have before each campaign wave: crystal HP, gear, defense kits, walls and a plan. It's a guide built from what the bags give out by each wave and from test runs on a server without players, not a rule. **Since 0.18.0 each wave comes after 5 levels of 3 Chud Nights** (15 nights; before, 10), with the same bag tier and about as many Wave Bags, Goon Bags and Team Emeralds before each wave as before, so the counts below still hold. Wave numbers, bosses and rewards are on [Campaign waves](waves.md).
 
 > **The campaign waves are new in 0.17.0 and nobody has played them yet.** They're built to be nearly impossible without walls, traps and turrets: in our simulations every wave was lost with no defenses, at every team size. The crystal HP, gear, kit and blueprint advice below comes from what the bags give by each wave and still holds; the threats are the new waves' mobs (full lists on [Campaign waves](waves.md#the-ten-waves)), and the plans are a first guess that may change after real playtests.
 
@@ -41,7 +41,7 @@ Boss: the Ender Guardian.
 
 - **Threats:** a wall of zombies; Door Knights that soak half the damage aimed at mobs near them (8 more with every cycle), witches (4 more with every cycle), creepers, defusers that take your traps apart, endermen, **a ring of 10 shulkers** from the start, Diggers, a Merchant, and 10 endermen right after the boss.
 - **Crystal HP:** about 860.
-- **Gear:** iron, with two Boss Bags each by now (two Legendary or Mythic pieces). Since 0.15.1 bags give experience from Tier 1, so bags alone should have taken you to about experience level 30 when level 3 started and about 40 by this wave, before spending any (our estimate; kills add more): enough for Epic reforging and level 30 enchants as soon as you have an Enchanting Table (from Tier 3 bags).
+- **Gear:** iron, with two Boss Bags each by now (two Legendary or Mythic pieces). Since 0.15.1 bags give experience from Tier 1, so bags alone should have taken you to about experience level 30 when wave 2 was won and about 40 by this wave, before spending any (our estimate; kills add more): enough for Epic reforging and level 30 enchants as soon as you have an Enchanting Table (from Tier 3 bags).
 - **Kits by now:** your Crossbow turrets, possibly your first Gun turret or a cannon (both from Tier 3; the Gun turret needs a redstone signal: bring a lever, cobblestone + stick). Spikes from trap supplies, and any cactus left from Tiers 1–2 (it no longer drops from Tier 3).
 - **Blueprints:** about 245: 101 oak, 94 cobblestone, 39 brick, 11 concrete.
 - **Plan:** kill the Door Knights first or every other mob takes half damage. Defusers walk up to your traps and take them apart, so kill them on the way in and lean on swords and turrets. The shulkers stay in the ring; take them out between cycles. Endermen teleport to players.
@@ -65,7 +65,7 @@ Boss: the Dead King, who flies in phase two.
 - **Crystal HP:** about 1,000.
 - **Gear:** diamond, with four Legendary or Mythic pieces each from Boss Bags.
 - **Kits by now:** Crossbow turrets, a few Gun turrets and cannons. Chemical turrets and the Revolver start at Tier 5, so your first Chemical turret is possible (like the Gun turret it needs a redstone signal: bring a lever). Since 0.17.6 it's the strongest turret on a single mob, about 21 damage a second, and its spray hits every mob in its cone; fire-immune mobs and rain stop it.
-- **Blueprints:** about 585: 139 oak, 182 cobblestone, 136 brick, 78 concrete, 39 deepslate and your first 10 obsidian (from level 5).
+- **Blueprints:** about 585: 139 oak, 182 cobblestone, 136 brick, 78 concrete, 39 deepslate and your first 10 obsidian (from Tier 5).
 - **Plan:** the Wall Wreckers come from all four sides, so every wall needs watching; use deepslate where demomen blast (each block survives a blast 75% of the time, concrete 50%). Shoot ghasts and persecutors down early. Walls won't stop the Dead King once it flies, so keep ranged weapons ready, and kill the skeletons it summons.
 
 ## Wave 6: Raider's Revenge
@@ -105,13 +105,13 @@ Boss: the Ancient Remnant.
 - **Threats:** **125 Elites** for a team of 4: with every cycle's goons come Elite provokers, bulwarks and medics from every side, plus Elite inquisitors, wither skeletons, Wall Wreckers, dread hounds and phantom creepers and 3 Elite Merchants, on top of husks, bulwarks (flamethrowers), provokers, plunderers, inquisitors and 30 koboletons with 4 provokers when the boss comes.
 - **Crystal HP:** about 1,320.
 - **Gear:** netherite, eight Boss Bags each by now.
-- **Plan:** this wave has more mob health than level 9's toughest Chud Night. Kill the medics and provokers before you work on the big mobs, and keep your best walls and turrets for it. Elite Merchants drain emeralds fast and take 4× the hits.
+- **Plan:** this wave has more mob health than the toughest night of table level 9 (9-10, played around level 48). Kill the medics and provokers before you work on the big mobs, and keep your best walls and turrets for it. Elite Merchants drain emeralds fast and take 4× the hits.
 
 ## Wave 10: Hell's Echo
 
 Boss: Echo of Tyros, First Flamebearer, who rises out of the ground at 1:00.
 
-- **Threats:** everything that's left after level 6, at the same chance each, in 60 small cycles: husks, strays, cave spiders, koboletons, siamese and phantoms, and 25 kinds of other mob from inquisitors and Wall Wreckers to Jammers, phantom creepers and shulkers. **Elites and jockeys come at 20%** (1 in 5).
+- **Threats:** everything that's left after mob level 6, at the same chance each, in 60 small cycles: husks, strays, cave spiders, koboletons, siamese and phantoms, and 25 kinds of other mob from inquisitors and Wall Wreckers to Jammers, phantom creepers and shulkers. **Elites and jockeys come at 20%** (1 in 5).
 - **Crystal HP:** about 1,400.
 - **Gear:** netherite, nine Boss Bags each: a Legendary or Mythic piece in most slots.
-- **Plan:** this is the longest fight: about 1.8 times level 10's toughest Chud Night, and Tyros comes early, while the cycles keep coming. Use every turret you have, the best walls you have, and stockpile kits during the nights before. Kill Tyros's citadel keepers as they come: they do almost as much damage to the crystal as Tyros itself.
+- **Plan:** this is the longest fight: about 1.8 times the game's toughest Chud Night (10-10, level 50's last), and Tyros comes early, while the cycles keep coming. Use every turret you have, the best walls you have, and stockpile kits during the nights before. Kill Tyros's citadel keepers as they come: they do almost as much damage to the crystal as Tyros itself.

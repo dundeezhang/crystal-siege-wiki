@@ -2,6 +2,91 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.18.0",
+      "title": "Server build 0.18.0",
+      "date": "2026-12-23",
+      "summary": [
+        "**Live since December 23, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
+        "**The game is now 50 levels of 3 Chud Nights each**, instead of 10 levels of 10. Every 5th level ends in the next campaign wave: wave 1 after level 5, wave 2 after level 10, and so on to wave 10 after level 50. **The first levels are much easier than before**, with only a few goons, and each level is a bigger step up than the one before, until level 50 is as hard as the old last night, 10-10. Per campaign wave you get about the same bags and Team Emeralds as before, and the ten campaign waves haven't changed. A game already in progress moves to the matching point of the new levels, with the same campaign wave next."
+      ],
+      "sections": [
+        {
+          "title": "50 levels of three nights",
+          "notes": [
+            "On [Chud Nights](chud-nights.md#difficulty)."
+          ],
+          "items": [
+            "**Difficulty reads level-night, from 1-01 to 50-03:** every level has three Chud Nights, L-01, L-02 and L-03. The sidebar shows, for example, **Level 23** and **Difficulty 23-02**.",
+            "Win a night and you go one step up; **win L-03 and the next level starts** at L-01. Lose a night and you go one step down, never below L-01 (as before).",
+            "**On every 5th level** (5, 10 … 50), winning L-03 forces that level's campaign wave on the next night: **wave n after level 5 × n**. Losing L-03 doesn't force it. **Wins to campaign** on the sidebar counts down from 3, so it shows from L-01 of a wave's level.",
+            "**Win a campaign wave and the level after it starts**: level 6 after wave 1, level 11 after wave 2 … level 46 after wave 9. Lose it and you're back at L-01 of your level.",
+            "**Start your wave early and skip ahead:** you can still start the campaign wave from the crystal whenever you're ready (not during a blood or flood moon, and everyone votes yes). If you win it, you go straight to the level after that wave: win Wave 1 at level 3 and you're on level 6, with wave 2 next. If you lose it, you're back at L-01 of the level you were on.",
+            "**Beating wave 10 wins the game**, also when you start it early, before level 50. The game then stays at level 50 and Chud Nights carry on at Tier 10."
+          ]
+        },
+        {
+          "title": "How hard each level is",
+          "notes": [
+            "On [Levels and the night tables](chud-nights.md#levels-and-the-night-tables)."
+          ],
+          "items": [
+            "**Each level is a bigger step up than the one before.** Every new night is placed on the old ten levels' nights: level 1 is about half the old 1-01, the old 1-01 comes back at level 12, level 20 plays like the old 2-01 to 2-02, level 30 like 4-01 to 4-03, level 40 like 6-10 to 7-02 and level 50 like 10-07 to 10-10.",
+            "**Levels 1 to 12 are easier than the old first night:** goons only, about half as many a cycle (5 for 4 players at level 1, 2 for one player; the old 1-01 had 10 and 4), a smaller alive cap (25 for 4 players, 10 for one; it was 50 and 20) and half the mob gear chance (5% at level 1). They grow slowly to the old 1-01 by level 12. The first other mob, the Digger, comes on level 13 (the old 1-02), creepers on level 14 and Lumberjacks on level 15.",
+            "From level 13 a night falls between two of the old nights and gets numbers in between: goons, other mobs, the wait for the next cycle, the alive cap and the gear chance. Its mob mixes and the rest come from the nearer one.",
+            "**What mobs come, and how strong, follows the night's mob level** (the old level, 1 to 10, its numbers come from): mob level 1 on levels 1–19, 2 from level 20, 3 from 25-02, 4 from 30, 5 from 33-03, 6 from 37-02, 7 from 40-02, 8 from 43-02, 9 from 46 and 10 from 48-03. That sets the mob mixes and flood moon mixes, the late-game replacements, smart mobs, mob gear, a Merchant's emerald drain and reward, and the **Elite and jockey chance: 1% per mob level**, so 1% until level 19 and 10% from 48-03. The guaranteed Elite comes from level 20 (mob level 2), the guaranteed Elite miner and bomber from 40-02 (mob level 7).",
+            "Team size still scales the goons, the other mobs and the alive cap as before.",
+            "In our simulations the nights before waves 1 to 4 were far easier than before. From wave 5 on a few nights came out harder than the old night at the same point in the run, mostly the first nights after waves 7 to 9 (41-01, 42-02 to 43-01, 46-03 to 48-02): for example a walled 42-03 for 4 players cost about 6.5 times the crystal's recommended HP where the old night at that point cost almost nothing, and 47-01 for one player with no walls about 27 times instead of about 6 times. Levels 46 to 50 together came out about as hard as the old level 10. These are simulations, not real games."
+          ]
+        },
+        {
+          "title": "Rewards per wave stay the same",
+          "notes": [
+            "On [Dawn](chud-nights.md#dawn) and [Loot bags](loot-bags.md#tiers)."
+          ],
+          "items": [
+            "**Bag tier is the campaign wave you're heading for:** Tier 1 on levels 1–5, Tier 2 on 6–10 … Tier 10 on 46–50. Trader and Keeper Eggs too. So you meet every wave with the same tier of bags as before.",
+            "**Wave Bags at dawn: 2 for L-01, 4 for L-02, 5 for L-03** (it was the night's number, 1 to 10). That's 11 a level and 55 before each wave, the same as before.",
+            "**Goon Bags from the pot:** the kill points per bag now depend on the wave you're heading for: 12 before wave 1, then 11, 13, 16, 19, 19, 24, 20, 20 and 18 before wave 10 (it was 12 everywhere). A wave now has 15 Chud Nights before it instead of 10, so you kill more; in our simulations a team of four got about the same number of Goon Bags before each wave as before (0.97 to 1.09 times). Leftover points still carry to the next night.",
+            "**Team Emeralds at dawn are two thirds of before**, for the same reason: 9 at Tier 1, 12, 15, 17, 20, 23, 25, 28, 31 and 33 at Tier 10 (it was 10 + 4 × level, 14 to 50), doubled on a blood or flood moon. Before each wave that's within 10 emeralds of before (for example 135 instead of 140 by wave 1, 495 instead of 500 by wave 10, every night won).",
+            "Campaign wave rewards, the 2.5% Goon Bag and 20% Elite Bag drops and what's inside the bags don't change."
+          ]
+        },
+        {
+          "title": "Flood moons and the spawn ring",
+          "notes": [
+            "On [Flood moon](chud-nights.md#flood-moon) and [Other rules](chud-nights.md#other-rules)."
+          ],
+          "items": [
+            "**The guaranteed flood moon comes once per campaign wave in the late game:** on levels **38, 43 and 48**, night 2 or 3 (it was one on every level from 6 to 10, on night 2 to 8). Any night from level 20 (mob level 2) has the usual 5% chance to be one. Blood moons are still 5% a night.",
+            "**The spawn ring still moves 4 blocks out with each campaign wave you win**, so it stays put for 5 levels: 28–36 blocks on levels 1–5, 32–40 on 6–10 … 64–72 on 46–50. The flood moon's sea follows the ring, as before."
+          ]
+        },
+        {
+          "title": "Games already in progress",
+          "items": [
+            "**A game in progress moves once to the matching point of the new levels**, with the same campaign wave next, the same bag tier and the same ring, at about the same share of the way to that wave. A team on the old level 2 lands on levels 6–10 (2-01 becomes 6-01, 2-03 becomes 7-01, 2-10 becomes 10-02); on the old level 3, levels 11–15. A campaign wave that was due (the old N-10 won) stays due.",
+            "**The nights get easier for a while:** a team on the old level 2 or 3 now plays goons-only nights, or nights close to the old 1-01, for those 5 levels, and then the curve picks up."
+          ]
+        },
+        {
+          "title": "Commands",
+          "notes": [
+            "On [Commands](commands.md)."
+          ],
+          "items": [
+            "**New: `/bag odds <kind> level <1-50>`** says which tier of bags a level drops and lists that tier's odds, for example \"Level 47 of 50 drops tier 10 bags\".",
+            "Operators: `/cs level <1-50>` (or `/cs stage`) sets the level, `/cs difficulty <1.01-50.03>` the difficulty and `/cs nights <1-4>` the night of the level (4: L-03 won, so the campaign wave is due). `/cs status` says \"level N of 50\", which old night tonight plays like and which campaign wave comes after which level."
+          ]
+        },
+        {
+          "title": "Not changed",
+          "items": [
+            "The ten campaign waves and their bosses, every mob's health and damage, the crystal and its recommended HP for each wave, team size rules, Chud Night timing, the night types and what's in the bags play exactly as in 0.17.8."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.17.8",
       "title": "Server build 0.17.8",
       "date": "2026-12-23",
@@ -600,7 +685,7 @@
         {
           "title": "When mobs first come",
           "notes": [
-            "In Chud Nights, gates and jockeys. Every level's mix is on [Chud Nights](chud-nights.md#levels-2-to-10)."
+            "In Chud Nights, gates and jockeys. Every level's mix is on [Chud Nights](chud-nights.md#mob-levels-2-to-10)."
           ],
           "items": [
             "**Level 3:** endermen (from level 2 before) and shulkers (from level 5 before) arrive. Koboletons and alchemists no longer come on level 3. New theme: \"Teleporters and shells: endermen, shulkers and phantoms; defusers take your traps apart\".",
@@ -609,7 +694,7 @@
             "**Level 6:** engineers, illusioners, Jammers and vexes arrive, and **inquisitors, bulwarks and railgunners replace Diggers, Door Knights and snipers** (a level earlier than before; Diggers and snipers now stop at level 5, Door Knights come on levels 3 to 5). New theme: \"The late roster arrives: inquisitors, bulwarks, railgunners, engineers and jammers\".",
             "**Level 2** has no endermen any more: more tunnelers and wolves instead. Levels 7 to 10 only lost the archivist.",
             "Campaign waves keep their own mobs, so some still bring a mob before the level it now first comes on in Chud Nights.",
-            "**The nights sheet hasn't been updated yet:** its cycles, alive caps and gear still hold, but use [the mixes on Chud Nights](chud-nights.md#levels-2-to-10) for levels 2 to 10."
+            "**The nights sheet hasn't been updated yet:** its cycles, alive caps and gear still hold, but use [the mixes on Chud Nights](chud-nights.md#mob-levels-2-to-10) for levels 2 to 10."
           ]
         },
         {
@@ -1027,7 +1112,7 @@
         {
           "title": "Level 1 nights",
           "items": [
-            "**Creepers come from 1-03 and Lumberjacks from 1-04 again**, as in the original level 1 table: 1-03 is **70% Digger, 30% creeper**; 1-04 is **30% Digger, 30% creeper, 40% Lumberjack** (0.16.1 had made both nights Diggers only). Their \"New Bomber\" and \"New Builder\" chat lines come on those nights again. 1-01, 1-02 and 1-05 onwards are unchanged. See [Level 1](chud-nights.md#level-1).",
+            "**Creepers come from 1-03 and Lumberjacks from 1-04 again**, as in the original level 1 table: 1-03 is **70% Digger, 30% creeper**; 1-04 is **30% Digger, 30% creeper, 40% Lumberjack** (0.16.1 had made both nights Diggers only). Their \"New Bomber\" and \"New Builder\" chat lines come on those nights again. 1-01, 1-02 and 1-05 onwards are unchanged. See [Level 1](chud-nights.md#table-level-1).",
             "In our simulations (no walls) 1-03 brings about 442 mobs instead of 425 and 1-04 about 463 instead of 426, but the damage to the crystal is about the same: creepers blow up and are gone, so cycles come round faster. Behind walls nothing changed."
           ]
         },
@@ -1208,7 +1293,7 @@
         {
           "title": "Level 1 nights",
           "items": [
-            "**Nights 1-03 and 1-04 now bring only Diggers** besides the goons (1-03 was 70% Digger, 30% creeper; 1-04 30% Digger, 30% creeper, 40% Lumberjack). So **creepers and Lumberjacks first come on 1-05**, and so do their \"New Bomber\" and \"New Builder\" chat lines. 1-01, 1-02 and 1-05 onwards are unchanged. See [Level 1](chud-nights.md#level-1).",
+            "**Nights 1-03 and 1-04 now bring only Diggers** besides the goons (1-03 was 70% Digger, 30% creeper; 1-04 30% Digger, 30% creeper, 40% Lumberjack). So **creepers and Lumberjacks first come on 1-05**, and so do their \"New Bomber\" and \"New Builder\" chat lines. 1-01, 1-02 and 1-05 onwards are unchanged. See [Level 1](chud-nights.md#table-level-1).",
             "In our simulations those two nights bring a few fewer mobs (about 425 instead of 440 on 1-03, 425 instead of 465 on 1-04). Behind walls they are exactly as hard as before."
           ]
         },
@@ -1388,7 +1473,7 @@
             "**Some nights turn it round:** both groups at once, or the stronger mobs first (wall breakers open a hole, then the goons pour in).",
             "**Every mob is a fresh random pick** from the night's mix, so a 20% skeleton chance can bring none in one cycle and ten in the next. Mobs come a moment apart, anywhere in the spawn ring.",
             "**Alive cap:** a new cycle only starts while fewer mobs than the level's cap are alive (50 on level 1), and then it comes in full. Jockey riders come on top.",
-            "**Level 1 has its own table**, adding one new mob a night: Diggers on 1-02, creepers 1-03, Lumberjacks 1-04, witches 1-05, Merchants 1-06, **savagers 1-07** (new on level 1) and snipers 1-08. 1-09 is a fast night of small cycles; 1-10 sends 65 mobs a cycle. The full table is on [Chud Nights](chud-nights.md#level-1).",
+            "**Level 1 has its own table**, adding one new mob a night: Diggers on 1-02, creepers 1-03, Lumberjacks 1-04, witches 1-05, Merchants 1-06, **savagers 1-07** (new on level 1) and snipers 1-08. 1-09 is a fast night of small cycles; 1-10 sends 65 mobs a cycle. The full table is on [Chud Nights](chud-nights.md#table-level-1).",
             "**Levels 2 to 10** each have one mix of mobs for all ten nights and a theme (level 8 \"Sky siege\", level 9 \"Iron wall\", level 10 \"Everything at once\"); only the cycles change, with nights of different kinds: standard, together, rush, goon flood, breach, swarm and finale.",
             "**The number of players no longer changes a night.** Before, more players meant more mobs.",
             "**Gone:** the spawn budget, the warm-up on a level's first nights and the old alive cap (30 rising to 80). Elite guarantees stay, but the night no longer forces a miner or bomber to spawn at 6:00 to make sure an Elite one appears: from level 7, the first miner and the first bomber after 5:00 come as Elites if none has come yet."
