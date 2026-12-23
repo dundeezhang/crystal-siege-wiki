@@ -2,6 +2,56 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.19.7",
+      "title": "Server build 0.19.7",
+      "date": "2026-12-23",
+      "summary": [
+        "**Live since December 23, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download, no world reset.",
+        "**Apotheosis gems are gone.** Bags no longer give gems, Gem Cases, Gem Cutting Tables or the Sigils of Socketing and Withdrawal, so they're less cluttered, and **new gear has no sockets**. Gear and gems you already have keep working. **Weapons that relied on damage gems will hit noticeably softer on new gear**, and that isn't made up for yet."
+      ],
+      "sections": [
+        {
+          "title": "Loot bags",
+          "notes": [
+            "On [Loot bags](loot-bags.md#whats-inside); the [loot sheet](/downloads/crystalsiege-loot-0.14.0.csv) is updated."
+          ],
+          "items": [
+            "**No gems in any bag:** the guaranteed gems (1 in a Goon Bag, 2 Wave, 3 Elite, 4 Boss, from Tier 2) and the bonus gems are both gone.",
+            "**No Gem Case or Gem Cutting Table** among the workstations. The Salvaging Table, Enchanting Table, Reforging Table, Enchantment Library and Augmenting Table drop as before.",
+            "**No Sigil of Socketing or Sigil of Withdrawal.** The Sigils of Rebirth, Enhancement, Malice and Supremacy are exactly as likely per bag as before (a Tier 9 Wave Bag: rebirth 2%, enhancement 1.5%, malice 0.8%, supremacy 0.2%). **Bags of Tiers 2–4 give no sigil now**, since socketing and withdrawal were the only ones there.",
+            "**Fewer stacks to sort:** a Tier 5 Wave Bag holds about 10.5 stacks instead of about 13, a Tier 5 Boss Bag about 24 instead of about 32.",
+            "**Traders** placed from now on never offer a Gem Case, Gem Cutting Table, Sigil of Socketing or Sigil of Withdrawal (they never sold gems). A trader's trades never change, so one placed before keeps what it has."
+          ]
+        },
+        {
+          "title": "Gear",
+          "notes": [
+            "On [Gems and sockets](weapons.md#gems-and-sockets)."
+          ],
+          "items": [
+            "**New gear has no sockets at any rarity.** Before: Uncommon 1, Rare 1–2, Epic 1–3, Legendary 2–4, Mythic 3–4. Stats, effects, abilities and durability roll exactly as before; the sockets aren't swapped for other affixes. That covers bag gear and reforging.",
+            "**Expect to hit softer.** By our estimate a sword that had the best damage gems in every socket does about a fifth less damage without them at Tiers 3–4, a third less at Tiers 5–8 and over two-fifths less at Tiers 9–10; a sword with whatever gems you happened to get loses 4–18%. **Nothing makes up for it yet**, so the later waves may feel harder than before. Turrets and traps aren't affected."
+          ]
+        },
+        {
+          "title": "No gems anywhere else",
+          "items": [
+            "**Monsters and chests no longer drop gems** (Apotheosis's own small chance on any monster a player kills and in any chest), and Apotheosis bosses, the Treasure Goblin and Apotheosis's chests don't either; their other drops keep their odds. Siege mobs already dropped nothing.",
+            "**Gateways give no gems or gem dust**; the rest of each gateway's rewards are unchanged.",
+            "**These can't be crafted any more:** the Gem Case, Gem Cutting Table, Gem-Fused Slate, Sigil of Socketing, Sigil of Withdrawal and the Ender Gem Case."
+          ]
+        },
+        {
+          "title": "Not changed",
+          "items": [
+            "**What you already have keeps working:** gear keeps its sockets and the gems in them, and loose gems stay in your inventory. You can still socket a gem you own at a smithing table, take gems out with a Sigil of Withdrawal you own, add a socket with a Sigil of Socketing you own, use a Gem Case or Gem Cutting Table you have, and salvage a gem into gem dust. Recipes that use gem dust still work if you have some left.",
+            "So for a while some players have socketed gear and others don't.",
+            "Everything else (mobs, nights, waves, turrets, traders' other goods) plays as in 0.19.6."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.19.6",
       "title": "Server build 0.19.6",
       "date": "2026-12-23",
