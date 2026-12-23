@@ -2,6 +2,101 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.19.1",
+      "title": "Server build 0.19.1",
+      "date": "2026-12-23",
+      "summary": [
+        "**Live since December 23, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
+        "**Moons are no longer random: one comes every 10 levels.** The 2nd night of level 10 is a new **Swarm moon**, level 20 a new **Thunder moon**, level 30 the **Flood moon** and level 40 a new **Gold moon**. No other night is a moon, and level 50 has none. Every moon pays double Team Emeralds at dawn and costs no crystal max HP if you lose it."
+      ],
+      "sections": [
+        {
+          "title": "The moon schedule",
+          "notes": [
+            "On [Moons](chud-nights.md#moons)."
+          ],
+          "items": [
+            "**No more random moons.** Until now every night had a 5% chance of a blood moon and (from level 20) 5% of a flood moon, and levels 38, 43 and 48 each had a sure flood moon on their 2nd or 3rd night. All of that is gone.",
+            {
+              "text": "**A moon comes only on night 2 (L-02) of levels 10, 20, 30 and 40:**",
+              "items": [
+                "**10-02: Swarm moon.**",
+                "**20-02: Thunder moon.**",
+                "**30-02: Flood moon**, as before.",
+                "**40-02: Gold moon.**"
+              ]
+            },
+            "**The 3rd night of those levels is a normal night**, so you have a night to recover and loot before the level's forced campaign wave. **Level 50 has no moon.**",
+            "**Lose a moon and it comes back:** you drop to L-01 like on any lost night, and winning L-01 brings the moon night again. Losing L-03 drops you to L-02, the moon again.",
+            "**The blood moon** is no longer on any night; only an operator can call one now."
+          ]
+        },
+        {
+          "title": "Swarm moon (10-02)",
+          "items": [
+            "**Twice the mobs in every cycle and twice the alive cap**, but **every mob has half its health and does half damage** (to you, the crystal and your blocks).",
+            "Kills count half for the pot, so you get a normal night's Wave and Goon Bags."
+          ]
+        },
+        {
+          "title": "Thunder moon (20-02)",
+          "items": [
+            "**A thunderstorm all night.** Every 2 to 4 seconds lightning strikes inside the spawn ring, half the time right next to a siege mob. It never strikes within 6 blocks of the crystal.",
+            "**Mobs near a bolt are charged for 30 seconds:** Strength I, Speed I and glowing (you can see them through walls).",
+            "**Players near a bolt get struck:** 5 damage and set alight briefly. Stay near the crystal or inside your walls.",
+            "Bolts break nothing and start no fires. Turrets, machines, traders and the crystal are never hit.",
+            "**The rain nearly puts out the Chemical turret's spray**; the dusk announcement reminds you."
+          ]
+        },
+        {
+          "title": "Gold moon (40-02)",
+          "items": [
+            "**Mobs that can wear armour come in a full gold set, and every siege mob has +50% health.**",
+            "**Kills pay Team Emeralds during the night:** every 4th siege mob the team kills pays 1 Team Emerald, and every Elite pays 1 on its own. Whoever's kill pays sees \"+1 Team Emerald\" above the hotbar.",
+            "**The night's pot is doubled:** twice the Wave Bags and Goon Bags at dawn (with twice the Turret Parts they carry).",
+            "With the double Team Emeralds at dawn, a team of 4 made about 150 Team Emeralds on the gold moon in our simulations, and 1 player about 90 (a normal 40-02 pays 28)."
+          ]
+        },
+        {
+          "title": "Every moon",
+          "items": [
+            "A title and a chat line at dusk saying what the moon does, and a sidebar line: **SWARM MOON** (red), **THUNDER MOON** (aqua), **FLOOD MOON** (blue), **GOLD MOON** (gold).",
+            "**Double Team Emeralds at dawn**, and **a lost moon costs no crystal max HP**, as the blood and flood moons already did.",
+            "You can't start a campaign wave from the crystal during a moon (\"Not during a swarm moon: survive it first.\").",
+            "The sky doesn't change colour (the server can't tint it); the thunder moon's dark sky is the storm."
+          ]
+        },
+        {
+          "title": "Balance",
+          "items": [
+            "From our simulations, not real games. **Swarm:** about as hard as a normal 10-02 on paper (the same total mob health), but expect more crowding at your walls than the simulations show. **Thunder:** close to a normal 20-02; the danger is to players outside and to walls. **Flood:** as hard as before: much harder than a normal night, and walls don't help. **Gold:** much harder than a normal 40-02, but easier than the average night of levels 36 to 40."
+          ]
+        },
+        {
+          "title": "Commands",
+          "notes": [
+            "On [Commands](commands.md)."
+          ],
+          "items": [
+            "Operators: **`/cs swarmmoon`**, **`/cs thundermoon`** and **`/cs goldmoon`** make the next night that moon (like `/cs floodmoon` and `/cs bloodmoon`), and **`/cs moons`** shows the schedule. They're in the debug book too."
+          ]
+        },
+        {
+          "title": "Your running game",
+          "items": [
+            "Nothing to do. A moon that's running when the update lands finishes as it was; from the next night the new schedule applies, wherever your team is.",
+            "If the server restarts in the middle of a gold moon, the count toward the next Team Emerald starts again from 0 (at most 3 kills' worth)."
+          ]
+        },
+        {
+          "title": "Not changed",
+          "items": [
+            "The flood moon itself, normal nights, levels, mobs, campaign waves, the Turret Bench, bags and everything else play as in 0.19.0."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.19.0",
       "title": "Server build 0.19.0",
       "date": "2026-12-23",

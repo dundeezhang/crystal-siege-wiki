@@ -7,7 +7,7 @@ Every night is a Chud Night once the game has started. **Since 0.16.12 it runs f
 - **Every level starts at L-01.** Survive a Chud Night and you go one step up; **win L-03 and the next level starts** at L-01. Fail a night and you go one step down (L-01 stays L-01).
 - **Every 5th level ends in a campaign wave:** on levels 5, 10 … 50, winning L-03 forces the next campaign wave on the following night, **wave n after level 5 × n** (wave 1 after level 5, wave 10 after level 50). Losing L-03 doesn't force it (you drop to L-02), so a team that keeps losing is never pushed into the wave.
 - **Win the campaign wave:** the level after it starts, at L-01 (level 6 after wave 1 … level 46 after wave 9). **Lose it:** back to L-01 of your level.
-- **Start the wave early and skip ahead:** you can start your next campaign wave from the crystal menu at any time, except during a blood moon or a flood moon (since 0.16.0: survive it first). **Win it and you go straight to the level after that wave**: win Wave 1 at level 3 and you're on level 6, with wave 2 next. Lose it and you're back at L-01 of the level you were on.
+- **Start the wave early and skip ahead:** you can start your next campaign wave from the crystal menu at any time, except during a [moon](#moons) (since 0.16.0: survive it first). **Win it and you go straight to the level after that wave**: win Wave 1 at level 3 and you're on level 6, with wave 2 next. Lose it and you're back at L-01 of the level you were on.
 - **Beating wave 10 wins the game**, also when you start it early, before level 50. The game then stays at level 50, and Chud Nights carry on at Tier 10.
 - **The sidebar** shows where you are, e.g. **23-02** (since 0.16.1 without the level's top). When 3 or fewer wins are left before the forced wave (from L-01 of a wave's level), it adds **Wins to campaign** 3, 2, 1; once that level's L-03 is won, **Next night: Campaign Wave N (forced)** with a countdown. The crystal menu's campaign button says "Forced after enough Chud Night wins", from 3 wins left how many more it takes, and "Forced tonight." once it's due.
 - **Your bag tier is the campaign wave you're heading for:** Tier 1 on levels 1–5, Tier 2 on 6–10 … Tier 10 on 46–50 (see [Loot bags](loot-bags.md#tiers)).
@@ -83,7 +83,7 @@ Example, table night **1-10** (level 19's last night) for 4 players (50/15/1/100
 - **Players joining or leaving later don't change it.** The start message says it in a second line, for example "Mob counts set for 3 players (x2): the players online at the start." (or "chosen by an operator").
 - **An operator can change it during a game** with `/cs players <n>`. It applies from the next cycle: a cycle already running keeps its numbers.
 - **What scales:** only the goons (a), the other mobs (b) and the alive cap. Each becomes **40%** of the table for 1 player, **60%** for 2, **80%** for 3 and the full table for 4, rounded to the nearest whole mob, never below 1 (a 0 stays 0: goons-only nights still have no other mobs). Teams of 5 or more get more than the table: 120% for 5 up to 180% for 8. The "x" in the chat message is the same rule written another way: x1 for 1 player, x1.5 for 2, x2 for 3, x2.5 for 4 (the table), going up by 0.5 per player.
-- **What doesn't:** the timings (c, d, e), the mob mixes, the elite and jockey chances, the elite guarantees, mob gear, the pot and other rewards, gates, the spawn ring and the mobs' AI. It applies on every Chud Night: normal, blood moon and flood moon. **Since 0.17.0 campaign waves follow the same team size**, with their own rules (see [Campaign waves](waves.md#how-a-wave-works)).
+- **What doesn't:** the timings (c, d, e), the mob mixes, the elite and jockey chances, the elite guarantees, mob gear, the pot and other rewards, gates, the spawn ring and the mobs' AI. It applies on every Chud Night: normal nights and every [moon](#moons) (on a swarm moon the doubled cycles and cap are doubled from these numbers). **Since 0.17.0 campaign waves follow the same team size**, with their own rules (see [Campaign waves](waves.md#how-a-wave-works)).
 - **The game already running on the server keeps the 4-player numbers** (a game started before 0.16.8 counts as 4 players) until an operator changes it with `/cs players` or starts a new game.
 
 | Table level | Alive cap for 1 / 2 / 3 / 4 players | N-01 a/b for 1 · 2 · 3 · 4 | N-05 a/b for 1 · 2 · 3 · 4 | N-10 a/b for 1 · 2 · 3 · 4 |
@@ -163,6 +163,8 @@ Since 0.15.0, in Chud Nights, mobs that can wear armour (the "gear" mobs on [Mob
 
 Each mob level also has a **gear quality** from 1 to 10 (1 on mob level 1). Quality picks the material, armour from leather through chainmail, iron and diamond to netherite, and a sword or axe from stone through iron and diamond to netherite, and the chance of an enchantment: none at quality 1, always at 10 (enchanted as at an enchanting table, level 5 to 40). Diggers and other miners keep their pickaxes and riggers their golden swords.
 
+**On the [gold moon](#gold-moon)** (40-02, since 0.19.1) every mob that can wear armour wears a full gold set instead of its rolled armour.
+
 **Campaign waves** use the same gear as the Chud Nights of their table level since 0.17.0 (wave 1 table level 1 … wave 10 table level 10). Gate Pearls keep the gear they had before 0.15.0 (enchanted more often at higher mob levels: 5% a piece at mob level 1 up to 27.5% at mob level 10), but any armour or weapon from another mod is taken off them too.
 
 **No gear better than the mob level's** (since 0.16.1): no siege mob, nor anything a siege mob leaves behind (maggots and other summons), wears armour or holds a sword, axe or tool better than that mob level's Chud Night gear, in Chud Nights, campaign waves and gates alike. Armour: leather on mob levels 1–2, chainmail or gold on 3–4, iron on 5–6, diamond on 7–8, netherite on 9–10. Swords, axes and tools: wood, stone or gold on mob levels 1–3, iron on 4–6, diamond on 7–8, netherite on 9–10. So there's **no iron before mob level 3 (level 25-02) and no diamond before mob level 6 (level 37-02)**. Anything better is taken off at once, and gear is checked again every second. Bows, crossbows and tridents aren't limited, miners keep their pickaxes (iron, diamond on an Elite) and riggers their golden swords, and bosses keep their own gear. **Nothing modded or affixed**: armour from other mods and anything with Apotheosis affixes are taken off every siege mob and summon; a mob from another mod may still hold its own weapons (the engineer its revolver and shield). **Since 0.17.3 an archer whose bow or crossbow is taken off this way gets a plain vanilla one back** (skeletons and strays a bow, crossbow mobs a crossbow); before, some skeletons were left holding nothing and never shot.
@@ -177,7 +179,7 @@ The first time a kind of mob comes in a Chud Night this game, everyone gets a li
 |---|---|
 | Spawn ring | 8 blocks wide: 28–36 blocks from the crystal on levels 1–5, moving **4 blocks out** each time you win a campaign wave, so it stays put for 5 levels (32–40 on levels 6–10, 48–56 on 26–30, **64–72 on 46–50**, and it stays there after wave 10 is won). Before 0.16.7 it moved 8 blocks a level (100–108 at the old level 10) |
 | Stats | Fixed per mob (since 0.12.0): health and damage don't change with the level or night. Elites have 4× health and 2× damage |
-| Elites | **1% per [mob level](#levels-and-the-night-tables)** (1% on levels 1–19, 10% from 48-03; before 0.18.0, 1% per level); ×4 on a blood moon (40% at mob level 10), the normal chance on a flood moon. You hear an ominous trial-spawner sound where an elite appears, up to about 48 blocks away (once per group). |
+| Elites | **1% per [mob level](#levels-and-the-night-tables)** (1% on levels 1–19, 10% from 48-03; before 0.18.0, 1% per level); ×4 on a blood moon (40% at mob level 10; since 0.19.1 only an operator can bring one), the normal chance on every other moon. You hear an ominous trial-spawner sound where an elite appears, up to about 48 blocks away (once per group). |
 | Elite guarantees | From **mob level 2** (level 20), every Chud Night has at least one Elite by 7:00. From **mob level 7** (level 40-02), the first miner and the first bomber to come after 5:00 come as **Elites**, if no Elite Miner or Elite Bomber has come yet (since 0.15.0 the night no longer forces a miner or bomber to spawn, so a night may have neither) |
 | Jockeys | Same chance, rolled separately: the spawned mob gets a rider on top. **Since 0.16.4 the rider comes from tonight's mix**: half the time from tonight's goons, half from tonight's other mobs, each by tonight's percentages (all goons on a goons-only night, like every night on levels 1–12). Before, it could be anything this level had unlocked, so creepers and Lumberjacks rode in on 1-02. Each rolls its own elite chance. Never a boss or lurker, and the rider never flies; since 0.14.0 bombers can be in one again. The rider comes on top of the cycle and counts toward the alive cap. Killing one leaves the other. **No jockeys on a flood moon.** See [Jockeys](mobs.md#intelligence) |
 | Gear you need | By bag tier (the wave you're heading for): Tier 1 (levels 1–5): stone sword, leather to chainmail, bamboo spikes, cactus, crossbow turrets (from the [Turret Bench](defenses.md#turret-bench)). Tier 2 (6–10): iron sword, chainmail. Tier 3 (11–15): gun turrets (with a lever; the bench opens them at level 11). Tier 5 (21–25): diamond, Rare/Epic affixes, cannons, a revolver, chemical turrets. Tier 10 (46–50): netherite, Legendary/Mythic, gun and chemical turrets |
@@ -207,7 +209,7 @@ The first time a kind of mob comes in a Chud Night this game, everyone gets a li
 **If the crystal survived:**
 
 1. **The pot pays out.** Each player who was within 100 blocks of the crystal for at least half the night is a participant. **Each participant gets 2 Wave Bags for an L-01, 4 for an L-02 and 5 for an L-03** (since 0.18.0; from 0.15.0 it was the night's number, 1 to 10), so 7-02 gives four Tier 2 bags each. A level won straight through is 11 Wave Bags each, and the five levels before a campaign wave 55, as before. **Goon Bags**, one per so many kill points (12 before wave 1; the table is below; a kill is 1 point, an elite 3; the remainder carries to the next night), are split by kill points (since 0.9.3): each participant gets bags × (their points + 2) ÷ everyone's (points + 2), rounded down, and any leftover bags go to whoever was closest to the next one (exact ties at random). Example: 5 Goon Bags at 35 vs 28 kills is always 3 and 2. Only last hits count as your points; turret and trap kills help the team pot but nobody's own points.
-2. **Team Emeralds:** two thirds of 10 + 4 × tier, rounded (since 0.18.0, with 15 nights before each wave instead of 10; it was 10 + 4 × level), doubled on a blood moon or a flood moon. That's about as many before each wave as before.
+2. **Team Emeralds:** two thirds of 10 + 4 × tier, rounded (since 0.18.0, with 15 nights before each wave instead of 10; it was 10 + 4 × level), doubled on a [moon](#moons) (since 0.19.1 the gold moon also pays during the night). That's about as many before each wave as before.
 3. Traders restock.
 
 **Kill points per Goon Bag** (since 0.18.0; it was 12 everywhere) and Team Emeralds, by the wave you're heading for:
@@ -215,23 +217,69 @@ The first time a kind of mob comes in a Chud Night this game, everyone gets a li
 | Levels (tier) | 1–5 (1) | 6–10 (2) | 11–15 (3) | 16–20 (4) | 21–25 (5) | 26–30 (6) | 31–35 (7) | 36–40 (8) | 41–45 (9) | 46–50 (10) |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Kill points per Goon Bag | 12 | 11 | 13 | 16 | 19 | 19 | 24 | 20 | 20 | 18 |
-| Team Emeralds (blood or flood moon) | 9 (18) | 12 (24) | 15 (30) | 17 (34) | 20 (40) | 23 (46) | 25 (50) | 28 (56) | 31 (62) | 33 (66) |
+| Team Emeralds (moon night) | 9 (18) | 12 (24) | 15 (30) | 17 (34) | 20 (40) | 23 (46) | 25 (50) | 28 (56) | 31 (62) | 33 (66) |
 
 A wave now has 15 Chud Nights before it, so a team kills more; the kill points per bag are set so that in our simulations a team of four got about as many Goon Bags before each wave as before (0.97 to 1.09 times).
 
 Bags from the pot are the current **tier**, the wave you're heading for (Tier 1 on levels 1–5, Tier 2 on 6–10, …). Kill credit goes to whoever lands the **finishing blow**. Turret, trap and lava kills still add to the pot (more Goon Bags), but not to anyone's share.
 
-**If the crystal breaks,** the night fails at once and it becomes the next morning: the chuds retreat, the pot is lost (Goon and Elite Bags that dropped during the fight are yours to keep), the crystal loses 20% of its max HP and reforms at 30% of the new max (see [Crystal](crystal.md)), and difficulty drops a step (never below L-01). **A failed blood moon doesn't cost max HP** (since 0.12.5), and neither does a failed flood moon (since 0.16.0): the crystal reforms at 30% of the same max; everything else is the same.
+**If the crystal breaks,** the night fails at once and it becomes the next morning: the chuds retreat, the pot is lost (Goon and Elite Bags that dropped during the fight are yours to keep), the crystal loses 20% of its max HP and reforms at 30% of the new max (see [Crystal](crystal.md)), and difficulty drops a step (never below L-01). **A failed moon doesn't cost max HP** (blood moon since 0.12.5, flood moon since 0.16.0, the swarm, thunder and gold moons since 0.19.1): the crystal reforms at 30% of the same max; everything else is the same.
 
-## Blood moon
+## Moons
 
-Each Chud Night has a **5%** chance to be a blood moon: a large BLOOD MOON title, a chat announcement (with tonight's Elite chance) and a sidebar line. **Elite and jockey chances are ×4** (4% each at mob level 1, 40% at mob level 10), so expect Elite Bags from kills. Surviving pays the normal pot plus **double Team Emeralds**. Losing one doesn't lower the crystal's max HP (since 0.12.5), unlike an ordinary failed night. The moon itself stays white (see Known limits).
+**Since 0.19.1 moons are fixed, not random: one comes every 10 levels, always on the level's 2nd night (L-02).** Every team meets the same four, in this order:
 
-A night is never both a blood moon and a flood moon. **Since 0.16.0 a blood or flood moon stays one after a server restart** in the middle of the night (before, a restart forgot the blood moon). You can't start a campaign wave from the crystal menu during either: the button and the vote say "Not during a blood moon: survive it first." (or flood moon).
+| Night | Moon | What it does |
+|---|---|---|
+| **10-02** | [Swarm moon](#swarm-moon) | Twice the mobs, each with half the health and half the damage |
+| **20-02** | [Thunder moon](#thunder-moon) | A storm all night; lightning charges the mobs it lands near |
+| **30-02** | [Flood moon](#flood-moon) | The sea rises over your base; only water mobs, and they swim |
+| **40-02** | [Gold moon](#gold-moon) | Mobs in gold armour with more health; kills pay Team Emeralds, double pot |
 
-## Flood moon
+- **Level 50 has no moon**, and no other night is a moon. The 3rd night of a moon level is a normal night, so you get a night to recover and loot before the level's forced campaign wave.
+- **Lose the moon and it comes back:** a lost moon night drops you to L-01 like any lost night, and winning L-01 brings L-02, the moon, again. A lost L-03 drops you to L-02, which is the moon again too.
+- **Every moon has** a title and one chat line at dusk saying what it does, a coloured sidebar line (**SWARM MOON** in red, **THUNDER MOON** in aqua, **FLOOD MOON** in blue, **GOLD MOON** in gold), **double Team Emeralds at dawn**, and **losing it costs no crystal max HP** (the crystal reforms at 30% of the same max). You can't start a campaign wave from the crystal menu during a moon: the button and the vote say "Not during a swarm moon: survive it first." (or the moon it is).
+- **The sky itself doesn't change colour** (the server can't tint it; see [Known limits](known-limits.md)). The thunder moon's dark sky is a real storm.
+- **Before 0.19.1** moons were random: every night had a 5% chance of a blood moon and, from level 20, 5% of a flood moon, and levels 38, 43 and 48 each had a flood moon for sure on their 2nd or 3rd night.
+- A moon that was already running when 0.19.1 arrived finishes as it was; from the next night the schedule applies.
 
-**Since 0.16.0.** From **level 20** (mob level 2), each Chud Night has a **5%** chance to be a flood moon, and **levels 38, 43 and 48** each have one for sure (since 0.18.0, once in each of the last three campaign waves' levels): their 2nd or 3rd night, picked at random when the level starts. (Before 0.18.0, from level 2 at 5%, and one of the 2nd to 8th nights of every level from 6 to 10.) There's no warning beforehand: you find out at nightfall.
+### Swarm moon
+
+**Level 10, night 2 (10-02).** **Twice the mobs in every cycle** (goons and the other mobs) and **twice the alive cap**, but **every mob has half its health and deals half damage** (to you, the crystal and your blocks). Kills count half for the pot, so you get a normal night's Wave and Goon Bags. Elites come at the normal chance, but with twice the mobs there are twice as many rolls.
+
+In our simulations the total health on the field is about the same as a normal night, so it came out a little easier (1 player with no walls: 16% of the crystal's health lost against 24% on a normal 10-02; behind walls and with 4 players, nothing). In a real game it's probably harder than that: twice the bodies at your walls and in your face at once, which the simulations can't see.
+
+### Thunder moon
+
+**Level 20, night 2 (20-02).** **A thunderstorm all night.** Every 2 to 4 seconds **a lightning bolt strikes inside the spawn ring**: half of them within 2 blocks of a siege mob, the rest anywhere. Bolts never land within 6 blocks of the crystal.
+
+- **Siege mobs within 3 blocks of a bolt are charged for 30 seconds: Strength I** (+3 damage on a melee hit), **Speed I and glowing** (you see their outline through walls).
+- **You get hit too:** a player within 3 blocks of a bolt takes a lightning hit (5 damage, and you're set alight briefly). Stay inside your walls, near the crystal, or keep an eye on the sky.
+- **Bolts break nothing:** no fire, no blocks changed. Turrets, machines, traders and the crystal are never hit or stopped.
+- **The rain does what rain does:** the [Chemical turret](defenses.md#immersive-engineering)'s spray nearly goes out in rain. The dusk announcement reminds you.
+
+In our simulations the thunder moon was within a few points of a normal 20-02 (charged mobs mostly die before they reach the crystal: 1 player with no walls, 85% of the crystal's health lost against 102%). Its danger is to players outside and to walls. Players being struck aren't in the simulations.
+
+### Gold moon
+
+**Level 40, night 2 (40-02).** **Every siege mob that can wear armour comes in a full gold set** (in place of its usual gear), and **every siege mob has +50% health**.
+
+- **Kills pay Team Emeralds as they happen:** the team keeps a running count, and **every 4th siege mob the team kills pays 1 Team Emerald**. An Elite counts as 4, so **each Elite pays 1** on its own (a boss would count 20). Whoever lands the kill that pays sees "+1 Team Emerald (gold moon, the team's N kills)" above the hotbar.
+- **The night's pot is doubled:** twice the Wave Bags and twice the Goon Bags at dawn (and so twice the Turret Parts those bags carry).
+- Plus the usual double Team Emeralds at dawn (56 instead of 28). In our simulations a team of 4 made about **150 Team Emeralds** on the gold moon (about 95 from kills), and 1 player about 90, against 28 on a normal 40-02.
+- The kill count isn't saved: if the server restarts in the middle of a gold moon it starts again from 0 (at most 3 kills' worth lost).
+
+**How hard:** much harder than a normal 40-02 (in our simulations, 1 player with no walls lost 225% of the crystal's health against 33%; 4 players 47% against 0%; behind walls 8% and 0%), but easier than the average night of levels 36 to 40 in every case. The simulations leave out the random gear normal-night mobs wear, so the real gap is probably a bit smaller.
+
+### Blood moon
+
+**Since 0.19.1 no level has a blood moon**; only an operator can call one (`/cs bloodmoon`). Before, every night had a 5% chance. A blood moon has a large BLOOD MOON title, a chat announcement (with tonight's Elite chance) and a sidebar line. **Elite and jockey chances are ×4** (4% each at mob level 1, 40% at mob level 10), so expect Elite Bags from kills. Surviving pays the normal pot plus **double Team Emeralds**, and losing one doesn't lower the crystal's max HP (since 0.12.5).
+
+A night is only ever one kind of moon. **Since 0.16.0 a moon stays one after a server restart** in the middle of the night (before, a restart forgot the blood moon).
+
+### Flood moon
+
+**Since 0.16.0; since 0.19.1 it comes on level 30, night 2 (30-02)**, at mob level 4, and on no other night (before, see [Moons](#moons)). It works as it always has.
 
 **The night:** a blue **FLOOD MOON** title, an aqua chat line explaining it, an eerie underwater sound and a blue **FLOOD MOON** line on the sidebar. Then **the sea rises**: over about **30 seconds** (since 0.16.2; 10 seconds before) water fills every open block from the crystal's bedrock pad up to **75 blocks above the pad**, out to **the red spawn ring's outer edge**: 36 blocks from the crystal on levels 1–5 and 4 blocks further for each campaign wave won (40 blocks out on levels 6–10, 56 on 26–30, 72 on 46–50). Since 0.16.7 the sea and the ring line up again, so the whole ring is under water. (In 0.16.2 to 0.16.6 the sea was the same size but the ring was further out from level 2; in 0.16.0 and 0.16.1 the sea went out to the old ring's edge, 108 blocks at level 10, and 100 blocks above the crystal.) Everything under the pad stays as it was.
 
@@ -241,11 +289,11 @@ A night is never both a blood moon and a flood moon. **Since 0.16.0 a blood or f
 - **Corpses stay put:** a player's corpse in the water doesn't float or sink, and drops to the ground when the water is gone.
 - **At dawn the water drains**, top down, in about 6 seconds with the smallest ring and about 18 with the biggest (levels 46–50) (also when the night fails or is stopped). Water that was there before the flood (your water sources, waterlogged slabs and stairs) comes back. Blocks you placed during the night stay.
 
-**The mobs: only water mobs, and they swim.** No builders, no jockeys. Walls and moats don't hold a flood moon: every mob swims over them. **Since 0.16.7 mobs come up from the sea floor in the red spawn ring**, the same ring as on a normal night (56–64 blocks from the crystal on level 38, 60–68 on 43, 64–72 on 48), and the night's chat line says "Chuds come up from the sea floor in the red ring". (In 0.16.2 to 0.16.6 they came from a band 2 to 8 blocks inside the water's edge, 64–70 blocks out at the biggest ring.) Like on a normal night, your turrets shoot them once they've crossed the ring's inner edge. They come in the night's usual cycles (same cycle, alive cap and mob gear as a normal night at that difficulty), drawn from the flood mixes of the night's [mob level](#levels-and-the-night-tables). The mobs and what they do are on [Mobs](mobs.md#flood-moon-mobs).
+**The mobs: only water mobs, and they swim.** No builders, no jockeys. Walls and moats don't hold a flood moon: every mob swims over them. **Since 0.16.7 mobs come up from the sea floor in the red spawn ring**, the same ring as on a normal night (48–56 blocks from the crystal on level 30), and the night's chat line says "Chuds come up from the sea floor in the red ring". (In 0.16.2 to 0.16.6 they came from a band 2 to 8 blocks inside the water's edge, 64–70 blocks out at the biggest ring.) Like on a normal night, your turrets shoot them once they've crossed the ring's inner edge. They come in the night's usual cycles (same cycle, alive cap and mob gear as a normal night at that difficulty), drawn from the flood mixes of the night's [mob level](#levels-and-the-night-tables). The mobs and what they do are on [Mobs](mobs.md#flood-moon-mobs).
 
 | Mob level | Goons | Other mobs |
 |---|---|---|
-| 1 | none: mob level 1 (levels 1–19) has no flood moons | none |
+| 1 | none: mob level 1 (levels 1–19) has no flood mobs | none |
 | 2 | drowned 80%, lionfish 20% | guardian 70%, deepling angler 30% |
 | 3 | drowned 70%, lionfish 30% | guardian 55%, deepling angler 45% |
 | 4 | drowned 55%, lionfish 25%, deepling 20% | guardian 45%, deepling angler 35%, deepling brute 20% |
@@ -256,11 +304,13 @@ A night is never both a blood moon and a flood moon. **Since 0.16.0 a blood or f
 | 9 | drowned 35%, lionfish 20%, deepling 45% | guardian 20%, deepling angler 15%, deepling brute 20%, deepling priest 12%, deepling warlock 12%, coral golem 12%, coralssus 5%, elder guardian 4% |
 | 10 | drowned 30%, lionfish 20%, deepling 50% | guardian 18%, deepling angler 14%, deepling brute 20%, deepling priest 12%, deepling warlock 13%, coral golem 13%, coralssus 6%, elder guardian 4% |
 
+The flood moon at 30-02 uses **mob level 4's** mixes. The other rows are for [campaign wave 8](waves.md), which floods the arena the same way, and for a flood moon an operator calls on another level.
+
 **Your defenses under water:** arrows, guns and turret shots fly much shorter, explosions break no blocks, fire goes out and lava turns to obsidian. Turrets still fire. Melee, spikes and cactus work as usual. Details on [Defenses](defenses.md#under-water-flood-moons).
 
-**Rewards:** the normal pot, plus **double Team Emeralds** at dawn (56 instead of 28 on levels 36–40, where the first sure flood moon comes), and siege mobs killed during a flood moon drop **double experience** (summons still drop none). Elites come at the normal chance (not ×4 like a blood moon). **Losing one costs no max HP**, like a blood moon: the crystal reforms at 30% of the same max.
+**Rewards:** the normal pot, plus **double Team Emeralds** at dawn (46 instead of 23 on level 30), and siege mobs killed during a flood moon drop **double experience** (summons still drop none). Elites come at the normal chance (not ×4 like a blood moon). **Losing one costs no max HP**, like a blood moon: the crystal reforms at 30% of the same max.
 
-**How hard:** in our simulations a flood moon is much harder than a night behind walls, since walls hold nobody, and harder than a night with no walls on most levels and nights (on table night 10-10 they came out about the same). Since 0.16.7 its mobs start in the ring, 1 block further out than 0.16.2's band, so it came out 1–3% easier than in 0.16.2 to 0.16.6; normal nights got harder at the same time (see [How hard](#how-hard)). The simulations leave out the weaker weapons under water, so the real night is probably harder still. Nobody has played one in a real game yet.
+**How hard:** in our simulations a flood moon is much harder than a normal night, since walls hold nobody: on 30-02, 1 player lost 588% of the crystal's health against 69% on a normal 30-02 with no walls (0% behind walls), and 4 players 151% against 0%. With no walls that's within what the other nights of levels 26 to 30 do (on average 513% for 1 player and 306% for 4, the worst about 1,490%); behind walls it's harder than any of them. Since 0.16.7 its mobs start in the ring, 1 block further out than 0.16.2's band, so it came out 1–3% easier than in 0.16.2 to 0.16.6. The simulations leave out the weaker weapons under water, so the real night is probably harder still. Nobody has played one in a real game yet.
 
 **Kill the guardians first** (since 0.16.13): a guardian no longer attacks; its beam makes the strongest mob it can see very hard to kill (see [Guardian](mobs.md#flood-moon-mobs)). In our simulations a flood moon where the guardians were left alive did 1.5 to 4 times the crystal damage of 0.16.12, while a team that killed each guardian first (30 health, and it doesn't fight back) took 0–15% more than in 0.16.12.
 

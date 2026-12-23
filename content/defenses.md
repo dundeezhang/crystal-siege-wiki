@@ -160,7 +160,7 @@ For comparison, one player with a stone sword does about 4, so **since 0.17.6 a 
 - **Redstone:** IE turrets fire **only while they get a redstone signal**. Since 0.12.2 their kits have **no lever**: put a lever (cobblestone + stick), a redstone torch or a block of redstone next to the turret. The bag says so in chat when one drops. Keep redstone dust away from the mobs' path: Defusers break dust they walk over.
 - **Safe from their own shots:** blasts from IE cartridges (the gun turret's high-explosive rounds, your HE revolver shots) never destroy an IE turret. Siege mobs' blasts still do.
 - **Damage (measured on one target):** the gun turret does about **17 a second** with Casull rounds (about 8.5 a cartridge, so a kit's 64 last a while). The chemical turret does about **21 a second** since 0.17.6 (about 4.7 before): a siege mob it sprays takes **4.5 times the fire damage** for the next 10 seconds, and its spray hits every mob in its cone. Its kit's barrel of ethanol (about 86 seconds of spray) does about 1,800 damage to one mob. Your own Chemical Thrower isn't boosted.
-- **Chemical turret:** one you place comes with **ignite already switched on**. Its kit has a barrel of ethanol and a fluid pipe for the fuel.
+- **Chemical turret:** one you place comes with **ignite already switched on**. Its kit has a barrel of ethanol and a fluid pipe for the fuel. **In rain its spray nearly goes out**, so on the [thunder moon](chud-nights.md#thunder-moon) (20-02, a storm all night) lean on your other turrets.
 - **Spent cartridges:** empty casings from gun turrets near players or the crystal are deleted automatically.
 
 | Item (id) | What it does | Needs | Setup steps | Gotchas | Vanilla combo idea |
@@ -207,7 +207,7 @@ Your own traps never damage the crystal (see [Crystal](crystal.md)). SecurityCra
 
 ## Under water (flood moons)
 
-On a [flood moon](chud-nights.md#flood-moon) (since 0.16.0) your whole base is under water all night. Every mob swims, so **walls, moats and pits don't hold anyone**. You can breathe and, since 0.17.3, see under water (Night Vision), so you can spot mobs coming from far off even if your shots don't reach them. Measured on a test server, the same thing in a test sea and in the air next to it:
+On a [flood moon](chud-nights.md#flood-moon) (since 0.16.0; since 0.19.1 on level 30's 2nd night, 30-02) and in campaign wave 8 your whole base is under water while the sea is up. Every mob swims, so **walls, moats and pits don't hold anyone**. You can breathe and, since 0.17.3, see under water (Night Vision), so you can spot mobs coming from far off even if your shots don't reach them. Measured on a test server, the same thing in a test sea and in the air next to it:
 
 **Shots fly much shorter.** Distance flown in 0.75 seconds at the same launch speed:
 
