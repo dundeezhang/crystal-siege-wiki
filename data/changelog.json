@@ -2,6 +2,46 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.17.3",
+      "title": "Server build 0.17.3",
+      "date": "2026-12-22",
+      "summary": [
+        "**Live since December 22, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
+        "**You can see in the flood.** On a flood moon and in campaign wave 8 you now get **Night Vision** as well as Water Breathing until the water drains, so the sea is no longer dark murk. And **skeletons always have their bow again**: some used to spawn holding nothing and never shot."
+      ],
+      "sections": [
+        {
+          "title": "Flood moon and wave 8",
+          "notes": [
+            "On [Flood moon](chud-nights.md#flood-moon) and [Waves](waves.md)."
+          ],
+          "items": [
+            "**Night Vision under the flood:** while the flood's water is up (a flood moon, or campaign wave 8), everyone in the arena gets Night Vision next to Water Breathing. Under water you now see the sea floor and the mobs instead of dark blue murk (in our test, blocks 40 away were clear), and above the water the night sea is lit up instead of black.",
+            "It's topped up every second and **never starts blinking**. It shows as an icon only, with no particles around you.",
+            "**It only changes what you see:** no mining speed, damage, speed or breathing bonus, and mobs get nothing. Seeing mobs from farther off should make flood nights a bit easier, but that hasn't been measured.",
+            "**Your own potions are kept.** A Night Vision or Water Breathing potion you drank yourself keeps running; only the flood's own effects go when the water drains, when you log out, or when you go to another dimension. (Before, the flood's Water Breathing stayed on you in another dimension.) After a death you get both back within a second while the water is up.",
+            "The flood moon's chat line now says: \"You can breathe and see under water until dawn (Water Breathing and Night Vision).\""
+          ]
+        },
+        {
+          "title": "Mobs",
+          "notes": [
+            "On [Mobs](mobs.md#intelligence) and [Mob gear](chud-nights.md#mob-gear)."
+          ],
+          "items": [
+            "**Skeletons always have a bow again.** Bows with Apotheosis affixes (or from another mod) are taken off siege mobs, and when that was a skeleton's bow it was left holding nothing and never shot. In tests that was 20 to 40% of skeletons. Now an archer whose weapon is taken gets a plain vanilla one back: skeletons and strays a bow, crossbow mobs a crossbow.",
+            "Skeletons were always meant to shoot, so **nights with skeletons get a little harder again** where bowless ones had made them easier. Mobs that spawned with nothing in their hands still get nothing, and mobs from other mods keep their own weapons."
+          ]
+        },
+        {
+          "title": "Not changed",
+          "items": [
+            "Every mob's health, damage, speed and spawn levels, the flood's water, timing and mobs, the waves, Chud Nights, the crystal, loot and rewards play exactly as in 0.17.2."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.17.2",
       "title": "Server build 0.17.2",
       "date": "2026-12-19",
