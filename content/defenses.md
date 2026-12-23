@@ -1,6 +1,6 @@
 **Defenses last until something breaks them.** Spikes and traps no longer wear out, and turrets have no upkeep: only a mob or a nearby explosion destroys them (see [Explosions and defenses](#explosions-and-defenses)). Since 0.17.7 a crowd of melee mobs can hit them to pieces too, and they drop with what's inside (see [Block health](#block-health)). **Defusers** (see [Mobs](mobs.md)) are stronger to make up for it.
 
-In the real game these come from loot bags (see [Loot bags](loot-bags.md)). **Defense kits** in bags contain everything needed to use the defense at once, except fuel for the generator (use coal from bags or other furnace fuel): a gun turret comes with Casull rounds and a generator; a cannon with cannonballs and gunpowder. **IE turret kits have no lever**: give the turret a redstone signal yourself (see [Immersive Engineering](#immersive-engineering)). Open Modular Turret kit bases start without power (since 0.16.1; before, they came charged for about a night), so place the generator and fuel it first. The full list of kits and their tiers is on [Loot bags](loot-bags.md#whats-inside). Operators can still use `/kit defenses` to test (Open Modular Turrets aren't in it). Creative players are immune to damage, so test in survival.
+In the real game, walls, traps and ammo come from loot bags (see [Loot bags](loot-bags.md)). **Turrets come from your [Turret Bench](#turret-bench)** (since 0.19.0; before, bags gave them as kits): bags give **Turret Parts**, and the bench turns them, with a few Team Emeralds, into a **turret kit** with everything needed to use it at once, except fuel for the generator (use coal from bags or other furnace fuel): a gun turret comes with Casull rounds and a generator; a cannon with cannonballs and gunpowder. **IE turret kits have no lever**: give the turret a redstone signal yourself (see [Immersive Engineering](#immersive-engineering)). Open Modular Turret kit bases start without power (since 0.16.1; before, they came charged for about a night), so place the generator and fuel it first. Operators can still use `/kit defenses` to test (Open Modular Turrets aren't in it). Creative players are immune to damage, so test in survival.
 
 **Watch for Jammers** (see [Mobs](mobs.md)): while one is alive, IE turrets and tesla coils, Open Modular Turrets, pistons, dispensers and droppers cut out at random (25% of the time with one, more with several). Since 0.16.13 a machine that's cut out **glows light blue** through walls while it's off. **Phantom creepers** (from mob level 7, level 40-02): since 0.16.13 one that blows up knocks out **every turret for 10 seconds** (they glow orange); hit it first, and it splits into two creepers whose blasts don't (see [Splitting mobs](mobs.md#splitting-mobs)). **Defusers** head for the crystal and take apart any trap or input device that comes within 2 blocks of them on the way (one a second; they give up on one they can't reach in 5 s), Defusers also break any **redstone dust** they walk over.
 
@@ -98,36 +98,64 @@ A creeper, demoman or ghast blast **wrecks every defense within its reach**, and
 | Ghast fireball | under 1 block (a direct hit) |
 | Elite ghast fireball | about 2 blocks |
 
+## Turret Bench
+
+**Since 0.19.0 turrets come only from the Turret Bench**: no bag or trader gives a turret kit any more. Turrets you placed before and turret kits you already have work as before.
+
+- **Your bench:** everyone gets a **Turret Bench** (a fletching table named "Turret Bench") at `/start game`, or the first time they join a game that has already started. **Any fletching table works as one**, and every trader sells another for **10 Team Emeralds** (in the last slot of its shop; it never sells out).
+- **Turret Parts** come from bags, in the part that used to hold a turret kit, with the same chance: 8 parts in 10% of Goon Bags and 25% of Wave Bags, 12 in 50% of Elite Bags, 16 in 90% of Boss Bags (see [Loot bags](loot-bags.md#turret-parts)). They're gold-named "Turret Parts"; a plain Iron Mechanical Component doesn't count.
+- **Building:** place the bench and right-click it. The menu ("Turret Bench (level N)") shows your parts, the four turrets and the Team Emerald balance; point at a turret to see what's in its kit, its price and its upgrade prices, and click to build it. The parts come out of your inventory, the Team Emeralds out of the team's balance, and the kit goes into your inventory. Chat tells everyone ("… built a Crossbow turret at the Turret Bench (8 Turret Parts, 0 Team Emeralds; Team Emeralds left 20)"). Short of parts or emeralds, nothing is taken.
+
+| Turret | Cost | Opens at | Upgrade to Mk II, Mk III |
+|---|---|---|---|
+| **Crossbow turret** | 8 Turret Parts (no Team Emeralds) | level 1 | 3, then 4 parts |
+| **Cannon** | 8 Turret Parts + 1 Team Emerald | level 11 | none (aimed by hand) |
+| **Gun turret** | 11 Turret Parts + 1 Team Emerald | level 11 | 4, then 6 parts |
+| **Chemical turret** | 13 Turret Parts + 2 Team Emeralds | level 21 | 5, then 7 parts |
+
+A turret opens at the first level of the bag tier it first dropped at as a kit (Tier 1, 3, 3 and 5). Until then it shows as locked in the menu: "🔒 Gun turret (locked) / Unlocks at level 11 (the team is on level 4)", with what it will cost.
+
+**What each kit holds:** Crossbow turret: base, turret, 64 bolts, a generator. Cannon: a cannon, 16 cannonballs, 16 gunpowder. Gun turret: an IE gun turret, 64 Casull cartridges, a generator. Chemical turret: an IE chemical turret, a barrel of ethanol, a fluid pipe, a generator. Gun and Chemical turrets have **no lever**: chat reminds you when you build one.
+
+### Upgrading turrets
+
+**Hold Turret Parts and sneak + right-click (shift + right-click) a placed turret** to upgrade it: **Mk I → Mk II → Mk III**, each step **+35% damage** on siege mobs (Mk II ×1.35, Mk III about ×1.82). The parts per step are in the table above; the Cannon has no upgrades. The bench menu's anvil button ("Upgrading placed turrets") lists the prices too.
+
+- **Look at a turret** to see its mark above the hotbar: "Gun turret Mk II — damage ×1.35 · Mk III: 6 Turret Parts", or "· top mark" at Mk III.
+- **A mark stays through restarts, but breaking the turret loses it.** A broken turret (by your pickaxe, a blast or a crowd) drops the plain turret, which goes back down as Mk I: the parts spent on its upgrades are gone. So upgrade turrets that stand where they're safe.
+- **Upgrade or build another?** Upgrades are priced so a mark never gives more damage per part than another turret of the same kind, so your team's damage is about the same either way. An upgraded turret saves ammo, power and room.
+- In our simulations, a team spending its parts on the best turret or upgrade it can afford after each night had about as much turret damage before each campaign wave as with the old bag kits (0.89 to 1.10 times as much, 1 or 4 players), and its first turret as early. The bench took about 6% of the team's Team Emeralds with 1 player and about 20% with 4.
+
 ## Turrets
 
-Defenses that fire on their own (Open Modular Turrets), from bag kits only. They can't be crafted. The Arrow Tower and Frost Golem are gone: a placed Arrow Tower is now a plain dispenser, and placed Frost Golems disappear.
+Defenses that fire on their own (Open Modular Turrets), from the [Turret Bench](#turret-bench) only (bag kits before 0.19.0). They can't be crafted. The Arrow Tower and Frost Golem are gone: a placed Arrow Tower is now a plain dispenser, and placed Frost Golems disappear.
 
 | | Potato cannon | Crossbow turret |
 |---|---|---|
-| Kit (tiers) | None since 0.17.4 (was Tiers 1–2) | Tiers 1–2 (3–4 before 0.17.4): base, turret, 64 bolts, a generator |
+| Kit | None since 0.17.4 (was Tiers 1–2) | From the Turret Bench, 8 parts, from level 1 (since 0.19.0; before, bags at Tiers 1–2): base, turret, 64 bolts, a generator |
 | Range | 15 blocks | 15 blocks |
 | Attack | Fires potatoes | Fires bolts (not arrows): 10 damage a bolt, a shot every 1.7 s (since 0.17.6; was 5 every 2.1 s) |
 | Damage per second (measured) | about 1.4 | about 4.3 (about 1.6 before 0.17.6) |
 | Ammo | Potatoes in the base (bags no longer give any) | Bolts in the base (bags give them at Tiers 1–2). The kit's 64 bolts last about 109 s of shooting |
 | Stopped by | Jammers (it cuts out about 25% of the time with one Jammer, more with several); a phantom creeper's blast (10 s, since 0.16.13) | Jammers (cut out); a phantom creeper's blast (10 s) |
 
-For comparison, one player with a stone sword does about 4, so **since 0.17.6 a Crossbow turret is worth about one Tier 1 player** (it did about 1.6 before). Turrets placed before the update fire at the new rate too. **The Potato cannon is gone from bags and traders since 0.17.4**, and so are potatoes: one you already placed keeps working and still counts as a defense block, but it only fires potatoes you still have. The Disposable turret and Turret pair kits are gone (0.11.0).
+For comparison, one player with a stone sword does about 4, so **since 0.17.6 a Crossbow turret is worth about one Tier 1 player** (it did about 1.6 before), and a Mk III one about 1.8 times that (see [Upgrading turrets](#upgrading-turrets)). Turrets placed before the update fire at the new rate too. **The Potato cannon is gone from bags and traders since 0.17.4**, and so are potatoes: one you already placed keeps working and still counts as a defense block, but it only fires potatoes you still have. The Disposable turret and Turret pair kits are gone (0.11.0).
 
-**The generator** (Open Modular Turrets) burns furnace fuel and powers the turret bases and IE turrets next to it. It only comes from bags, in the turret kits and with the Railgun; it can't be crafted.
+**The generator** (Open Modular Turrets) burns furnace fuel and powers the turret bases and IE turrets next to it. It only comes in the turret kits from the bench and with the Railgun from bags; it can't be crafted.
 
 **Where they work:** only between the crystal and the red spawn ring, and they only aim at siege mobs there, including mobs that other siege mobs make (siamese halves, phantom creeper copies, summons). They never hurt players: a turret shot that hits a player is used up and does no damage.
 
-**No limit:** every turret between the crystal and the red spawn ring fires, however many you place (the old limit was 4 machines). The limit is what your bags give you.
+**No limit:** every turret between the crystal and the red spawn ring fires, however many you place (the old limit was 4 machines). The limit is how many Turret Parts your bags give you.
 
 **Setting up an Open Modular Turret:** place the base, put the turret on top and the ammo in the base. A kit base is already set to shoot mobs only and is always on, but **since 0.16.1 it starts without power** (before, it came charged for about a night): put the kit's **generator** next to it and give it fuel before the night. On 8 coal the generator fills a base in about 10 seconds. Upgrades and addons aren't available.
 
-**Breaking:** a siege explosion right next to a turret destroys it and it drops. Since 0.17.7 so does a turret that melee mobs hit to pieces, with its ammo (see [Block health](#block-health)). Mobs digging through your walls can dig out a turret's base and turret (like iron blocks); use a pickaxe to move your own turret.
+**Breaking:** a siege explosion right next to a turret destroys it and it drops. Since 0.17.7 so does a turret that melee mobs hit to pieces, with its ammo (see [Block health](#block-health)). Mobs digging through your walls can dig out a turret's base and turret (like iron blocks); use a pickaxe to move your own turret. **A broken turret loses its upgrade** (since 0.19.0): it places again as Mk I.
 
 ## Immersive Engineering
 
 **Power basics:**
 
-- **Tiers:** since 0.17.4 the gun turret kit drops from **Tier 3** (was 5) and the chemical turret kit from **Tier 5** (was 7); Casull cartridges drop from Tier 3 and barrels of ethanol from Tier 5 (see [Loot bags](loot-bags.md#whats-inside)).
+- **Getting them:** since 0.19.0 from the [Turret Bench](#turret-bench): the gun turret from **level 11** (11 Turret Parts + 1 Team Emerald) and the chemical turret from **level 21** (13 parts + 2 Team Emeralds), the levels where their kits first dropped from bags (Tiers 3 and 5 since 0.17.4). Casull cartridges drop from Tier 3 and barrels of ethanol from Tier 5 (see [Loot bags](loot-bags.md#whats-inside)). Both can be upgraded to Mk II and Mk III.
 - **Power:** the gun and chemical turret kits come with a **generator**: place it next to the turret and give it furnace fuel. Bags no longer give wire coils or other IE parts.
 - **Redstone:** IE turrets fire **only while they get a redstone signal**. Since 0.12.2 their kits have **no lever**: put a lever (cobblestone + stick), a redstone torch or a block of redstone next to the turret. The bag says so in chat when one drops. Keep redstone dust away from the mobs' path: Defusers break dust they walk over.
 - **Safe from their own shots:** blasts from IE cartridges (the gun turret's high-explosive rounds, your HE revolver shots) never destroy an IE turret. Siege mobs' blasts still do.
@@ -173,7 +201,7 @@ Your own traps never damage the crystal (see [Crystal](crystal.md)). SecurityCra
 
 | Item (id) | What it does | Needs | Setup steps | Gotchas | Vanilla combo idea |
 |---|---|---|---|---|---|
-| Cannon (`supplementaries:cannon`; kit Tiers 3–7 with 16 cannonballs and 16 gunpowder) | Shoots anything: cannonballs, TNT, bombs, potions | Gunpowder (1 per power level per shot) | Shift-click or Maneuver to aim with a trajectory preview; fire with flint and steel, a gunpowder trail or redstone (2 s fuse, 3 s cooldown) | Cannonballs and TNT damage your base | Turn Table to sweep; clock for fixed fire |
+| Cannon (`supplementaries:cannon`; kit with 16 cannonballs and 16 gunpowder from the [Turret Bench](#turret-bench), 8 parts + 1 Team Emerald from level 11; before 0.19.0 from bags at Tiers 3–7) | Shoots anything: cannonballs, TNT, bombs, potions | Gunpowder (1 per power level per shot) | Shift-click or Maneuver to aim with a trajectory preview; fire with flint and steel, a gunpowder trail or redstone (2 s fuse, 3 s cooldown) | Cannonballs and TNT damage your base | Turn Table to sweep; clock for fixed fire |
 | Bomb / Blue Bomb (`bomb`, `bomb_blue`; ammo drops from Tier 4) | Contact blast, radius 2 / radius 3 + 5 fiery baby bombs | — | Throw, or fire from a cannon | Breaks only fragile blocks; blue bomb timing and dispenser use (unverified) | Into mobs held by soul sand |
 | Spring Launcher (`spring_launcher`; 2 at a time, 1% of a supplies roll at every tier since 0.13.0; Defusers take it apart) | Powered: flings entities on it; also relaunches anything falling 5+ blocks onto it | Redstone | On a choke point, triggered by plate or tripwire | Moves entities only | Launch into lava or dripstone |
 

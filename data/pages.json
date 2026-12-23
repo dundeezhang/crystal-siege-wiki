@@ -41,7 +41,7 @@
     "title": "Ready for wave N?",
     "navLabel": "Wave readiness",
     "group": "Playing",
-    "description": "What a team should have before each campaign wave: crystal HP, gear, kits, walls and a plan."
+    "description": "What a team should have before each campaign wave: crystal HP, gear, turrets, walls and a plan."
   },
   {
     "slug": "mobs",
@@ -53,7 +53,7 @@
     "slug": "defenses",
     "title": "Defenses",
     "group": "Building and loot",
-    "description": "Turrets, traps, spikes and jammers: how to set them up and what to watch for."
+    "description": "The Turret Bench, turrets, traps, spikes and jammers: how to get and set them up and what to watch for."
   },
   {
     "slug": "weapons",
@@ -65,7 +65,7 @@
     "slug": "loot-bags",
     "title": "Loot bags",
     "group": "Building and loot",
-    "description": "Bag kinds and tiers, what's inside, defense kits, Team Emeralds and Traders."
+    "description": "Bag kinds and tiers, what's inside, Turret Parts, Team Emeralds and Traders."
   },
   {
     "slug": "commands",

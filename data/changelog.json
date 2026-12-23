@@ -2,6 +2,94 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.19.0",
+      "title": "Server build 0.19.0",
+      "date": "2026-12-23",
+      "summary": [
+        "**Live since December 23, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
+        "**Turrets now come from a Turret Bench, not from loot bags.** Bags and traders no longer give turret kits. Bags give **Turret Parts** instead, and everyone gets a **Turret Bench** to build turrets from parts and a few Team Emeralds. Better turrets unlock as the team levels up, and you can **upgrade a placed turret** to Mk II and Mk III with more parts. Turrets you already placed and kits you already have keep working."
+      ],
+      "sections": [
+        {
+          "title": "Turret Parts in bags",
+          "notes": [
+            "On [Loot bags](loot-bags.md#turret-parts)."
+          ],
+          "items": [
+            "**No bag gives a turret kit any more**, of any kind or tier: no Crossbow turret, Cannon, Gun turret or Chemical turret.",
+            "**Instead, the bag's defense kit part gives one stack of Turret Parts**, with the same chance as before: **8 parts** in 10% of Goon Bags and 25% of Wave Bags, **12** in 50% of Elite Bags and **16** in 90% of Boss Bags, at every tier.",
+            "The [loot sheet](loot-bags.md#whats-inside) is updated: the turret kit rows are replaced by Turret Parts rows. Nothing else in the bags changed."
+          ]
+        },
+        {
+          "title": "The Turret Bench",
+          "notes": [
+            "On [Turret Bench](defenses.md#turret-bench)."
+          ],
+          "items": [
+            "**Everyone gets a Turret Bench** (a fletching table named \"Turret Bench\") when the game starts, or the first time they join a game that has already started. **If you're already in the running game, yours arrives the next time you join.** Any fletching table works as a bench, and every trader sells another one for **10 Team Emeralds** (it never sells out).",
+            "**Place it and right-click it** to open the bench menu: it shows the four turrets with their price and your parts, and an anvil button that explains upgrades.",
+            {
+              "text": "**What a turret costs and when it unlocks** (parts from your inventory, Team Emeralds from the team's balance):",
+              "items": [
+                "**Crossbow turret:** 8 Turret Parts, no Team Emeralds, from level 1.",
+                "**Cannon:** 8 Turret Parts + 1 Team Emerald, from level 11.",
+                "**Gun turret:** 11 Turret Parts + 1 Team Emerald, from level 11.",
+                "**Chemical turret:** 13 Turret Parts + 2 Team Emeralds, from level 21."
+              ]
+            },
+            "These are the levels where each turret first dropped from bags (Tiers 1, 3, 3 and 5). A turret that isn't open yet shows as locked: \"Unlocks at level 11 (the team is on level 4)\".",
+            "**A turret from the bench is exactly the old kit**: the Crossbow turret with its base, 64 bolts and a generator; the Cannon with 16 cannonballs and 16 gunpowder; the Gun turret with 64 Casull rounds and a generator; the Chemical turret with a barrel of ethanol, a fluid pipe and a generator. Gun and Chemical turrets still need a redstone signal (no lever included). Chat tells everyone who built what."
+          ]
+        },
+        {
+          "title": "Upgrading placed turrets",
+          "notes": [
+            "On [Upgrades](defenses.md#upgrading-turrets)."
+          ],
+          "items": [
+            "**Hold Turret Parts and sneak + right-click a placed turret** to upgrade it: **Mk I → Mk II → Mk III**, each step **+35% damage** on siege mobs (Mk III does about 1.82 times Mk I).",
+            "**Parts per step:** Crossbow turret 3, then 4; Gun turret 4, then 6; Chemical turret 5, then 7. The Cannon is aimed by hand and has no upgrades.",
+            "**Look at a turret** to see its mark and the next step's price above your hotbar, for example \"Gun turret Mk II — damage ×1.35 · Mk III: 6 Turret Parts\".",
+            "**The upgrade stays through restarts, but breaking the turret loses it:** a broken turret (by you, a blast or a crowd) drops the plain turret, which goes back down as Mk I, and the parts spent on it are gone.",
+            "Upgrades are priced so that a mark is never a better deal per part than another turret of the same kind. An upgraded turret saves ammo, power and room, not damage per part."
+          ]
+        },
+        {
+          "title": "Traders",
+          "notes": [
+            "On [Team Emeralds and Traders](loot-bags.md#team-emeralds-and-traders)."
+          ],
+          "items": [
+            "**Traders no longer sell turret kits**, and they don't sell Turret Parts. A turret kit offer an existing trader had is gone from its shop (nobody is charged for it).",
+            "**Every trader sells a Turret Bench** for 10 Team Emeralds, in the last slot of its shop. Weapon kits are still sold as before."
+          ]
+        },
+        {
+          "title": "Balance",
+          "items": [
+            "In our simulations, with the team spending its parts on the best turret or upgrade it can afford after each night, **a team had about as much turret damage before each campaign wave as with the old kits**: between 0.89 and 1.10 times as much in every stretch of five levels, for 1 and for 4 players. The first turret comes as early as with kits: on average around the 2nd night (one Wave or Goon Bag with parts is 8 parts, one Crossbow turret). The last stretches (levels 41–50) come out a little lower (0.89–0.96 times), because Gun and Chemical turrets now cost more parts than a Crossbow turret; in return you can skip the Cannon, which made up a share of the old kit drops.",
+            "The bench takes about 6% of the team's Team Emeralds with 1 player and about 20% with 4. These are simulations, not real games."
+          ]
+        },
+        {
+          "title": "Commands",
+          "notes": [
+            "On [Commands](commands.md)."
+          ],
+          "items": [
+            "Operators: **`/cs bench give [players]`** gives a Turret Bench (for someone who lost theirs), **`/cs bench parts <n> [players]`** gives Turret Parts, and **`/cs bench mark <x y z> <1-3>`** sets a placed turret's mark."
+          ]
+        },
+        {
+          "title": "Not changed",
+          "items": [
+            "Turrets you already placed and turret kits you already have work exactly as before. Every turret's damage, range, ammo and power, the levels and nights, mobs, campaign waves, Team Emerald income and everything else in the bags play as in 0.18.0."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.18.0",
       "title": "Server build 0.18.0",
       "date": "2026-12-23",

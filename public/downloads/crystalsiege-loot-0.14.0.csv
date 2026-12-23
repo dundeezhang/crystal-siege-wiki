@@ -25,7 +25,7 @@ goon,1,gear standard,10.0000,1,gear,gear:rare,Rare gear (one of: stone_sword / i
 goon,1,gear standard,10.0000,1,gear,gear:epic,Epic gear (one of: stone_sword / iron_axe / bow / crossbow / shield / chainmail_helmet / chainmail_chestplate / chainmail_leggings / chainmail_boots),1,4.0000,0.4000
 goon,1,gear standard,10.0000,1,gear,gear:legendary,Legendary gear (one of: stone_sword / iron_axe / bow / crossbow / shield / chainmail_helmet / chainmail_chestplate / chainmail_leggings / chainmail_boots),1,0.9000,0.0900
 goon,1,gear standard,10.0000,1,gear,gear:mythic,Mythic gear (one of: iron_sword / iron_axe / bow / crossbow / shield / iron_helmet / iron_chestplate / iron_leggings / iron_boots),1,0.1000,0.0100
-goon,1,defense kit,10.0000,1,defense kit,kit:Crossbow turret,Crossbow turret (1× Turret Base Tier One + 1× Crossbow Turret + 64× Crossbow Bolt + 1× Generator),1 kit,100.0000,10.0000
+goon,1,defense kit,10.0000,1,turret parts,crystalsiege:turret_parts,Turret Parts (spent at the Turret Bench for turrets and upgrades),8,100.0000,10.0000
 goon,1,egg,2.0000,1,egg,crystalsiege:trader_egg,Tier 1 Trader Egg + a bed (random colour),1,50.0000,1.0000
 goon,1,egg,2.0000,1,egg,crystalsiege:keeper_egg,Tier 1 Keeper Egg + a bed (random colour),1,50.0000,1.0000
 goon,1,blueprint,40.0000,1,blueprint,blueprint:wall:oak,Blueprint: Oak Wall (E-tier),1,21.0000,8.4000
@@ -83,7 +83,7 @@ goon,2,sigil,3.0000,1,sigil,apotheosis:sigil_of_socketing,Sigil of Socketing,1,6
 goon,2,sigil,3.0000,1,sigil,apotheosis:sigil_of_withdrawal,Sigil of Withdrawal,1,40.0000,1.2000
 goon,2,workstation: Salvaging Table,5.0000,1,workstation,apotheosis:salvaging_table,Salvaging Table,1,100.0000,5.0000
 goon,2,workstation: Gem Case,5.0000,1,workstation,apotheosis:gem_case,Gem Case,1,100.0000,5.0000
-goon,2,defense kit,10.0000,1,defense kit,kit:Crossbow turret,Crossbow turret (1× Turret Base Tier One + 1× Crossbow Turret + 64× Crossbow Bolt + 1× Generator),1 kit,100.0000,10.0000
+goon,2,defense kit,10.0000,1,turret parts,crystalsiege:turret_parts,Turret Parts (spent at the Turret Bench for turrets and upgrades),8,100.0000,10.0000
 goon,2,egg,2.0000,1,egg,crystalsiege:trader_egg,Tier 2 Trader Egg + a bed (random colour),1,50.0000,1.0000
 goon,2,egg,2.0000,1,egg,crystalsiege:keeper_egg,Tier 2 Keeper Egg + a bed (random colour),1,50.0000,1.0000
 goon,2,blueprint,40.0000,1,blueprint,blueprint:wall:oak,Blueprint: Oak Wall (E-tier),1,14.2000,5.6800
@@ -159,8 +159,7 @@ goon,3,workstation: Salvaging Table,5.0000,1,workstation,apotheosis:salvaging_ta
 goon,3,workstation: Gem Case,5.0000,1,workstation,apotheosis:gem_case,Gem Case,1,100.0000,5.0000
 goon,3,workstation: Enchanting Table,5.0000,1,workstation,minecraft:enchanting_table,Enchanting Table,1,100.0000,5.0000
 goon,3,accessory,2.0000,1,accessory,artifacts|relics,Accessory (random Artifacts or Relics item),1,100.0000,2.0000
-goon,3,defense kit,10.0000,1,defense kit,kit:Cannon,Cannon (1× Cannon + 16× Cannonball + 16× Gunpowder),1 kit,20.0000,2.0000
-goon,3,defense kit,10.0000,1,defense kit,kit:Gun turret,"Gun turret (1× Turret Gun + 64× Casull Cartridge + 1× Generator), needs a redstone signal (no lever)",1 kit,80.0000,8.0000
+goon,3,defense kit,10.0000,1,turret parts,crystalsiege:turret_parts,Turret Parts (spent at the Turret Bench for turrets and upgrades),8,100.0000,10.0000
 goon,3,egg,2.0000,1,egg,crystalsiege:trader_egg,Tier 3 Trader Egg + a bed (random colour),1,50.0000,1.0000
 goon,3,egg,2.0000,1,egg,crystalsiege:keeper_egg,Tier 3 Keeper Egg + a bed (random colour),1,50.0000,1.0000
 goon,3,waystone,1.0000,1,travel,waystones:waystone,Waystone,1,100.0000,1.0000
@@ -253,8 +252,7 @@ goon,4,workstation: Gem Case,5.0000,1,workstation,apotheosis:gem_case,Gem Case,1
 goon,4,workstation: Enchanting Table,5.0000,1,workstation,minecraft:enchanting_table,Enchanting Table,1,100.0000,5.0000
 goon,4,workstation: Gem Cutting Table,5.0000,1,workstation,apotheosis:gem_cutting_table,Gem Cutting Table,1,100.0000,5.0000
 goon,4,accessory,2.0000,1,accessory,artifacts|relics,Accessory (random Artifacts or Relics item),1,100.0000,2.0000
-goon,4,defense kit,10.0000,1,defense kit,kit:Cannon,Cannon (1× Cannon + 16× Cannonball + 16× Gunpowder),1 kit,30.0000,3.0000
-goon,4,defense kit,10.0000,1,defense kit,kit:Gun turret,"Gun turret (1× Turret Gun + 64× Casull Cartridge + 1× Generator), needs a redstone signal (no lever)",1 kit,70.0000,7.0000
+goon,4,defense kit,10.0000,1,turret parts,crystalsiege:turret_parts,Turret Parts (spent at the Turret Bench for turrets and upgrades),8,100.0000,10.0000
 goon,4,egg,2.0000,1,egg,crystalsiege:trader_egg,Tier 4 Trader Egg + a bed (random colour),1,50.0000,1.0000
 goon,4,egg,2.0000,1,egg,crystalsiege:keeper_egg,Tier 4 Keeper Egg + a bed (random colour),1,50.0000,1.0000
 goon,4,waystone,1.0000,1,travel,waystones:waystone,Waystone,1,100.0000,1.0000
@@ -369,9 +367,7 @@ goon,5,workstation: Enchanting Table,5.0000,1,workstation,minecraft:enchanting_t
 goon,5,workstation: Gem Cutting Table,5.0000,1,workstation,apotheosis:gem_cutting_table,Gem Cutting Table,1,100.0000,5.0000
 goon,5,workstation: Reforging Table,5.0000,1,workstation,apotheosis:reforging_table,Reforging Table,1,100.0000,5.0000
 goon,5,accessory,2.0000,1,accessory,artifacts|relics,Accessory (random Artifacts or Relics item),1,100.0000,2.0000
-goon,5,defense kit,10.0000,1,defense kit,kit:Cannon,Cannon (1× Cannon + 16× Cannonball + 16× Gunpowder),1 kit,50.0000,5.0000
-goon,5,defense kit,10.0000,1,defense kit,kit:Gun turret,"Gun turret (1× Turret Gun + 64× Casull Cartridge + 1× Generator), needs a redstone signal (no lever)",1 kit,38.0000,3.8000
-goon,5,defense kit,10.0000,1,defense kit,kit:Chemical turret,"Chemical turret (1× Turret Chem + 1× Barrel of Ethanol + 1× Fluid Pipe + 1× Generator), needs a redstone signal (no lever)",1 kit,12.0000,1.2000
+goon,5,defense kit,10.0000,1,turret parts,crystalsiege:turret_parts,Turret Parts (spent at the Turret Bench for turrets and upgrades),8,100.0000,10.0000
 goon,5,egg,2.0000,1,egg,crystalsiege:trader_egg,Tier 5 Trader Egg + a bed (random colour),1,50.0000,1.0000
 goon,5,egg,2.0000,1,egg,crystalsiege:keeper_egg,Tier 5 Keeper Egg + a bed (random colour),1,50.0000,1.0000
 goon,5,waystone,1.0000,1,travel,waystones:waystone,Waystone,1,100.0000,1.0000
@@ -495,9 +491,7 @@ goon,6,workstation: Enchanting Table,5.0000,1,workstation,minecraft:enchanting_t
 goon,6,workstation: Gem Cutting Table,5.0000,1,workstation,apotheosis:gem_cutting_table,Gem Cutting Table,1,100.0000,5.0000
 goon,6,workstation: Reforging Table,5.0000,1,workstation,apotheosis:reforging_table,Reforging Table,1,100.0000,5.0000
 goon,6,accessory,2.0000,1,accessory,artifacts|relics,Accessory (random Artifacts or Relics item),1,100.0000,2.0000
-goon,6,defense kit,10.0000,1,defense kit,kit:Cannon,Cannon (1× Cannon + 16× Cannonball + 16× Gunpowder),1 kit,30.0000,3.0000
-goon,6,defense kit,10.0000,1,defense kit,kit:Gun turret,"Gun turret (1× Turret Gun + 64× Casull Cartridge + 1× Generator), needs a redstone signal (no lever)",1 kit,49.0000,4.9000
-goon,6,defense kit,10.0000,1,defense kit,kit:Chemical turret,"Chemical turret (1× Turret Chem + 1× Barrel of Ethanol + 1× Fluid Pipe + 1× Generator), needs a redstone signal (no lever)",1 kit,21.0000,2.1000
+goon,6,defense kit,10.0000,1,turret parts,crystalsiege:turret_parts,Turret Parts (spent at the Turret Bench for turrets and upgrades),8,100.0000,10.0000
 goon,6,egg,2.0000,1,egg,crystalsiege:trader_egg,Tier 6 Trader Egg + a bed (random colour),1,50.0000,1.0000
 goon,6,egg,2.0000,1,egg,crystalsiege:keeper_egg,Tier 6 Keeper Egg + a bed (random colour),1,50.0000,1.0000
 goon,6,waystone,1.0000,1,travel,waystones:waystone,Waystone,1,100.0000,1.0000
@@ -618,9 +612,7 @@ goon,7,workstation: Gem Cutting Table,5.0000,1,workstation,apotheosis:gem_cuttin
 goon,7,workstation: Reforging Table,5.0000,1,workstation,apotheosis:reforging_table,Reforging Table,1,100.0000,5.0000
 goon,7,workstation: Enchantment Library,5.0000,1,workstation,apothic_enchanting:library,Enchantment Library,1,100.0000,5.0000
 goon,7,accessory,2.0000,1,accessory,artifacts|relics,Accessory (random Artifacts or Relics item),1,100.0000,2.0000
-goon,7,defense kit,10.0000,1,defense kit,kit:Cannon,Cannon (1× Cannon + 16× Cannonball + 16× Gunpowder),1 kit,20.0000,2.0000
-goon,7,defense kit,10.0000,1,defense kit,kit:Gun turret,"Gun turret (1× Turret Gun + 64× Casull Cartridge + 1× Generator), needs a redstone signal (no lever)",1 kit,56.0000,5.6000
-goon,7,defense kit,10.0000,1,defense kit,kit:Chemical turret,"Chemical turret (1× Turret Chem + 1× Barrel of Ethanol + 1× Fluid Pipe + 1× Generator), needs a redstone signal (no lever)",1 kit,24.0000,2.4000
+goon,7,defense kit,10.0000,1,turret parts,crystalsiege:turret_parts,Turret Parts (spent at the Turret Bench for turrets and upgrades),8,100.0000,10.0000
 goon,7,egg,2.0000,1,egg,crystalsiege:trader_egg,Tier 7 Trader Egg + a bed (random colour),1,50.0000,1.0000
 goon,7,egg,2.0000,1,egg,crystalsiege:keeper_egg,Tier 7 Keeper Egg + a bed (random colour),1,50.0000,1.0000
 goon,7,waystone,1.0000,1,travel,waystones:waystone,Waystone,1,100.0000,1.0000
@@ -747,8 +739,7 @@ goon,8,workstation: Reforging Table,5.0000,1,workstation,apotheosis:reforging_ta
 goon,8,workstation: Enchantment Library,5.0000,1,workstation,apothic_enchanting:library,Enchantment Library,1,100.0000,5.0000
 goon,8,workstation: Augmenting Table,5.0000,1,workstation,apotheosis:augmenting_table,Augmenting Table,1,100.0000,5.0000
 goon,8,accessory,2.0000,1,accessory,artifacts|relics,Accessory (random Artifacts or Relics item),1,100.0000,2.0000
-goon,8,defense kit,10.0000,1,defense kit,kit:Gun turret,"Gun turret (1× Turret Gun + 64× Casull Cartridge + 1× Generator), needs a redstone signal (no lever)",1 kit,70.0000,7.0000
-goon,8,defense kit,10.0000,1,defense kit,kit:Chemical turret,"Chemical turret (1× Turret Chem + 1× Barrel of Ethanol + 1× Fluid Pipe + 1× Generator), needs a redstone signal (no lever)",1 kit,30.0000,3.0000
+goon,8,defense kit,10.0000,1,turret parts,crystalsiege:turret_parts,Turret Parts (spent at the Turret Bench for turrets and upgrades),8,100.0000,10.0000
 goon,8,egg,2.0000,1,egg,crystalsiege:trader_egg,Tier 8 Trader Egg + a bed (random colour),1,50.0000,1.0000
 goon,8,egg,2.0000,1,egg,crystalsiege:keeper_egg,Tier 8 Keeper Egg + a bed (random colour),1,50.0000,1.0000
 goon,8,waystone,1.0000,1,travel,waystones:waystone,Waystone,1,100.0000,1.0000
@@ -866,8 +857,7 @@ goon,9,workstation: Reforging Table,5.0000,1,workstation,apotheosis:reforging_ta
 goon,9,workstation: Enchantment Library,5.0000,1,workstation,apothic_enchanting:library,Enchantment Library,1,100.0000,5.0000
 goon,9,workstation: Augmenting Table,5.0000,1,workstation,apotheosis:augmenting_table,Augmenting Table,1,100.0000,5.0000
 goon,9,accessory,2.0000,1,accessory,artifacts|relics,Accessory (random Artifacts or Relics item),1,100.0000,2.0000
-goon,9,defense kit,10.0000,1,defense kit,kit:Gun turret,"Gun turret (1× Turret Gun + 64× Casull Cartridge + 1× Generator), needs a redstone signal (no lever)",1 kit,70.0000,7.0000
-goon,9,defense kit,10.0000,1,defense kit,kit:Chemical turret,"Chemical turret (1× Turret Chem + 1× Barrel of Ethanol + 1× Fluid Pipe + 1× Generator), needs a redstone signal (no lever)",1 kit,30.0000,3.0000
+goon,9,defense kit,10.0000,1,turret parts,crystalsiege:turret_parts,Turret Parts (spent at the Turret Bench for turrets and upgrades),8,100.0000,10.0000
 goon,9,egg,2.0000,1,egg,crystalsiege:trader_egg,Tier 9 Trader Egg + a bed (random colour),1,50.0000,1.0000
 goon,9,egg,2.0000,1,egg,crystalsiege:keeper_egg,Tier 9 Keeper Egg + a bed (random colour),1,50.0000,1.0000
 goon,9,waystone,1.0000,1,travel,waystones:waystone,Waystone,1,100.0000,1.0000
@@ -979,8 +969,7 @@ goon,10,workstation: Reforging Table,5.0000,1,workstation,apotheosis:reforging_t
 goon,10,workstation: Enchantment Library,5.0000,1,workstation,apothic_enchanting:library,Enchantment Library,1,100.0000,5.0000
 goon,10,workstation: Augmenting Table,5.0000,1,workstation,apotheosis:augmenting_table,Augmenting Table,1,100.0000,5.0000
 goon,10,accessory,2.0000,1,accessory,artifacts|relics,Accessory (random Artifacts or Relics item),1,100.0000,2.0000
-goon,10,defense kit,10.0000,1,defense kit,kit:Gun turret,"Gun turret (1× Turret Gun + 64× Casull Cartridge + 1× Generator), needs a redstone signal (no lever)",1 kit,70.0000,7.0000
-goon,10,defense kit,10.0000,1,defense kit,kit:Chemical turret,"Chemical turret (1× Turret Chem + 1× Barrel of Ethanol + 1× Fluid Pipe + 1× Generator), needs a redstone signal (no lever)",1 kit,30.0000,3.0000
+goon,10,defense kit,10.0000,1,turret parts,crystalsiege:turret_parts,Turret Parts (spent at the Turret Bench for turrets and upgrades),8,100.0000,10.0000
 goon,10,egg,2.0000,1,egg,crystalsiege:trader_egg,Tier 10 Trader Egg + a bed (random colour),1,50.0000,1.0000
 goon,10,egg,2.0000,1,egg,crystalsiege:keeper_egg,Tier 10 Keeper Egg + a bed (random colour),1,50.0000,1.0000
 goon,10,waystone,1.0000,1,travel,waystones:waystone,Waystone,1,100.0000,1.0000
@@ -1031,7 +1020,7 @@ wave,1,gear standard,50.0000,1,gear,gear:rare,Rare gear (one of: stone_sword / i
 wave,1,gear standard,50.0000,1,gear,gear:epic,Epic gear (one of: stone_sword / iron_axe / bow / crossbow / shield / chainmail_helmet / chainmail_chestplate / chainmail_leggings / chainmail_boots),1,4.0000,2.0000
 wave,1,gear standard,50.0000,1,gear,gear:legendary,Legendary gear (one of: stone_sword / iron_axe / bow / crossbow / shield / chainmail_helmet / chainmail_chestplate / chainmail_leggings / chainmail_boots),1,0.9000,0.4500
 wave,1,gear standard,50.0000,1,gear,gear:mythic,Mythic gear (one of: iron_sword / iron_axe / bow / crossbow / shield / iron_helmet / iron_chestplate / iron_leggings / iron_boots),1,0.1000,0.0500
-wave,1,defense kit,25.0000,1,defense kit,kit:Crossbow turret,Crossbow turret (1× Turret Base Tier One + 1× Crossbow Turret + 64× Crossbow Bolt + 1× Generator),1 kit,100.0000,25.0000
+wave,1,defense kit,25.0000,1,turret parts,crystalsiege:turret_parts,Turret Parts (spent at the Turret Bench for turrets and upgrades),8,100.0000,25.0000
 wave,1,egg,5.0000,1,egg,crystalsiege:trader_egg,Tier 1 Trader Egg + a bed (random colour),1,50.0000,2.5000
 wave,1,egg,5.0000,1,egg,crystalsiege:keeper_egg,Tier 1 Keeper Egg + a bed (random colour),1,50.0000,2.5000
 wave,1,blueprint,85.0000,1,blueprint,blueprint:wall:oak,Blueprint: Oak Wall (E-tier),2,21.0000,17.8500
@@ -1089,7 +1078,7 @@ wave,2,sigil,10.0000,1,sigil,apotheosis:sigil_of_socketing,Sigil of Socketing,1,
 wave,2,sigil,10.0000,1,sigil,apotheosis:sigil_of_withdrawal,Sigil of Withdrawal,1,40.0000,4.0000
 wave,2,workstation: Salvaging Table,10.0000,1,workstation,apotheosis:salvaging_table,Salvaging Table,1,100.0000,10.0000
 wave,2,workstation: Gem Case,10.0000,1,workstation,apotheosis:gem_case,Gem Case,1,100.0000,10.0000
-wave,2,defense kit,25.0000,1,defense kit,kit:Crossbow turret,Crossbow turret (1× Turret Base Tier One + 1× Crossbow Turret + 64× Crossbow Bolt + 1× Generator),1 kit,100.0000,25.0000
+wave,2,defense kit,25.0000,1,turret parts,crystalsiege:turret_parts,Turret Parts (spent at the Turret Bench for turrets and upgrades),8,100.0000,25.0000
 wave,2,egg,5.0000,1,egg,crystalsiege:trader_egg,Tier 2 Trader Egg + a bed (random colour),1,50.0000,2.5000
 wave,2,egg,5.0000,1,egg,crystalsiege:keeper_egg,Tier 2 Keeper Egg + a bed (random colour),1,50.0000,2.5000
 wave,2,fill ball,100.0000,1,fill ball,fillball:dirt,Dirt Fill Ball (F-tier),4,100.0000,100.0000
@@ -1166,8 +1155,7 @@ wave,3,workstation: Salvaging Table,10.0000,1,workstation,apotheosis:salvaging_t
 wave,3,workstation: Gem Case,10.0000,1,workstation,apotheosis:gem_case,Gem Case,1,100.0000,10.0000
 wave,3,workstation: Enchanting Table,10.0000,1,workstation,minecraft:enchanting_table,Enchanting Table,1,100.0000,10.0000
 wave,3,accessory,8.0000,1,accessory,artifacts|relics,Accessory (random Artifacts or Relics item),1,100.0000,8.0000
-wave,3,defense kit,25.0000,1,defense kit,kit:Cannon,Cannon (1× Cannon + 16× Cannonball + 16× Gunpowder),1 kit,20.0000,5.0000
-wave,3,defense kit,25.0000,1,defense kit,kit:Gun turret,"Gun turret (1× Turret Gun + 64× Casull Cartridge + 1× Generator), needs a redstone signal (no lever)",1 kit,80.0000,20.0000
+wave,3,defense kit,25.0000,1,turret parts,crystalsiege:turret_parts,Turret Parts (spent at the Turret Bench for turrets and upgrades),8,100.0000,25.0000
 wave,3,egg,5.0000,1,egg,crystalsiege:trader_egg,Tier 3 Trader Egg + a bed (random colour),1,50.0000,2.5000
 wave,3,egg,5.0000,1,egg,crystalsiege:keeper_egg,Tier 3 Keeper Egg + a bed (random colour),1,50.0000,2.5000
 wave,3,waystone,5.0000,1,travel,waystones:waystone,Waystone,1,100.0000,5.0000
@@ -1261,8 +1249,7 @@ wave,4,workstation: Gem Case,10.0000,1,workstation,apotheosis:gem_case,Gem Case,
 wave,4,workstation: Enchanting Table,10.0000,1,workstation,minecraft:enchanting_table,Enchanting Table,1,100.0000,10.0000
 wave,4,workstation: Gem Cutting Table,10.0000,1,workstation,apotheosis:gem_cutting_table,Gem Cutting Table,1,100.0000,10.0000
 wave,4,accessory,8.0000,1,accessory,artifacts|relics,Accessory (random Artifacts or Relics item),1,100.0000,8.0000
-wave,4,defense kit,25.0000,1,defense kit,kit:Cannon,Cannon (1× Cannon + 16× Cannonball + 16× Gunpowder),1 kit,30.0000,7.5000
-wave,4,defense kit,25.0000,1,defense kit,kit:Gun turret,"Gun turret (1× Turret Gun + 64× Casull Cartridge + 1× Generator), needs a redstone signal (no lever)",1 kit,70.0000,17.5000
+wave,4,defense kit,25.0000,1,turret parts,crystalsiege:turret_parts,Turret Parts (spent at the Turret Bench for turrets and upgrades),8,100.0000,25.0000
 wave,4,egg,5.0000,1,egg,crystalsiege:trader_egg,Tier 4 Trader Egg + a bed (random colour),1,50.0000,2.5000
 wave,4,egg,5.0000,1,egg,crystalsiege:keeper_egg,Tier 4 Keeper Egg + a bed (random colour),1,50.0000,2.5000
 wave,4,waystone,5.0000,1,travel,waystones:waystone,Waystone,1,100.0000,5.0000
@@ -1378,9 +1365,7 @@ wave,5,workstation: Enchanting Table,10.0000,1,workstation,minecraft:enchanting_
 wave,5,workstation: Gem Cutting Table,10.0000,1,workstation,apotheosis:gem_cutting_table,Gem Cutting Table,1,100.0000,10.0000
 wave,5,workstation: Reforging Table,10.0000,1,workstation,apotheosis:reforging_table,Reforging Table,1,100.0000,10.0000
 wave,5,accessory,8.0000,1,accessory,artifacts|relics,Accessory (random Artifacts or Relics item),1,100.0000,8.0000
-wave,5,defense kit,25.0000,1,defense kit,kit:Cannon,Cannon (1× Cannon + 16× Cannonball + 16× Gunpowder),1 kit,50.0000,12.5000
-wave,5,defense kit,25.0000,1,defense kit,kit:Gun turret,"Gun turret (1× Turret Gun + 64× Casull Cartridge + 1× Generator), needs a redstone signal (no lever)",1 kit,38.0000,9.5000
-wave,5,defense kit,25.0000,1,defense kit,kit:Chemical turret,"Chemical turret (1× Turret Chem + 1× Barrel of Ethanol + 1× Fluid Pipe + 1× Generator), needs a redstone signal (no lever)",1 kit,12.0000,3.0000
+wave,5,defense kit,25.0000,1,turret parts,crystalsiege:turret_parts,Turret Parts (spent at the Turret Bench for turrets and upgrades),8,100.0000,25.0000
 wave,5,egg,5.0000,1,egg,crystalsiege:trader_egg,Tier 5 Trader Egg + a bed (random colour),1,50.0000,2.5000
 wave,5,egg,5.0000,1,egg,crystalsiege:keeper_egg,Tier 5 Keeper Egg + a bed (random colour),1,50.0000,2.5000
 wave,5,waystone,5.0000,1,travel,waystones:waystone,Waystone,1,100.0000,5.0000
@@ -1505,9 +1490,7 @@ wave,6,workstation: Enchanting Table,10.0000,1,workstation,minecraft:enchanting_
 wave,6,workstation: Gem Cutting Table,10.0000,1,workstation,apotheosis:gem_cutting_table,Gem Cutting Table,1,100.0000,10.0000
 wave,6,workstation: Reforging Table,10.0000,1,workstation,apotheosis:reforging_table,Reforging Table,1,100.0000,10.0000
 wave,6,accessory,8.0000,1,accessory,artifacts|relics,Accessory (random Artifacts or Relics item),1,100.0000,8.0000
-wave,6,defense kit,25.0000,1,defense kit,kit:Cannon,Cannon (1× Cannon + 16× Cannonball + 16× Gunpowder),1 kit,30.0000,7.5000
-wave,6,defense kit,25.0000,1,defense kit,kit:Gun turret,"Gun turret (1× Turret Gun + 64× Casull Cartridge + 1× Generator), needs a redstone signal (no lever)",1 kit,49.0000,12.2500
-wave,6,defense kit,25.0000,1,defense kit,kit:Chemical turret,"Chemical turret (1× Turret Chem + 1× Barrel of Ethanol + 1× Fluid Pipe + 1× Generator), needs a redstone signal (no lever)",1 kit,21.0000,5.2500
+wave,6,defense kit,25.0000,1,turret parts,crystalsiege:turret_parts,Turret Parts (spent at the Turret Bench for turrets and upgrades),8,100.0000,25.0000
 wave,6,egg,5.0000,1,egg,crystalsiege:trader_egg,Tier 6 Trader Egg + a bed (random colour),1,50.0000,2.5000
 wave,6,egg,5.0000,1,egg,crystalsiege:keeper_egg,Tier 6 Keeper Egg + a bed (random colour),1,50.0000,2.5000
 wave,6,waystone,5.0000,1,travel,waystones:waystone,Waystone,1,100.0000,5.0000
@@ -1629,9 +1612,7 @@ wave,7,workstation: Gem Cutting Table,10.0000,1,workstation,apotheosis:gem_cutti
 wave,7,workstation: Reforging Table,10.0000,1,workstation,apotheosis:reforging_table,Reforging Table,1,100.0000,10.0000
 wave,7,workstation: Enchantment Library,10.0000,1,workstation,apothic_enchanting:library,Enchantment Library,1,100.0000,10.0000
 wave,7,accessory,8.0000,1,accessory,artifacts|relics,Accessory (random Artifacts or Relics item),1,100.0000,8.0000
-wave,7,defense kit,25.0000,1,defense kit,kit:Cannon,Cannon (1× Cannon + 16× Cannonball + 16× Gunpowder),1 kit,20.0000,5.0000
-wave,7,defense kit,25.0000,1,defense kit,kit:Gun turret,"Gun turret (1× Turret Gun + 64× Casull Cartridge + 1× Generator), needs a redstone signal (no lever)",1 kit,56.0000,14.0000
-wave,7,defense kit,25.0000,1,defense kit,kit:Chemical turret,"Chemical turret (1× Turret Chem + 1× Barrel of Ethanol + 1× Fluid Pipe + 1× Generator), needs a redstone signal (no lever)",1 kit,24.0000,6.0000
+wave,7,defense kit,25.0000,1,turret parts,crystalsiege:turret_parts,Turret Parts (spent at the Turret Bench for turrets and upgrades),8,100.0000,25.0000
 wave,7,egg,5.0000,1,egg,crystalsiege:trader_egg,Tier 7 Trader Egg + a bed (random colour),1,50.0000,2.5000
 wave,7,egg,5.0000,1,egg,crystalsiege:keeper_egg,Tier 7 Keeper Egg + a bed (random colour),1,50.0000,2.5000
 wave,7,waystone,5.0000,1,travel,waystones:waystone,Waystone,1,100.0000,5.0000
@@ -1759,8 +1740,7 @@ wave,8,workstation: Reforging Table,10.0000,1,workstation,apotheosis:reforging_t
 wave,8,workstation: Enchantment Library,10.0000,1,workstation,apothic_enchanting:library,Enchantment Library,1,100.0000,10.0000
 wave,8,workstation: Augmenting Table,10.0000,1,workstation,apotheosis:augmenting_table,Augmenting Table,1,100.0000,10.0000
 wave,8,accessory,8.0000,1,accessory,artifacts|relics,Accessory (random Artifacts or Relics item),1,100.0000,8.0000
-wave,8,defense kit,25.0000,1,defense kit,kit:Gun turret,"Gun turret (1× Turret Gun + 64× Casull Cartridge + 1× Generator), needs a redstone signal (no lever)",1 kit,70.0000,17.5000
-wave,8,defense kit,25.0000,1,defense kit,kit:Chemical turret,"Chemical turret (1× Turret Chem + 1× Barrel of Ethanol + 1× Fluid Pipe + 1× Generator), needs a redstone signal (no lever)",1 kit,30.0000,7.5000
+wave,8,defense kit,25.0000,1,turret parts,crystalsiege:turret_parts,Turret Parts (spent at the Turret Bench for turrets and upgrades),8,100.0000,25.0000
 wave,8,egg,5.0000,1,egg,crystalsiege:trader_egg,Tier 8 Trader Egg + a bed (random colour),1,50.0000,2.5000
 wave,8,egg,5.0000,1,egg,crystalsiege:keeper_egg,Tier 8 Keeper Egg + a bed (random colour),1,50.0000,2.5000
 wave,8,waystone,5.0000,1,travel,waystones:waystone,Waystone,1,100.0000,5.0000
@@ -1879,8 +1859,7 @@ wave,9,workstation: Reforging Table,10.0000,1,workstation,apotheosis:reforging_t
 wave,9,workstation: Enchantment Library,10.0000,1,workstation,apothic_enchanting:library,Enchantment Library,1,100.0000,10.0000
 wave,9,workstation: Augmenting Table,10.0000,1,workstation,apotheosis:augmenting_table,Augmenting Table,1,100.0000,10.0000
 wave,9,accessory,8.0000,1,accessory,artifacts|relics,Accessory (random Artifacts or Relics item),1,100.0000,8.0000
-wave,9,defense kit,25.0000,1,defense kit,kit:Gun turret,"Gun turret (1× Turret Gun + 64× Casull Cartridge + 1× Generator), needs a redstone signal (no lever)",1 kit,70.0000,17.5000
-wave,9,defense kit,25.0000,1,defense kit,kit:Chemical turret,"Chemical turret (1× Turret Chem + 1× Barrel of Ethanol + 1× Fluid Pipe + 1× Generator), needs a redstone signal (no lever)",1 kit,30.0000,7.5000
+wave,9,defense kit,25.0000,1,turret parts,crystalsiege:turret_parts,Turret Parts (spent at the Turret Bench for turrets and upgrades),8,100.0000,25.0000
 wave,9,egg,5.0000,1,egg,crystalsiege:trader_egg,Tier 9 Trader Egg + a bed (random colour),1,50.0000,2.5000
 wave,9,egg,5.0000,1,egg,crystalsiege:keeper_egg,Tier 9 Keeper Egg + a bed (random colour),1,50.0000,2.5000
 wave,9,waystone,5.0000,1,travel,waystones:waystone,Waystone,1,100.0000,5.0000
@@ -1993,8 +1972,7 @@ wave,10,workstation: Reforging Table,10.0000,1,workstation,apotheosis:reforging_
 wave,10,workstation: Enchantment Library,10.0000,1,workstation,apothic_enchanting:library,Enchantment Library,1,100.0000,10.0000
 wave,10,workstation: Augmenting Table,10.0000,1,workstation,apotheosis:augmenting_table,Augmenting Table,1,100.0000,10.0000
 wave,10,accessory,8.0000,1,accessory,artifacts|relics,Accessory (random Artifacts or Relics item),1,100.0000,8.0000
-wave,10,defense kit,25.0000,1,defense kit,kit:Gun turret,"Gun turret (1× Turret Gun + 64× Casull Cartridge + 1× Generator), needs a redstone signal (no lever)",1 kit,70.0000,17.5000
-wave,10,defense kit,25.0000,1,defense kit,kit:Chemical turret,"Chemical turret (1× Turret Chem + 1× Barrel of Ethanol + 1× Fluid Pipe + 1× Generator), needs a redstone signal (no lever)",1 kit,30.0000,7.5000
+wave,10,defense kit,25.0000,1,turret parts,crystalsiege:turret_parts,Turret Parts (spent at the Turret Bench for turrets and upgrades),8,100.0000,25.0000
 wave,10,egg,5.0000,1,egg,crystalsiege:trader_egg,Tier 10 Trader Egg + a bed (random colour),1,50.0000,2.5000
 wave,10,egg,5.0000,1,egg,crystalsiege:keeper_egg,Tier 10 Keeper Egg + a bed (random colour),1,50.0000,2.5000
 wave,10,waystone,5.0000,1,travel,waystones:waystone,Waystone,1,100.0000,5.0000
@@ -2046,7 +2024,7 @@ elite,1,gear premium,50.0000,1,gear,gear:rare,Rare gear (one of: stone_sword / i
 elite,1,gear premium,50.0000,1,gear,gear:epic,Epic gear (one of: stone_sword / iron_axe / bow / crossbow / shield / chainmail_helmet / chainmail_chestplate / chainmail_leggings / chainmail_boots),1,40.0000,20.0000
 elite,1,gear premium,50.0000,1,gear,gear:legendary,Legendary gear (one of: stone_sword / iron_axe / bow / crossbow / shield / chainmail_helmet / chainmail_chestplate / chainmail_leggings / chainmail_boots),1,25.0000,12.5000
 elite,1,gear premium,50.0000,1,gear,gear:mythic,Mythic gear (one of: iron_sword / iron_axe / bow / crossbow / shield / iron_helmet / iron_chestplate / iron_leggings / iron_boots),1,5.0000,2.5000
-elite,1,defense kit,50.0000,1,defense kit,kit:Crossbow turret,Crossbow turret (1× Turret Base Tier One + 1× Crossbow Turret + 64× Crossbow Bolt + 1× Generator),1 kit,100.0000,50.0000
+elite,1,defense kit,50.0000,1,turret parts,crystalsiege:turret_parts,Turret Parts (spent at the Turret Bench for turrets and upgrades),12,100.0000,50.0000
 elite,1,egg,20.0000,1,egg,crystalsiege:trader_egg,Tier 1 Trader Egg + a bed (random colour),1,50.0000,10.0000
 elite,1,egg,20.0000,1,egg,crystalsiege:keeper_egg,Tier 1 Keeper Egg + a bed (random colour),1,50.0000,10.0000
 elite,1,blueprint,25.0000,1,blueprint,blueprint:wall:oak,Blueprint: Oak Wall (E-tier),1,21.0000,5.2500
@@ -2103,7 +2081,7 @@ elite,2,sigil,20.0000,1,sigil,apotheosis:sigil_of_socketing,Sigil of Socketing,1
 elite,2,sigil,20.0000,1,sigil,apotheosis:sigil_of_withdrawal,Sigil of Withdrawal,1,40.0000,8.0000
 elite,2,workstation: Salvaging Table,20.0000,1,workstation,apotheosis:salvaging_table,Salvaging Table,1,100.0000,20.0000
 elite,2,workstation: Gem Case,20.0000,1,workstation,apotheosis:gem_case,Gem Case,1,100.0000,20.0000
-elite,2,defense kit,50.0000,1,defense kit,kit:Crossbow turret,Crossbow turret (1× Turret Base Tier One + 1× Crossbow Turret + 64× Crossbow Bolt + 1× Generator),1 kit,100.0000,50.0000
+elite,2,defense kit,50.0000,1,turret parts,crystalsiege:turret_parts,Turret Parts (spent at the Turret Bench for turrets and upgrades),12,100.0000,50.0000
 elite,2,egg,20.0000,1,egg,crystalsiege:trader_egg,Tier 2 Trader Egg + a bed (random colour),1,50.0000,10.0000
 elite,2,egg,20.0000,1,egg,crystalsiege:keeper_egg,Tier 2 Keeper Egg + a bed (random colour),1,50.0000,10.0000
 elite,2,blueprint,25.0000,1,blueprint,blueprint:wall:oak,Blueprint: Oak Wall (E-tier),1,14.2000,3.5500
@@ -2178,8 +2156,7 @@ elite,3,workstation: Salvaging Table,20.0000,1,workstation,apotheosis:salvaging_
 elite,3,workstation: Gem Case,20.0000,1,workstation,apotheosis:gem_case,Gem Case,1,100.0000,20.0000
 elite,3,workstation: Enchanting Table,20.0000,1,workstation,minecraft:enchanting_table,Enchanting Table,1,100.0000,20.0000
 elite,3,accessory,25.0000,1,accessory,artifacts|relics,Accessory (random Artifacts or Relics item),1,100.0000,25.0000
-elite,3,defense kit,50.0000,1,defense kit,kit:Cannon,Cannon (1× Cannon + 16× Cannonball + 16× Gunpowder),1 kit,20.0000,10.0000
-elite,3,defense kit,50.0000,1,defense kit,kit:Gun turret,"Gun turret (1× Turret Gun + 64× Casull Cartridge + 1× Generator), needs a redstone signal (no lever)",1 kit,80.0000,40.0000
+elite,3,defense kit,50.0000,1,turret parts,crystalsiege:turret_parts,Turret Parts (spent at the Turret Bench for turrets and upgrades),12,100.0000,50.0000
 elite,3,egg,20.0000,1,egg,crystalsiege:trader_egg,Tier 3 Trader Egg + a bed (random colour),1,50.0000,10.0000
 elite,3,egg,20.0000,1,egg,crystalsiege:keeper_egg,Tier 3 Keeper Egg + a bed (random colour),1,50.0000,10.0000
 elite,3,waystone,5.0000,1,travel,waystones:waystone,Waystone,1,100.0000,5.0000
@@ -2270,8 +2247,7 @@ elite,4,workstation: Gem Case,20.0000,1,workstation,apotheosis:gem_case,Gem Case
 elite,4,workstation: Enchanting Table,20.0000,1,workstation,minecraft:enchanting_table,Enchanting Table,1,100.0000,20.0000
 elite,4,workstation: Gem Cutting Table,20.0000,1,workstation,apotheosis:gem_cutting_table,Gem Cutting Table,1,100.0000,20.0000
 elite,4,accessory,25.0000,1,accessory,artifacts|relics,Accessory (random Artifacts or Relics item),1,100.0000,25.0000
-elite,4,defense kit,50.0000,1,defense kit,kit:Cannon,Cannon (1× Cannon + 16× Cannonball + 16× Gunpowder),1 kit,30.0000,15.0000
-elite,4,defense kit,50.0000,1,defense kit,kit:Gun turret,"Gun turret (1× Turret Gun + 64× Casull Cartridge + 1× Generator), needs a redstone signal (no lever)",1 kit,70.0000,35.0000
+elite,4,defense kit,50.0000,1,turret parts,crystalsiege:turret_parts,Turret Parts (spent at the Turret Bench for turrets and upgrades),12,100.0000,50.0000
 elite,4,egg,20.0000,1,egg,crystalsiege:trader_egg,Tier 4 Trader Egg + a bed (random colour),1,50.0000,10.0000
 elite,4,egg,20.0000,1,egg,crystalsiege:keeper_egg,Tier 4 Keeper Egg + a bed (random colour),1,50.0000,10.0000
 elite,4,waystone,5.0000,1,travel,waystones:waystone,Waystone,1,100.0000,5.0000
@@ -2383,9 +2359,7 @@ elite,5,workstation: Enchanting Table,20.0000,1,workstation,minecraft:enchanting
 elite,5,workstation: Gem Cutting Table,20.0000,1,workstation,apotheosis:gem_cutting_table,Gem Cutting Table,1,100.0000,20.0000
 elite,5,workstation: Reforging Table,20.0000,1,workstation,apotheosis:reforging_table,Reforging Table,1,100.0000,20.0000
 elite,5,accessory,25.0000,1,accessory,artifacts|relics,Accessory (random Artifacts or Relics item),1,100.0000,25.0000
-elite,5,defense kit,50.0000,1,defense kit,kit:Cannon,Cannon (1× Cannon + 16× Cannonball + 16× Gunpowder),1 kit,50.0000,25.0000
-elite,5,defense kit,50.0000,1,defense kit,kit:Gun turret,"Gun turret (1× Turret Gun + 64× Casull Cartridge + 1× Generator), needs a redstone signal (no lever)",1 kit,38.0000,19.0000
-elite,5,defense kit,50.0000,1,defense kit,kit:Chemical turret,"Chemical turret (1× Turret Chem + 1× Barrel of Ethanol + 1× Fluid Pipe + 1× Generator), needs a redstone signal (no lever)",1 kit,12.0000,6.0000
+elite,5,defense kit,50.0000,1,turret parts,crystalsiege:turret_parts,Turret Parts (spent at the Turret Bench for turrets and upgrades),12,100.0000,50.0000
 elite,5,egg,20.0000,1,egg,crystalsiege:trader_egg,Tier 5 Trader Egg + a bed (random colour),1,50.0000,10.0000
 elite,5,egg,20.0000,1,egg,crystalsiege:keeper_egg,Tier 5 Keeper Egg + a bed (random colour),1,50.0000,10.0000
 elite,5,waystone,5.0000,1,travel,waystones:waystone,Waystone,1,100.0000,5.0000
@@ -2506,9 +2480,7 @@ elite,6,workstation: Enchanting Table,20.0000,1,workstation,minecraft:enchanting
 elite,6,workstation: Gem Cutting Table,20.0000,1,workstation,apotheosis:gem_cutting_table,Gem Cutting Table,1,100.0000,20.0000
 elite,6,workstation: Reforging Table,20.0000,1,workstation,apotheosis:reforging_table,Reforging Table,1,100.0000,20.0000
 elite,6,accessory,25.0000,1,accessory,artifacts|relics,Accessory (random Artifacts or Relics item),1,100.0000,25.0000
-elite,6,defense kit,50.0000,1,defense kit,kit:Cannon,Cannon (1× Cannon + 16× Cannonball + 16× Gunpowder),1 kit,30.0000,15.0000
-elite,6,defense kit,50.0000,1,defense kit,kit:Gun turret,"Gun turret (1× Turret Gun + 64× Casull Cartridge + 1× Generator), needs a redstone signal (no lever)",1 kit,49.0000,24.5000
-elite,6,defense kit,50.0000,1,defense kit,kit:Chemical turret,"Chemical turret (1× Turret Chem + 1× Barrel of Ethanol + 1× Fluid Pipe + 1× Generator), needs a redstone signal (no lever)",1 kit,21.0000,10.5000
+elite,6,defense kit,50.0000,1,turret parts,crystalsiege:turret_parts,Turret Parts (spent at the Turret Bench for turrets and upgrades),12,100.0000,50.0000
 elite,6,egg,20.0000,1,egg,crystalsiege:trader_egg,Tier 6 Trader Egg + a bed (random colour),1,50.0000,10.0000
 elite,6,egg,20.0000,1,egg,crystalsiege:keeper_egg,Tier 6 Keeper Egg + a bed (random colour),1,50.0000,10.0000
 elite,6,waystone,5.0000,1,travel,waystones:waystone,Waystone,1,100.0000,5.0000
@@ -2627,9 +2599,7 @@ elite,7,workstation: Gem Cutting Table,20.0000,1,workstation,apotheosis:gem_cutt
 elite,7,workstation: Reforging Table,20.0000,1,workstation,apotheosis:reforging_table,Reforging Table,1,100.0000,20.0000
 elite,7,workstation: Enchantment Library,20.0000,1,workstation,apothic_enchanting:library,Enchantment Library,1,100.0000,20.0000
 elite,7,accessory,25.0000,1,accessory,artifacts|relics,Accessory (random Artifacts or Relics item),1,100.0000,25.0000
-elite,7,defense kit,50.0000,1,defense kit,kit:Cannon,Cannon (1× Cannon + 16× Cannonball + 16× Gunpowder),1 kit,20.0000,10.0000
-elite,7,defense kit,50.0000,1,defense kit,kit:Gun turret,"Gun turret (1× Turret Gun + 64× Casull Cartridge + 1× Generator), needs a redstone signal (no lever)",1 kit,56.0000,28.0000
-elite,7,defense kit,50.0000,1,defense kit,kit:Chemical turret,"Chemical turret (1× Turret Chem + 1× Barrel of Ethanol + 1× Fluid Pipe + 1× Generator), needs a redstone signal (no lever)",1 kit,24.0000,12.0000
+elite,7,defense kit,50.0000,1,turret parts,crystalsiege:turret_parts,Turret Parts (spent at the Turret Bench for turrets and upgrades),12,100.0000,50.0000
 elite,7,egg,20.0000,1,egg,crystalsiege:trader_egg,Tier 7 Trader Egg + a bed (random colour),1,50.0000,10.0000
 elite,7,egg,20.0000,1,egg,crystalsiege:keeper_egg,Tier 7 Keeper Egg + a bed (random colour),1,50.0000,10.0000
 elite,7,waystone,5.0000,1,travel,waystones:waystone,Waystone,1,100.0000,5.0000
@@ -2754,8 +2724,7 @@ elite,8,workstation: Reforging Table,20.0000,1,workstation,apotheosis:reforging_
 elite,8,workstation: Enchantment Library,20.0000,1,workstation,apothic_enchanting:library,Enchantment Library,1,100.0000,20.0000
 elite,8,workstation: Augmenting Table,20.0000,1,workstation,apotheosis:augmenting_table,Augmenting Table,1,100.0000,20.0000
 elite,8,accessory,25.0000,1,accessory,artifacts|relics,Accessory (random Artifacts or Relics item),1,100.0000,25.0000
-elite,8,defense kit,50.0000,1,defense kit,kit:Gun turret,"Gun turret (1× Turret Gun + 64× Casull Cartridge + 1× Generator), needs a redstone signal (no lever)",1 kit,70.0000,35.0000
-elite,8,defense kit,50.0000,1,defense kit,kit:Chemical turret,"Chemical turret (1× Turret Chem + 1× Barrel of Ethanol + 1× Fluid Pipe + 1× Generator), needs a redstone signal (no lever)",1 kit,30.0000,15.0000
+elite,8,defense kit,50.0000,1,turret parts,crystalsiege:turret_parts,Turret Parts (spent at the Turret Bench for turrets and upgrades),12,100.0000,50.0000
 elite,8,egg,20.0000,1,egg,crystalsiege:trader_egg,Tier 8 Trader Egg + a bed (random colour),1,50.0000,10.0000
 elite,8,egg,20.0000,1,egg,crystalsiege:keeper_egg,Tier 8 Keeper Egg + a bed (random colour),1,50.0000,10.0000
 elite,8,waystone,5.0000,1,travel,waystones:waystone,Waystone,1,100.0000,5.0000
@@ -2871,8 +2840,7 @@ elite,9,workstation: Reforging Table,20.0000,1,workstation,apotheosis:reforging_
 elite,9,workstation: Enchantment Library,20.0000,1,workstation,apothic_enchanting:library,Enchantment Library,1,100.0000,20.0000
 elite,9,workstation: Augmenting Table,20.0000,1,workstation,apotheosis:augmenting_table,Augmenting Table,1,100.0000,20.0000
 elite,9,accessory,25.0000,1,accessory,artifacts|relics,Accessory (random Artifacts or Relics item),1,100.0000,25.0000
-elite,9,defense kit,50.0000,1,defense kit,kit:Gun turret,"Gun turret (1× Turret Gun + 64× Casull Cartridge + 1× Generator), needs a redstone signal (no lever)",1 kit,70.0000,35.0000
-elite,9,defense kit,50.0000,1,defense kit,kit:Chemical turret,"Chemical turret (1× Turret Chem + 1× Barrel of Ethanol + 1× Fluid Pipe + 1× Generator), needs a redstone signal (no lever)",1 kit,30.0000,15.0000
+elite,9,defense kit,50.0000,1,turret parts,crystalsiege:turret_parts,Turret Parts (spent at the Turret Bench for turrets and upgrades),12,100.0000,50.0000
 elite,9,egg,20.0000,1,egg,crystalsiege:trader_egg,Tier 9 Trader Egg + a bed (random colour),1,50.0000,10.0000
 elite,9,egg,20.0000,1,egg,crystalsiege:keeper_egg,Tier 9 Keeper Egg + a bed (random colour),1,50.0000,10.0000
 elite,9,waystone,5.0000,1,travel,waystones:waystone,Waystone,1,100.0000,5.0000
@@ -2985,8 +2953,7 @@ elite,10,workstation: Reforging Table,20.0000,1,workstation,apotheosis:reforging
 elite,10,workstation: Enchantment Library,20.0000,1,workstation,apothic_enchanting:library,Enchantment Library,1,100.0000,20.0000
 elite,10,workstation: Augmenting Table,20.0000,1,workstation,apotheosis:augmenting_table,Augmenting Table,1,100.0000,20.0000
 elite,10,accessory,25.0000,1,accessory,artifacts|relics,Accessory (random Artifacts or Relics item),1,100.0000,25.0000
-elite,10,defense kit,50.0000,1,defense kit,kit:Gun turret,"Gun turret (1× Turret Gun + 64× Casull Cartridge + 1× Generator), needs a redstone signal (no lever)",1 kit,70.0000,35.0000
-elite,10,defense kit,50.0000,1,defense kit,kit:Chemical turret,"Chemical turret (1× Turret Chem + 1× Barrel of Ethanol + 1× Fluid Pipe + 1× Generator), needs a redstone signal (no lever)",1 kit,30.0000,15.0000
+elite,10,defense kit,50.0000,1,turret parts,crystalsiege:turret_parts,Turret Parts (spent at the Turret Bench for turrets and upgrades),12,100.0000,50.0000
 elite,10,egg,20.0000,1,egg,crystalsiege:trader_egg,Tier 10 Trader Egg + a bed (random colour),1,50.0000,10.0000
 elite,10,egg,20.0000,1,egg,crystalsiege:keeper_egg,Tier 10 Keeper Egg + a bed (random colour),1,50.0000,10.0000
 elite,10,waystone,5.0000,1,travel,waystones:waystone,Waystone,1,100.0000,5.0000
@@ -3037,7 +3004,7 @@ boss,1,gear premium,100.0000,1,gear,gear:legendary,Legendary gear (one of: stone
 boss,1,gear premium,100.0000,1,gear,gear:mythic,Mythic gear (one of: iron_sword / iron_axe / bow / crossbow / shield / iron_helmet / iron_chestplate / iron_leggings / iron_boots),1,5.0000,5.0000
 boss,1,gear legendary,100.0000,1,gear,gear:legendary,Legendary gear (one of: stone_sword / iron_axe / bow / crossbow / shield / chainmail_helmet / chainmail_chestplate / chainmail_leggings / chainmail_boots),1,80.0000,80.0000
 boss,1,gear legendary,100.0000,1,gear,gear:mythic,Mythic gear (one of: iron_sword / iron_axe / bow / crossbow / shield / iron_helmet / iron_chestplate / iron_leggings / iron_boots),1,20.0000,20.0000
-boss,1,defense kit,90.0000,1,defense kit,kit:Crossbow turret,Crossbow turret (1× Turret Base Tier One + 1× Crossbow Turret + 64× Crossbow Bolt + 1× Generator),1 kit,100.0000,90.0000
+boss,1,defense kit,90.0000,1,turret parts,crystalsiege:turret_parts,Turret Parts (spent at the Turret Bench for turrets and upgrades),16,100.0000,90.0000
 boss,1,egg,50.0000,1,egg,crystalsiege:trader_egg,Tier 1 Trader Egg + a bed (random colour),1,50.0000,25.0000
 boss,1,egg,50.0000,1,egg,crystalsiege:keeper_egg,Tier 1 Keeper Egg + a bed (random colour),1,50.0000,25.0000
 boss,1,blueprint,100.0000,1,blueprint,blueprint:wall:oak,Blueprint: Oak Wall (E-tier),2-3,21.0000,21.0000
@@ -3095,7 +3062,7 @@ boss,2,sigil,50.0000,1,sigil,apotheosis:sigil_of_socketing,Sigil of Socketing,1,
 boss,2,sigil,50.0000,1,sigil,apotheosis:sigil_of_withdrawal,Sigil of Withdrawal,1,40.0000,20.0000
 boss,2,workstation: Salvaging Table,50.0000,1,workstation,apotheosis:salvaging_table,Salvaging Table,1,100.0000,50.0000
 boss,2,workstation: Gem Case,50.0000,1,workstation,apotheosis:gem_case,Gem Case,1,100.0000,50.0000
-boss,2,defense kit,90.0000,1,defense kit,kit:Crossbow turret,Crossbow turret (1× Turret Base Tier One + 1× Crossbow Turret + 64× Crossbow Bolt + 1× Generator),1 kit,100.0000,90.0000
+boss,2,defense kit,90.0000,1,turret parts,crystalsiege:turret_parts,Turret Parts (spent at the Turret Bench for turrets and upgrades),16,100.0000,90.0000
 boss,2,egg,50.0000,1,egg,crystalsiege:trader_egg,Tier 2 Trader Egg + a bed (random colour),1,50.0000,25.0000
 boss,2,egg,50.0000,1,egg,crystalsiege:keeper_egg,Tier 2 Keeper Egg + a bed (random colour),1,50.0000,25.0000
 boss,2,fill ball,100.0000,1,fill ball,fillball:dirt,Dirt Fill Ball (F-tier),8,100.0000,100.0000
@@ -3172,8 +3139,7 @@ boss,3,workstation: Salvaging Table,50.0000,1,workstation,apotheosis:salvaging_t
 boss,3,workstation: Gem Case,50.0000,1,workstation,apotheosis:gem_case,Gem Case,1,100.0000,50.0000
 boss,3,workstation: Enchanting Table,50.0000,1,workstation,minecraft:enchanting_table,Enchanting Table,1,100.0000,50.0000
 boss,3,accessory,50.0000,1,accessory,artifacts|relics,Accessory (random Artifacts or Relics item),1,100.0000,50.0000
-boss,3,defense kit,90.0000,1,defense kit,kit:Cannon,Cannon (1× Cannon + 16× Cannonball + 16× Gunpowder),1 kit,20.0000,18.0000
-boss,3,defense kit,90.0000,1,defense kit,kit:Gun turret,"Gun turret (1× Turret Gun + 64× Casull Cartridge + 1× Generator), needs a redstone signal (no lever)",1 kit,80.0000,72.0000
+boss,3,defense kit,90.0000,1,turret parts,crystalsiege:turret_parts,Turret Parts (spent at the Turret Bench for turrets and upgrades),16,100.0000,90.0000
 boss,3,egg,50.0000,1,egg,crystalsiege:trader_egg,Tier 3 Trader Egg + a bed (random colour),1,50.0000,25.0000
 boss,3,egg,50.0000,1,egg,crystalsiege:keeper_egg,Tier 3 Keeper Egg + a bed (random colour),1,50.0000,25.0000
 boss,3,waystone,10.0000,1,travel,waystones:waystone,Waystone,1,100.0000,10.0000
@@ -3267,8 +3233,7 @@ boss,4,workstation: Gem Case,50.0000,1,workstation,apotheosis:gem_case,Gem Case,
 boss,4,workstation: Enchanting Table,50.0000,1,workstation,minecraft:enchanting_table,Enchanting Table,1,100.0000,50.0000
 boss,4,workstation: Gem Cutting Table,50.0000,1,workstation,apotheosis:gem_cutting_table,Gem Cutting Table,1,100.0000,50.0000
 boss,4,accessory,50.0000,1,accessory,artifacts|relics,Accessory (random Artifacts or Relics item),1,100.0000,50.0000
-boss,4,defense kit,90.0000,1,defense kit,kit:Cannon,Cannon (1× Cannon + 16× Cannonball + 16× Gunpowder),1 kit,30.0000,27.0000
-boss,4,defense kit,90.0000,1,defense kit,kit:Gun turret,"Gun turret (1× Turret Gun + 64× Casull Cartridge + 1× Generator), needs a redstone signal (no lever)",1 kit,70.0000,63.0000
+boss,4,defense kit,90.0000,1,turret parts,crystalsiege:turret_parts,Turret Parts (spent at the Turret Bench for turrets and upgrades),16,100.0000,90.0000
 boss,4,egg,50.0000,1,egg,crystalsiege:trader_egg,Tier 4 Trader Egg + a bed (random colour),1,50.0000,25.0000
 boss,4,egg,50.0000,1,egg,crystalsiege:keeper_egg,Tier 4 Keeper Egg + a bed (random colour),1,50.0000,25.0000
 boss,4,waystone,10.0000,1,travel,waystones:waystone,Waystone,1,100.0000,10.0000
@@ -3384,9 +3349,7 @@ boss,5,workstation: Enchanting Table,50.0000,1,workstation,minecraft:enchanting_
 boss,5,workstation: Gem Cutting Table,50.0000,1,workstation,apotheosis:gem_cutting_table,Gem Cutting Table,1,100.0000,50.0000
 boss,5,workstation: Reforging Table,50.0000,1,workstation,apotheosis:reforging_table,Reforging Table,1,100.0000,50.0000
 boss,5,accessory,50.0000,1,accessory,artifacts|relics,Accessory (random Artifacts or Relics item),1,100.0000,50.0000
-boss,5,defense kit,90.0000,1,defense kit,kit:Cannon,Cannon (1× Cannon + 16× Cannonball + 16× Gunpowder),1 kit,50.0000,45.0000
-boss,5,defense kit,90.0000,1,defense kit,kit:Gun turret,"Gun turret (1× Turret Gun + 64× Casull Cartridge + 1× Generator), needs a redstone signal (no lever)",1 kit,38.0000,34.2000
-boss,5,defense kit,90.0000,1,defense kit,kit:Chemical turret,"Chemical turret (1× Turret Chem + 1× Barrel of Ethanol + 1× Fluid Pipe + 1× Generator), needs a redstone signal (no lever)",1 kit,12.0000,10.8000
+boss,5,defense kit,90.0000,1,turret parts,crystalsiege:turret_parts,Turret Parts (spent at the Turret Bench for turrets and upgrades),16,100.0000,90.0000
 boss,5,egg,50.0000,1,egg,crystalsiege:trader_egg,Tier 5 Trader Egg + a bed (random colour),1,50.0000,25.0000
 boss,5,egg,50.0000,1,egg,crystalsiege:keeper_egg,Tier 5 Keeper Egg + a bed (random colour),1,50.0000,25.0000
 boss,5,waystone,10.0000,1,travel,waystones:waystone,Waystone,1,100.0000,10.0000
@@ -3511,9 +3474,7 @@ boss,6,workstation: Enchanting Table,50.0000,1,workstation,minecraft:enchanting_
 boss,6,workstation: Gem Cutting Table,50.0000,1,workstation,apotheosis:gem_cutting_table,Gem Cutting Table,1,100.0000,50.0000
 boss,6,workstation: Reforging Table,50.0000,1,workstation,apotheosis:reforging_table,Reforging Table,1,100.0000,50.0000
 boss,6,accessory,50.0000,1,accessory,artifacts|relics,Accessory (random Artifacts or Relics item),1,100.0000,50.0000
-boss,6,defense kit,90.0000,1,defense kit,kit:Cannon,Cannon (1× Cannon + 16× Cannonball + 16× Gunpowder),1 kit,30.0000,27.0000
-boss,6,defense kit,90.0000,1,defense kit,kit:Gun turret,"Gun turret (1× Turret Gun + 64× Casull Cartridge + 1× Generator), needs a redstone signal (no lever)",1 kit,49.0000,44.1000
-boss,6,defense kit,90.0000,1,defense kit,kit:Chemical turret,"Chemical turret (1× Turret Chem + 1× Barrel of Ethanol + 1× Fluid Pipe + 1× Generator), needs a redstone signal (no lever)",1 kit,21.0000,18.9000
+boss,6,defense kit,90.0000,1,turret parts,crystalsiege:turret_parts,Turret Parts (spent at the Turret Bench for turrets and upgrades),16,100.0000,90.0000
 boss,6,egg,50.0000,1,egg,crystalsiege:trader_egg,Tier 6 Trader Egg + a bed (random colour),1,50.0000,25.0000
 boss,6,egg,50.0000,1,egg,crystalsiege:keeper_egg,Tier 6 Keeper Egg + a bed (random colour),1,50.0000,25.0000
 boss,6,waystone,10.0000,1,travel,waystones:waystone,Waystone,1,100.0000,10.0000
@@ -3635,9 +3596,7 @@ boss,7,workstation: Gem Cutting Table,50.0000,1,workstation,apotheosis:gem_cutti
 boss,7,workstation: Reforging Table,50.0000,1,workstation,apotheosis:reforging_table,Reforging Table,1,100.0000,50.0000
 boss,7,workstation: Enchantment Library,50.0000,1,workstation,apothic_enchanting:library,Enchantment Library,1,100.0000,50.0000
 boss,7,accessory,50.0000,1,accessory,artifacts|relics,Accessory (random Artifacts or Relics item),1,100.0000,50.0000
-boss,7,defense kit,90.0000,1,defense kit,kit:Cannon,Cannon (1× Cannon + 16× Cannonball + 16× Gunpowder),1 kit,20.0000,18.0000
-boss,7,defense kit,90.0000,1,defense kit,kit:Gun turret,"Gun turret (1× Turret Gun + 64× Casull Cartridge + 1× Generator), needs a redstone signal (no lever)",1 kit,56.0000,50.4000
-boss,7,defense kit,90.0000,1,defense kit,kit:Chemical turret,"Chemical turret (1× Turret Chem + 1× Barrel of Ethanol + 1× Fluid Pipe + 1× Generator), needs a redstone signal (no lever)",1 kit,24.0000,21.6000
+boss,7,defense kit,90.0000,1,turret parts,crystalsiege:turret_parts,Turret Parts (spent at the Turret Bench for turrets and upgrades),16,100.0000,90.0000
 boss,7,egg,50.0000,1,egg,crystalsiege:trader_egg,Tier 7 Trader Egg + a bed (random colour),1,50.0000,25.0000
 boss,7,egg,50.0000,1,egg,crystalsiege:keeper_egg,Tier 7 Keeper Egg + a bed (random colour),1,50.0000,25.0000
 boss,7,waystone,10.0000,1,travel,waystones:waystone,Waystone,1,100.0000,10.0000
@@ -3765,8 +3724,7 @@ boss,8,workstation: Reforging Table,50.0000,1,workstation,apotheosis:reforging_t
 boss,8,workstation: Enchantment Library,50.0000,1,workstation,apothic_enchanting:library,Enchantment Library,1,100.0000,50.0000
 boss,8,workstation: Augmenting Table,50.0000,1,workstation,apotheosis:augmenting_table,Augmenting Table,1,100.0000,50.0000
 boss,8,accessory,50.0000,1,accessory,artifacts|relics,Accessory (random Artifacts or Relics item),1,100.0000,50.0000
-boss,8,defense kit,90.0000,1,defense kit,kit:Gun turret,"Gun turret (1× Turret Gun + 64× Casull Cartridge + 1× Generator), needs a redstone signal (no lever)",1 kit,70.0000,63.0000
-boss,8,defense kit,90.0000,1,defense kit,kit:Chemical turret,"Chemical turret (1× Turret Chem + 1× Barrel of Ethanol + 1× Fluid Pipe + 1× Generator), needs a redstone signal (no lever)",1 kit,30.0000,27.0000
+boss,8,defense kit,90.0000,1,turret parts,crystalsiege:turret_parts,Turret Parts (spent at the Turret Bench for turrets and upgrades),16,100.0000,90.0000
 boss,8,egg,50.0000,1,egg,crystalsiege:trader_egg,Tier 8 Trader Egg + a bed (random colour),1,50.0000,25.0000
 boss,8,egg,50.0000,1,egg,crystalsiege:keeper_egg,Tier 8 Keeper Egg + a bed (random colour),1,50.0000,25.0000
 boss,8,waystone,10.0000,1,travel,waystones:waystone,Waystone,1,100.0000,10.0000
@@ -3885,8 +3843,7 @@ boss,9,workstation: Reforging Table,50.0000,1,workstation,apotheosis:reforging_t
 boss,9,workstation: Enchantment Library,50.0000,1,workstation,apothic_enchanting:library,Enchantment Library,1,100.0000,50.0000
 boss,9,workstation: Augmenting Table,50.0000,1,workstation,apotheosis:augmenting_table,Augmenting Table,1,100.0000,50.0000
 boss,9,accessory,50.0000,1,accessory,artifacts|relics,Accessory (random Artifacts or Relics item),1,100.0000,50.0000
-boss,9,defense kit,90.0000,1,defense kit,kit:Gun turret,"Gun turret (1× Turret Gun + 64× Casull Cartridge + 1× Generator), needs a redstone signal (no lever)",1 kit,70.0000,63.0000
-boss,9,defense kit,90.0000,1,defense kit,kit:Chemical turret,"Chemical turret (1× Turret Chem + 1× Barrel of Ethanol + 1× Fluid Pipe + 1× Generator), needs a redstone signal (no lever)",1 kit,30.0000,27.0000
+boss,9,defense kit,90.0000,1,turret parts,crystalsiege:turret_parts,Turret Parts (spent at the Turret Bench for turrets and upgrades),16,100.0000,90.0000
 boss,9,egg,50.0000,1,egg,crystalsiege:trader_egg,Tier 9 Trader Egg + a bed (random colour),1,50.0000,25.0000
 boss,9,egg,50.0000,1,egg,crystalsiege:keeper_egg,Tier 9 Keeper Egg + a bed (random colour),1,50.0000,25.0000
 boss,9,waystone,10.0000,1,travel,waystones:waystone,Waystone,1,100.0000,10.0000
