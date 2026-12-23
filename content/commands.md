@@ -2,7 +2,7 @@
 
 | Command | What it does |
 |---|---|
-| Right-click the crystal, or `/campaign` | The crystal menu: vote to Skip day or Start campaign wave |
+| Right-click the crystal, or `/campaign` | The crystal menu: vote to Skip day or Start campaign wave, and (since 0.20.0) buy [team upgrades](crystal.md#team-upgrades) |
 | `/skipday` (or `/ready`) | Same as the Skip day button: starts a vote (daytime only; if it passes, chuds arrive 5 s later) |
 | `/campaign start` | Same as the Start campaign wave button: starts a vote that needs everyone |
 | `/vote yes`, `/vote no` | Accept or decline the running vote (same as clicking **[Accept]** / **[Decline]** in chat) |
@@ -18,7 +18,7 @@
 
 | Command | What it does |
 |---|---|
-| `/start game [again] [players]` (old name: `/startgame`) | Start (or restart) the game: crystal at 0,0 on the bedrock pyramid, clears trees in the zone, survival for everyone, Level 1 (first Chud Night in 5 minutes), emeralds 0. On Peaceful it warns you: Peaceful removes every siege mob (since 0.16.11 the warning says `/difficulty normal`; it said `/difficulty hard`). Since 0.16.8 it also sets the **team size** for Chud Night mob counts: the players online at that moment, or the number you give (1 to 8, e.g. `/start game 2`); the start message says which (see [Team size](chud-nights.md#team-size)) |
+| `/start game [again] [players]` (old name: `/startgame`) | Start (or restart) the game: crystal at 0,0 on the bedrock pyramid, clears trees in the zone, survival for everyone, Level 1 (first Chud Night in 5 minutes), emeralds 0, no [team upgrades](crystal.md#team-upgrades). On Peaceful it warns you: Peaceful removes every siege mob (since 0.16.11 the warning says `/difficulty normal`; it said `/difficulty hard`). Since 0.16.8 it also sets the **team size** for Chud Night mob counts: the players online at that moment, or the number you give (1 to 8, e.g. `/start game 2`); the start message says which (see [Team size](chud-nights.md#team-size)) |
 | `/start game reset [players]`, then `/start game reset confirm [players]` | A new game on a fresh world: the first command lists what goes (every build, chest, inventory, ender chest and advancement, the crystal, Team Emeralds and all progress) and what stays (whitelist, operators, settings, mods, seed and gamerules); confirm within 60 s. Everyone is disconnected, the old world is archived on the server (never deleted), and the server is back in about 2 minutes with the game started at Level 1 on the same seed. Since 0.16.8 the team size is the players online when you confirm (counted before everyone is disconnected), or the number you give with either command (1 to 8; a number given with the first one is kept for the confirm) |
 | `/difficulty [easy\|normal\|hard]` | Minecraft's own command. The server plays on **Normal** (since 0.16.11; it was Hard). Since 0.16.11 a difficulty an operator picks **stays after restarts**; `/difficulty normal` goes back to the default. A `/start game reset` world starts on Normal. Peaceful removes every siege mob |
 | `/cs spawn <mob> [count] [elite]` | Test mobs with the real AI, aggro rules and abilities. Use the names from the [mob list](mobs.md#every-mob); add `elite` for an Elite. Test mobs earn nothing. There's no difficulty argument: every mob has fixed stats, bosses included (see [Bosses](mobs.md#bosses)) |
@@ -50,6 +50,7 @@
 | `/cs odds` | Elite and jockey chances at mob levels 1, 5 and 10, normal and blood moon |
 | `/cs flicker <seconds>` | Samples the Jammer flicker for that long; the result goes to the server log |
 | `/cs defense`, `/cs defense blast`, `/cs defense set <damage> <radius> <rate>`, `/cs defense off` | The crystal's [self-defense](crystal.md#crystal-self-defense): show its status, fire one blast now, set its damage, radius and rate, or turn it off |
+| `/cs upgrade list`, `/cs upgrade set <id> <level>`, `/cs upgrade reset` | **Since 0.20.0.** The [team upgrades](crystal.md#team-upgrades): list them, set one's level (the ones that are still "Coming soon" too, which do nothing yet), or reset them |
 | `/cs explosions` | Turns on or off logging of what each blast hits |
 | `/cs selftest all`, `list`, `abort`, `<names>` | Runs the automated game checks (one at a time, in a test area) and logs PASS/FAIL for each |
 | `/emeralds set <n>` | Set the Team Emerald balance |

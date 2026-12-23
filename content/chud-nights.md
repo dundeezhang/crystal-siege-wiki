@@ -234,7 +234,7 @@ A wave now has 15 Chud Nights before it, so a team kills more; the kill points p
 
 Bags from the pot are the current **tier**, the wave you're heading for (Tier 1 on levels 1–5, Tier 2 on 6–10, …). Kill credit goes to whoever lands the **finishing blow**. Turret, trap and lava kills still add to the pot (more Goon Bags), but not to anyone's share.
 
-**If the crystal breaks,** the night fails at once and it becomes the next morning: the chuds retreat, the pot is lost (Goon and Elite Bags that dropped during the fight are yours to keep), the crystal loses 20% of its max HP and reforms at 30% of the new max (see [Crystal](crystal.md)), and difficulty drops a step (never below L-01). **A failed moon doesn't cost max HP** (blood moon since 0.12.5, flood moon since 0.16.0, the swarm, thunder and gold moons since 0.19.1): the crystal reforms at 30% of the same max; everything else is the same.
+**If the crystal breaks,** the night fails at once and it becomes the next morning: the chuds retreat, the pot is lost (Goon and Elite Bags that dropped during the fight are yours to keep), the crystal loses 20% of its max HP (since 0.20.0 15% or 10% with the team upgrade [Anchored core](crystal.md#team-upgrades)) and reforms at 30% of the new max (see [Crystal](crystal.md)), and difficulty drops a step (never below L-01). **A failed moon doesn't cost max HP** (blood moon since 0.12.5, flood moon since 0.16.0, the swarm, thunder and gold moons since 0.19.1): the crystal reforms at 30% of the same max; everything else is the same.
 
 ## Moons
 

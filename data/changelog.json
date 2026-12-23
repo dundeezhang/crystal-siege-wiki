@@ -2,6 +2,70 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.20.0",
+      "title": "Server build 0.20.0",
+      "date": "2026-12-23",
+      "summary": [
+        "**Live since December 23, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download, no world reset.",
+        "**Team upgrades: a new page in the crystal's menu.** Spend Team Emeralds on upgrades for the whole team that last the whole game. The Crystal row is open now: the crystal can take less damage, regenerate faster and lose less max HP on a failed night. **The self-defense blast moved there from the Crystal Keepers at about half the price**, and a team that already bought it gets the difference back. Upgrades for walls, turrets and players are coming."
+      ],
+      "sections": [
+        {
+          "title": "The Team upgrades page",
+          "notes": [
+            "On [Team upgrades](crystal.md#team-upgrades)."
+          ],
+          "items": [
+            "**Right-click the crystal and click the beacon, \"Team upgrades\".** The page shows one row per branch, your Team Emerald balance, and for each upgrade its level, what it does now, what the next level does and the price. An upgrade glints when the team can afford it.",
+            "**Bought once for everyone** with Team Emeralds, and announced in chat.",
+            "**They last the whole game:** deaths, lost nights and lost waves don't take them away. A new game starts from nothing.",
+            "**Not while a campaign wave is starting or running**, the vote and the countdown included. During a Chud Night you can buy.",
+            "**Walls, Turrets and Players are locked for now** (\"Coming soon\"). You can already read what they will do and cost; see [Planned](planned.md#team-upgrades-still-to-come)."
+          ]
+        },
+        {
+          "title": "Crystal upgrades you can buy now",
+          "items": [
+            "**Plating** (5 levels: 40, 70, 110, 160, 220 Team Emeralds): the crystal takes 4% less damage from every hit per level, up to **20% less**, bosses and explosions included.",
+            "**Mending** (3 levels: 30, 60, 90): the crystal regenerates faster while it isn't under attack, **up to 4× as fast**: 0.4% of max HP every 3 seconds instead of 0.1%.",
+            "**Anchored core** (2 levels: 60, 120): a failed Chud Night costs **15%, then 10%** of max HP instead of 20%. The message when the crystal falls shows what you really lost.",
+            "The crystal's tooltip in its menu lists your levels, and the regeneration shown there, in a Crystal Keeper's shop and in `/crystal status` includes Mending."
+          ]
+        },
+        {
+          "title": "The self-defense blast: moved and cheaper",
+          "notes": [
+            "On [Crystal self-defense](crystal.md#crystal-self-defense)."
+          ],
+          "items": [
+            "**You buy it on the Team upgrades page now**, not from a Crystal Keeper. What it does hasn't changed.",
+            "**It costs 40 Team Emeralds instead of 60, and its upgrades cost half:** damage from 15 (was 30), radius and rate from 20 (was 40). Everything maxed is **1,035 instead of 2,050**.",
+            "**Already bought it? You keep its levels and get the difference back**, once: 20 Team Emeralds if you had only bought the blast, 80 with damage 2 and rate 1, 1,015 if it was maxed. Chat tells you, also when you log in later."
+          ]
+        },
+        {
+          "title": "Crystal Keepers",
+          "items": [
+            "**They now sell only max HP (Reinforce and Amplify) and full heals**, at the same prices as before.",
+            "Where the self-defense was, an item says \"Crystal self-defense moved\" and points you to the crystal's menu. The Keeper Egg's tooltip and the chat line when you place a keeper no longer mention it."
+          ]
+        },
+        {
+          "title": "For operators",
+          "items": [
+            "`/cs upgrade list`, `/cs upgrade set <id> <level>` and `/cs upgrade reset` show, set and clear the team upgrades (see [Commands](commands.md))."
+          ]
+        },
+        {
+          "title": "Not changed",
+          "items": [
+            "Without any upgrade the crystal takes the same damage, regenerates as fast and loses as much max HP on a failed night as before.",
+            "Loot bags, traders, turrets, mobs, nights, moons, waves and gear play as in 0.19.9."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.19.9",
       "title": "Server build 0.19.9",
       "date": "2026-12-23",
