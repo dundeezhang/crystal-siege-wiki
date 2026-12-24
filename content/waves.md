@@ -88,5 +88,6 @@ Until 0.17.0 each wave was a fixed list of groups that grew with the wave's diff
 - **Voters** are the players online and not spectating when the vote starts.
 - **Skip day** passes with at least half the voters accepting **and** at least 2 accepts. Alone on the server, your own vote is enough.
 - **Campaign wave** needs **every** voter to accept. Since 0.16.0 it can't be started during a [moon](chud-nights.md#moons): the button and the vote say "Not during a swarm moon: survive it first." (or the moon it is).
-- **While the game is paused** (since 0.20.6) you can't start either vote ("The game is paused."), and a vote that was already open waits and is settled once the game resumes.
+- **While the game is paused** (since 0.20.6) you can't start either vote ("The game is paused."), and a vote that was already open waits and is settled once the game resumes. Since 0.21.6 the two buttons in the crystal menu say "The game is paused." too, instead of "Available now".
+- **A new game closes an open vote** (since 0.21.6). Chat says "The vote to skip the day is closed: a new game starts." (or "The vote to start the campaign wave is closed: a new game starts."). Before, the old vote stayed open and could still skip the new game's first day.
 - The vote ends as soon as the result is certain, or fails after **30 seconds**. One vote at a time. The campaign wave forced after you win its level's L-03, and an operator's `/wave <n>`, need no vote.

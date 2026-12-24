@@ -2,6 +2,70 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.21.6",
+      "title": "Server build 0.21.6",
+      "date": "2026-12-24",
+      "summary": [
+        "**Live since December 24, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download, no world reset.",
+        "**Four small fixes for votes, the pause, Traders and eggs.** A Trader or Crystal Keeper that nobody was near at dawn now refills when you come back to it, and an old vote can't skip a new game's first day any more."
+      ],
+      "sections": [
+        {
+          "title": "Traders and Crystal Keepers",
+          "notes": [
+            "On [Team Emeralds and Traders](loot-bags.md#team-emeralds-and-traders) and [Crystal Keeper](crystal.md#crystal-keeper)."
+          ],
+          "items": [
+            "**They no longer miss a refill when nobody is near.** One that was too far from everyone at dawn, or at the end of a campaign wave, stayed sold out. Now it refills as soon as someone comes back to it.",
+            "**It fills up once,** however many refills it missed. During a campaign wave it waits until the wave ends.",
+            "**A dispenser no longer wastes a Trader Egg or Keeper Egg.** It used to hatch an ordinary villager, and the egg was gone. Now it only clicks and keeps the egg. Ordinary villager eggs work in a dispenser as before."
+          ]
+        },
+        {
+          "title": "Votes and new games",
+          "notes": [
+            "On [Votes](waves.md#votes)."
+          ],
+          "items": [
+            "**A new game closes a vote that's still open.** Before, a vote from the old game could still pass and skip the new game's first day or start its campaign wave.",
+            "**Chat tells you:** \"The vote to skip the day is closed: a new game starts.\", or the same for the vote to start the campaign wave."
+          ]
+        },
+        {
+          "title": "The pause",
+          "notes": [
+            "On [The Siege Crystal](crystal.md)."
+          ],
+          "items": [
+            "**The crystal menu says when the game is paused.** Skip day and Start campaign wave showed \"Available now\" during a pause, although a click was refused. Now both have a grey name and say \"The game is paused.\""
+          ]
+        },
+        {
+          "title": "Good to know",
+          "notes": [
+            "On [Known limits](known-limits.md)."
+          ],
+          "items": [
+            "**The update itself refills nobody.** A Trader or Crystal Keeper that missed a refill before it fills up at the next dawn or the end of the next campaign wave.",
+            "**If you have the crystal menu open when a pause starts,** the buttons change after your next click in it."
+          ]
+        },
+        {
+          "title": "What it means for you",
+          "items": [
+            "**You can keep a Trader or Crystal Keeper away from your base** without losing its refills. Mobs can still kill it out there."
+          ]
+        },
+        {
+          "title": "Not changed",
+          "items": [
+            "Prices, payouts and stock sizes.",
+            "Loot bags, Emerald Farms, turrets, team upgrades, mobs, nights, moons, waves and gear play as in 0.21.5."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.21.5",
       "title": "Server build 0.21.5",
       "date": "2026-12-24",
