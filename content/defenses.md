@@ -103,7 +103,7 @@ A wall lasts longer by the same share: at Masonry 5 a 1×2 cobblestone hole take
 **Since 0.19.4 everyone has a Repair Trowel** to mend wall blocks mobs have cracked, during the fight.
 
 - **What it is:** an iron shovel with a gold **Repair Trowel** name and three lines of help in its tooltip, with **250 uses**. A plain iron shovel doesn't repair.
-- **Getting one:** everyone gets one at `/start game`, or the first time they join a game that has already started (players already in the running game when 0.19.4 came got one at their next login). Every trader sells another for **4 Team Emeralds** (the slot before the [Turret Bench](#turret-bench), right of the [Emerald Farm](#emerald-farm); it never sells out; Crystal Keepers don't sell it), and **3% of Wave Bags** and **6% of Elite Bags** hold one, at every tier.
+- **Getting one:** everyone gets one at `/start game`, or the first time they join a game that has already started (players already in the running game when 0.19.4 came got one at their next login). Every trader sells another for **160 Team Emeralds** (the slot before the [Turret Bench](#turret-bench), right of the [Emerald Farm](#emerald-farm); it never sells out; Crystal Keepers don't sell it), and **3% of Wave Bags** and **6% of Elite Bags** hold one, at every tier.
 - **Using it:** right-click, or hold right-click, on a **block you built that mobs have damaged** (one with cracks). Each use gives back **2.5% of the block's full health** (cobblestone: +2.25 of 90; deepslate: +8.25 of 330), never past whole, and once it's whole its cracks go. It mends an [Emerald Farm](#emerald-farm) too. Since 0.20.5 the team upgrade [Steady hands](crystal.md#wall-upgrades) makes that **3%, then 3.5%**, for every trowel you already have too: the tooltip, the trader's offer and the chat line about your starting trowel show your team's number. **One use every half second** per player; holding right-click gives one about every 0.6 seconds. The trowel's hotbar icon shows the wait.
 - **You see it:** above your hotbar the block's new health shows in **green** ("Cobblestone 58/90 +2.3", and "(repaired)" when it's whole), with the block's place sound and a few green sparkles.
 - **Uses:** each repair costs one, and the last one breaks the trowel like any worn-out tool. **It does nothing and costs nothing** on a block that isn't damaged or on the world's own (natural) blocks. It digs like your bare hand (no use spent) and hits like a fist; hitting a mob with it costs 2 uses, like any tool. It doesn't make paths on grass.
@@ -123,10 +123,10 @@ A wall lasts longer by the same share: at Masonry 5 a 1×2 cobblestone hole take
 | Upgrades (Team Emeralds in all) | Health | Repair a second | 4 zombies | 4 husks | 4 wither skeletons | 4 Elite husks |
 |---|---|---|---|---|---|---|
 | None | 90 | 4.5 | 120 s | 24 s | 16 s | 9 s |
-| Steady hands 1 and Masonry 1 (70) | 97 | 5.8 | about 18 min | 31 s | 19 s | 11 s |
-| Steady hands 2 (120) | 90 | 6.3 | holds | 32 s | 19 s | 10 s |
-| Masonry 5 (500) | 126 | 6.3 | holds | 44 s | 26 s | 14 s |
-| Steady hands 2 and Masonry 5 (620) | 126 | 8.8 | holds | 79 s | 35 s | 17 s |
+| Steady hands 1 and Masonry 1 (2,800) | 97 | 5.8 | about 18 min | 31 s | 19 s | 11 s |
+| Steady hands 2 (4,800) | 90 | 6.3 | holds | 32 s | 19 s | 10 s |
+| Masonry 5 (20,000) | 126 | 6.3 | holds | 44 s | 26 s | 14 s |
+| Steady hands 2 and Masonry 5 (24,800) | 126 | 8.8 | holds | 79 s | 35 s | 17 s |
 
 - **Both tables count a use every half second,** the fastest there is. Just holding right-click is about a sixth slower. On cobblestone, 4 zombies then still get through in the end with Steady hands 2 or Masonry 5 alone, but not with both.
 - **"Holds" lasts as long as the trowel does:** repairing full time uses one up in about 2.5 to 3.5 minutes.
@@ -165,9 +165,9 @@ A creeper, demoman or ghast blast **wrecks every defense within its reach**, and
 
 **Since 0.21.0 your team can place Emerald Farms: they earn Team Emeralds every Chud Night, and some mobs go for them.** A farm is a glowing green block (it looks like a Verdant Froglight) with an emerald floating over it.
 
-- **Getting one:** every trader sells it for **8 Team Emeralds**, in the bottom row left of the [Repair Trowel](#repair-trowel). It never sells out. The offer shows how many your team has placed and at which level the next one opens. Crystal Keepers don't sell it, and an ordinary froglight doesn't work as one.
-- **What it earns:** **2 Team Emeralds a Chud Night** for the whole team, so it has paid for itself after 4 nights. The first comes once it has stood 3:45 of the night, the second after another 3:45, which is 45 seconds before dawn. They go straight into your team's balance, with one chat line for all your farms, and what's paid stays yours if you lose the night afterwards. The label over the farm counts down to the next one.
-- **It earns nothing by day or in a campaign wave,** and moons don't double it. Time that's skipped or paused doesn't count, and the count starts over each night. You can place a farm during the night, but to get both emeralds it has to stand within the night's first 45 seconds.
+- **Getting one:** every trader sells it for **320 Team Emeralds**, in the bottom row left of the [Repair Trowel](#repair-trowel). It never sells out. The offer shows how many your team has placed and at which level the next one opens. Crystal Keepers don't sell it, and an ordinary froglight doesn't work as one.
+- **What it earns:** **80 Team Emeralds a Chud Night** for the whole team, so it has paid for itself after 4 nights. The first 40 come once it has stood 3:45 of the night, the other 40 after another 3:45, which is 45 seconds before dawn. They go straight into your team's balance, with one chat line for all your farms, and what's paid stays yours if you lose the night afterwards. The label over the farm counts down to the next payment. Since 0.22.0 the price and the pay are both 40 times what they were; farms you had placed stayed and kept growing.
+- **It earns nothing by day or in a campaign wave,** and moons don't double it. Time that's skipped or paused doesn't count, and the count starts over each night. You can place a farm during the night, but to get both payments it has to stand within the night's first 45 seconds.
 
 **How many your whole team can have:**
 
@@ -197,23 +197,25 @@ A creeper, demoman or ghast blast **wrecks every defense within its reach**, and
 - **To move it, break it by day:** you get the item back. During a Chud Night or a campaign wave you can't take it down.
 - **A new game removes every farm** you've placed.
 
-**Is it worth it?** If you defend it, yes. A team that wins every night and always has all its farms standing earns 11 to 22% more, about 900 Team Emeralds more before wave 10 (five farms cost 40). In our simulations of Chud Nights (not real games), a team that shot the mobs at its farms like any others lost about as much crystal HP as without farms (from 2% less to 5% more), and hardly ever lost a farm. A team that left them alone lost 2% more (1 player) or 13% more (4 players) with no walls, and 1 player behind walls 35% more; from about level 15 it could lose all its farms in a night. For 4 players behind walls, who lose next to nothing without farms, undefended ones cost up to 1.4 times the crystal's HP in a night (level 45), which loses the night; defended ones cost at most a quarter of it. So place farms where you can see and shoot at them, inside your walls but not under a roof.
+**Is it worth it?** If you defend it, yes. A team that wins every night and always has all its farms standing earns 11 to 24% more, about 36,000 Team Emeralds more before wave 10 (five farms cost 1,600). In our simulations of Chud Nights (not real games), a team that shot the mobs at its farms like any others lost about as much crystal HP as without farms (from 2% less to 5% more), and hardly ever lost a farm. A team that left them alone lost 2% more (1 player) or 13% more (4 players) with no walls, and 1 player behind walls 35% more; from about level 15 it could lose all its farms in a night. For 4 players behind walls, who lose next to nothing without farms, undefended ones cost up to 1.4 times the crystal's HP in a night (level 45), which loses the night; defended ones cost at most a quarter of it. So place farms where you can see and shoot at them, inside your walls but not under a roof.
 
 ## Turret Bench
 
 **Since 0.19.0 turrets come only from the Turret Bench**: no bag or trader gives a turret kit any more. Turrets you placed before and turret kits you already have work as before.
 
-- **Your bench:** everyone gets a **Turret Bench** (a fletching table named "Turret Bench") at `/start game`, or the first time they join a game that has already started. **Any fletching table works as one**, and every trader sells another for **10 Team Emeralds** (in the last slot of its shop; it never sells out).
+- **Your bench:** everyone gets a **Turret Bench** (a fletching table named "Turret Bench") at `/start game`, or the first time they join a game that has already started. **Any fletching table works as one**, and every trader sells another for **400 Team Emeralds** (in the last slot of its shop; it never sells out).
 - **Turret Parts** come from bags, in the part that used to hold a turret kit, with the same chance: 8 parts in 10% of Goon Bags and 25% of Wave Bags, 12 in 50% of Elite Bags, 16 in 90% of Boss Bags (see [Loot bags](loot-bags.md#turret-parts)). They're gold-named "Turret Parts"; a plain Iron Mechanical Component doesn't count.
-- **Building:** place the bench and right-click it. The menu ("Turret Bench (level N)") shows your parts, the four turrets and the Team Emerald balance; point at a turret to see what's in its kit, its price and its upgrade prices, and click to build it. The parts come out of your inventory, the Team Emeralds out of the team's balance, and the kit goes into your inventory. Chat tells everyone ("… built a Crossbow turret at the Turret Bench (8 Turret Parts, 0 Team Emeralds; Team Emeralds left 20)"). Short of parts or emeralds, nothing is taken. **A click or a shift-click builds one turret, a double-click two** (since 0.21.3; before, a double-click could build three, and number keys, Q and the middle mouse button built one too).
+- **Building:** place the bench and right-click it. The menu ("Turret Bench (level N)") shows your parts, the four turrets and the Team Emerald balance; point at a turret to see what's in its kit, its price and its upgrade prices, and click to build it. The parts come out of your inventory, the Team Emeralds out of the team's balance, and the kit goes into your inventory. Chat tells everyone ("… built a Crossbow turret at the Turret Bench (8 Turret Parts, 10 Team Emeralds; Team Emeralds left 790)"). Short of parts or emeralds, nothing is taken. **A click or a shift-click builds one turret, a double-click two** (since 0.21.3; before, a double-click could build three, and number keys, Q and the middle mouse button built one too).
 - **Team upgrades from the bench** (since 0.20.2): the beacon, "Team upgrades: Turrets", shows the team's level in every turret upgrade (Calibration, Long sight, and since 0.21.2 Long barrels and Efficient loaders) and opens the [Team upgrades](crystal.md#turret-upgrades) page; Back takes you back to the bench. While a campaign wave runs it doesn't open and says why.
 
 | Turret | Cost | Opens at | Upgrade to Mk II, Mk III |
 |---|---|---|---|
-| **Crossbow turret** | 8 Turret Parts (no Team Emeralds) | level 1 | 3, then 4 parts |
-| **Cannon** | 8 Turret Parts + 1 Team Emerald | level 11 | none (aimed by hand) |
-| **Gun turret** | 11 Turret Parts + 1 Team Emerald | level 11 | 4, then 6 parts |
-| **Fire Turret** | 13 Turret Parts + 2 Team Emeralds | level 21 | 5, then 7 parts |
+| **Crossbow turret** | 8 Turret Parts + 10 Team Emeralds | level 1 | 3, then 4 parts |
+| **Cannon** | 8 Turret Parts + 40 Team Emeralds | level 11 | none (aimed by hand) |
+| **Gun turret** | 11 Turret Parts + 40 Team Emeralds | level 11 | 4, then 6 parts |
+| **Fire Turret** | 13 Turret Parts + 80 Team Emeralds | level 21 | 5, then 7 parts |
+
+**Since 0.22.0 the Crossbow turret costs Team Emeralds too;** before, it took only its parts. The others cost 40 times what they did, like everything else (see [Team Emeralds](loot-bags.md#team-emeralds-and-traders)). Upgrading to Mk II and Mk III still takes only parts.
 
 A turret opens at the first level of the bag tier it first dropped at as a kit (Tier 1, 3, 3 and 5). Until then it shows as locked in the menu: "🔒 Gun turret (locked) / Unlocks at level 11 (the team is on level 4)", with what it will cost.
 
@@ -230,7 +232,7 @@ A turret opens at the first level of the bag tier it first dropped at as a kit (
 - **Marks and Calibration are separate:** a mark is for one turret, costs Turret Parts and is lost when the turret breaks. Calibration is for all of them, costs Team Emeralds and lasts the whole game.
 - **A mark stays through restarts, but breaking the turret loses it.** A broken turret (by your pickaxe, a blast or a crowd) drops the plain turret, which goes back down as Mk I: the parts spent on its upgrades are gone. So upgrade turrets that stand where they're safe.
 - **Upgrade or build another?** Upgrades are priced so a mark never gives more damage per part than another turret of the same kind, so your team's damage is about the same either way. An upgraded turret saves ammo, power and room.
-- In our simulations, a team spending its parts on the best turret or upgrade it can afford after each night had about as much turret damage before each campaign wave as with the old bag kits (0.89 to 1.10 times as much, 1 or 4 players), and its first turret as early. The bench took about 6% of the team's Team Emeralds with 1 player and about 20% with 4.
+- In our simulations, a team spending its parts on the best turret or upgrade it can afford after each night had about as much turret damage before each campaign wave as with the old bag kits (0.89 to 1.10 times as much, 1 or 4 players), and its first turret as early. The bench took about 6% of the team's Team Emeralds with 1 player and about 20% with 4. That was worked out before 0.22.0; prices and income have risen together since, so it should still be about right.
 
 ### One ammo per turret
 
@@ -293,7 +295,7 @@ For comparison, one player with a stone sword does about 4, so **since 0.17.6 a 
 
 **Power basics:**
 
-- **Getting them:** since 0.19.0 from the [Turret Bench](#turret-bench): the gun turret from **level 11** (11 Turret Parts + 1 Team Emerald) and the Fire Turret from **level 21** (13 parts + 2 Team Emeralds), the levels where their kits first dropped from bags (Tiers 3 and 5 since 0.17.4). Casull cartridges drop from Tier 3 and barrels of ethanol from Tier 5, and since 0.19.8 they're these turrets' only ammo (see [One ammo per turret](#one-ammo-per-turret) and [Loot bags](loot-bags.md#whats-inside)). Both can be upgraded to Mk II and Mk III.
+- **Getting them:** since 0.19.0 from the [Turret Bench](#turret-bench): the gun turret from **level 11** (11 Turret Parts + 40 Team Emeralds) and the Fire Turret from **level 21** (13 parts + 80 Team Emeralds), the levels where their kits first dropped from bags (Tiers 3 and 5 since 0.17.4). Casull cartridges drop from Tier 3 and barrels of ethanol from Tier 5, and since 0.19.8 they're these turrets' only ammo (see [One ammo per turret](#one-ammo-per-turret) and [Loot bags](loot-bags.md#whats-inside)). Both can be upgraded to Mk II and Mk III.
 - **Power:** the Gun turret and Fire Turret kits come with a **generator**: place it next to the turret and give it furnace fuel. Bags no longer give wire coils or other IE parts.
 - **Redstone:** IE turrets fire **only while they get a redstone signal**. Since 0.12.2 their kits have **no lever**: put a lever (cobblestone + stick), a redstone torch or a block of redstone next to the turret. Chat reminds you when you build one at the bench. Keep redstone dust away from the mobs' path: Defusers break dust they walk over.
 - **Safe from IE blasts:** your high-explosive revolver shots never destroy an IE turret (gun turrets fired high-explosive rounds too before 0.19.8). Siege mobs' blasts still do.
@@ -341,7 +343,7 @@ Your own traps never damage the crystal (see [Crystal](crystal.md)). SecurityCra
 
 | Item (id) | What it does | Needs | Setup steps | Gotchas | Vanilla combo idea |
 |---|---|---|---|---|---|
-| Cannon (`supplementaries:cannon`; kit with 16 cannonballs and 16 gunpowder from the [Turret Bench](#turret-bench), 8 parts + 1 Team Emerald from level 11; before 0.19.0 from bags at Tiers 3–7) | Shoots cannonballs only since 0.19.8 (before: anything, TNT, bombs, potions too) | Gunpowder as its charge (1 per power level per shot) | Shift-click or Maneuver to aim with a trajectory preview; fire with flint and steel, a gunpowder trail or redstone (2 s fuse, 3 s cooldown) | Cannonballs damage your base | Turn Table to sweep; clock for fixed fire |
+| Cannon (`supplementaries:cannon`; kit with 16 cannonballs and 16 gunpowder from the [Turret Bench](#turret-bench), 8 parts + 40 Team Emeralds from level 11; before 0.19.0 from bags at Tiers 3–7) | Shoots cannonballs only since 0.19.8 (before: anything, TNT, bombs, potions too) | Gunpowder as its charge (1 per power level per shot) | Shift-click or Maneuver to aim with a trajectory preview; fire with flint and steel, a gunpowder trail or redstone (2 s fuse, 3 s cooldown) | Cannonballs damage your base | Turn Table to sweep; clock for fixed fire |
 | Bomb / Blue Bomb (`bomb`, `bomb_blue`; ammo drops from Tier 4) | Contact blast, radius 2 / radius 3 + 5 fiery baby bombs | — | Throw (cannons don't fire them since 0.19.8) | Breaks only fragile blocks; blue bomb timing and dispenser use (unverified) | Into mobs held by soul sand |
 | Spring Launcher (`spring_launcher`; 2 at a time, 1% of a supplies roll at every tier since 0.13.0; Defusers take it apart) | Powered: flings entities on it; also relaunches anything falling 5+ blocks onto it | Redstone | On a choke point, triggered by plate or tripwire | Moves entities only | Launch into lava or dripstone |
 

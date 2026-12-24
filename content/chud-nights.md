@@ -185,9 +185,10 @@ The first time a kind of mob comes in a Chud Night this game, everyone gets a li
 | Elite guarantees | From **mob level 2** (level 20), every Chud Night has at least one Elite by 7:00. From **mob level 7** (level 40-02), the first miner and the first bomber to come after 5:00 come as **Elites**, if no Elite Miner or Elite Bomber has come yet (since 0.15.0 the night no longer forces a miner or bomber to spawn, so a night may have neither) |
 | Jockeys | Same chance, rolled separately: the spawned mob gets a rider on top. **Since 0.16.4 the rider comes from tonight's mix**: half the time from tonight's goons, half from tonight's other mobs, each by tonight's percentages (all goons on a goons-only night, like every night on levels 1–12). Before, it could be anything this level had unlocked, so creepers and Lumberjacks rode in on 1-02. Each rolls its own elite chance. Never a boss or lurker, and the rider never flies; since 0.14.0 bombers can be in one again. The rider comes on top of the cycle and counts toward the alive cap. Killing one leaves the other. **No jockeys on a flood moon.** See [Jockeys](mobs.md#intelligence) |
 | Gear you need | By bag tier (the wave you're heading for): Tier 1 (levels 1–5): stone sword, leather to chainmail, bamboo spikes, cactus, crossbow turrets (from the [Turret Bench](defenses.md#turret-bench)). Tier 2 (6–10): iron sword, chainmail. Tier 3 (11–15): gun turrets (with a lever; the bench opens them at level 11). Tier 5 (21–25): diamond, Rare/Epic affixes, cannons, a revolver, Fire Turrets. Tier 10 (46–50): netherite, Legendary/Mythic, Gun turrets and Fire Turrets |
-| Emerald Farms | Since 0.21.0 each [Emerald Farm](defenses.md#emerald-farm) that stands all night earns your team 2 Team Emeralds, on every Chud Night and moon. About 1 in 5 of the melee goons on foot goes for a farm instead of the crystal (at most 3 at each), and every hit on one hurts the crystal half as much too |
+| Emerald Farms | Since 0.21.0 each [Emerald Farm](defenses.md#emerald-farm) that stands all night earns your team 80 Team Emeralds (40, twice), on every Chud Night and moon. About 1 in 5 of the melee goons on foot goes for a farm instead of the crystal (at most 3 at each), and every hit on one hurts the crystal half as much too |
+| Pay for kills | Since 0.22.0 every siege mob you kill pays your team Team Emeralds at once: 1 to 5 each for four players, more per kill for a smaller team, ×4 for an Elite. Turret and trap kills count too, and you keep it all if the night is lost (see [What kills pay](loot-bags.md#what-kills-pay)) |
 | Empty server | The clock stops while nobody is online (spectators don't count), so nights don't pass unattended. Since 0.21.5 that time doesn't count toward the "half the night near the crystal" rule for [bags](#dawn) either; before, it could cost the whole team its bags. Mobs that are already near the crystal keep attacking after everyone has left, except after a server restart (next row). |
-| Server restart | The night carries on after a restart and pays out at dawn, since 0.21.3 also when the restart comes in its last 30 seconds (before, such a night paid nothing and didn't count as won). A moon stays a moon. **Since 0.21.5 the night's mobs are still there, and your kills and your time near the crystal from before the restart still count for your bags** (before, the mobs near the crystal vanished and earlier kills were forgotten). The mobs do nothing until someone is online; then the night goes on. A running [gate](loot-bags.md#gate-pearls) goes on too. |
+| Server restart | The night carries on after a restart and pays out at dawn, since 0.21.3 also when the restart comes in its last 30 seconds (before, such a night paid nothing and didn't count as won). A moon stays a moon. **Since 0.21.5 the night's mobs are still there, and your kills and your time near the crystal from before the restart still count for your bags** (before, the mobs near the crystal vanished and earlier kills were forgotten). Since 0.22.0 the total of what the night's kills paid carries over too. The mobs do nothing until someone is online; then the night goes on. A running [gate](loot-bags.md#gate-pearls) goes on too. |
 
 ## How hard
 
@@ -227,21 +228,21 @@ Before spawning stops nothing glows, however few are left: a new cycle can still
 **If the crystal survived:**
 
 1. **The pot pays out.** Each player who was within 100 blocks of the crystal for at least half the night is a participant (since 0.21.5 time when nobody is online doesn't count, and time from before a server restart does). **Each participant gets 2 Wave Bags for an L-01, 4 for an L-02 and 5 for an L-03** (since 0.18.0; from 0.15.0 it was the night's number, 1 to 10), so 7-02 gives four Tier 2 bags each. A level won straight through is 11 Wave Bags each, and the five levels before a campaign wave 55, as before. **Goon Bags**, one per so many kill points (12 before wave 1; the table is below; a kill is 1 point, an elite 3; the remainder carries to the next night), are split by kill points (since 0.9.3): each participant gets bags × (their points + 2) ÷ everyone's (points + 2), rounded down, and any leftover bags go to whoever was closest to the next one (exact ties at random). Example: 5 Goon Bags at 35 vs 28 kills is always 3 and 2. Only last hits count as your points; turret and trap kills help the team pot but nobody's own points.
-2. **Team Emeralds:** two thirds of 10 + 4 × tier, rounded (since 0.18.0, with 15 nights before each wave instead of 10; it was 10 + 4 × level), doubled on a [moon](#moons) (since 0.19.1 the gold moon also pays during the night). That's about as many before each wave as before. Your [Emerald Farms](defenses.md#emerald-farm) (since 0.21.0) pay on top of this during the night, 2 each, and moons don't double that.
+2. **Team Emeralds:** 108 at Tier 1 up to 396 at Tier 10 (the table is below), doubled on a [moon](#moons). Since 0.22.0 that's 12 times what it was, while prices are 40 times higher: the rest comes from [your kills](loot-bags.md#what-kills-pay), which pay during the night. The title at dawn shows both ("+108 Team Emeralds and +290 from kills"), and chat says what the kills paid in all. Your [Emerald Farms](defenses.md#emerald-farm) (since 0.21.0) pay on top of this during the night, 80 each, and moons don't double that.
 3. Traders and Crystal Keepers restock. One that nobody is near restocks when someone comes back to it (since 0.21.6).
 
-**Kill points per Goon Bag** (since 0.18.0; it was 12 everywhere) and Team Emeralds, by the wave you're heading for:
+**Kill points per Goon Bag** (since 0.18.0; it was 12 everywhere) and Team Emeralds for winning the night (without the pay for kills), by the wave you're heading for:
 
 | Levels (tier) | 1–5 (1) | 6–10 (2) | 11–15 (3) | 16–20 (4) | 21–25 (5) | 26–30 (6) | 31–35 (7) | 36–40 (8) | 41–45 (9) | 46–50 (10) |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Kill points per Goon Bag | 12 | 11 | 13 | 16 | 19 | 19 | 24 | 20 | 20 | 18 |
-| Team Emeralds (moon night) | 9 (18) | 12 (24) | 15 (30) | 17 (34) | 20 (40) | 23 (46) | 25 (50) | 28 (56) | 31 (62) | 33 (66) |
+| Team Emeralds (moon night) | 108 (216) | 144 (288) | 180 (360) | 204 (408) | 240 (480) | 276 (552) | 300 (600) | 336 (672) | 372 (744) | 396 (792) |
 
 A wave now has 15 Chud Nights before it, so a team kills more; the kill points per bag are set so that in our simulations a team of four got about as many Goon Bags before each wave as before (0.97 to 1.09 times).
 
 If you're on the death screen at dawn, your bags wait until you respawn (since 0.20.6; see [Loot bags](loot-bags.md)). Bags from the pot are the current **tier**, the wave you're heading for (Tier 1 on levels 1–5, Tier 2 on 6–10, …). Kill credit goes to whoever lands the **finishing blow**. Turret, trap and lava kills still add to the pot (more Goon Bags), but not to anyone's share.
 
-**If the crystal breaks,** the night fails at once and it becomes the next morning: the chuds retreat, the pot is lost (Goon and Elite Bags that dropped during the fight are yours to keep), the crystal loses 20% of its max HP (since 0.20.0 15% or 10% with the team upgrade [Anchored core](crystal.md#team-upgrades)) and reforms at 30% of the new max (see [Crystal](crystal.md)), and difficulty drops a step (never below L-01). **A failed moon doesn't cost max HP** (blood moon since 0.12.5, flood moon since 0.16.0, the swarm, thunder and gold moons since 0.19.1): the crystal reforms at 30% of the same max; everything else is the same.
+**If the crystal breaks,** the night fails at once and it becomes the next morning: the chuds retreat, the pot is lost (Goon and Elite Bags that dropped during the fight are yours to keep, and so are the Team Emeralds your kills paid), the crystal loses 20% of its max HP (since 0.20.0 15% or 10% with the team upgrade [Anchored core](crystal.md#team-upgrades)) and reforms at 30% of the new max (see [Crystal](crystal.md)), and difficulty drops a step (never below L-01). **A failed moon doesn't cost max HP** (blood moon since 0.12.5, flood moon since 0.16.0, the swarm, thunder and gold moons since 0.19.1): the crystal reforms at 30% of the same max; everything else is the same.
 
 ## Moons
 
@@ -252,7 +253,7 @@ If you're on the death screen at dawn, your bags wait until you respawn (since 0
 | **10-02** | [Swarm moon](#swarm-moon) | Twice the mobs, each with half the health and half the damage |
 | **20-02** | [Thunder moon](#thunder-moon) | A storm all night; lightning charges the mobs it lands near |
 | **30-02** | [Flood moon](#flood-moon) | The sea rises over your base; only water mobs, and they swim |
-| **40-02** | [Gold moon](#gold-moon) | Mobs in gold armour with more health; kills pay Team Emeralds, double pot |
+| **40-02** | [Gold moon](#gold-moon) | Mobs in gold armour with more health; every kill pays 4 times its Team Emeralds, double pot |
 | **50-02** | [Blood moon](#blood-moon) | Elites ×4; Frenzy (chuds heal from their hits and speed up) and Undying (killed chuds may stand back up); since 0.19.3 |
 
 - **No other night is a moon** (in 0.19.1 and 0.19.2 level 50 had none; since 0.19.3 its 2nd night is the blood moon). The 3rd night of a moon level is a normal night, so you get a night to recover and loot before the level's forced campaign wave.
@@ -277,7 +278,7 @@ If you're on the death screen at dawn, your bags wait until you respawn (since 0
 
 ### Swarm moon
 
-**Level 10, night 2 (10-02).** **Twice the mobs in every cycle** (goons and the other mobs) and **twice the alive cap**, but **every mob has half its health and deals half damage** (to you, the crystal and your blocks). Kills count half for the pot, so you get a normal night's Wave and Goon Bags. Elites come at the normal chance, but with twice the mobs there are twice as many rolls.
+**Level 10, night 2 (10-02).** **Twice the mobs in every cycle** (goons and the other mobs) and **twice the alive cap**, but **every mob has half its health and deals half damage** (to you, the crystal and your blocks). Kills count half for the pot, so you get a normal night's Wave and Goon Bags. Each kill pays its full [Team Emeralds](loot-bags.md#what-kills-pay), though (since 0.22.0). Elites come at the normal chance, but with twice the mobs there are twice as many rolls.
 
 In our simulations the total health on the field is about the same as a normal night, so it came out a little easier (1 player with no walls: 16% of the crystal's health lost against 24% on a normal 10-02; behind walls and with 4 players, nothing). In a real game it's probably harder than that: twice the bodies at your walls and in your face at once, which the simulations can't see.
 
@@ -297,10 +298,9 @@ In our simulations the thunder moon was within a few points of a normal 20-02 (c
 
 **Level 40, night 2 (40-02).** **Every siege mob that can wear armour comes in a full gold set** (in place of its usual gear), and **every siege mob has +50% health**.
 
-- **Kills pay Team Emeralds as they happen:** the team keeps a running count, and **every 4th siege mob the team kills pays 1 Team Emerald**. An Elite counts as 4, so **each Elite pays 1** on its own (a boss would count 20). Whoever lands the kill that pays sees "+1 Team Emerald (gold moon, the team's N kills)" above the hotbar.
+- **Every kill pays 4 times its usual [Team Emeralds](loot-bags.md#what-kills-pay)** (since 0.22.0): 4 to 20 each for a team of four, and 4 times that for an Elite. The line above your hotbar is gold and says "(gold moon)". Before 0.22.0 the gold moon was the only night when kills paid, 1 Team Emerald for every 4th kill.
 - **The night's pot is doubled:** twice the Wave Bags and twice the Goon Bags at dawn (and so twice the Turret Parts those bags carry).
-- Plus the usual double Team Emeralds at dawn (56 instead of 28). In our simulations a team of 4 made about **150 Team Emeralds** on the gold moon (about 95 from kills), and 1 player about 90, against 28 on a normal 40-02.
-- The kill count isn't saved: if the server restarts in the middle of a gold moon it starts again from 0 (at most 3 kills' worth lost).
+- Plus the usual double Team Emeralds at dawn (672 instead of 336). In our simulations a team of 4 made about **3,400 Team Emeralds** on the gold moon (about 2,700 of them from kills) and 1 player about 4,600, against about 1,200 and 1,600 on a normal 40-02.
 
 **How hard:** much harder than a normal 40-02 (in our simulations, 1 player with no walls lost 225% of the crystal's health against 33%; 4 players 47% against 0%; behind walls 8% and 0%), but easier than the average night of levels 36 to 40 in every case. The simulations leave out the random gear normal-night mobs wear, so the real gap is probably a bit smaller.
 
@@ -317,7 +317,7 @@ In our simulations the thunder moon was within a few points of a normal 20-02 (c
   - While it lies on its side it **can't be hurt** and does nothing.
   - **Once per chud:** one that already stood back up dies for good.
   - **Never a boss**, never a summon (an Elite Goon's copies, split halves and the like), and never a chud killed by the void or lava.
-  - **It counts as one kill:** the fall pays nothing (no kill point, no bag drop, no experience); the kill that finishes it counts once, like any kill.
+  - **It counts as one kill:** the fall pays nothing (no kill point, no Team Emeralds, no bag drop, no experience); the kill that finishes it counts once, like any kill.
 - Surviving pays the normal pot plus **double Team Emeralds**, and losing one doesn't lower the crystal's max HP (since 0.12.5). Lose it and you're back on 50-01, and winning that brings the blood moon again.
 
 **How hard** (simulations, not real games; the numbers aren't tuned yet): **4 players behind walls**, who held a normal 50-02 in all 20 runs, **lost the blood moon in 2 of 20**, with about a third of the crystal's health lost on average. With no walls, 4 players took about twice a normal 50-02's damage. **1 player** loses even a normal 50-02 in our simulations, and the blood moon does 3 to 6 times that. **Undying is most of it** (about a quarter of the chuds you kill get back up, nearly 300 a night for 4 players), then Frenzy's healing, then the speed. Since a chud that rises counts as one kill, the Goon Bags barely change.
@@ -355,7 +355,7 @@ The flood moon at 30-02 uses **mob level 4's** mixes. The other rows are for [ca
 
 **Your defenses under water:** arrows, guns and turret shots fly much shorter, explosions break no blocks, fire goes out and lava turns to obsidian. Turrets still fire. Melee, spikes and cactus work as usual. Details on [Defenses](defenses.md#under-water-flood-moons).
 
-**Rewards:** the normal pot, plus **double Team Emeralds** at dawn (46 instead of 23 on level 30), and siege mobs killed during a flood moon drop **double experience** (summons still drop none). Elites come at the normal chance (not ×4 like a blood moon). **Losing one costs no max HP**, like a blood moon: the crystal reforms at 30% of the same max.
+**Rewards:** the normal pot, plus **double Team Emeralds** at dawn (552 instead of 276 on level 30), and siege mobs killed during a flood moon drop **double experience** (summons still drop none). Elites come at the normal chance (not ×4 like a blood moon). **Losing one costs no max HP**, like a blood moon: the crystal reforms at 30% of the same max.
 
 **How hard:** in our simulations a flood moon is much harder than a normal night, since walls hold nobody: on 30-02, 1 player lost 588% of the crystal's health against 69% on a normal 30-02 with no walls (0% behind walls), and 4 players 151% against 0%. With no walls that's within what the other nights of levels 26 to 30 do (on average 513% for 1 player and 306% for 4, the worst about 1,490%); behind walls it's harder than any of them. Since 0.16.7 its mobs start in the ring, 1 block further out than 0.16.2's band, so it came out 1–3% easier than in 0.16.2 to 0.16.6. The simulations leave out the weaker weapons under water, so the real night is probably harder still. Nobody has played one in a real game yet.
 

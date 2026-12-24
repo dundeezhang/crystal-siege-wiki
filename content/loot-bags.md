@@ -11,7 +11,7 @@
 
 **Who gets the pot:** only players who stayed within 100 blocks of the crystal for at least half the fight. In a Chud Night, time when nobody is online doesn't count, and your kills and time from before a server restart do (both since 0.21.5). After a Chud Night everyone gets the same number of Wave Bags (2, 4 or 5). After a campaign wave everyone gets one Wave Bag first. A campaign wave's extra Wave Bags and every pot's Goon Bags are split by your **kill points + 2** (last hit only: 1 a mob, 3 an Elite, 10 a boss; before 0.21.3 wave 1's boss, Umvuthi, counted twice). You get bags × (your points + 2) ÷ everyone's (points + 2), rounded down; leftover bags go to whoever was closest to the next one (exact ties at random). Turret and trap kills count toward the team's total but not toward anyone's own points. **If you're on the death screen when the pot pays out** (since 0.20.6), your bags wait until you respawn; if you leave the server instead, they drop where you died.
 
-Failing a night or wave voids its pot (Wave Bags and the pot's Goon Bags; after a lost campaign wave there are no Boss Bags or Team Emeralds either), but bags that dropped from kills during the fight are yours.
+Failing a night or wave voids its pot (Wave Bags and the pot's Goon Bags; after a lost campaign wave there are no Boss Bags and no Team Emeralds for the wave either), but bags that dropped from kills during the fight are yours, and so are the Team Emeralds the [kills paid](#what-kills-pay).
 
 ## Tiers
 
@@ -193,7 +193,7 @@ A **Gate Pearl** is a low-risk way to **test your defenses**, by day or (since 0
 - Mobs are picked from the mobs of the pearl's tier, but never lurkers or bosses. Gates didn't change with 0.15.0's new Chud Nights.
 - **At most 25 gate mobs are alive at once.** Since 0.12.0 a wave bigger than that isn't cut short: the rest arrive as slots free up.
 - **Not on Peaceful:** Peaceful removes every siege mob, so a pearl says so instead of opening.
-- Gate kills still drop bags as usual: a Goon Bag 2.5% per kill and an Elite Bag 20% per elite, at the pearl's tier. They don't add to the night's pot.
+- Gate kills still drop bags as usual: a Goon Bag 2.5% per kill and an Elite Bag 20% per elite, at the pearl's tier. They don't add to the night's pot. Since 0.22.0 they pay [Team Emeralds](#what-kills-pay) too, always as for a team of four, because a gate sends as many mobs whatever your team size.
 - Gate mobs **don't burn in daylight**, like every siege mob (your fire, lava, fire blocks and campfires still work on them).
 - Summons (maggots a mob leaves behind, siamese halves, phantom creeper copies, Elite Goon copies) don't count toward a gate's mobs.
 - Chat says who used which pearl. Only one gate runs at a time.
@@ -226,8 +226,41 @@ So most of your Rare and better gear comes from Elite and Boss Bags: every won c
 
 ## Team Emeralds and Traders
 
-- **Team Emeralds** are shared by everyone (sidebar). Earned: surviving a Chud Night (9 at Tier 1 up to 33 at Tier 10, two thirds of 10 + 4 × tier since 0.18.0; doubled on a [moon](chud-nights.md#moons); since 0.19.1 the gold moon on 40-02 also pays 1 for every 4th kill during the night and doubles the pot), winning a campaign wave (40 + 40 × wave), and since 0.21.0 your [Emerald Farms](defenses.md#emerald-farm) (2 a Chud Night each). Since 0.20.3 there are no Merchants, so no mob drains the balance any more and there's no bounty for killing one. Any emerald that lands in your inventory (an emerald block counts 9) is removed and added to the balance 1:1. Spend them at Traders, Crystal Keepers and the [Turret Bench](defenses.md#turret-bench), and since 0.20.0 on [team upgrades](crystal.md#team-upgrades) in the crystal's menu.
-- **Trader Eggs** have a tier (since 0.12.4): the tier of the bag they came from, in the egg's name ("Tier 3 Trader Egg"). An older egg without a tier takes the current bag tier when you place it. Right-click a block to place a trader (since 0.20.6 the egg does nothing on open water or on a villager: you keep it and read "Use the egg on a block."; since 0.21.6 a dispenser only clicks and keeps the egg, where it used to hatch an ordinary villager), named for its tier ("T3 trader: Rook", above its head and as its menu title), with **4 to 8 trades from its tier**. Its trades never change. Trades cost Team Emeralds; every purchase is announced ("X exchanged 5 Team Emeralds for 9× Iron Ingot"). Your balance is on the emerald button at the bottom of the trader menu (point at it). Stock refills every morning after a Chud Night (survived or failed) and after every campaign wave, won or lost (since 0.20.6; before, a lost wave left them sold out).
+**Team Emeralds** are one balance for the whole team, shown on the sidebar. You earn them by:
+
+- **Killing siege mobs** (since 0.22.0): every kill pays, see [What kills pay](#what-kills-pay). In our simulations that's about three quarters of what a team earns.
+- **Surviving a Chud Night:** 108 at Tier 1 up to 396 at Tier 10, doubled on a [moon](chud-nights.md#moons) (the table is on [Dawn](chud-nights.md#dawn)).
+- **Winning a campaign wave:** 480 + 480 × wave, so 960 for wave 1 and 5,280 for wave 10.
+- **[Emerald Farms](defenses.md#emerald-farm)** (since 0.21.0): 80 each for a Chud Night they stand through.
+- **Emerald items:** any emerald that lands in your inventory is taken out and pays 40, an emerald block 360.
+
+Spend them at Traders, Crystal Keepers and the [Turret Bench](defenses.md#turret-bench), and since 0.20.0 on [team upgrades](crystal.md#team-upgrades) in the crystal's menu. No mob takes any away (since 0.20.3, when the Merchants went).
+
+**Since 0.22.0 everything costs 40 times as much**, because every kill pays. In our simulations a team that wins everything can buy about as much as before: 0.8 to 1.2 times as much, depending on the wave and the team size. Your balance was multiplied by 40 once when the update came, so it buys what it did before (chat says so when you log in), and upgrades you had bought stayed. Changelog entries before 0.22.0 give the old prices and pay.
+
+### What kills pay
+
+Team Emeralds for one kill, by the team size your night or wave was planned for (see [Team size](chud-nights.md#team-size)). A smaller team meets fewer mobs, so each one pays more:
+
+| Mob | 1 player | 2 | 3 | 4 or more |
+|---|---|---|---|---|
+| Zombies, husks, skeletons, spiders, cave spiders, koboletons, phantoms, Diggers, Lumberjacks, drowned, lionfish, deeplings | 4 | 2 | 1 | 1 |
+| Strays, siamese, creepers, phantom creepers, demomen, ghasts, tunnelers, inquisitors, plunderers, engineers, vindicators, witches, Door Knights, defusers, medics, riggers, ropers, wolves, dread hounds, endermen, alchemists, vexes, snipers, blazes, guardians, deepling anglers | 8 | 4 | 3 | 2 |
+| Wither skeletons, provokers, bulwarks, illusioners, Scarlet Persecutors, railgunners, Jammers, firecallers, shulkers, deepling priests, deepling brutes, deepling warlocks | 12 | 6 | 4 | 3 |
+| Wall Wreckers, elder guardians, coral golems, coralssus | 20 | 10 | 7 | 5 |
+
+- **An Elite pays 4 times as much.** In a team of 3 that's 6, 12, 18 or 30, because the rounding comes after.
+- **A boss pays 100 × the wave number,** for every team size.
+- **On the [gold moon](chud-nights.md#gold-moon) every kill pays 4 times as much.**
+- **Every death counts,** whether by you, a turret, a trap, lava, a fall or another mob. You keep the pay if you lose the night or wave.
+- **Gates** always pay as for a team of four.
+- **What pays nothing:** mobs that vanish at dawn or when a night or wave ends, a creeper that blew itself up, and [summons](mobs.md#intelligence) (an Elite Goon's copies, maggots, siamese halves). A phantom creeper's two creepers share its pay. On a [blood moon](chud-nights.md#blood-moon) a chud that gets back up pays once, when it dies for good.
+- **What you see:** "+4 Team Emeralds" above your hotbar when you kill something, adding up while your kills keep coming. Kills by turrets and traps don't show there, but the balance on the sidebar goes up at once for every kill. At the end of a night or wave, won or lost, chat gives one total: "Kills paid 1,234 Team Emeralds (312 kills)".
+- **A server restart in the middle of a Chud Night** loses neither the pay nor the total.
+
+### Traders
+
+- **Trader Eggs** have a tier (since 0.12.4): the tier of the bag they came from, in the egg's name ("Tier 3 Trader Egg"). An older egg without a tier takes the current bag tier when you place it. Right-click a block to place a trader (since 0.20.6 the egg does nothing on open water or on a villager: you keep it and read "Use the egg on a block."; since 0.21.6 a dispenser only clicks and keeps the egg, where it used to hatch an ordinary villager), named for its tier ("T3 trader: Rook", above its head and as its menu title), with **4 to 8 trades from its tier**. Its trades never change. Trades cost Team Emeralds; every purchase is announced ("X exchanged 200 Team Emeralds for 9× Iron Ingot"). Your balance is on the emerald button at the bottom of the trader menu (point at it). Stock refills every morning after a Chud Night (survived or failed) and after every campaign wave, won or lost (since 0.20.6; before, a lost wave left them sold out).
 - **Nobody near when the stock refills?** Since 0.21.6 a Trader or Crystal Keeper that was too far from everyone catches up as soon as someone comes back to it. It fills up once, however many refills it missed, and during a campaign wave it waits until the wave ends. Before, it stayed sold out until the next refill with someone near.
 - **Buying:** a click or a shift-click on an offer buys it once, a double-click twice. Since 0.20.6 number keys, the drop key (Q) and the middle mouse button buy nothing, and a double-click no longer buys three. The same goes for a Crystal Keeper's shop, and since 0.21.3 for [Team upgrades](crystal.md#team-upgrades) and the [Turret Bench](defenses.md#turret-bench).
 - **Beds:** every Trader and Keeper Egg comes with a **bed** of a random colour. A trader claims the **nearest free bed within 8 blocks** and stays within **4 blocks** of it. It sometimes tries to slip away, but never strays far from its bed. It **sleeps during Chud Nights and campaign waves**, and wakes for 10 s if a mob hits it. Breaking its bed frees it. **A trader without a bed** (since 0.12.5) wanders like a normal villager: nothing walks it back, it opens wooden doors and it can walk into danger. Give it a bed to keep it close.
@@ -238,21 +271,22 @@ So most of your Rare and better gear comes from Elite and Boss Bags: every won c
 
 - **Trade 1** is always a building block (from the blocks part of the bags) and **trade 2** always ammo, both of the trader's tier.
 - **The other 2 to 6** are different goods that loot bags of that tier can give: metals, traps, mob drops, enchanting (including the new shelves), **workstations** (the enchanting table of the Raven too), **sigils**, Blueprints, golden and enchanted golden apples, Gate Pearls, travel items and weapon kits. Each is picked about as often as bags of that tier gave it before 0.17.8, so metals and traps are common and weapons rare.
-- **A Turret Bench** (since 0.19.0) in the last slot of every trader's shop: 10 Team Emeralds, never sold out (see [Turret Bench](defenses.md#turret-bench)).
-- **A Repair Trowel** (since 0.19.4) in the slot before it: 4 Team Emeralds, never sold out (see [Repair Trowel](defenses.md#repair-trowel)). Crystal Keepers don't sell it.
-- **An Emerald Farm** (since 0.21.0) in the slot before that: 8 Team Emeralds, never sold out. It earns your team 2 Team Emeralds every Chud Night, and mobs attack it (see [Emerald Farm](defenses.md#emerald-farm)). Traders you placed before sell it too; Crystal Keepers don't.
+- **A Turret Bench** (since 0.19.0) in the last slot of every trader's shop: 400 Team Emeralds, never sold out (see [Turret Bench](defenses.md#turret-bench)).
+- **A Repair Trowel** (since 0.19.4) in the slot before it: 160 Team Emeralds, never sold out (see [Repair Trowel](defenses.md#repair-trowel)). Crystal Keepers don't sell it.
+- **An Emerald Farm** (since 0.21.0) in the slot before that: 320 Team Emeralds, never sold out. It earns your team 80 Team Emeralds every Chud Night, and mobs attack it (see [Emerald Farm](defenses.md#emerald-farm)). Traders you placed before sell it too; Crystal Keepers don't.
 - **Never sold:** turret kits and Turret Parts (since 0.19.0; a turret kit offer a trader had before is gone from its shop, and nobody is charged for it), gear and accessories, Trader and Keeper Eggs, gems, rarity materials, books, plain food, experience, Fill Balls and loot bags. **Since 0.19.7 also no Gem Case, Gem Cutting Table, Sigil of Socketing or Sigil of Withdrawal** for traders placed from then on (a trader's trades never change, so one placed before keeps any such offer it has).
 - **Traders didn't change in 0.17.8:** the same goods, amounts, prices and stock as before bags got fewer, bigger stacks.
 - **One purchase** is what one roll in a Goon Bag gives (the middle of its range). Since 0.16.9 that means smaller arrow and iron offers at the same prices: at Tier 1, 9 iron ingots (was 12); 11 iron ingots at Tier 5 (was 15) and 13 at Tier 10 (was 19). Weapon kits come complete (the revolver with its ammo), and barrels come with their fluid.
-- **Arrows and TNT since 0.20.1:** traders sell no crossbow bolts. A Tier 1 trader's ammo trade is always arrows, **7 for 4** Team Emeralds (it was 6 for 3, or 9 bolts for 5); at Tier 2 it's usually arrows, **7 for 3** (was 6 for 4), and sometimes TNT, 2 for **10** (was 8), all before the trader's ±20%. A trader placed before keeps its trades; if one was bolts, it now sells as many arrows at the same price.
-- **Price** depends on the kind of good, how rare it is (rarer costs more, up to 4×), the tier (+15% per tier above 1) and the trader (±20% each).
-- **Stock:** 6 of a building block, 4 of ammo; anything else 4 if it costs up to 8, 3 up to 20, 2 up to 50 and 1 above that.
+- **Arrows and TNT since 0.20.1:** traders sell no crossbow bolts. A Tier 1 trader's ammo trade is always arrows, **7 for 160** Team Emeralds; at Tier 2 it's usually arrows, **7 for 120**, and sometimes TNT, **2 for 400**, all before the trader's ±20%. A trader placed before keeps its trades; if one was bolts, it now sells as many arrows at the same price.
+- **Price** depends on the kind of good, how rare it is (rarer costs more, up to 4×), the tier (+15% per tier above 1) and the trader (±20% each). A trader you placed before 0.22.0 keeps its trades, at 40 times the price.
+- **Stock:** 6 of a building block, 4 of ammo; anything else 4 if it costs up to 320, 3 up to 800, 2 up to 2,000 and 1 above that (before the trader's ±20%).
 - **Traders placed before 0.12.4** got a new set of trades under these rules the first time they loaded, keeping the tier of their old trades.
 
 | Example prices (Team Emeralds, before a trader's ±20%) | |
 |---|---|
-| Tier 1 | 48 cobblestone 3, 7 arrows 4 (a Crossbow turret kit was 40 before 0.19.0; the Turret Bench is a fixed 10, the Emerald Farm a fixed 8 and the Repair Trowel a fixed 4 at every trader) |
-| Tier 5 | a reforging table 16, a revolver 112 |
-| Tier 10 | 56 deepslate 5, the enchanting table of the Raven 23, a railgun 184, an enchanted golden apple 188 |
+| Every trader (fixed) | the Turret Bench 400, the Emerald Farm 320, the Repair Trowel 160 |
+| Tier 1 | 48 cobblestone 120, 7 arrows 160 |
+| Tier 5 | a reforging table 640, a revolver 4,480 |
+| Tier 10 | 56 deepslate 200, the enchanting table of the Raven 920, a railgun 7,360, an enchanted golden apple 7,520 |
 
 Deepslate Blueprints are priced for deepslate's strength.

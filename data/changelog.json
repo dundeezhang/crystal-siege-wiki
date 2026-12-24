@@ -2,6 +2,106 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.22.0",
+      "title": "Server build 0.22.0",
+      "date": "2026-12-24",
+      "summary": [
+        "**Live since December 24, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download, no world reset.",
+        "**Every kill pays Team Emeralds now, and everything costs 40 times as much.** Your balance was multiplied by 40 too, so you lose nothing, and a team can buy about as much as before."
+      ],
+      "sections": [
+        {
+          "title": "Every kill pays",
+          "notes": [
+            "The full table is on [What kills pay](loot-bags.md#what-kills-pay)."
+          ],
+          "items": [
+            "**Every siege mob you kill pays your team,** in Chud Nights, campaign waves and gates. For a team of four that's 1 for a zombie, a skeleton or a spider, 2 or 3 for tougher mobs and 5 for the biggest, like a Wall Wrecker. Before, only gold moon kills paid.",
+            "**A smaller team gets more per kill,** because it meets fewer mobs: a zombie pays 4 if you play alone and 2 for two players.",
+            "**Elites pay 4 times as much,** and **a campaign boss pays 100 × the wave number** (wave 10's pays 1,000).",
+            "**Turrets, traps, lava and falls count too,** and you keep what your kills paid even if you lose the night or wave.",
+            "**The gold moon pays 4 times as much for every kill.** Before, it was 1 Team Emerald for every 4th kill.",
+            "**You see it above your hotbar,** like \"+4 Team Emeralds\", adding up while your kills keep coming. Chat gives one total at the end of the night or wave: \"Kills paid 1,234 Team Emeralds (312 kills)\".",
+            "**A server restart in the middle of a night doesn't lose that total.**"
+          ]
+        },
+        {
+          "title": "Nights, waves and emerald items",
+          "notes": [
+            "On [Dawn](chud-nights.md#dawn) and [Campaign waves](waves.md#how-a-wave-works)."
+          ],
+          "items": [
+            "**A won Chud Night pays 12 times as much:** 108 Team Emeralds at Tier 1 up to 396 at Tier 10 (was 9 to 33), still doubled on a moon.",
+            "**A won campaign wave pays 12 times as much:** 960 for wave 1 up to 5,280 for wave 10 (was 80 to 440).",
+            "**An emerald you pick up is worth 40,** an emerald block 360 (was 1 and 9)."
+          ]
+        },
+        {
+          "title": "Prices",
+          "notes": [
+            "All prices are 40 times what they were. They're on [Traders](loot-bags.md#traders), [Crystal Keeper](crystal.md#crystal-keeper), [Turret Bench](defenses.md#turret-bench) and [Team upgrades](crystal.md#team-upgrades)."
+          ],
+          "items": [
+            "**Traders:** every trade, also at traders you've already placed. A revolver at Tier 5 is about 4,480 (was 112). The Turret Bench is 400 (was 10) and the Repair Trowel 160 (was 4).",
+            "**Crystal Keepers:** Reinforce is 1,200 (was 30) for the same max HP, and Amplify and Full heal went up the same way. Their shop now shows HP per 1,000 emeralds.",
+            "**Team upgrades:** all of them, and the self-defense blast. Rebar, for example, costs 1,000, 1,400, 2,000 and 2,800 (was 25, 35, 50 and 70), and the blast 1,600 (was 40).",
+            "**Turret Bench:** the Cannon and the Gun turret cost 40 (was 1) and the Fire Turret 80 (was 2), plus the same parts as before. **The Crossbow turret now costs 10 Team Emeralds** on top of its 8 parts; it used to cost only parts. Upgrading a turret still costs only parts.",
+            "**The [Emerald Farm](defenses.md#emerald-farm)** costs 320 (was 8) and pays 40 twice a night (was 1). It still pays for itself in 4 nights.",
+            "**Big numbers are easier to read:** 54,562 instead of 54562, in every menu, tooltip and chat line."
+          ]
+        },
+        {
+          "title": "What you already have",
+          "items": [
+            "**Your team's balance was multiplied by 40, once.** Chat tells you when you log in.",
+            "**Team upgrades you've bought stay,** and so do your Emerald Farms."
+          ]
+        },
+        {
+          "title": "Fixed",
+          "notes": [
+            "On [Splitting mobs](mobs.md#splitting-mobs)."
+          ],
+          "items": [
+            "**A phantom creeper always splits when you hit it.** One hit right next to where another one's copy had just died could vanish without leaving its two creepers. The two creepers share its pay."
+          ]
+        },
+        {
+          "title": "What it means for you",
+          "items": [
+            "**You can buy about as much as before:** in our simulations 0.8 to 1.2 times as much, if you win everything. Three players come out a little short up to wave 6; one player gets the most.",
+            "**It pays to fight.** About three quarters of a team's Team Emeralds come from kills now, so a team that kills more can buy more, and one that kills less can buy less. A night used to pay the same however you won it.",
+            "**What to plan with** for a team of four that wins everything: about 6,300 Team Emeralds before wave 1, 48,000 before wave 4, 130,000 before wave 7 and 244,000 before wave 10. These are simulations, not real games: tell us how it feels."
+          ]
+        },
+        {
+          "title": "Good to know",
+          "notes": [
+            "On [Known limits](known-limits.md)."
+          ],
+          "items": [
+            "**Some deaths pay nothing:** mobs that vanish at dawn or at the end of a wave, a creeper that blew itself up, an Elite Goon's copies, maggots and siamese halves.",
+            "**On the blood moon** a chud that gets back up pays once, when it dies for good.",
+            "**An Emerald Farm item in a chest may still say \"+2 Team Emeralds\".** It earns 80 a night like the others."
+          ]
+        },
+        {
+          "title": "For operators",
+          "items": [
+            "**`/emeralds set` needs bigger numbers:** give a test team 40 times as much as you used to.",
+            "**Mobs from `/cs spawn` and in test waves pay nothing,** and neither does a mob you remove with `/kill`."
+          ]
+        },
+        {
+          "title": "Not changed",
+          "items": [
+            "Every mob's health, damage and numbers.",
+            "Loot bags, what traders sell and how much of it, turrets, moons and gear play as in 0.21.7."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.21.7",
       "title": "Server build 0.21.7",
       "date": "2026-12-24",
