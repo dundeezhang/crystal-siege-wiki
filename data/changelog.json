@@ -2,6 +2,76 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.20.3",
+      "title": "Server build 0.20.3",
+      "date": "2026-12-23",
+      "summary": [
+        "**Live since December 23, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download, no world reset.",
+        "**Merchants are gone.** The wandering trader that hid in the spawn ring and drained your Team Emeralds no longer comes, on Chud Nights or in campaign waves. Nothing drains your emeralds any more, but there's no bounty for killing one either, so **a team that hunted them earns noticeably fewer Team Emeralds from level 16 on**."
+      ],
+      "sections": [
+        {
+          "title": "No more Merchants",
+          "items": [
+            "**They don't come at night or in campaign waves any more.** At night the first ones used to come on 16-03; in campaign waves they came from wave 1.",
+            "**No mob drains Team Emeralds now.** Before, a living Merchant took as many as the night's mob level (1 to 10) every 5 seconds.",
+            "**No bounty either:** killing one paid 14 Team Emeralds at mob level 1, up to 50 at mob level 10.",
+            "**The Team Emeralds line in the sidebar stays green.** It turned red and bold while a Merchant was alive.",
+            "**A Merchant left over from before the update** disappears by itself. It drains nothing and pays nothing.",
+            "**Traders and Crystal Keepers haven't changed.** The villagers you place from eggs stay where they are, with the same trades and prices."
+          ]
+        },
+        {
+          "title": "What it means for your Team Emeralds",
+          "notes": [
+            "On [Team Emeralds and Traders](loot-bags.md#team-emeralds-and-traders)."
+          ],
+          "items": [
+            "**They now come only from** nights you survive (double on a moon), campaign waves you win and kills on the gold moon. What those pay hasn't changed, and nothing else was raised to make up for the bounties.",
+            "**A team of 4 that killed Merchants quickly loses the most:** in our simulations about a third to two thirds of everything it would have earned before each of waves 4 to 10. A team that left them alone loses nothing.",
+            "**Playing alone** it depends on your base: behind walls you have about 20 to 35% less before waves 4 to 10, but with an open base you come out ahead from wave 6 on, because Merchants drained more than they paid.",
+            "**What to plan with** if you win every night: about 135 Team Emeralds before wave 1, 1,200 before wave 4, 2,950 before wave 7 and 5,550 before wave 10, for any team size. These are simulations, not real games."
+          ]
+        },
+        {
+          "title": "Chud Nights",
+          "notes": [
+            "The new mixes are on [Chud Nights](chud-nights.md#table-level-1) and in the [nights sheet](/downloads/crystalsiege-nights-0.17.0.csv)."
+          ],
+          "items": [
+            "**Other mobs take the Merchants' places,** so a night has as many mobs as before. It's most on 16-03 and 17-01, where 1 in 5 of the mobs that aren't goons was a Merchant: now 38% Diggers (was 30%), 25% creepers and 25% Lumberjacks (were 20%) and 12% witches (was 10%).",
+            "**17-02 to 19-03:** a few more Diggers, creepers, Lumberjacks and witches, and on some nights wolves or snipers.",
+            "**From level 20 on it's 1 or 2 in 100 of those mobs:** a few more Diggers and creepers on level 20 to 25-01, creepers up to 37-01, then inquisitors, and phantom creepers on 43-02 to 45-03.",
+            "**Levels 16 to 25 are a little harder if your crystal stands in the open,** because Merchants never hurt anything and the mobs in their place do: in our simulations the crystal lost 4 to 6% more on levels 16 to 20 and 1 to 2% more on levels 21 to 25. Behind walls, and on all other levels, about the same."
+          ]
+        },
+        {
+          "title": "Campaign waves",
+          "notes": [
+            "On [Campaign waves](waves.md#the-ten-waves) and in the [nights and waves spreadsheet](/downloads/crystalsiege-nights-0.17.0.xlsx)."
+          ],
+          "items": [
+            "**Waves 1 to 7 and 9 have one to three fewer enemies,** and nothing takes the Merchants' place: one fewer in waves 1, 2 and 3, two in waves 4, 5 and 6, and three in waves 7 and 9 (wave 9's were Elites). \"Enemies left\" starts that much lower.",
+            "**Waves 5 and 6 send their last scheduled group 10 seconds sooner,** at 3:20 and 3:40: until now a Merchant came last.",
+            "Every other group comes at the same time as before. Waves 8 and 10 had no Merchants and are the same."
+          ]
+        },
+        {
+          "title": "For operators",
+          "items": [
+            "`/cs spawn merchant` is gone, and `/cs mobs` and the debug book no longer list it."
+          ]
+        },
+        {
+          "title": "Not changed",
+          "items": [
+            "The number of mobs a night sends, the alive caps, mob gear, moons and bosses.",
+            "Loot bags, traders, turrets, gear and team upgrades play as in 0.20.2, at the same prices."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.20.2",
       "title": "Server build 0.20.2",
       "date": "2026-12-23",

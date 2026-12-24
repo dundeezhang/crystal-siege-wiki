@@ -77,7 +77,7 @@ After buying it, the page offers three upgrades for it (lv = the level you have 
 | **Radius and knockback** | +1 block of radius (1 up to 6) and +0.4 knockback | 5 | 20 + 15 × lv (20, 35, 50 …) |
 | **Rate** | a blast every 20, 16, 13, 10, 8, 6, then 5 seconds | 6 | 20 + 15 × lv |
 
-Everything maxed costs **1,035 Team Emeralds** in all (2,050 before 0.20.0), the same emeralds that buy crystal HP and the other upgrades. A team earns roughly 5,400 before wave 10, not counting Merchants and the extra from moon nights.
+Everything maxed costs **1,035 Team Emeralds** in all (2,050 before 0.20.0), the same emeralds that buy crystal HP and the other upgrades. A team that wins every night earns roughly 5,400 before wave 10, or about 5,550 with the extra from moon nights (since 0.20.3 there are no Merchants to earn more from).
 
 **Bought it before 0.20.0?** The team keeps its levels and gets the difference between the old and the new price back as Team Emeralds, once, when the update starts: 20 for a blast that was just bought, 80 with damage 2 and rate 1, 1,015 for a maxed one. Chat says so.
 
