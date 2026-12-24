@@ -2,6 +2,57 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.20.2",
+      "title": "Server build 0.20.2",
+      "date": "2026-12-23",
+      "summary": [
+        "**Live since December 23, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download, no world reset.",
+        "**The Turrets row of the Team upgrades page is open.** For Team Emeralds, all your Crossbow, Gun and Fire Turrets hit up to 15% harder and your Crossbow turrets reach up to 19 blocks instead of 15. Turrets you've already placed get it too, and the Turret Bench has a button that takes you there."
+      ],
+      "sections": [
+        {
+          "title": "Turret upgrades you can buy now",
+          "notes": [
+            "On [Turret upgrades](crystal.md#turret-upgrades). They work like the crystal's: bought once for the whole team, kept all game, gone with a new game, and not for sale while a campaign wave is starting or running."
+          ],
+          "items": [
+            "**Calibration** (5 levels: 40, 70, 110, 160, 220 Team Emeralds): Crossbow, Gun and Fire Turrets do 3% more damage to siege mobs per level, up to **15% more**. It comes on top of a turret's mark, so a Mk III turret goes from ×1.82 to ×2.10.",
+            "**Long sight** (2 levels: 60, 120): the Crossbow turret's range goes from 15 blocks to **17, then 19**.",
+            "**Turrets you've already placed get both**, within a second. You don't have to place them again.",
+            "**Not included:** the Cannon (you aim it by hand) and your own weapons get no Calibration, and Gun and Fire Turrets keep their range (16 and 8 blocks). An old Potato cannon that's still standing does get Calibration.",
+            "**Set a Crossbow turret to a shorter range yourself?** It keeps your setting; only the furthest you can set goes up."
+          ]
+        },
+        {
+          "title": "At the Turret Bench and on your turrets",
+          "notes": [
+            "On [Turret Bench](defenses.md#turret-bench)."
+          ],
+          "items": [
+            "**New button at the bench: \"Team upgrades: Turrets\"** (the beacon). It shows both levels and opens the Team upgrades page with the Turrets row marked; Back takes you back to the bench. While a campaign wave runs it doesn't open and says why.",
+            "**Look at a turret to see its full damage bonus,** mark and Calibration together (\"damage ×1.03\"). Once you have Long sight, a Crossbow turret shows its range too (\"range 19\").",
+            "The Team upgrades button in the crystal's menu mentions the turrets now."
+          ]
+        },
+        {
+          "title": "What it means for you",
+          "items": [
+            "**Calibration is worth the most to a team with many turrets.** In our simulations, a team of 4 that would lose wave 10 about 7 times in 10 lost none of 20 runs with all five levels, and at wave 5 it went from 6 lost runs in 20 to 1. These are simulations, not real games.",
+            "**Long sight is for cover:** a turret can reach mobs at the next wall, or ranged mobs that keep their distance. In the simulated waves it made no real difference, because something was nearly always close already."
+          ]
+        },
+        {
+          "title": "Not changed",
+          "items": [
+            "Without the upgrades every turret has the same damage and range as before.",
+            "Turret prices, marks, ammo, power and unlock levels, and the Crystal row's upgrades and prices.",
+            "**Walls and Players are still locked** (\"Coming soon\"); see [Planned](planned.md#team-upgrades-still-to-come).",
+            "Loot bags, traders, mobs, nights, moons, waves and gear play as in 0.20.1."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.20.1",
       "title": "Server build 0.20.1",
       "date": "2026-12-23",

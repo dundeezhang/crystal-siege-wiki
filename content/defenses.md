@@ -127,6 +127,7 @@ A creeper, demoman or ghast blast **wrecks every defense within its reach**, and
 - **Your bench:** everyone gets a **Turret Bench** (a fletching table named "Turret Bench") at `/start game`, or the first time they join a game that has already started. **Any fletching table works as one**, and every trader sells another for **10 Team Emeralds** (in the last slot of its shop; it never sells out).
 - **Turret Parts** come from bags, in the part that used to hold a turret kit, with the same chance: 8 parts in 10% of Goon Bags and 25% of Wave Bags, 12 in 50% of Elite Bags, 16 in 90% of Boss Bags (see [Loot bags](loot-bags.md#turret-parts)). They're gold-named "Turret Parts"; a plain Iron Mechanical Component doesn't count.
 - **Building:** place the bench and right-click it. The menu ("Turret Bench (level N)") shows your parts, the four turrets and the Team Emerald balance; point at a turret to see what's in its kit, its price and its upgrade prices, and click to build it. The parts come out of your inventory, the Team Emeralds out of the team's balance, and the kit goes into your inventory. Chat tells everyone ("… built a Crossbow turret at the Turret Bench (8 Turret Parts, 0 Team Emeralds; Team Emeralds left 20)"). Short of parts or emeralds, nothing is taken.
+- **Team upgrades from the bench** (since 0.20.2): the beacon, "Team upgrades: Turrets", shows the team's Calibration and Long sight levels and opens the [Team upgrades](crystal.md#turret-upgrades) page; Back takes you back to the bench. While a campaign wave runs it doesn't open and says why.
 
 | Turret | Cost | Opens at | Upgrade to Mk II, Mk III |
 |---|---|---|---|
@@ -146,6 +147,8 @@ A turret opens at the first level of the bag tier it first dropped at as a kit (
 **Hold Turret Parts and sneak + right-click (shift + right-click) a placed turret** to upgrade it: **Mk I → Mk II → Mk III**, each step **+35% damage** on siege mobs (Mk II ×1.35, Mk III about ×1.82). The parts per step are in the table above; the Cannon has no upgrades. The bench menu's anvil button ("Upgrading placed turrets") lists the prices too.
 
 - **Look at a turret** to see its mark above the hotbar: "Gun turret Mk II — damage ×1.35 · Mk III: 6 Parts · Ammo: Casull cartridges only", or "· top mark" in place of the next price at Mk III.
+- **The damage shown counts the team upgrade [Calibration](crystal.md#turret-upgrades) too** (since 0.20.2): a Mk I turret with Calibration 1 reads "damage ×1.03", a Mk III one with Calibration 5 "damage ×2.10". Once the team has Long sight, a Crossbow turret's line also gives the range, "range 17" or "range 19" (also on one you set shorter yourself).
+- **Marks and Calibration are separate:** a mark is for one turret, costs Turret Parts and is lost when the turret breaks. Calibration is for all of them, costs Team Emeralds and lasts the whole game.
 - **A mark stays through restarts, but breaking the turret loses it.** A broken turret (by your pickaxe, a blast or a crowd) drops the plain turret, which goes back down as Mk I: the parts spent on its upgrades are gone. So upgrade turrets that stand where they're safe.
 - **Upgrade or build another?** Upgrades are priced so a mark never gives more damage per part than another turret of the same kind, so your team's damage is about the same either way. An upgraded turret saves ammo, power and room.
 - In our simulations, a team spending its parts on the best turret or upgrade it can afford after each night had about as much turret damage before each campaign wave as with the old bag kits (0.89 to 1.10 times as much, 1 or 4 players), and its first turret as early. The bench took about 6% of the team's Team Emeralds with 1 player and about 20% with 4.
@@ -189,9 +192,9 @@ Defenses that fire on their own (Open Modular Turrets), from the [Turret Bench](
 | | Potato cannon | Crossbow turret |
 |---|---|---|
 | Kit | None since 0.17.4 (was Tiers 1–2) | From the Turret Bench, 8 parts, from level 1 (since 0.19.0; before, bags at Tiers 1–2): base, turret, 64 arrows, a generator |
-| Range | 15 blocks | 15 blocks |
+| Range | 15 blocks | 15 blocks; 17 or 19 with the team upgrade [Long sight](crystal.md#turret-upgrades) (since 0.20.2) |
 | Attack | Fires potatoes | Fires arrows (since 0.20.1; bolts before, with the same damage and speed): 10 damage an arrow, a shot every 1.7 s (since 0.17.6; was 5 every 2.1 s). You can't pick its shots up |
-| Damage per second (measured) | about 1.4 | about 4.5 with arrows (average of six tests, 4.0 to 4.9; one test with bolts gave 4.3). About 1.6 before 0.17.6 |
+| Damage per second (measured) | about 1.4 | about 4.5 with arrows (average of six tests, 4.0 to 4.9; one test with bolts gave 4.3). About 1.6 before 0.17.6. Up to 15% more with the team upgrade [Calibration](crystal.md#turret-upgrades) (since 0.20.2) |
 | Ammo | Potatoes in the base (bags no longer give any) | Plain arrows in the base, its only ammo (no tipped or spectral arrows, potatoes or other ammo). Bags give arrows at Tiers 1–4, and you can craft them. The kit's 64 arrows last about 109 s of shooting |
 | Stopped by | Jammers (it cuts out about 25% of the time with one Jammer, more with several); a phantom creeper's blast (10 s, since 0.16.13) | Jammers (cut out); a phantom creeper's blast (10 s) |
 
@@ -203,7 +206,7 @@ For comparison, one player with a stone sword does about 4, so **since 0.17.6 a 
 
 **No limit:** every turret between the crystal and the red spawn ring fires, however many you place (the old limit was 4 machines). The limit is how many Turret Parts your bags give you.
 
-**Setting up an Open Modular Turret:** place the base, put the turret on top and the ammo in the base. A kit base is already set to shoot mobs only and is always on, but **since 0.16.1 it starts without power** (before, it came charged for about a night): put the kit's **generator** next to it and give it fuel before the night. On 8 coal the generator fills a base in about 10 seconds. Upgrades and addons aren't available.
+**Setting up an Open Modular Turret:** place the base, put the turret on top and the ammo in the base. A kit base is already set to shoot mobs only and is always on, but **since 0.16.1 it starts without power** (before, it came charged for about a night): put the kit's **generator** next to it and give it fuel before the night. On 8 coal the generator fills a base in about 10 seconds. Open Modular Turrets' own upgrade and addon items aren't available.
 
 **Breaking:** a siege explosion right next to a turret destroys it and it drops. Since 0.17.7 so does a turret that melee mobs hit to pieces, with its ammo (see [Block health](#block-health)). Mobs digging through your walls can dig out a turret's base and turret (like iron blocks); use a pickaxe to move your own turret. **A broken turret loses its upgrade** (since 0.19.0): it places again as Mk I.
 
@@ -215,7 +218,7 @@ For comparison, one player with a stone sword does about 4, so **since 0.17.6 a 
 - **Power:** the Gun turret and Fire Turret kits come with a **generator**: place it next to the turret and give it furnace fuel. Bags no longer give wire coils or other IE parts.
 - **Redstone:** IE turrets fire **only while they get a redstone signal**. Since 0.12.2 their kits have **no lever**: put a lever (cobblestone + stick), a redstone torch or a block of redstone next to the turret. Chat reminds you when you build one at the bench. Keep redstone dust away from the mobs' path: Defusers break dust they walk over.
 - **Safe from IE blasts:** your high-explosive revolver shots never destroy an IE turret (gun turrets fired high-explosive rounds too before 0.19.8). Siege mobs' blasts still do.
-- **Damage (measured on one target):** the gun turret does about **17 a second** with Casull rounds, its only ammo since 0.19.8 (about 8.5 a cartridge, so a kit's 64 last a while). The Fire Turret does about **21 a second** since 0.17.6 (about 4.7 before): a siege mob it sprays takes **4.5 times the fire damage** for the next 10 seconds, and its spray hits every mob in its cone. Its kit's barrel of ethanol (about 86 seconds of spray) does about 1,800 damage to one mob. Your own Chemical Thrower isn't boosted.
+- **Damage (measured on one target):** the gun turret does about **17 a second** with Casull rounds, its only ammo since 0.19.8 (about 8.5 a cartridge, so a kit's 64 last a while). The Fire Turret does about **21 a second** since 0.17.6 (about 4.7 before): a siege mob it sprays takes **4.5 times the fire damage** for the next 10 seconds, and its spray hits every mob in its cone. Its kit's barrel of ethanol (about 86 seconds of spray) does about 1,800 damage to one mob. Your own Chemical Thrower isn't boosted. The team upgrade [Calibration](crystal.md#turret-upgrades) (since 0.20.2) adds up to 15%: about 19 a second for the gun turret and 24 for the Fire Turret, both measured at level 5.
 - **Fire Turret:** one you place comes with **ignite already switched on**. Its kit has a barrel of ethanol and a fluid pipe for the fuel. **In rain its spray nearly goes out**, so on the [thunder moon](chud-nights.md#thunder-moon) (20-02, a storm all night) lean on your other turrets.
 - **Spent cartridges:** empty casings from gun turrets near players or the crystal are deleted automatically.
 
@@ -283,7 +286,7 @@ On a [flood moon](chud-nights.md#flood-moon) (since 0.16.0; since 0.19.1 on leve
 | Open Modular Turrets grenade (a lob) | 3 | 4 |
 
 - **The trident is the best ranged weapon under water**, and the wind charge isn't slowed at all. Tridents come in bag gear from Tier 5 (see [Gear in bags](loot-bags.md#gear-in-bags)).
-- **Turrets still fire:** a potato cannon and a crossbow turret each did 40 damage in 20 seconds (2 per second) to a target 8 blocks away in the sea (measured before 0.17.6 made the crossbow turret hit harder; not measured again under water). But their shots fly about 2.4 times shorter, so their real reach is much less than the 15 blocks they have in air. Since 0.16.7 flood moon mobs come up from the sea floor in the red spawn ring, like a normal night's, so turrets shoot them once they've crossed the ring's inner edge.
+- **Turrets still fire:** a potato cannon and a crossbow turret each did 40 damage in 20 seconds (2 per second) to a target 8 blocks away in the sea (measured before 0.17.6 made the crossbow turret hit harder; not measured again under water). But their shots fly about 2.4 times shorter, so their real reach is much less than the 15 blocks they have in air (17 or 19 with [Long sight](crystal.md#turret-upgrades), not tested under water). Since 0.16.7 flood moon mobs come up from the sea floor in the red spawn ring, like a normal night's, so turrets shoot them once they've crossed the ring's inner edge.
 
 **Explosions break no blocks** under water: TNT broke 0 of 3 stone blocks in water against 2–3 in air, and a siege creeper 0 of 3 cobblestone against 3. They still hurt about as much (TNT: 34 damage in water, 30 in air). So bombers can't blow holes in your walls on a flood moon, and neither can your own TNT or cannons.
 

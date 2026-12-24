@@ -27,7 +27,10 @@ Since 0.20.0 the crystal's menu has a **Team upgrades** page: right-click the cr
 - **They last the whole game.** Deaths, lost nights and lost waves don't take them away. A new game (`/start game`) starts from nothing again, the self-defense included.
 - **When you can buy:** by day and during a Chud Night, but **not while a campaign wave is starting or running** (the vote and the countdown count), so shop before you start the vote.
 - **The page** has one row per branch, with your Team Emerald balance at the top right. Point at an upgrade to see its level ("Plating 2/5"), what it does now, what the next level does and the price; click to buy. It glints when the team can afford it. Every purchase is announced in chat ("… spent 70 Team Emeralds on Plating 2/5: the crystal takes 8% less from every hit").
-- **Only the Crystal row is for sale so far.** The Walls, Turrets and Players rows are grey and say "Coming soon"; you can already read what they will do and cost (see [Planned](planned.md#team-upgrades-still-to-come)).
+- **From the Turret Bench too** (since 0.20.2): its "Team upgrades: Turrets" button opens this page with the Turrets row marked, and Back takes you back to the bench (see [Turret Bench](defenses.md#turret-bench)).
+- **The Crystal and Turrets rows are for sale so far** (Turrets since 0.20.2). The Walls and Players rows are grey and say "Coming soon"; you can already read what they will do and cost (see [Planned](planned.md#team-upgrades-still-to-come)).
+
+### Crystal upgrades
 
 | Crystal upgrade | What each level does | Levels | Price of each level (all of them) |
 |---|---|---|---|
@@ -39,7 +42,21 @@ Since 0.20.0 the crystal's menu has a **Team upgrades** page: right-click the cr
 - **Plating** at level 5 makes the crystal last as if it had a quarter more HP.
 - **Mending** at level 3 takes a calm crystal from empty to full in about 12½ minutes instead of 50. After a failed night (back at 30%) it's at about 70% by nightfall with level 1, 90% with level 2 and full with level 3, if nobody skips the day and nothing hits it.
 - **Anchored core:** a crystal with 1,000 max HP drops to 850 or 900 instead of 800. It still reforms at 30% of the new max and never goes below 150. A failed moon or campaign wave costs no max HP anyway.
-- **What to buy first?** In our simulations of campaign waves, about 600 emeralds in Plating and about as many in the self-defense blast saved the crystal about as much damage, the blast slightly ahead. Mending and Anchored core weren't simulated: they help between fights and after a lost night.
+- **Plating or the blast?** In our simulations of campaign waves, about 600 emeralds in Plating and about as many in the self-defense blast saved the crystal about as much damage, the blast slightly ahead. Mending and Anchored core weren't simulated: they help between fights and after a lost night.
+
+### Turret upgrades
+
+Since 0.20.2 the Turrets row is open. Both upgrades work on turrets that are already standing (within a second) and on the ones you build later.
+
+| Turret upgrade | What each level does | Levels | Price of each level (all of them) |
+|---|---|---|---|
+| **Calibration** | Crossbow, Gun and Fire Turrets do **3% more damage** to siege mobs, up to **15% more** | 5 | 40, 70, 110, 160, 220 (600) |
+| **Long sight** | The Crossbow turret's range goes from 15 blocks to **17**, then **19** | 2 | 60, 120 (180) |
+
+- **Calibration** comes on top of a turret's [mark](defenses.md#upgrading-turrets): a Mk III turret (×1.82) with Calibration 5 does ×2.10. The Cannon doesn't get it (you aim it by hand), and neither do your own weapons. An old Potato cannon that's still standing does.
+- **Long sight** is only for Crossbow turrets: the Gun turret keeps its 16 blocks and the Fire Turret its 8. A turret you set to a shorter range on its base's own screen keeps your setting; you can now set it further.
+- **What to buy first?** In our simulations of campaign waves, Calibration saved the crystal more damage than Plating or the self-defense blast for the same emeralds, most of all late, when turrets do most of the damage. A team of 4 that would lose wave 10 about 7 times in 10 lost none of 20 runs with Calibration 5, and at wave 5 it went from 6 lost runs in 20 to 1. A team with few turrets gets less out of it.
+- **Long sight made no real difference in those simulations**, because something is nearly always close to the turrets. It's for cover: a turret reaches mobs at the next wall, or ranged mobs that keep their distance.
 
 ### Crystal self-defense
 
