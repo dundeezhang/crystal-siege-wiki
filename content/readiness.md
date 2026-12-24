@@ -35,7 +35,7 @@ Boss: Frostmaw.
 - **Gear:** iron sword, chainmail to iron armour, mostly Common and Uncommon from Wave Bags, plus wave 1's Boss Bag: a Legendary or Mythic piece and a Rare-or-better one each.
 - **Turrets by now:** more Crossbow turrets, some upgraded to Mk II or III, plus bamboo spikes and cactus from trap supplies.
 - **Blueprints:** about 125: 63 oak, 51 cobblestone, 11 brick.
-- **Plan:** this wave is about you, not just the crystal: stick together against the wolf packs, and wear the best armour you have against the arrows and sniper bolts. Clear the sniper rings a few at a time. Ladders and pillars get over a single wall, so put walls a few blocks out and watch them.
+- **Plan:** this wave is about you, not just the crystal: stick together against the wolf packs, and wear the best armour you have against the arrows and sniper bolts. Clear the sniper rings a few at a time. Ladders and pillars get over a single wall, so put walls a few blocks out and watch them. Since 0.21.1 riggers climb down inside walls of 4 or more too, instead of staying on top.
 
 ## Wave 3: Iron Wall
 
@@ -98,7 +98,7 @@ Boss: the Leviathan, in the water.
 - **Threats:** the arena **floods** like a [flood moon](chud-nights.md#flood-moon) when the wave starts, and only water mobs come, 30 seconds later: drowned, lionfish, deeplings, **two rings of 8 guardians** (at the start and at 3:00), deepling anglers, brutes, priests and warlocks, coral golems, 2 Elite elder guardians (Mining Fatigue), 12 deepling brutes and 2 priests behind the Leviathan, 2 coralssus and then an Elite coralssus. No jockeys.
 - **Crystal HP:** about 1,230.
 - **Gear:** netherite, seven Boss Bags each by now.
-- **Plan:** every mob swims over your walls, so this is a fight at the crystal. **Kill the guardians first:** their beam makes the strongest mob they can see very hard to kill, and here that's a coralssus. Turrets and melee still work under water; arrows and guns don't fly far. Use the 30 seconds before the first spawn to get in place. You can breathe and see under water while it's flooded (Night Vision since 0.17.3).
+- **Plan:** every mob swims over your walls, so this is a fight at the crystal. **Kill the guardians first:** their beam makes the strongest mob they can see very hard to kill, and here that's a coralssus. **Since 0.21.1 the elder guardians and priests swim in too,** to about 12 blocks from the crystal (before, they stayed far out), so you can reach them from your base, but this wave is harder than it was. Turrets and melee still work under water; arrows and guns don't fly far. Use the 30 seconds before the first spawn to get in place. You can breathe and see under water while it's flooded (Night Vision since 0.17.3).
 
 ## Wave 9: Immovable Wall
 

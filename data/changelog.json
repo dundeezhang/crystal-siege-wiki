@@ -2,6 +2,67 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.21.1",
+      "title": "Server build 0.21.1",
+      "date": "2026-12-24",
+      "summary": [
+        "**Live since December 24, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download, no world reset.",
+        "**Bug fixes for mobs, bosses, campaign waves and the sidebar.** A campaign wave is only won once its boss and last mobs are really dead, however far away they are. Riggers and Elite Wall Wreckers no longer get stuck at your walls, and **wave 8 is harder** now that its elder guardians and deepling priests swim in."
+      ],
+      "sections": [
+        {
+          "title": "Campaign waves",
+          "notes": [
+            "On [Campaign waves](waves.md)."
+          ],
+          "items": [
+            "**No more waves won with the boss still alive.** When the last player near a wave's boss or last mobs left or logged out, the wave forgot them and was won 5 seconds later. The same happened with mobs far from everyone, and after a pause. Now they all count until they're dead.",
+            "**Wave 8's elder guardians and deepling priests swim in** to about 12 blocks from the crystal, as they do on a flood moon. Before, they stayed far out. Ordinary guardians already came in.",
+            "**Mining Fatigue doesn't follow you out of the flood.** If you logged out under an elder guardian's curse and came back after the flood, you still had it. Now it's gone. Come back while an elder guardian is still alive and it curses you again."
+          ]
+        },
+        {
+          "title": "Mobs at your walls",
+          "notes": [
+            "On [Mobs](mobs.md#every-mob)."
+          ],
+          "items": [
+            "**Riggers climb down inside your walls and attack.** On walls of 4 blocks or more they used to stay on top for good.",
+            "**Elite Wall Wreckers no longer get stuck in their own hole** when they come at a wall from an angle. After 1.5 seconds stuck, they ram the blocks they're jammed against.",
+            "**Elite goons no longer summon a copy through your wall.** An Elite Zombie, Husk or Skeleton right at a thin wall could put one of its copies on the inside. With a block in the way, the copy now appears at the Elite's own feet.",
+            "**Shade no longer stops mobs by day.** Skeletons, wither skeletons, siamese, Lumberjacks and demomen stood still under a roof or in a hole in a wall, for example in a Gate Pearl's waves by day. Now they keep coming. Nights and campaign waves never had this."
+          ]
+        },
+        {
+          "title": "Sidebar",
+          "items": [
+            "**The lines stay in the right order.** When a line came or went (PAUSED, \"Last 3\", FLOOD MOON, a countdown), others could jump out of place, such as the Chud Night timer above your level."
+          ]
+        },
+        {
+          "title": "For operators",
+          "items": [
+            "**The Siege Ram gets through walls of 4 blocks or more.** Its hole was always 3 high, too low for it, so it stood in front of it for good. It only comes from `/cs spawn`; Wall Wreckers still ram 3-high holes.",
+            "**Boss health bars go away at once** after `/cs clear` or a stopped wave. Sir Pumpkinhead's, Krampus' and the Siege Ram's stayed on screen for up to 10 seconds."
+          ]
+        },
+        {
+          "title": "What it means for you",
+          "items": [
+            "**Look inside your walls too.** High walls no longer hold riggers on top, and Elite Wall Wreckers get in from any side. In our simulations of wave 4 behind cobblestone walls, the riggers made no difference we could tell from luck. We haven't simulated the Elite Wall Wreckers.",
+            "**Expect more at the crystal in wave 8.** We haven't measured how much harder it is: tell us how it feels."
+          ]
+        },
+        {
+          "title": "Not changed",
+          "items": [
+            "No mob's health, damage, speed or price changed, and the waves send the same mobs at the same times.",
+            "Loot bags, Traders, team upgrades, Emerald Farms, turrets and gear are the same as in 0.21.0."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.21.0",
       "title": "Server build 0.21.0",
       "date": "2026-12-24",
