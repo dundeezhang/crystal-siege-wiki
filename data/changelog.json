@@ -2,6 +2,79 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.21.3",
+      "title": "Server build 0.21.3",
+      "date": "2026-12-24",
+      "summary": [
+        "**Live since December 24, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download, no world reset.",
+        "**Bug fixes for the menus, server restarts, the pause and mobs at your walls.** A slip of the mouse or keyboard no longer spends your Team Emeralds on upgrades you didn't want, and a restart no longer costs you a campaign wave or a night that was almost over. A mob on its own at your wall now keeps hitting it."
+      ],
+      "sections": [
+        {
+          "title": "Team upgrades, the Turret Bench and the crystal menu",
+          "notes": [
+            "On [Team upgrades](crystal.md#team-upgrades) and [Turret Bench](defenses.md#turret-bench). Traders and Crystal Keepers have worked this way since 0.20.6."
+          ],
+          "items": [
+            "**Only a click or a shift-click buys.** Q, F, number keys, the middle mouse button and dragging an item over an upgrade or a turret used to buy it too. Now they do nothing.",
+            "**A double-click buys two, not three.** On Plating it could buy three levels at once.",
+            "**The crystal menu's buttons** follow the same rule, so a stray key no longer starts a vote to skip the day or start a campaign wave.",
+            "**You no longer pay for a level you didn't see.** If a teammate bought the same upgrade just before you clicked, you bought the next, dearer level by accident: 70 Team Emeralds for Plating instead of 40. Now you pay nothing and read \"Someone just bought that. This is the next level.\", with the new price on the page. The same goes for the crystal's self-defense."
+          ]
+        },
+        {
+          "title": "Server restarts",
+          "notes": [
+            "On [Campaign waves](waves.md#how-a-wave-works) and [Chud Nights](chud-nights.md#other-rules)."
+          ],
+          "items": [
+            "**A restart during a campaign wave no longer turns it into a Chud Night.** Now it becomes the next morning, with nothing paid and nothing lost, and Traders and Crystal Keepers refill. If the wave was forced, it comes again at nightfall; if you started it early, you can start it again.",
+            "**A restart in a Chud Night's last 30 seconds no longer loses the night.** It used to pay no bags and no Team Emeralds, and you didn't move up. Now the night carries on to dawn and counts."
+          ]
+        },
+        {
+          "title": "New games and the pause",
+          "items": [
+            "**Starting a new game while the game is paused really starts it.** Before, the new game was announced but stayed paused: no timers and no night."
+          ]
+        },
+        {
+          "title": "Mobs",
+          "notes": [
+            "On [Mobs hitting walls](mobs.md#mobs-hitting-walls)."
+          ],
+          "items": [
+            "**A single mob at your wall no longer stands there doing nothing.** It could stop just short of the wall and wait 5 to 15 seconds at a time while the wall healed. Now it keeps hitting.",
+            "**Umvuthi, wave 1's boss, counts as one kill.** It counted twice, so it put 20 kill points in the pot and on whoever killed it instead of a boss's 10."
+          ]
+        },
+        {
+          "title": "Good to know",
+          "notes": [
+            "On [Known limits](known-limits.md)."
+          ],
+          "items": [
+            "**Two quick clicks in Team upgrades are still two purchases,** the second at the next level's price.",
+            "**After a restart in the middle of a night, earlier kills don't count** toward that night's Goon Bags. That was already so."
+          ]
+        },
+        {
+          "title": "What it means for you",
+          "items": [
+            "**Don't leave a lone zombie at your wall.** In our tests one zombie got through a 3-high cobblestone wall every time, in about 2 minutes. Before, it took up to 2 minutes 40 seconds and sometimes never got through. Crowds hit walls about as hard as before.",
+            "**Wave 1 gives your team one Goon Bag fewer,** and the player who kills Umvuthi gets a smaller share of the Goon Bags and extra Wave Bags. Everyone still gets their Boss Bag and first Wave Bag."
+          ]
+        },
+        {
+          "title": "Not changed",
+          "items": [
+            "Prices, Team Emerald payouts, and every mob's health, damage and numbers.",
+            "Loot bags, Traders, Emerald Farms, turrets, moons and gear play as in 0.21.2."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.21.2",
       "title": "Server build 0.21.2",
       "date": "2026-12-24",

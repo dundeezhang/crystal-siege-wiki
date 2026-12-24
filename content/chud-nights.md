@@ -187,6 +187,7 @@ The first time a kind of mob comes in a Chud Night this game, everyone gets a li
 | Gear you need | By bag tier (the wave you're heading for): Tier 1 (levels 1–5): stone sword, leather to chainmail, bamboo spikes, cactus, crossbow turrets (from the [Turret Bench](defenses.md#turret-bench)). Tier 2 (6–10): iron sword, chainmail. Tier 3 (11–15): gun turrets (with a lever; the bench opens them at level 11). Tier 5 (21–25): diamond, Rare/Epic affixes, cannons, a revolver, Fire Turrets. Tier 10 (46–50): netherite, Legendary/Mythic, Gun turrets and Fire Turrets |
 | Emerald Farms | Since 0.21.0 each [Emerald Farm](defenses.md#emerald-farm) that stands all night earns your team 2 Team Emeralds, on every Chud Night and moon. About 1 in 5 of the melee goons on foot goes for a farm instead of the crystal (at most 3 at each), and every hit on one hurts the crystal half as much too |
 | Empty server | The clock stops while nobody is online, so nights don't pass unattended. |
+| Server restart | The night carries on after a restart and pays out at dawn, since 0.21.3 also when the restart comes in its last 30 seconds (before, such a night paid nothing and didn't count as won). A moon stays a moon. Kills from before the restart don't count toward the Goon Bags, because the pot isn't saved. |
 
 ## How hard
 
