@@ -193,7 +193,7 @@ A **Gate Pearl** is a low-risk way to **test your defenses**, by day or (since 0
 - Mobs are picked from the mobs of the pearl's tier, but never lurkers or bosses. Gates didn't change with 0.15.0's new Chud Nights.
 - **At most 25 gate mobs are alive at once.** Since 0.12.0 a wave bigger than that isn't cut short: the rest arrive as slots free up.
 - **Not on Peaceful:** Peaceful removes every siege mob, so a pearl says so instead of opening.
-- Gate kills still drop bags as usual: a Goon Bag 2.5% per kill and an Elite Bag 20% per elite, at the pearl's tier. They don't add to the night's pot. Since 0.22.0 they pay [Team Emeralds](#what-kills-pay) too, always as for a team of four, because a gate sends as many mobs whatever your team size.
+- Gate kills still drop bags as usual: a Goon Bag 2.5% per kill and an Elite Bag 20% per elite, at the pearl's tier. They don't add to the night's pot. Since 0.22.0 they pay [Team Emeralds](#what-kills-pay) too, always as for a team of four, because a gate sends as many mobs whatever your team size. Nothing else about a gate pays, and since 0.22.2 the pearl says so: "Only the kills pay Team Emeralds." (before, it still said "No reward"). Pearls you carry get the new text within a few seconds, one in a chest when somebody takes it out.
 - Gate mobs **don't burn in daylight**, like every siege mob (your fire, lava, fire blocks and campfires still work on them).
 - Summons (maggots a mob leaves behind, siamese halves, phantom creeper copies, Elite Goon copies) don't count toward a gate's mobs.
 - Chat says who used which pearl. Only one gate runs at a time.
@@ -255,7 +255,7 @@ Team Emeralds for one kill, by the team size your night or wave was planned for 
 - **On the [gold moon](chud-nights.md#gold-moon) every kill pays 4 times as much.** In a team of 3 that's 6, 12, 18 or 30 too (since 0.22.1; before, 4, 12, 16 or 28), and 4 times that for an Elite.
 - **Every death counts,** whether by you, a turret, a trap, lava, a fall or another mob. You keep the pay if you lose the night or wave.
 - **Gates** always pay as for a team of four.
-- **What pays nothing:** mobs that vanish at dawn or when a night or wave ends, a creeper that blew itself up, and [summons](mobs.md#intelligence) (an Elite Goon's copies, maggots, siamese halves). A phantom creeper's two creepers share its pay. On a [blood moon](chud-nights.md#blood-moon) a chud that gets back up pays once, when it dies for good.
+- **What pays nothing:** mobs that vanish at dawn or when a night or wave ends, a creeper that blew itself up, and [summons](mobs.md#intelligence) (an Elite Goon's copies, maggots, siamese halves). A phantom creeper's two creepers share its pay. **A siamese pays in full the moment it splits** (since 0.22.2; before, one worn down with normal hits paid only through its halves). On a [blood moon](chud-nights.md#blood-moon) a chud that gets back up pays once, when it dies for good.
 - **What you see:** "+4 Team Emeralds" above your hotbar when you kill something, adding up while your kills keep coming. Kills by turrets and traps don't show there, but the balance on the sidebar goes up at once for every kill. At the end of a night or wave, won or lost, chat gives one total: "Kills paid 1,234 Team Emeralds (312 kills)".
 - **A server restart in the middle of a Chud Night** loses neither the pay nor the total.
 

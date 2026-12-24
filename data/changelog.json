@@ -2,6 +2,64 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.22.2",
+      "title": "Server build 0.22.2",
+      "date": "2026-12-24",
+      "summary": [
+        "**Live since December 24, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download, no world reset.",
+        "**Siamese skeletons count as a kill now.** One you wore down with normal hits split in two without counting. Now it pays the moment it splits, and it counts for your bags like any other mob."
+      ],
+      "sections": [
+        {
+          "title": "Siamese skeletons",
+          "notes": [
+            "On [Splitting mobs](mobs.md#splitting-mobs) and [What kills pay](loot-bags.md#what-kills-pay)."
+          ],
+          "items": [
+            "**You get the Team Emeralds as soon as it splits,** and you see them above your hotbar. For a team of four that's 2, or 8 for an Elite or on the gold moon; if you play alone it's 8, or 32 for an Elite. Until now the line stayed empty, and the pay came only if you killed the two halves as well.",
+            "**It counts toward the pot:** 1 kill point, or 3 for an Elite, for your team and for the player who landed the hit. Before, it gave none.",
+            "**It can drop a bag:** the usual 2.5% chance of a Goon Bag, and 20% of an Elite Bag from an Elite. Before, it never did.",
+            "**A campaign wave counts it as a kill too,** in `/wave status` and in the title when a wave is lost.",
+            "**The two halves pay nothing now.** They still go for the crystal, so finish them off.",
+            "**Only a siamese that died in one big hit used to count.** That still works, and it still counts once."
+          ]
+        },
+        {
+          "title": "Gate Pearls",
+          "notes": [
+            "On [Gate pearls](loot-bags.md#gate-pearls)."
+          ],
+          "items": [
+            "**The pearl's text is right again:** it says \"Only the kills pay Team Emeralds.\" It used to say \"No reward\", which was wrong since 0.22.0. What gates pay hasn't changed.",
+            "**Pearls you carry get the new text within a few seconds,** so old and new ones stack. One in a chest changes when somebody takes it out."
+          ]
+        },
+        {
+          "title": "What it means for you",
+          "items": [
+            "**You'll notice it from level 33-03 on, and in campaign waves 5, 6, 9 and 10.** Siamese skeletons don't come before that.",
+            "**A few more Goon Bags:** in our simulations up to about 2 to 5 more a night for a team of four and about 1 if you play alone. In wave 5, which has the most siamese, it's up to about 8 and 3.",
+            "**A bit more Team Emeralds if you used to leave the halves alone:** up to about a tenth more from kills on those nights. If you always killed both halves, you earn the same as before. These are simulations, not real games."
+          ]
+        },
+        {
+          "title": "Good to know",
+          "items": [
+            "**A siamese that vanishes pays nothing,** like any mob: at dawn, when a night or wave ends, or when a gate closes.",
+            "**On the [blood moon](chud-nights.md#blood-moon) a siamese never gets back up.** It splits where it fell, and counts then.",
+            "**It gives no experience when it splits,** as before. Only one killed in one big hit does."
+          ]
+        },
+        {
+          "title": "Not changed",
+          "items": [
+            "Every mob's health, damage and numbers, and what every other kill pays.",
+            "Prices, the pay for won nights and waves, loot bags, traders, turrets, team upgrades, moons and gear play as in 0.22.1."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.22.1",
       "title": "Server build 0.22.1",
       "date": "2026-12-24",

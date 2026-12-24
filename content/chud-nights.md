@@ -316,7 +316,7 @@ In our simulations the thunder moon was within a few points of a normal 20-02 (c
 - **Undying** (since 0.19.3): **a chud you kill has a 1 in 4 chance to fall and stand back up 1.5 seconds later** where it fell, with **half its max health and a red glowing outline** you see through walls.
   - While it lies on its side it **can't be hurt** and does nothing.
   - **Once per chud:** one that already stood back up dies for good.
-  - **Never a boss**, never a summon (an Elite Goon's copies, split halves and the like), and never a chud killed by the void or lava.
+  - **Never a boss**, never a summon (an Elite Goon's copies, split halves and the like), and never a chud killed by the void or lava. A siamese doesn't either: it splits where it fell, and since 0.22.2 it counts as a kill then.
   - **It counts as one kill:** the fall pays nothing (no kill point, no Team Emeralds, no bag drop, no experience); the kill that finishes it counts once, like any kill.
 - Surviving pays the normal pot plus **double Team Emeralds**, and losing one doesn't lower the crystal's max HP (since 0.12.5). Lose it and you're back on 50-01, and winning that brings the blood moon again.
 
