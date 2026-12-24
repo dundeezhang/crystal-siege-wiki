@@ -28,7 +28,7 @@ Since 0.20.0 the crystal's menu has a **Team upgrades** page: right-click the cr
 - **When you can buy:** by day and during a Chud Night, but **not while a campaign wave is starting or running** (the vote and the countdown count), so shop before you start the vote.
 - **The page** has one row per branch, with your Team Emerald balance at the top right. Point at an upgrade to see its level ("Plating 2/5"), what it does now, what the next level does and the price; click to buy. It glints when the team can afford it. Every purchase is announced in chat ("… spent 70 Team Emeralds on Plating 2/5: the crystal takes 8% less from every hit").
 - **From the Turret Bench too** (since 0.20.2): its "Team upgrades: Turrets" button opens this page with the Turrets row marked, and Back takes you back to the bench (see [Turret Bench](defenses.md#turret-bench)).
-- **All four rows are for sale:** [Crystal](#crystal-upgrades) since 0.20.0, [Turrets](#turret-upgrades) since 0.20.2, [Players](#player-upgrades) since 0.20.4 and [Walls](#wall-upgrades) since 0.20.5. Everything together costs 4,960 Team Emeralds, nearly all that a team that wins every night earns before wave 10 (about 5,550, and since 0.21.0 up to about 900 more with [Emerald Farms](defenses.md#emerald-farm) that stand every night), and traders, keepers and turrets want some too, so choose.
+- **All four rows are for sale:** [Crystal](#crystal-upgrades) since 0.20.0, [Turrets](#turret-upgrades) since 0.20.2, [Players](#player-upgrades) since 0.20.4 and [Walls](#wall-upgrades) since 0.20.5. Everything together costs 5,535 Team Emeralds (4,960 before 0.21.2 added two turret upgrades). That's all a team that wins every night earns before wave 10 (about 5,550, and since 0.21.0 up to about 900 more with [Emerald Farms](defenses.md#emerald-farm) that stand every night), and traders, keepers and turrets want some too, so choose.
 
 ### Crystal upgrades
 
@@ -46,17 +46,23 @@ Since 0.20.0 the crystal's menu has a **Team upgrades** page: right-click the cr
 
 ### Turret upgrades
 
-Since 0.20.2 the Turrets row is open. Both upgrades work on turrets that are already standing (within a second) and on the ones you build later.
+Since 0.20.2 the Turrets row is open, and since 0.21.2 it has four upgrades: Long barrels and Efficient loaders are new. All of them work on turrets that are already standing (within a second) and on the ones you build later. The whole row costs 1,355 Team Emeralds.
 
 | Turret upgrade | What each level does | Levels | Price of each level (all of them) |
 |---|---|---|---|
 | **Calibration** | Crossbow, Gun and Fire Turrets do **3% more damage** to siege mobs, up to **15% more** | 5 | 40, 70, 110, 160, 220 (600) |
 | **Long sight** | The Crossbow turret's range goes from 15 blocks to **17**, then **19** | 2 | 60, 120 (180) |
+| **Long barrels** (since 0.21.2) | The Gun turret's range goes from 16 blocks to **18**, then **20**, and the Fire Turret's from 8 to **9**, then **10** | 2 | 60, 120 (180) |
+| **Efficient loaders** (since 0.21.2) | **6% of the shots** of Crossbow, Gun and Fire Turrets use no ammo, up to **30%** | 5 | 35, 50, 70, 100, 140 (395) |
 
 - **Calibration** comes on top of a turret's [mark](defenses.md#upgrading-turrets): a Mk III turret (×1.82) with Calibration 5 does ×2.10. The Cannon doesn't get it (you aim it by hand), and neither do your own weapons (those have [Sharpened](#player-upgrades)). An old Potato cannon that's still standing does.
-- **Long sight** is only for Crossbow turrets: the Gun turret keeps its 16 blocks and the Fire Turret its 8. A turret you set to a shorter range on its base's own screen keeps your setting; you can now set it further.
+- **Long sight** is only for Crossbow turrets; Gun and Fire Turrets have Long barrels. A turret you set to a shorter range on its base's own screen keeps your setting; you can now set it further.
+- **Long barrels** is only for Gun and Fire Turrets. A Gun turret hits about as hard at 20 blocks as up close. **A Fire Turret's spray drops towards the ground, so at 10 blocks it does about two thirds of its damage.** Turrets still only shoot at mobs that have left the red spawn ring.
+- **The barrel may point the wrong way** when a Gun turret shoots further than 16 blocks or a Fire Turret further than 8: on your screen it doesn't turn towards the mob, but the shots still hit. That's only the look (see [Known limits](known-limits.md)).
+- **Efficient loaders** makes ammo last up to about **1.4 times as long**. A saved shot leaves its arrow, Casull cartridge or ethanol in the turret; it never adds any, so an empty turret stays empty. It adds no damage while your turrets have ammo. The Cannon doesn't get it, and neither does an old Potato cannon.
+- **Who needs Efficient loaders?** Mostly teams with Gun turrets from Tier 9 on, when bags give little Casull. By the loot plan, the Casull a team of 4 gets from bags for a night lasts one Gun turret about 65 seconds at Tier 9 and 45 at Tier 10; with all five levels it's about 93 and 64.
 - **What to buy first?** In our simulations of campaign waves, Calibration saved the crystal more damage than Plating or the self-defense blast for the same emeralds, most of all late, when turrets do most of the damage. A team of 4 that would lose wave 10 about 7 times in 10 lost none of 20 runs with Calibration 5, and at wave 5 it went from 6 lost runs in 20 to 1. A team with few turrets gets less out of it.
-- **Long sight made no real difference in those simulations**, because something is nearly always close to the turrets. It's for cover: a turret reaches mobs at the next wall, or ranged mobs that keep their distance.
+- **Long sight and Long barrels made little or no difference in those simulations**, because something is nearly always close to the turrets, and the simulations can only guess at what range does. Range is for cover: a turret reaches mobs at the next wall, or ranged mobs that keep their distance. **Efficient loaders wasn't simulated:** turrets in the simulations never run out of ammo.
 
 ### Player upgrades
 
@@ -90,7 +96,7 @@ Since 0.20.5 the Walls row is open. All three work at once on walls that are alr
 - **Buying Masonry never breaks or weakens a block.** A damaged block keeps the damage it has taken and gets all of the extra health at once: cobblestone at 30/90 becomes 37/97. A new game takes the extra health away again, and no block breaks from that either.
 - **Quick set** counts from the last mob hit; a trowel repair isn't a hit.
 - **Steady hands works on trowels you already have.** The percentage in a trowel's tooltip changes within a second, and on one in a chest when you open it.
-- **What to buy first?** In our simulations of campaign waves with cobblestone walls, Masonry is worth little early and a lot late, when big crowds pile up at the walls. A team of 4 that would lose wave 10 about 14 times in 20 lost 3 runs in 20 with all five levels; at wave 5 it only went from 6 lost runs in 20 to 5. [Calibration](#turret-upgrades) is still better at both (600 Team Emeralds against 500), and once your turrets have all their upgrades, Masonry adds little on top. If you play alone it helps less: 10 lost runs in 20 at wave 10 became 8.
+- **What to buy first?** In our simulations of campaign waves with cobblestone walls, Masonry is worth little early and a lot late, when big crowds pile up at the walls. A team of 4 that would lose wave 10 about 14 times in 20 lost 3 runs in 20 with all five levels; at wave 5 it only went from 6 lost runs in 20 to 5. [Calibration](#turret-upgrades) is still better at both (600 Team Emeralds against 500), and once you have all of Calibration and Long sight, Masonry adds little on top. If you play alone it helps less: 10 lost runs in 20 at wave 10 became 8.
 - **Quick set did little in those simulations** (14 lost runs in 20 at wave 10 became 13): they have no quiet moments between attacks, which is when blocks heal. **Steady hands** wasn't part of them; what it does for one repairer is on [Repair Trowel](defenses.md#repair-trowel).
 
 ### Crystal self-defense

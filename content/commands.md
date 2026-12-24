@@ -52,7 +52,7 @@
 | `/cs defense`, `/cs defense blast`, `/cs defense set <damage> <radius> <rate>`, `/cs defense off` | The crystal's [self-defense](crystal.md#crystal-self-defense): show its status, fire one blast now, set its damage, radius and rate, or turn it off |
 | `/cs upgrade list`, `/cs upgrade set <id> <level>`, `/cs upgrade reset` | **Since 0.20.0.** The [team upgrades](crystal.md#team-upgrades): list them, set one's level, or reset them all |
 | `/cs explosions` | Turns on or off logging of what each blast hits |
-| `/cs selftest all`, `list`, `abort`, `<names>` | Runs the automated game checks (one at a time, in a test area) and logs PASS/FAIL for each |
+| `/cs selftest all`, `list`, `abort`, `<names>` | Runs the automated game checks (one at a time, in a test area) and logs PASS/FAIL for each. Since 0.21.2 `/cs selftest metrics` repeats the last run's measurements as its reply |
 | `/emeralds set <n>` | Set the Team Emerald balance |
 | `/bag give <kind> [tier] [count] [players]`, `/bag sim <kind> <tier> <bags>` | Bag items; simulate openings |
 | `/fillball <material> [count]` | Fill Balls, 16 if no count (dirt, oak, cobblestone, bricks, deepslate, concrete, obsidian; bags only give dirt; the old name deepslate_bricks gives deepslate) |

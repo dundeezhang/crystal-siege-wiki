@@ -2,6 +2,71 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.21.2",
+      "title": "Server build 0.21.2",
+      "date": "2026-12-24",
+      "summary": [
+        "**Live since December 24, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download, no world reset.",
+        "**Two new team upgrades for your turrets.** With Efficient loaders up to 30% of your turrets' shots use no ammo. With Long barrels your Gun turrets reach up to 20 blocks instead of 16 and your Fire Turrets up to 10 instead of 8. Turrets you've already placed get both."
+      ],
+      "sections": [
+        {
+          "title": "New turret upgrades",
+          "notes": [
+            "On [Turret upgrades](crystal.md#turret-upgrades). They're in the Turrets row of the Team upgrades page and work like the others: bought once for the whole team, kept all game, gone with a new game, and not for sale while a campaign wave is starting or running."
+          ],
+          "items": [
+            "**Efficient loaders** (5 levels: 35, 50, 70, 100, 140 Team Emeralds): each level lets 6% of the shots of your Crossbow, Gun and Fire Turrets use no ammo, up to **30%**.",
+            "**Long barrels** (2 levels: 60, 120): the Gun turret's range goes from 16 blocks to **18, then 20**, and the Fire Turret's from 8 to **9, then 10**.",
+            "**Turrets you've already placed get both.** You don't have to place them again.",
+            "**The Cannon gets neither,** because you aim it by hand.",
+            "**Long sight hasn't changed.** It still does the same for your Crossbow turrets at the same price, and you keep the levels you've bought. Its tooltip now points to Long barrels for the other turrets."
+          ]
+        },
+        {
+          "title": "At the Turret Bench and on your turrets",
+          "notes": [
+            "On [Turret Bench](defenses.md#turret-bench)."
+          ],
+          "items": [
+            "**The bench's \"Team upgrades: Turrets\" button** shows your levels in all four turret upgrades.",
+            "**Look at a Gun or Fire Turret to see its range** once you have Long barrels (\"range 20\", \"range 10\"), as Crossbow turrets do with Long sight."
+          ]
+        },
+        {
+          "title": "Good to know",
+          "items": [
+            "**The barrel may point the wrong way.** When a Gun turret shoots at a mob more than 16 blocks away, or a Fire Turret at one more than 8 away, the barrel may not turn towards it on your screen. The shots still hit.",
+            "**A Fire Turret is weaker at its new range.** Its spray drops towards the ground, so at 10 blocks it does about two thirds of its damage. A Gun turret hits about as hard at 20 blocks as up close.",
+            "**Efficient loaders never makes ammo.** A saved shot leaves its arrow, cartridge or ethanol in the turret. An empty turret still doesn't fire."
+          ]
+        },
+        {
+          "title": "What it means for you",
+          "items": [
+            "**With all five levels of Efficient loaders your turret ammo lasts about 1.4 times as long.** That helps most from level 41 on, when bags give little Casull: what a team of 4 gets from bags for a night lasts one Gun turret about 65 seconds on levels 41 to 45 and 45 seconds on levels 46 to 50, and about 93 and 64 seconds with the upgrade. It adds no damage while your turrets have ammo.",
+            "**Long barrels is for cover,** like Long sight: a turret can help at the next wall, or reach ranged mobs that keep their distance. In our simulated waves it made little or no difference, but they can only guess at what range does. Tell us how it feels in a real game.",
+            "**Calibration still does the most for your turrets** in our simulations.",
+            "**The Turrets row now costs 1,355 Team Emeralds in all (was 780), and all four rows 5,535 (was 4,960).** A team that wins every night earns about 5,550 before wave 10, and up to about 900 more with Emerald Farms, so you have to choose."
+          ]
+        },
+        {
+          "title": "For operators",
+          "items": [
+            "`/cs selftest metrics` repeats the measurements of the last self-test run as its reply."
+          ]
+        },
+        {
+          "title": "Not changed",
+          "items": [
+            "Without the new upgrades every turret has the same range and uses the same ammo as before.",
+            "The price and effect of every other team upgrade.",
+            "Loot bags, Traders, Emerald Farms, turret prices and damage, mobs, nights, moons, waves and gear play as in 0.21.1."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.21.1",
       "title": "Server build 0.21.1",
       "date": "2026-12-24",
@@ -383,7 +448,7 @@
             "**Calibration** (5 levels: 40, 70, 110, 160, 220 Team Emeralds): Crossbow, Gun and Fire Turrets do 3% more damage to siege mobs per level, up to **15% more**. It comes on top of a turret's mark, so a Mk III turret goes from ×1.82 to ×2.10.",
             "**Long sight** (2 levels: 60, 120): the Crossbow turret's range goes from 15 blocks to **17, then 19**.",
             "**Turrets you've already placed get both**, within a second. You don't have to place them again.",
-            "**Not included:** the Cannon (you aim it by hand) and your own weapons get no Calibration, and Gun and Fire Turrets keep their range (16 and 8 blocks). An old Potato cannon that's still standing does get Calibration.",
+            "**Not included:** the Cannon (you aim it by hand) and your own weapons get no Calibration, and Gun and Fire Turrets keep their range (16 and 8 blocks; since 0.21.2 they have their own upgrade, [Long barrels](crystal.md#turret-upgrades)). An old Potato cannon that's still standing does get Calibration.",
             "**Set a Crossbow turret to a shorter range yourself?** It keeps your setting; only the furthest you can set goes up."
           ]
         },
