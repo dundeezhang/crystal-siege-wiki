@@ -30,7 +30,7 @@ Since 0.20.0 the crystal's menu has a **Team upgrades** page: right-click the cr
 - **One click, one level** (since 0.21.3): a click or a shift-click buys one level and a double-click two, the second at the next level's price. Number keys, Q, F, the middle mouse button and dragging an item buy nothing. Before, each of those bought a level and a double-click bought three.
 - **You only pay the price you see** (since 0.21.3): if a teammate buys the same upgrade just before you click, you pay nothing and read "Someone just bought that. This is the next level.", and the page shows the new price. Before, you bought the next, dearer level without seeing it.
 - **From the Turret Bench too** (since 0.20.2): its "Team upgrades: Turrets" button opens this page with the Turrets row marked, and Back takes you back to the bench (see [Turret Bench](defenses.md#turret-bench)).
-- **All four rows are for sale:** [Crystal](#crystal-upgrades) since 0.20.0, [Turrets](#turret-upgrades) since 0.20.2, [Players](#player-upgrades) since 0.20.4 and [Walls](#wall-upgrades) since 0.20.5. Everything together costs 5,535 Team Emeralds (4,960 before 0.21.2 added two turret upgrades). That's all a team that wins every night earns before wave 10 (about 5,550, and since 0.21.0 up to about 900 more with [Emerald Farms](defenses.md#emerald-farm) that stand every night), and traders, keepers and turrets want some too, so choose.
+- **All four rows are for sale:** [Crystal](#crystal-upgrades) since 0.20.0, [Turrets](#turret-upgrades) since 0.20.2, [Players](#player-upgrades) since 0.20.4 and [Walls](#wall-upgrades) since 0.20.5. Everything together costs 5,715 Team Emeralds (5,535 before 0.21.4 added Rebar, 4,960 before 0.21.2 added two turret upgrades). That's more than a team that wins every night earns before wave 10 (about 5,550, and since 0.21.0 up to about 900 more with [Emerald Farms](defenses.md#emerald-farm) that stand every night), and traders, keepers and turrets want some too, so choose.
 
 ### Crystal upgrades
 
@@ -86,20 +86,27 @@ Since 0.20.4 the Players row is open. Everyone online gets a new level the momen
 
 ### Wall upgrades
 
-Since 0.20.5 the Walls row is open. All three work at once on walls that are already standing, damaged blocks included, and on everything you build later.
+Since 0.20.5 the Walls row is open, and since 0.21.4 it has a fourth upgrade, Rebar. All of them work at once on walls that are already standing, damaged blocks included, and on everything you build later. The whole row costs 950 Team Emeralds.
+
+**Masonry or Rebar?** Masonry is for mobs that hit your walls, Rebar for mobs that dig through them. Neither one stops explosions or Wall Wreckers.
 
 | Wall upgrade | What each level does | Levels | Price of each level (all of them) |
 |---|---|---|---|
 | **Masonry** | Every built block has **8% more [health](defenses.md#block-health)**, up to **40% more** (cobblestone 90 → 126) | 5 | 30, 55, 90, 135, 190 (500) |
 | **Quick set** | A damaged block that no mob hits is whole again after **12**, then **10 seconds** instead of 15 | 2 | 50, 100 (150) |
 | **Steady hands** | Each use of a [Repair Trowel](defenses.md#repair-trowel) gives back **3%**, then **3.5%** of the block's health instead of 2.5% | 2 | 40, 80 (120) |
+| **Rebar** (since 0.21.4) | Diggers, inquisitors and tunnelers need **5% longer** to dig through a block you built, up to **20% longer** (cobblestone 4.5 → 5.4 seconds) | 4 | 25, 35, 50, 70 (180) |
 
-- **Masonry only helps against mobs that [hit your walls](mobs.md#mobs-hitting-walls).** Miners, tunnelers, bombers and Wall Wreckers get through as fast as before. It counts for every built block with health, your turrets, machines and (since 0.21.0) [Emerald Farms](defenses.md#emerald-farm) too. Each material's health at every level is on [Block health](defenses.md#block-health).
+- **Masonry only helps against mobs that [hit your walls](mobs.md#mobs-hitting-walls).** Bombers and Wall Wreckers get through as fast as before, and so do miners and tunnelers: Rebar is for those. It counts for every built block with health, your turrets, machines and (since 0.21.0) [Emerald Farms](defenses.md#emerald-farm) too. Each material's health at every level is on [Block health](defenses.md#block-health).
 - **Buying Masonry never breaks or weakens a block.** A damaged block keeps the damage it has taken and gets all of the extra health at once: cobblestone at 30/90 becomes 37/97. A new game takes the extra health away again, and no block breaks from that either.
 - **Quick set** counts from the last mob hit; a trowel repair isn't a hit.
 - **Steady hands works on trowels you already have.** The percentage in a trowel's tooltip changes within a second, and on one in a chest when you open it.
+- **Rebar counts for every block players built**, Blueprints, Fill Balls and [Emerald Farms](defenses.md#emerald-farm) included. Natural ground and blocks that mobs placed dig as fast as before. The time for each material at every level is on [Siege hardness](defenses.md#siege-hardness).
+- **Rebar makes no block dig-proof.** Elite Miners still dig through obsidian, in 45 seconds instead of 37.5 with all four levels. It slows Elite Builders that dig through your walls too.
+- **Diggers know about Rebar:** they plan their route with the longer time, so now and then one walks round a wall it would have dug through.
 - **What to buy first?** In our simulations of campaign waves with cobblestone walls, Masonry is worth little early and a lot late, when big crowds pile up at the walls. A team of 4 that would lose wave 10 about 14 times in 20 lost 3 runs in 20 with all five levels; at wave 5 it only went from 6 lost runs in 20 to 5. [Calibration](#turret-upgrades) is still better at both (600 Team Emeralds against 500), and once you have all of Calibration and Long sight, Masonry adds little on top. If you play alone it helps less: 10 lost runs in 20 at wave 10 became 8.
 - **Quick set did little in those simulations** (14 lost runs in 20 at wave 10 became 13): they have no quiet moments between attacks, which is when blocks heal. **Steady hands** wasn't part of them; what it does for one repairer is on [Repair Trowel](defenses.md#repair-trowel).
+- **We can't say yet how much Rebar saves.** In our test fights of campaign wave 6, luck made a bigger difference than Rebar did. It buys time to shoot the digger, so it helps most where someone or a turret covers the wall. Diggers come from level 13 on, and every campaign wave except 7 and 8 has Diggers, inquisitors or tunnelers.
 
 ### Crystal self-defense
 

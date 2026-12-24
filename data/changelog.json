@@ -2,6 +2,56 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.21.4",
+      "title": "Server build 0.21.4",
+      "date": "2026-12-24",
+      "summary": [
+        "**Live since December 24, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download, no world reset.",
+        "**A new team upgrade against mobs that dig: Rebar.** Diggers, inquisitors and tunnelers take up to 20% longer to dig through the blocks you built. Until now no team upgrade slowed them down."
+      ],
+      "sections": [
+        {
+          "title": "New wall upgrade: Rebar",
+          "notes": [
+            "On [Wall upgrades](crystal.md#wall-upgrades). It's the last one in the Walls row of the Team upgrades page and works like the others: bought once for the whole team, kept all game, gone with a new game, and not for sale while a campaign wave is starting or running."
+          ],
+          "items": [
+            "**Rebar** (4 levels: 25, 35, 50, 70 Team Emeralds): each level makes Diggers, inquisitors and tunnelers take 5% longer to dig through a block players built, up to **20% longer**. A Digger needs 5.4 seconds for cobblestone instead of 4.5, and 19.8 for deepslate instead of 16.5. Every material is on [Siege hardness](defenses.md#siege-hardness).",
+            "**It counts for everything your team builds,** walls that are already standing, Blueprints, Fill Balls and [Emerald Farms](defenses.md#emerald-farm) included.",
+            "**It doesn't help against explosions or Wall Wreckers.** Natural ground and blocks that mobs placed dig as fast as before.",
+            "**Masonry is still the one for mobs that hit your walls.** Both tooltips now say which upgrade is for what.",
+            "**The crystal's tooltip** in its menu shows your Rebar level too."
+          ]
+        },
+        {
+          "title": "Good to know",
+          "items": [
+            "**No block becomes dig-proof.** Elite Miners still dig through obsidian, in 45 seconds instead of 37.5 with all four levels.",
+            "**Diggers plan with the longer time,** so now and then one walks round a wall it would have dug through. They plan again when your team buys a level.",
+            "**Tunnelers get more time as well:** with all four levels they come up after 2 minutes 24 seconds underground instead of 2 minutes, so Rebar never helps one past a wall.",
+            "**Elite Builders** that dig through your walls are slowed down too.",
+            "**Blocks mobs placed before this update** count as yours, because the game didn't keep track of who placed them."
+          ]
+        },
+        {
+          "title": "What it means for you",
+          "items": [
+            "**Rebar buys time, it doesn't stop a digger.** Use the extra seconds to shoot it. Diggers come from level 13 on, and every campaign wave except 7 and 8 has Diggers, inquisitors or tunnelers.",
+            "**We can't say yet how much it saves.** In our test fights of campaign wave 6, luck made a bigger difference than Rebar did. Tell us how it feels in a real game.",
+            "**The Walls row now costs 950 Team Emeralds in all (was 770), and all four rows 5,715 (was 5,535).** That's more than the about 5,550 a team that wins every night earns before wave 10 without Emerald Farms, so you have to choose."
+          ]
+        },
+        {
+          "title": "Not changed",
+          "items": [
+            "Without Rebar every mob digs exactly as fast as before.",
+            "The price and effect of every other team upgrade.",
+            "Loot bags, Traders, Emerald Farms, turrets, nights, moons, waves and gear play as in 0.21.3."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.21.3",
       "title": "Server build 0.21.3",
       "date": "2026-12-24",

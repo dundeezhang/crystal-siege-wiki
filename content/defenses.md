@@ -18,6 +18,19 @@ Each wall material has a **siege hardness**: how long miners take to dig it, how
 | **A** | **Deepslate** (and deepslate bricks) | 11 | 330 | ≈ 16.5 s | 6 s | 75% |
 | **S** | Obsidian | 50 | 1,500 (Elites only) | Elite miners only | 10 s (Elite Wreckers only) | always, except the 2-block core of an elite bomber's blast (3 blocks for the elite phantom creeper, whose blast also breaks every tiered block it reaches) |
 
+**With the team upgrade [Rebar](crystal.md#wall-upgrades)** (since 0.21.4) miners need longer for every block players built. Seconds a Digger or an inquisitor needs for one block at each level:
+
+| Block | None | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|---|
+| Dirt | 0.8 | 0.8 | 0.8 | 0.9 | 0.9 |
+| Oak | 3.0 | 3.2 | 3.3 | 3.5 | 3.6 |
+| Cobblestone | 4.5 | 4.7 | 5.0 | 5.2 | 5.4 |
+| Bricks | 6.8 | 7.1 | 7.4 | 7.8 | 8.1 |
+| White concrete | 10.5 | 11.0 | 11.6 | 12.1 | 12.6 |
+| Deepslate | 16.5 | 17.3 | 18.2 | 19.0 | 19.8 |
+
+Tunnelers dig 1.5 times as fast as that and Elite Diggers and inquisitors twice as fast (obsidian: 37.5 seconds, 45 with Rebar 4). Rebar does nothing against Wall Wreckers and explosions, or for natural ground and blocks that mobs placed.
+
 **The first time you get bricks or better** (the block, its stairs or slabs, a Blueprint or a Fill Ball, from a bag, a trader or anywhere), chat tells you how strong it is, once per material (since 0.15.1):
 
 - "Bricks: C-tier material, stronger than cobblestone, the first wall that shrugs off some blasts."
@@ -81,7 +94,7 @@ How long a wall lasts (one zombie on one block; four zombies on a 1×2 hole; fou
 | Deepslate | 330 | 356 | 383 | 409 | 436 | 462 |
 | Obsidian (Elites only) | 1,500 | 1,620 | 1,740 | 1,860 | 1,980 | 2,100 |
 
-A wall lasts longer by the same share: at Masonry 5 a 1×2 cobblestone hole takes 4 zombies 42 seconds instead of 30 and 4 husks 21 instead of 15, and a white concrete one 98 instead of 70 and 49 instead of 35. That makes a wall almost as strong as the next material up. **It does nothing against miners, tunnelers, Wall Wreckers and blasts.**
+A wall lasts longer by the same share: at Masonry 5 a 1×2 cobblestone hole takes 4 zombies 42 seconds instead of 30 and 4 husks 21 instead of 15, and a white concrete one 98 instead of 70 and 49 instead of 35. That makes a wall almost as strong as the next material up. **It does nothing against miners, tunnelers, Wall Wreckers and blasts.** Since 0.21.4 [Rebar](crystal.md#wall-upgrades) slows miners and tunnelers down.
 
 **What it means for your base:** a crowd gathers on the weakest, most damaged spot of a wall, so a wall is as strong as its weakest stretch. Kill the crowd at the wall or patch the damaged spot: a block heals 15 seconds after the last hit (sooner with Quick set), and a [Repair Trowel](#repair-trowel) slows a crowd down. In our night simulations with 4 players (no traps, turrets, repairs or upgrades), a cobblestone wall first opened after about 3.5 minutes on table night 1-05 (level 15), about a minute on 5-10 (level 37) and about 2.5 minutes on 10-10 (level 50's last); bricks opened only on 5-10 (after about 2.5 minutes); white concrete and deepslate held on those nights. In campaign wave 10 every material except deepslate opened within about a minute. **With Masonry 5** cobblestone held 5-10 for about 75 seconds and 10-10 to the end in most runs, bricks held 5-10 too, and white concrete lasted 80 seconds in wave 10 instead of 52. Miners, tunnelers, Wall Wreckers and bombers are still faster through a wall than a crowd.
 
@@ -178,6 +191,7 @@ A creeper, demoman or ghast blast **wrecks every defense within its reach**, and
 |---|---|---|---|---|---|---|
 | Emerald Farm HP | 150 | 162 | 174 | 186 | 198 | 210 |
 
+- **A mob that digs can dig it out** like any block you built: a Digger needs about 7.5 seconds, or 9 with [Rebar](crystal.md#wall-upgrades) 4 (since 0.21.4).
 - **A blast takes a third of its HP** instead of breaking it at once. Pistons can't move it.
 - **If mobs or blasts break it, it's gone:** no item and no emeralds back. Chat says what destroyed it.
 - **To move it, break it by day:** you get the item back. During a Chud Night or a campaign wave you can't take it down.
