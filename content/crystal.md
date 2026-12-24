@@ -28,7 +28,7 @@ Since 0.20.0 the crystal's menu has a **Team upgrades** page: right-click the cr
 - **When you can buy:** by day and during a Chud Night, but **not while a campaign wave is starting or running** (the vote and the countdown count), so shop before you start the vote.
 - **The page** has one row per branch, with your Team Emerald balance at the top right. Point at an upgrade to see its level ("Plating 2/5"), what it does now, what the next level does and the price; click to buy. It glints when the team can afford it. Every purchase is announced in chat ("… spent 70 Team Emeralds on Plating 2/5: the crystal takes 8% less from every hit").
 - **From the Turret Bench too** (since 0.20.2): its "Team upgrades: Turrets" button opens this page with the Turrets row marked, and Back takes you back to the bench (see [Turret Bench](defenses.md#turret-bench)).
-- **The Crystal, Turrets and Players rows are for sale** (Turrets since 0.20.2, Players since 0.20.4). The Walls row is still grey and says "Coming soon"; you can already read what it will do and cost (see [Planned](planned.md#team-upgrades-still-to-come)).
+- **All four rows are for sale:** [Crystal](#crystal-upgrades) since 0.20.0, [Turrets](#turret-upgrades) since 0.20.2, [Players](#player-upgrades) since 0.20.4 and [Walls](#wall-upgrades) since 0.20.5. Everything together costs 4,960 Team Emeralds, nearly all that a team that wins every night earns before wave 10 (about 5,550), and traders, keepers and turrets want some too, so choose.
 
 ### Crystal upgrades
 
@@ -75,6 +75,23 @@ Since 0.20.4 the Players row is open. Everyone online gets a new level the momen
 - **Fleet** widens your view a little, like a Speed potion does.
 - **What to buy first?** In our simulations of campaign waves, Sharpened is strong early and weak late. A team of 4 that would lose wave 5 about 6 times in 20 lost 1 run in 20 with all five levels, about as good as Calibration. At wave 10 it only went from 14 lost runs in 20 to 11, because turrets do most of the damage by then, and there Calibration is much better. If you play alone it hardly shows.
 - **Vitality, Second wind and Fleet weren't simulated.** Each works for every player at the same price, so a bigger team gets more out of them.
+
+### Wall upgrades
+
+Since 0.20.5 the Walls row is open. All three work at once on walls that are already standing, damaged blocks included, and on everything you build later.
+
+| Wall upgrade | What each level does | Levels | Price of each level (all of them) |
+|---|---|---|---|
+| **Masonry** | Every built block has **8% more [health](defenses.md#block-health)**, up to **40% more** (cobblestone 90 → 126) | 5 | 30, 55, 90, 135, 190 (500) |
+| **Quick set** | A damaged block that no mob hits is whole again after **12**, then **10 seconds** instead of 15 | 2 | 50, 100 (150) |
+| **Steady hands** | Each use of a [Repair Trowel](defenses.md#repair-trowel) gives back **3%**, then **3.5%** of the block's health instead of 2.5% | 2 | 40, 80 (120) |
+
+- **Masonry only helps against mobs that [hit your walls](mobs.md#mobs-hitting-walls).** Miners, tunnelers, bombers and Wall Wreckers get through as fast as before. It counts for every built block with health, your turrets and machines too. Each material's health at every level is on [Block health](defenses.md#block-health).
+- **Buying Masonry never breaks or weakens a block.** A damaged block keeps the damage it has taken and gets all of the extra health at once: cobblestone at 30/90 becomes 37/97. A new game takes the extra health away again, and no block breaks from that either.
+- **Quick set** counts from the last mob hit; a trowel repair isn't a hit.
+- **Steady hands works on trowels you already have.** The percentage in a trowel's tooltip changes within a second, and on one in a chest when you open it.
+- **What to buy first?** In our simulations of campaign waves with cobblestone walls, Masonry is worth little early and a lot late, when big crowds pile up at the walls. A team of 4 that would lose wave 10 about 14 times in 20 lost 3 runs in 20 with all five levels; at wave 5 it only went from 6 lost runs in 20 to 5. [Calibration](#turret-upgrades) is still better at both (600 Team Emeralds against 500), and once your turrets have all their upgrades, Masonry adds little on top. If you play alone it helps less: 10 lost runs in 20 at wave 10 became 8.
+- **Quick set did little in those simulations** (14 lost runs in 20 at wave 10 became 13): they have no quiet moments between attacks, which is when blocks heal. **Steady hands** wasn't part of them; what it does for one repairer is on [Repair Trowel](defenses.md#repair-trowel).
 
 ### Crystal self-defense
 

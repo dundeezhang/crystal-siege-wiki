@@ -61,14 +61,14 @@ In a test with the crystal inside an obsidian ring with one weak spot on the far
 
 ### Mobs hitting walls
 
-**Since 0.17.7 every melee mob can break your walls by hitting them.** Before, a wall held a zombie until something else opened it; now a crowd held up at a wall hits it down. Each built block has **health** by its material (dirt 15, oak 60, cobblestone 90, bricks 135, white concrete 210, deepslate 330, obsidian 1,500; full list on [Block health](defenses.md#block-health)).
+**Since 0.17.7 every melee mob can break your walls by hitting them.** Before, a wall held a zombie until something else opened it; now a crowd held up at a wall hits it down. Each built block has **health** by its material (dirt 15, oak 60, cobblestone 90, bricks 135, white concrete 210, deepslate 330, obsidian 1,500; full list on [Block health](defenses.md#block-health)), and since 0.20.5 up to 40% more with the team upgrade [Masonry](crystal.md#wall-upgrades).
 
 - **Who:** melee siege mobs on foot, Elites too: zombies, husks, spiders, cave spiders, maggots, koboletons, siamese, vindicators, wither skeletons, Door Knights, bulwarks, defusers, riggers, wolves, dread hounds, endermen, alchemists, and the flood moon's drowned, lionfish, deeplings, anglers, deepling brutes and coral golems.
 - **Never:** ranged mobs (skeletons, strays, engineers, witches, provokers, medics, ropers, illusioners and the like), flyers, bombers (they have their blasts), builders (they build over walls), lurkers, bosses, harmless mobs, and miners, tunnelers and Wall Wreckers, which keep their own, faster digging. A mob riding another doesn't hit: its mount does.
 - **When:** after a wall has held it up for **1.5 seconds**, if a built block within reach stands between it and what it's after (the crystal, or the player it's hunting) and it's more than 3 blocks from that. Dumb mobs pressing straight at the crystal do it too. A mob held up by other mobs, with the way ahead open, hits nothing.
 - **Which block:** it looks straight ahead and a little to either side and picks the **weakest spot**: the one with the least health left to clear for a hole it fits through (2 high, 3 for the biggest Elites). So a crowd gathers on a wall's weakest, most damaged spot. A spot with a block it can't break (natural ground, bedrock, obsidian for a non-Elite) is no way through, and it doesn't hit there.
-- **How hard:** half the mob's attack damage, once a second. Elites hit twice as hard; weapons and Strength count. A plain zombie needs 60 hits, a minute, for one cobblestone block; four zombies open a 1×2 cobblestone hole in about 30 s, four husks or vindicators in about 15 s.
-- **Healing:** a block nobody hits for 15 seconds is whole again; dawn, the end of a campaign wave and a server restart heal everything. Since 0.19.4 a player can mend it sooner with a [Repair Trowel](defenses.md#repair-trowel) (a repair isn't a hit, so the 15 seconds still count from the last mob hit).
+- **How hard:** half the mob's attack damage, once a second. Elites hit twice as hard; weapons and Strength count. A plain zombie needs 60 hits, a minute, for one cobblestone block; four zombies open a 1×2 cobblestone hole in about 30 s, four husks or vindicators in about 15 s (42 s and 21 s with Masonry 5).
+- **Healing:** a block no mob hits for 15 seconds (12 or 10 with the team upgrade [Quick set](crystal.md#wall-upgrades), since 0.20.5) is whole again; dawn, the end of a campaign wave and a server restart heal everything. Since 0.19.4 a player can mend it sooner with a [Repair Trowel](defenses.md#repair-trowel) (a repair isn't a hit, so the time still counts from the last mob hit).
 - **You see and hear it:** the mob swings, the block shows mining cracks (to everyone within 32 blocks) and plays its hit sound (wood bangs, iron clangs), and looking at a damaged block within 6 blocks shows its health above your hotbar ("Cobblestone 61/90").
 - **Drops:** a wall block hit to pieces drops nothing; a turret, cannon, spike, dispenser or other defense block drops with whatever was inside.
 
@@ -102,7 +102,7 @@ In a test with the crystal inside an obsidian ring with one weak spot on the far
 
 **Blocks mobs place stay until you break them:** ladders, stairs, ropes, cover, oak planks and cobblestone no longer vanish after a while or at dawn.
 
-**Mining cracks** on your blocks clear as soon as a miner stops digging, the block changes or the miner dies. Cracks from melee hits (since 0.17.7) stay until the block heals, 15 seconds after the last hit, or breaks.
+**Mining cracks** on your blocks clear as soon as a miner stops digging, the block changes or the miner dies. Cracks from melee hits (since 0.17.7) stay until the block heals, 15 seconds after the last hit (sooner with [Quick set](crystal.md#wall-upgrades)), or breaks.
 
 **You can hear mobs digging** (since 0.12.2): every mob that digs (Diggers, inquisitors, tunnelers, Wall Wreckers, Elite Builders) plays the block's normal hit sound while it works, heard up to about 16 blocks away. An **Elite Miner breaking obsidian-class blocks** is much louder and lower, heard up to about 64 blocks away.
 

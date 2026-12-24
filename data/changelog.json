@@ -2,6 +2,57 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.20.5",
+      "title": "Server build 0.20.5",
+      "date": "2026-12-24",
+      "summary": [
+        "**Live since December 24, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download, no world reset.",
+        "**The Walls row of the Team upgrades page is open, so all four rows can be bought now.** For Team Emeralds, everything your team builds can take up to 40% more hits, damaged blocks heal in 10 seconds instead of 15, and your Repair Trowels mend more with each use."
+      ],
+      "sections": [
+        {
+          "title": "Wall upgrades you can buy now",
+          "notes": [
+            "On [Wall upgrades](crystal.md#wall-upgrades). They work like the other rows: bought once for the whole team, kept all game, gone with a new game, and not for sale while a campaign wave is starting or running."
+          ],
+          "items": [
+            "**Masonry** (5 levels: 30, 55, 90, 135, 190 Team Emeralds): every built block has 8% more health per level, up to **40% more**. Cobblestone goes from 90 to 126, almost as strong as bricks without it.",
+            "**Quick set** (2 levels: 50, 100): a damaged block that no mob hits is whole again after 12, then **10 seconds** instead of 15.",
+            "**Steady hands** (2 levels: 40, 80): each use of a Repair Trowel gives back 3%, then **3.5%** of the block's health instead of 2.5%."
+          ]
+        },
+        {
+          "title": "Good to know",
+          "items": [
+            "**Masonry only helps against mobs that hit your walls.** Miners, tunnelers, bombers and Wall Wreckers get through as fast as before.",
+            "**It counts for walls you've already built,** and for turrets and machines you placed. The health of every material at every level is on [Block health](defenses.md#block-health).",
+            "**Damaged blocks get the extra health right away:** cobblestone at 30/90 becomes 37/97. Buying never breaks a block, and neither does losing the upgrade in a new game.",
+            "**Quick set** works at once on blocks that are already damaged, and counts from the last mob hit.",
+            "**Trowels you already have get Steady hands too.** The percentage in the tooltip changes within a second; on a trowel in a chest it changes when you open it. The trader's offer shows your team's percentage as well.",
+            "The health above your hotbar (\"Cobblestone 66/126\") and the trowel's green \"+4.4\" count the upgrades.",
+            "The crystal's tooltip in its menu lists your wall levels, the Team upgrades button mentions the walls, and nothing on the page says \"Coming soon\" any more."
+          ]
+        },
+        {
+          "title": "What it means for you",
+          "items": [
+            "**Masonry is worth the most late.** In our simulations with cobblestone walls, a team of 4 that would lose wave 10 about 14 times in 20 lost 3 runs in 20 with all five levels. At wave 5 it only went from 6 lost runs in 20 to 5. Calibration for your turrets still does more, and once your turrets have all their upgrades Masonry adds little. These are simulations, not real games.",
+            "**One player with a trowel can now hold a cobblestone hole against 4 zombies,** until the trowel runs out (about 2.5 to 3.5 minutes of repairing). If you just hold right-click you need both Steady hands 2 and Masonry 5 for that. Husks and anything stronger still break through. The numbers are on [Repair Trowel](defenses.md#repair-trowel).",
+            "**Quick set made little difference in the simulations,** which have no quiet moments between attacks. Tell us how it feels in a real game.",
+            "**All three cost 770 Team Emeralds together, and all four rows 4,960.** A team that wins every night earns about 5,550 before wave 10, so you still have to choose."
+          ]
+        },
+        {
+          "title": "Not changed",
+          "items": [
+            "Without the upgrades your walls have the same health, heal as fast and take the same repairs as before.",
+            "The Crystal, Turrets and Players rows: same upgrades, same prices.",
+            "Loot bags, trader prices, turrets, mobs, nights, moons, waves and gear play as in 0.20.4."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.20.4",
       "title": "Server build 0.20.4",
       "date": "2026-12-24",
@@ -46,7 +97,7 @@
           "items": [
             "Without the upgrades you have the same damage, health, healing and speed as before.",
             "The Crystal and Turrets rows: same upgrades, same prices.",
-            "**Walls is still locked** (\"Coming soon\"); see [Planned](planned.md#team-upgrades-still-to-come).",
+            "**Walls is still locked** (\"Coming soon\"); it opened in 0.20.5 (see [Wall upgrades](crystal.md#wall-upgrades)).",
             "Loot bags, traders, turrets, mobs, nights, moons, waves and gear play as in 0.20.3."
           ]
         }
@@ -167,7 +218,7 @@
           "items": [
             "Without the upgrades every turret has the same damage and range as before.",
             "Turret prices, marks, ammo, power and unlock levels, and the Crystal row's upgrades and prices.",
-            "**Walls and Players are still locked** (\"Coming soon\"); see [Planned](planned.md#team-upgrades-still-to-come).",
+            "**Walls and Players are still locked** (\"Coming soon\"); they opened in 0.20.5 and 0.20.4 (see [Team upgrades](crystal.md#team-upgrades)).",
             "Loot bags, traders, mobs, nights, moons, waves and gear play as in 0.20.1."
           ]
         }
@@ -274,7 +325,7 @@
             "**Bought once for everyone** with Team Emeralds, and announced in chat.",
             "**They last the whole game:** deaths, lost nights and lost waves don't take them away. A new game starts from nothing.",
             "**Not while a campaign wave is starting or running**, the vote and the countdown included. During a Chud Night you can buy.",
-            "**Walls, Turrets and Players are locked for now** (\"Coming soon\"). You can already read what they will do and cost; see [Planned](planned.md#team-upgrades-still-to-come)."
+            "**Walls, Turrets and Players are locked for now** (\"Coming soon\"). You can already read what they will do and cost. They have all opened since; see [Team upgrades](crystal.md#team-upgrades)."
           ]
         },
         {

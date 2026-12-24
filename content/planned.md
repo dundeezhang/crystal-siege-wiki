@@ -5,16 +5,6 @@
 - **Wave tuning:** the ten waves are a first pass; numbers will change after playtests.
 - **Cosmetic blocks and detailing:** decorative blocks for building, beyond the one block per hardness tier from bags.
 
-## Team upgrades still to come
-
-The [Team upgrades](crystal.md#team-upgrades) page in the crystal's menu (since 0.20.0) sells the Crystal row, since 0.20.2 the [Turrets row](crystal.md#turret-upgrades) and since 0.20.4 the [Players row](crystal.md#player-upgrades). The last row, Walls, is there but locked ("Coming soon"): nothing in it can be bought, and it does nothing yet. This is what the page says it will do; it may change before it opens.
-
-| Wall upgrade | What each level will do | Levels | Prices in Team Emeralds (all levels) |
-|---|---|---|---|
-| **Masonry** | +8% health for every block you built, up to +40% | 5 | 30, 55, 90, 135, 190 (500) |
-| **Quick set** | A damaged block is whole again after 12, then 10 seconds (15 now) | 2 | 50, 100 (150) |
-| **Steady hands** | The Repair Trowel gives back 3%, then 3.5% a use (2.5% now) | 2 | 40, 80 (120) |
-
 ## The loot plans are in the game now
 
 **Since server build 0.13.0, loot bags roll straight from the 0.13.1 loot plan** (since 0.15.1, its 0.14.0 update), so these plans are no longer drafts: sigils, rarity materials and Apotheosis's workstations are in the bags (gems were too, until 0.19.7), blocks have their own part of the bag, and a roll gives the same amount in every bag kind (except supplies and ammo since 0.17.8: fewer, bigger rolls in Wave, Elite and Boss Bags). What bags give today is on [Loot bags](loot-bags.md#whats-inside), and the [changelog](changelog.md) lists every change.
