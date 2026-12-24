@@ -226,7 +226,7 @@ Before spawning stops nothing glows, however few are left: a new cycle can still
 
 1. **The pot pays out.** Each player who was within 100 blocks of the crystal for at least half the night is a participant. **Each participant gets 2 Wave Bags for an L-01, 4 for an L-02 and 5 for an L-03** (since 0.18.0; from 0.15.0 it was the night's number, 1 to 10), so 7-02 gives four Tier 2 bags each. A level won straight through is 11 Wave Bags each, and the five levels before a campaign wave 55, as before. **Goon Bags**, one per so many kill points (12 before wave 1; the table is below; a kill is 1 point, an elite 3; the remainder carries to the next night), are split by kill points (since 0.9.3): each participant gets bags × (their points + 2) ÷ everyone's (points + 2), rounded down, and any leftover bags go to whoever was closest to the next one (exact ties at random). Example: 5 Goon Bags at 35 vs 28 kills is always 3 and 2. Only last hits count as your points; turret and trap kills help the team pot but nobody's own points.
 2. **Team Emeralds:** two thirds of 10 + 4 × tier, rounded (since 0.18.0, with 15 nights before each wave instead of 10; it was 10 + 4 × level), doubled on a [moon](#moons) (since 0.19.1 the gold moon also pays during the night). That's about as many before each wave as before.
-3. Traders restock.
+3. Traders and Crystal Keepers restock.
 
 **Kill points per Goon Bag** (since 0.18.0; it was 12 everywhere) and Team Emeralds, by the wave you're heading for:
 
@@ -237,7 +237,7 @@ Before spawning stops nothing glows, however few are left: a new cycle can still
 
 A wave now has 15 Chud Nights before it, so a team kills more; the kill points per bag are set so that in our simulations a team of four got about as many Goon Bags before each wave as before (0.97 to 1.09 times).
 
-Bags from the pot are the current **tier**, the wave you're heading for (Tier 1 on levels 1–5, Tier 2 on 6–10, …). Kill credit goes to whoever lands the **finishing blow**. Turret, trap and lava kills still add to the pot (more Goon Bags), but not to anyone's share.
+If you're on the death screen at dawn, your bags wait until you respawn (since 0.20.6; see [Loot bags](loot-bags.md)). Bags from the pot are the current **tier**, the wave you're heading for (Tier 1 on levels 1–5, Tier 2 on 6–10, …). Kill credit goes to whoever lands the **finishing blow**. Turret, trap and lava kills still add to the pot (more Goon Bags), but not to anyone's share.
 
 **If the crystal breaks,** the night fails at once and it becomes the next morning: the chuds retreat, the pot is lost (Goon and Elite Bags that dropped during the fight are yours to keep), the crystal loses 20% of its max HP (since 0.20.0 15% or 10% with the team upgrade [Anchored core](crystal.md#team-upgrades)) and reforms at 30% of the new max (see [Crystal](crystal.md)), and difficulty drops a step (never below L-01). **A failed moon doesn't cost max HP** (blood moon since 0.12.5, flood moon since 0.16.0, the swarm, thunder and gold moons since 0.19.1): the crystal reforms at 30% of the same max; everything else is the same.
 

@@ -28,7 +28,7 @@ The rest:
 
 **Win:** once everything has been sent and everything is dead. Every player online gets **one Boss Bag**; participants also get a Wave Bag each and more by kills (players × ⌈wave ÷ 3⌉ extra Wave Bags, one Goon Bag per 10 kill points), and the team gets **40 + 40 × wave** Team Emeralds. Bags are the wave's tier (wave 1 = Tier 1). **The level after the wave starts**, at L-01: level 5 × n + 1 after wave n (level 6 after wave 1), with bag tier +1 and the spawn ring 4 blocks further out (64–72 blocks on levels 46–50). **That's true even if you started the wave early** (since 0.18.0): win Wave 1 at level 3 and you skip to level 6, with wave 2 next. Beating wave 10 wins the game, also when started early; the game stays at level 50 and Chud Nights carry on at Tier 10. The rewards didn't change in 0.17.0 or 0.18.0.
 
-**Loss:** it becomes the next morning and the pot is lost. The crystal keeps its max HP and reforms at **30% of max**. Chud difficulty goes back to the start of your level (for example 25-03 → 25-01, or 12-02 → 12-01 after a wave started early), so the wave is forced again only once you win its level's L-03.
+**Loss:** it becomes the next morning and the pot is lost. The crystal keeps its max HP and reforms at **30% of max**. Chud difficulty goes back to the start of your level (for example 25-03 → 25-01, or 12-02 → 12-01 after a wave started early), so the wave is forced again only once you win its level's L-03. Traders and Crystal Keepers refill their stock that morning, as after a won wave (since 0.20.6; before, they stayed sold out).
 
 ## The ten waves
 
@@ -85,4 +85,5 @@ Until 0.17.0 each wave was a fixed list of groups that grew with the wave's diff
 - **Voters** are the players online and not spectating when the vote starts.
 - **Skip day** passes with at least half the voters accepting **and** at least 2 accepts. Alone on the server, your own vote is enough.
 - **Campaign wave** needs **every** voter to accept. Since 0.16.0 it can't be started during a [moon](chud-nights.md#moons): the button and the vote say "Not during a swarm moon: survive it first." (or the moon it is).
+- **While the game is paused** (since 0.20.6) you can't start either vote ("The game is paused."), and a vote that was already open waits and is settled once the game resumes.
 - The vote ends as soon as the result is certain, or fails after **30 seconds**. One vote at a time. The campaign wave forced after you win its level's L-03, and an operator's `/wave <n>`, need no vote.

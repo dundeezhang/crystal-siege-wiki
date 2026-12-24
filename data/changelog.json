@@ -2,6 +2,77 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.20.6",
+      "title": "Server build 0.20.6",
+      "date": "2026-12-24",
+      "summary": [
+        "**Live since December 24, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download, no world reset.",
+        "**Bug fixes for loot bags, Traders, Crystal Keepers, Gate Pearls, Blueprints and the pause.** Bags no longer get lost when you die or disconnect at the wrong moment, a double-click in a shop buys two instead of three, and Traders and Keepers refill after a lost campaign wave too."
+      ],
+      "sections": [
+        {
+          "title": "Loot bags",
+          "notes": [
+            "On [Loot bags](loot-bags.md)."
+          ],
+          "items": [
+            "**No more doubled items.** If only part of a stack fitted in your inventory, you got that part twice: 64 arrows with room for 10 gave you 10 and dropped all 64. Now what fits goes in and only the rest drops at your feet (10 and 54).",
+            "**Disconnecting while a bag opens no longer loses it.** The bag finishes opening at once and the loot is in your inventory when you come back. The same goes for a server stop.",
+            "**Dying while a bag opens** doesn't lose it either: it goes on opening after you respawn.",
+            "**Bags paid out while you're on the death screen are safe.** At dawn or after a campaign wave they used to vanish when you respawned. Now they wait for you; if you leave the server instead of respawning, they drop where you died.",
+            "**You can't put items into loot bags any more.** Right-clicking a bag with an item could store it in there, and it was gone once you opened the bag. New bags take nothing, and the empty storage grid and \"0/64\" are gone from their tooltip. **A bag from before the update that has items in it gives them back when you open it.**"
+          ]
+        },
+        {
+          "title": "Traders and Crystal Keepers",
+          "notes": [
+            "On [Team Emeralds and Traders](loot-bags.md#team-emeralds-and-traders) and [Crystal Keeper](crystal.md#crystal-keeper)."
+          ],
+          "items": [
+            "**A double-click buys two, not three.**",
+            "**Only a click or a shift-click buys.** Number keys, Q and the middle mouse button over an offer used to buy it too; now they do nothing.",
+            "**They refill after a lost campaign wave too.** It turned morning, but they stayed sold out all day although the shop says \"refills at dawn\". Now they're full again after every campaign wave, won, lost or stopped by an operator.",
+            "**Trader and Keeper Eggs are no longer wasted.** Used on open water or on an ordinary villager, an egg hatched an ordinary villager and was gone. Now nothing hatches, you keep the egg and read \"Use the egg on a block.\""
+          ]
+        },
+        {
+          "title": "Blueprints",
+          "notes": [
+            "On [Building items](loot-bags.md#building-items)."
+          ],
+          "items": [
+            "**Builds stand on the ground.** A Blueprint used on short grass or a snow layer built one block up in the air. Now it takes the plant's or snow's place, and the outline shows the same spot.",
+            "**No more floating buttons on a Pillbox.** If something (a chest, say) blocks the wall block beside the door, the button that hangs on it is left out."
+          ]
+        },
+        {
+          "title": "Gate Pearls, new games and the pause",
+          "items": [
+            "**A gate from the old game closes when a new game starts** with `/start game again`. Its mobs go and chat says \"The gate closed (the crystal was replaced)\". Before, it kept sending mobs at the new crystal.",
+            "**The day can't be skipped while the game is paused,** by a vote or by an operator's `/skipday force`: you read \"The game is paused.\" Before, the clock jumped to dusk in the middle of the pause.",
+            "**A vote that's open when the pause starts waits** and is settled once the game resumes, for Skip day and for campaign waves."
+          ]
+        },
+        {
+          "title": "Good to know",
+          "notes": [
+            "On [Known limits](known-limits.md)."
+          ],
+          "items": [
+            "**A shift double-click in a shop can still buy one more than two.** The server can't tell that extra click from a normal one.",
+            "**The crystal menu still says \"Available now\"** for Skip day and the campaign wave during a pause. Clicking tells you the game is paused."
+          ]
+        },
+        {
+          "title": "Not changed",
+          "items": [
+            "Prices, stock sizes, Team Emerald payouts and what bags give, with the same chances. The one difference for your emeralds: after a lost campaign wave there's stock to buy again.",
+            "Team upgrades, turrets, mobs, nights, moons, waves and gear play as in 0.20.5."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.20.5",
       "title": "Server build 0.20.5",
       "date": "2026-12-24",
