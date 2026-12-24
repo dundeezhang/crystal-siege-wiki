@@ -368,6 +368,7 @@ On a [flood moon](chud-nights.md#flood-moon) (since 0.16.0; since 0.19.1 on leve
 
 - **The trident is the best ranged weapon under water**, and the wind charge isn't slowed at all. Tridents come in bag gear from Tier 5 (see [Gear in bags](loot-bags.md#gear-in-bags)).
 - **Turrets still fire:** a potato cannon and a crossbow turret each did 40 damage in 20 seconds (2 per second) to a target 8 blocks away in the sea (measured before 0.17.6 made the crossbow turret hit harder; not measured again under water). But their shots fly about 2.4 times shorter, so their real reach is much less than the 15 blocks they have in air (17 or 19 with [Long sight](crystal.md#turret-upgrades), not tested under water). Since 0.16.7 flood moon mobs come up from the sea floor in the red spawn ring, like a normal night's, so turrets shoot them once they've crossed the ring's inner edge.
+- **Torches and redstone dust stay in place** for the whole flood (since 0.21.7; before, the water often washed them away during the night), so put up lights and wire your turrets before the sea rises. A torch you put up under water washes away.
 
 **Explosions break no blocks** under water: TNT broke 0 of 3 stone blocks in water against 2–3 in air, and a siege creeper 0 of 3 cobblestone against 3. They still hurt about as much (TNT: 34 damage in water, 30 in air). So bombers can't blow holes in your walls on a flood moon, and neither can your own TNT or cannons.
 

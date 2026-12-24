@@ -2,6 +2,72 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.21.7",
+      "title": "Server build 0.21.7",
+      "date": "2026-12-24",
+      "summary": [
+        "**Live since December 24, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download, no world reset.",
+        "**Two bug fixes, for campaign waves and floods.** A wave can't be won any more while some of its mobs are still on their way from far off. And your torches, redstone and flowers now stay in place for the whole flood."
+      ],
+      "sections": [
+        {
+          "title": "Mobs from far off",
+          "notes": [
+            "On [Campaign waves](waves.md#how-a-wave-works) and [The last mobs](chud-nights.md#the-last-mobs)."
+          ],
+          "items": [
+            "**A wave waits for mobs that are still on their way.** A mob sent to a part of the spawn ring that no player was near was taken for dead at once, although it could still walk in later. So a wave could be won too early. Now it counts from the moment it's sent. Chud Nights had the same bug, and it's fixed there too.",
+            "**Those mobs now really come.** When their part of the map was slow to load, some never showed up.",
+            "**The same goes for a wave's boss.** One that came in far from everyone could lose its music, and Umvuthi its place and its sun beam.",
+            "**Nobody turns up late.** A mob still on its way at dawn or when a wave is stopped is now removed with the others. Before, it could appear afterwards."
+          ]
+        },
+        {
+          "title": "Floods",
+          "notes": [
+            "For the [flood moon](chud-nights.md#flood-moon) and campaign wave 8."
+          ],
+          "items": [
+            "**Torches, redstone dust and flowers stay for the whole flood.** They were fine when the sea rose, but the grass beside them turns to dirt under water, usually within a minute or so, and that made the water wash them away. Placing or breaking a block next to one did the same."
+          ]
+        },
+        {
+          "title": "Good to know",
+          "notes": [
+            "On [Known limits](known-limits.md)."
+          ],
+          "items": [
+            "**A torch you put up under water during a flood still washes away,** as anywhere in Minecraft.",
+            "**Water still flows into a hole you dig** during a flood.",
+            "**If a flood was already up when this update came,** torches in it can still wash away until that flood is over.",
+            "**A wave can't get stuck on a mob that never arrives.** If its part of the map still hasn't loaded after a minute, the mob no longer counts. That never happened in our tests.",
+            "**When a gate closes, a mob of it that's still on its way can turn up afterwards.** That isn't fixed yet."
+          ]
+        },
+        {
+          "title": "What it means for you",
+          "items": [
+            "**Trust \"Enemies left\".** It now includes the mobs you can't see yet because they're still on their way, so stay ready until the wave is really won.",
+            "**Light and wire your base before the flood.** The water leaves the torches and redstone dust alone that are in place when the sea rises."
+          ]
+        },
+        {
+          "title": "For operators",
+          "items": [
+            "**`/cs clear` also removes mobs that are still on their way,** and one that arrives during `/cs pause` freezes like the others.",
+            "**A flood moon's water always rises after `/cs unflood`.** If the arena was still flooded with `/cs flood` at nightfall, the night's own water could stay away after a new game."
+          ]
+        },
+        {
+          "title": "Not changed",
+          "items": [
+            "Prices, payouts, and every mob's health, damage and numbers.",
+            "Loot bags, Traders, Emerald Farms, turrets, team upgrades, moons and gear play as in 0.21.6."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.21.6",
       "title": "Server build 0.21.6",
       "date": "2026-12-24",
