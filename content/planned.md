@@ -7,17 +7,13 @@
 
 ## Team upgrades still to come
 
-The [Team upgrades](crystal.md#team-upgrades) page in the crystal's menu (since 0.20.0) sells the Crystal row and, since 0.20.2, the [Turrets row](crystal.md#turret-upgrades). The other two rows, Walls and Players, are there but locked ("Coming soon"): nothing in them can be bought, and they do nothing yet. This is what the page says they will do; it may change before they open.
+The [Team upgrades](crystal.md#team-upgrades) page in the crystal's menu (since 0.20.0) sells the Crystal row, since 0.20.2 the [Turrets row](crystal.md#turret-upgrades) and since 0.20.4 the [Players row](crystal.md#player-upgrades). The last row, Walls, is there but locked ("Coming soon"): nothing in it can be bought, and it does nothing yet. This is what the page says it will do; it may change before it opens.
 
-| Row | Upgrade | What each level will do | Levels | Prices in Team Emeralds (all levels) |
-|---|---|---|---|---|
-| **Walls** | Masonry | +8% health for every block you built, up to +40% | 5 | 30, 55, 90, 135, 190 (500) |
-| | Quick set | A damaged block is whole again after 12, then 10 seconds (15 now) | 2 | 50, 100 (150) |
-| | Steady hands | The Repair Trowel gives back 3%, then 3.5% a use (2.5% now) | 2 | 40, 80 (120) |
-| **Players** | Sharpened | +4% damage to siege mobs, up to +20% | 5 | 30, 55, 90, 135, 190 (500) |
-| | Vitality | +1 heart of max health, up to +5 | 5 | 25, 45, 75, 110, 150 (405) |
-| | Second wind | You slowly regain health when you haven't been hurt for 5 seconds | 3 | 60, 120, 180 (360) |
-| | Fleet | +5% movement speed, up to +10% | 2 | 50, 100 (150) |
+| Wall upgrade | What each level will do | Levels | Prices in Team Emeralds (all levels) |
+|---|---|---|---|
+| **Masonry** | +8% health for every block you built, up to +40% | 5 | 30, 55, 90, 135, 190 (500) |
+| **Quick set** | A damaged block is whole again after 12, then 10 seconds (15 now) | 2 | 50, 100 (150) |
+| **Steady hands** | The Repair Trowel gives back 3%, then 3.5% a use (2.5% now) | 2 | 40, 80 (120) |
 
 ## The loot plans are in the game now
 

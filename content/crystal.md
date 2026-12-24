@@ -28,7 +28,7 @@ Since 0.20.0 the crystal's menu has a **Team upgrades** page: right-click the cr
 - **When you can buy:** by day and during a Chud Night, but **not while a campaign wave is starting or running** (the vote and the countdown count), so shop before you start the vote.
 - **The page** has one row per branch, with your Team Emerald balance at the top right. Point at an upgrade to see its level ("Plating 2/5"), what it does now, what the next level does and the price; click to buy. It glints when the team can afford it. Every purchase is announced in chat ("… spent 70 Team Emeralds on Plating 2/5: the crystal takes 8% less from every hit").
 - **From the Turret Bench too** (since 0.20.2): its "Team upgrades: Turrets" button opens this page with the Turrets row marked, and Back takes you back to the bench (see [Turret Bench](defenses.md#turret-bench)).
-- **The Crystal and Turrets rows are for sale so far** (Turrets since 0.20.2). The Walls and Players rows are grey and say "Coming soon"; you can already read what they will do and cost (see [Planned](planned.md#team-upgrades-still-to-come)).
+- **The Crystal, Turrets and Players rows are for sale** (Turrets since 0.20.2, Players since 0.20.4). The Walls row is still grey and says "Coming soon"; you can already read what it will do and cost (see [Planned](planned.md#team-upgrades-still-to-come)).
 
 ### Crystal upgrades
 
@@ -53,10 +53,28 @@ Since 0.20.2 the Turrets row is open. Both upgrades work on turrets that are alr
 | **Calibration** | Crossbow, Gun and Fire Turrets do **3% more damage** to siege mobs, up to **15% more** | 5 | 40, 70, 110, 160, 220 (600) |
 | **Long sight** | The Crossbow turret's range goes from 15 blocks to **17**, then **19** | 2 | 60, 120 (180) |
 
-- **Calibration** comes on top of a turret's [mark](defenses.md#upgrading-turrets): a Mk III turret (×1.82) with Calibration 5 does ×2.10. The Cannon doesn't get it (you aim it by hand), and neither do your own weapons. An old Potato cannon that's still standing does.
+- **Calibration** comes on top of a turret's [mark](defenses.md#upgrading-turrets): a Mk III turret (×1.82) with Calibration 5 does ×2.10. The Cannon doesn't get it (you aim it by hand), and neither do your own weapons (those have [Sharpened](#player-upgrades)). An old Potato cannon that's still standing does.
 - **Long sight** is only for Crossbow turrets: the Gun turret keeps its 16 blocks and the Fire Turret its 8. A turret you set to a shorter range on its base's own screen keeps your setting; you can now set it further.
 - **What to buy first?** In our simulations of campaign waves, Calibration saved the crystal more damage than Plating or the self-defense blast for the same emeralds, most of all late, when turrets do most of the damage. A team of 4 that would lose wave 10 about 7 times in 10 lost none of 20 runs with Calibration 5, and at wave 5 it went from 6 lost runs in 20 to 1. A team with few turrets gets less out of it.
 - **Long sight made no real difference in those simulations**, because something is nearly always close to the turrets. It's for cover: a turret reaches mobs at the next wall, or ranged mobs that keep their distance.
+
+### Player upgrades
+
+Since 0.20.4 the Players row is open. Everyone online gets a new level the moment it's bought, and everyone else when they join.
+
+| Player upgrade | What each level does | Levels | Price of each level (all of them) |
+|---|---|---|---|
+| **Sharpened** | You do **4% more damage** to siege mobs, up to **20% more** | 5 | 30, 55, 90, 135, 190 (500) |
+| **Vitality** | **One more heart** for every player, up to **5 more** (15 hearts instead of 10) | 5 | 25, 45, 75, 110, 150 (405) |
+| **Second wind** | Once nothing has hurt you for 5 seconds you slowly heal: a heart about every 20, 10, then **7 seconds** | 3 | 60, 120, 180 (360) |
+| **Fleet** | Every player moves **5% faster**, up to **10% faster** | 2 | 50, 100 (150) |
+
+- **Sharpened counts for** melee (sweeps too), bows, crossbows, tridents, the revolver and the railgun. **It doesn't count for** turrets ([Calibration](#turret-upgrades) is theirs), the Cannon, potions, Thorns or the Chemical Thrower's fire. It only works on siege mobs, never on other players or animals.
+- **Vitality:** a new heart comes filled. You keep the hearts when you die, and you respawn with all of them full. A new game takes them away again, which never kills anyone.
+- **Second wind** comes on top of healing from food. Any damage starts the 5 seconds again: mobs, falls, fire, hunger, and hits that only took absorption hearts. A hit your shield stops completely doesn't. At level 3 it gives about 9 hearts a minute, so it's for between fights, not during one.
+- **Fleet** widens your view a little, like a Speed potion does.
+- **What to buy first?** In our simulations of campaign waves, Sharpened is strong early and weak late. A team of 4 that would lose wave 5 about 6 times in 20 lost 1 run in 20 with all five levels, about as good as Calibration. At wave 10 it only went from 14 lost runs in 20 to 11, because turrets do most of the damage by then, and there Calibration is much better. If you play alone it hardly shows.
+- **Vitality, Second wind and Fleet weren't simulated.** Each works for every player at the same price, so a bigger team gets more out of them.
 
 ### Crystal self-defense
 

@@ -36,7 +36,16 @@ Six rarities. **Legendary** sits between Epic and Mythic: its affix values are h
 
 **What you already have keeps working.** Gear with sockets keeps them and the gems in them. You can still socket a loose gem you own at a smithing table, take gems out with a Sigil of Withdrawal you own, add a socket with a Sigil of Socketing you own, use a Gem Case or Gem Cutting Table you have, and salvage a gem into gem dust. Recipes that use gem dust still work if you have some left.
 
-**Expect to hit softer on new gear.** Damage gems added a lot on top of a weapon. By our estimate, a sword that had the best damage gems in every socket does about a fifth less damage without them at Tiers 3–4, a third less at Tiers 5–8 and over two-fifths less at Tiers 9–10 (14% at Tier 2); a sword with whatever gems you happened to get loses 4–18%. That isn't made up for yet, so a team that relied on socketed weapons will find the later waves harder than before. Turrets and traps aren't affected. Armour loses its gems too (extra health, toughness, knockback resistance); we haven't measured what that costs.
+**Expect to hit softer on new gear.** Damage gems added a lot on top of a weapon. By our estimate, a sword that had the best damage gems in every socket does about a fifth less damage without them at Tiers 3–4, a third less at Tiers 5–8 and over two-fifths less at Tiers 9–10 (14% at Tier 2); a sword with whatever gems you happened to get loses 4–18%. Since 0.20.4 the team upgrade [Sharpened](#team-upgrade-sharpened) gives part of it back (up to 20% more damage), but not all of it, so a team that relied on socketed weapons will still find the later waves harder than before. Turrets and traps aren't affected. Armour loses its gems too (extra health, toughness, knockback resistance); we haven't measured what that costs.
+
+## Team upgrade: Sharpened
+
+Since 0.20.4 your team can buy **Sharpened** with Team Emeralds: everyone does **4% more damage to siege mobs** per level, up to **20% more** at level 5. A sword hit of 6 becomes 7.2.
+
+- **It counts for** melee (sweeps too), bows, crossbows, tridents, the revolver and the railgun.
+- **It doesn't count for** the Chemical Thrower's fire, potions, Thorns, the Cannon or turrets. Turrets have their own upgrade, [Calibration](crystal.md#turret-upgrades); the Cannon gets neither.
+
+Prices and what to buy first are on [Player upgrades](crystal.md#player-upgrades).
 
 ## Everything else
 

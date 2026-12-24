@@ -2,6 +2,57 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.20.4",
+      "title": "Server build 0.20.4",
+      "date": "2026-12-24",
+      "summary": [
+        "**Live since December 24, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download, no world reset.",
+        "**The Players row of the Team upgrades page is open.** For Team Emeralds, everyone on the team can hit up to 20% harder, have up to 5 more hearts, heal slowly between fights and move up to 10% faster. Only the Walls row is still to come."
+      ],
+      "sections": [
+        {
+          "title": "Player upgrades you can buy now",
+          "notes": [
+            "On [Player upgrades](crystal.md#player-upgrades). They work like the crystal's and the turrets': bought once for the whole team, kept all game, gone with a new game, and not for sale while a campaign wave is starting or running."
+          ],
+          "items": [
+            "**Sharpened** (5 levels: 30, 55, 90, 135, 190 Team Emeralds): you do 4% more damage to siege mobs per level, up to **20% more**.",
+            "**Vitality** (5 levels: 25, 45, 75, 110, 150): one more heart per level for every player, up to **5 more**.",
+            "**Second wind** (3 levels: 60, 120, 180): when nothing has hurt you for 5 seconds you slowly heal, a heart about every 20 seconds at level 1, 10 at level 2 and **7 at level 3**.",
+            "**Fleet** (2 levels: 50, 100): every player moves 5% faster, then **10% faster**."
+          ]
+        },
+        {
+          "title": "Good to know",
+          "items": [
+            "**Sharpened counts for** melee, bows, crossbows, tridents, the revolver and the railgun. **It doesn't count for** turrets, the Cannon, potions, Thorns or the Chemical Thrower's fire, and it never makes you hit other players or animals harder.",
+            "**The Cannon gets neither Sharpened nor Calibration.** Both upgrades say so in their tooltips.",
+            "**New hearts come filled.** You keep them when you die and respawn with all of them full. A new game takes them away.",
+            "**Second wind comes on top of healing from food.** Any damage starts the 5 seconds again, falls, fire and hunger too; a hit your shield stops completely doesn't.",
+            "**Fleet widens your view a little,** like a Speed potion does.",
+            "The Team upgrades button in the crystal's menu mentions the players now."
+          ]
+        },
+        {
+          "title": "What it means for you",
+          "items": [
+            "**Sharpened is best early.** In our simulations, a team of 4 that would lose wave 5 about 6 times in 20 lost 1 run in 20 with all five levels, about as good as Calibration. At wave 10 it only went from 14 lost runs in 20 to 11, because turrets do most of the damage by then. If you play alone it hardly shows. These are simulations, not real games.",
+            "**Vitality, Second wind and Fleet work for every player at the same price,** so a bigger team gets more out of them. We haven't simulated them: tell us how they feel.",
+            "**All four together cost 1,415 Team Emeralds,** and since 0.20.3 there are no Merchants to earn more from. A team that wins every night earns about 1,200 before wave 4 and 5,550 before wave 10, so choose."
+          ]
+        },
+        {
+          "title": "Not changed",
+          "items": [
+            "Without the upgrades you have the same damage, health, healing and speed as before.",
+            "The Crystal and Turrets rows: same upgrades, same prices.",
+            "**Walls is still locked** (\"Coming soon\"); see [Planned](planned.md#team-upgrades-still-to-come).",
+            "Loot bags, traders, turrets, mobs, nights, moons, waves and gear play as in 0.20.3."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.20.3",
       "title": "Server build 0.20.3",
       "date": "2026-12-23",

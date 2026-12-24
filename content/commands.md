@@ -50,7 +50,7 @@
 | `/cs odds` | Elite and jockey chances at mob levels 1, 5 and 10, normal and blood moon |
 | `/cs flicker <seconds>` | Samples the Jammer flicker for that long; the result goes to the server log |
 | `/cs defense`, `/cs defense blast`, `/cs defense set <damage> <radius> <rate>`, `/cs defense off` | The crystal's [self-defense](crystal.md#crystal-self-defense): show its status, fire one blast now, set its damage, radius and rate, or turn it off |
-| `/cs upgrade list`, `/cs upgrade set <id> <level>`, `/cs upgrade reset` | **Since 0.20.0.** The [team upgrades](crystal.md#team-upgrades): list them, set one's level (the ones that are still "Coming soon" too, which do nothing yet), or reset them |
+| `/cs upgrade list`, `/cs upgrade set <id> <level>`, `/cs upgrade reset` | **Since 0.20.0.** The [team upgrades](crystal.md#team-upgrades): list them, set one's level (the Walls ones too, which are still "Coming soon" and do nothing yet), or reset them |
 | `/cs explosions` | Turns on or off logging of what each blast hits |
 | `/cs selftest all`, `list`, `abort`, `<names>` | Runs the automated game checks (one at a time, in a test area) and logs PASS/FAIL for each |
 | `/emeralds set <n>` | Set the Team Emerald balance |
