@@ -2,6 +2,66 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.21.0",
+      "title": "Server build 0.21.0",
+      "date": "2026-12-24",
+      "summary": [
+        "**Live since December 24, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download, no world reset.",
+        "**New: the Emerald Farm.** Buy one from any trader for 8 Team Emeralds and place it near the crystal, and it earns your team 2 Team Emeralds every Chud Night. Some mobs will go for it, and every hit on it hurts the crystal too, so defend it."
+      ],
+      "sections": [
+        {
+          "title": "Emerald Farm",
+          "notes": [
+            "Everything about it is on [Emerald Farm](defenses.md#emerald-farm)."
+          ],
+          "items": [
+            "**Every trader sells it for 8 Team Emeralds,** the ones you've already placed too. It never sells out. It's in the bottom row, left of the Repair Trowel.",
+            "**It earns 2 Team Emeralds every Chud Night** for the whole team: one after 3:45 of the night, one 45 seconds before dawn. After 4 nights it has paid for itself. A label over the farm counts down to the next one.",
+            "**Nothing by day or in campaign waves.** Skipped or paused time doesn't count, and moons don't double it.",
+            "**Your whole team can have 1 farm at first,** and one more at levels 11, 21, 31 and 41, so 5 at most.",
+            "**Place it 6 to 16 blocks from the crystal,** at most 3 blocks above or below it, with open sky over it. If a spot isn't allowed, chat says why and you keep the farm.",
+            "**Break it by day to move it:** you get it back. During a Chud Night or a campaign wave you can't take it down."
+          ]
+        },
+        {
+          "title": "Mobs go for your farms",
+          "notes": [
+            "On [Mobs going for Emerald Farms](mobs.md#mobs-going-for-emerald-farms)."
+          ],
+          "items": [
+            "**About 1 in 5 zombies, spiders and other melee goons on foot** goes for a farm instead of the crystal, at most 3 at each farm. Green sparks over their heads show which ones. They don't do it in campaign waves.",
+            "**Every hit on a farm also hurts the crystal,** half as much as the same hit on the crystal would.",
+            "**Chat warns you** when a farm is attacked and says on which side of the crystal it is.",
+            "**If mobs break a farm, it's gone,** and you get nothing back.",
+            "**A farm has 150 HP,** and up to 210 with the team upgrade Masonry. It heals 15 seconds after the last hit, like a wall, and your Repair Trowel mends it. A blast takes a third of its HP."
+          ]
+        },
+        {
+          "title": "What it means for you",
+          "items": [
+            "**All your farms, standing every night, earn you 11 to 22% more Team Emeralds,** about 900 more before wave 10 (five farms cost 40).",
+            "**Farms you defend cost you little, farms you ignore can cost you the night.** In our simulations a team that shot the mobs at its farms lost about as much crystal HP as without farms. A team that ignored them lost up to a third more, and could lose every farm from about level 15 on. The biggest change is for 4 players behind walls, who lose almost no crystal HP without farms: with ignored farms they lost some late nights. These are simulations, not real games: tell us how it feels.",
+            "**Put them where you can see and shoot at them,** inside your walls but not under a roof."
+          ]
+        },
+        {
+          "title": "Good to know",
+          "items": [
+            "**A new game removes every farm** you've placed.",
+            "**The block-info box at the top of the screen calls a farm \"Verdant Froglight\".** The label over it and the line above your hotbar say Emerald Farm. An ordinary froglight isn't a farm."
+          ]
+        },
+        {
+          "title": "Not changed",
+          "items": [
+            "Everything else a trader sells, with its prices and stock, and what nights and campaign waves pay.",
+            "Without a farm placed, mobs, nights, moons and waves play as in 0.20.6. Loot bags, team upgrades, turrets and gear are the same too."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.20.6",
       "title": "Server build 0.20.6",
       "date": "2026-12-24",

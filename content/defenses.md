@@ -50,7 +50,7 @@ Other blocks:
 
 - **Wall blocks:** dirt 15, oak 60, cobblestone 90, bricks 135, white concrete 210, deepslate 330. Obsidian (1,500) only Elites can hit down. Stairs, slabs and walls count as their material. **Stone bricks** go by their normal hardness, like the other blocks below: 45, half of cobblestone.
 - **Weak blocks have 15**, whatever they're made of: glass and panes, fences and fence gates, wooden doors and trapdoors, wool, carpets, leaves, ladders and scaffolding. **Iron doors, iron trapdoors and iron bars have 90.**
-- **Other blocks** (machines, turrets, mod blocks): 30 for each point of their normal hardness, at most 1,500 (before Masonry).
+- **Other blocks** (machines, turrets, mod blocks): 30 for each point of their normal hardness, at most 1,500 (before Masonry). An [Emerald Farm](#emerald-farm) (since 0.21.0) has 150.
 - **Never:** bedrock and other unbreakable blocks, anything in the 5×5×3 space around the crystal, and natural blocks (see [Natural and built blocks](#natural-and-built-blocks)).
 - **A hit** does half the mob's attack damage, once a second. Elites hit twice as hard, and a mob's weapon and Strength count; the difficulty doesn't. A plain zombie (3 damage) does 1.5 a hit, so 60 hits, a minute, for one cobblestone block.
 - **Healing:** a block no mob has hit for **15 seconds** is whole again (12, then 10 with the team upgrade [Quick set](crystal.md#wall-upgrades), since 0.20.5). A block that's broken, replaced or pushed starts fresh, every damaged block heals at dawn and at the end of a campaign wave, and a server restart heals every wall. Since 0.19.4 you can also mend a damaged block during the fight with a [Repair Trowel](#repair-trowel).
@@ -90,8 +90,8 @@ A wall lasts longer by the same share: at Masonry 5 a 1×2 cobblestone hole take
 **Since 0.19.4 everyone has a Repair Trowel** to mend wall blocks mobs have cracked, during the fight.
 
 - **What it is:** an iron shovel with a gold **Repair Trowel** name and three lines of help in its tooltip, with **250 uses**. A plain iron shovel doesn't repair.
-- **Getting one:** everyone gets one at `/start game`, or the first time they join a game that has already started (players already in the running game when 0.19.4 came got one at their next login). Every trader sells another for **4 Team Emeralds** (the slot before the [Turret Bench](#turret-bench); it never sells out; Crystal Keepers don't sell it), and **3% of Wave Bags** and **6% of Elite Bags** hold one, at every tier.
-- **Using it:** right-click, or hold right-click, on a **block you built that mobs have damaged** (one with cracks). Each use gives back **2.5% of the block's full health** (cobblestone: +2.25 of 90; deepslate: +8.25 of 330), never past whole, and once it's whole its cracks go. Since 0.20.5 the team upgrade [Steady hands](crystal.md#wall-upgrades) makes that **3%, then 3.5%**, for every trowel you already have too: the tooltip, the trader's offer and the chat line about your starting trowel show your team's number. **One use every half second** per player; holding right-click gives one about every 0.6 seconds. The trowel's hotbar icon shows the wait.
+- **Getting one:** everyone gets one at `/start game`, or the first time they join a game that has already started (players already in the running game when 0.19.4 came got one at their next login). Every trader sells another for **4 Team Emeralds** (the slot before the [Turret Bench](#turret-bench), right of the [Emerald Farm](#emerald-farm); it never sells out; Crystal Keepers don't sell it), and **3% of Wave Bags** and **6% of Elite Bags** hold one, at every tier.
+- **Using it:** right-click, or hold right-click, on a **block you built that mobs have damaged** (one with cracks). Each use gives back **2.5% of the block's full health** (cobblestone: +2.25 of 90; deepslate: +8.25 of 330), never past whole, and once it's whole its cracks go. It mends an [Emerald Farm](#emerald-farm) too. Since 0.20.5 the team upgrade [Steady hands](crystal.md#wall-upgrades) makes that **3%, then 3.5%**, for every trowel you already have too: the tooltip, the trader's offer and the chat line about your starting trowel show your team's number. **One use every half second** per player; holding right-click gives one about every 0.6 seconds. The trowel's hotbar icon shows the wait.
 - **You see it:** above your hotbar the block's new health shows in **green** ("Cobblestone 58/90 +2.3", and "(repaired)" when it's whole), with the block's place sound and a few green sparkles.
 - **Uses:** each repair costs one, and the last one breaks the trowel like any worn-out tool. **It does nothing and costs nothing** on a block that isn't damaged or on the world's own (natural) blocks. It digs like your bare hand (no use spent) and hits like a fist; hitting a mob with it costs 2 uses, like any tool. It doesn't make paths on grass.
 - **A repair isn't a hit:** the block still heals completely 15 seconds (less with [Quick set](crystal.md#wall-upgrades)) after the last **mob** hit. Mobs pick a wall's weakest spot as before, so a crowd may move to another block once you've repaired theirs.
@@ -134,7 +134,7 @@ Since 0.17.5 siege mobs only break what was **built**; the world's own blocks ar
 
 ### Explosions and defenses
 
-A creeper, demoman or ghast blast **wrecks every defense within its reach**, and any defense standing on or attached to a block the blast blows away. Wrecked defenses always drop. Since 0.17.7 so does a defense a crowd of melee mobs hits to pieces, with whatever was inside it (see [Block health](#block-health)). Grab them before the next blast or fire gets them.
+A creeper, demoman or ghast blast **wrecks every defense within its reach**, and any defense standing on or attached to a block the blast blows away. Wrecked defenses always drop (an [Emerald Farm](#emerald-farm) isn't one: a blast takes a third of its HP, and once broken it's gone). Since 0.17.7 so does a defense a crowd of melee mobs hits to pieces, with whatever was inside it (see [Block health](#block-health)). Grab them before the next blast or fire gets them.
 
 | Blast | Wrecks defenses within |
 |---|---|
@@ -147,6 +147,43 @@ A creeper, demoman or ghast blast **wrecks every defense within its reach**, and
 | Elite demoman | about 2.5 blocks |
 | Ghast fireball | under 1 block (a direct hit) |
 | Elite ghast fireball | about 2 blocks |
+
+## Emerald Farm
+
+**Since 0.21.0 your team can place Emerald Farms: they earn Team Emeralds every Chud Night, and some mobs go for them.** A farm is a glowing green block (it looks like a Verdant Froglight) with an emerald floating over it.
+
+- **Getting one:** every trader sells it for **8 Team Emeralds**, in the bottom row left of the [Repair Trowel](#repair-trowel). It never sells out. The offer shows how many your team has placed and at which level the next one opens. Crystal Keepers don't sell it, and an ordinary froglight doesn't work as one.
+- **What it earns:** **2 Team Emeralds a Chud Night** for the whole team, so it has paid for itself after 4 nights. The first comes once it has stood 3:45 of the night, the second after another 3:45, which is 45 seconds before dawn. They go straight into your team's balance, with one chat line for all your farms, and what's paid stays yours if you lose the night afterwards. The label over the farm counts down to the next one.
+- **It earns nothing by day or in a campaign wave,** and moons don't double it. Time that's skipped or paused doesn't count, and the count starts over each night. You can place a farm during the night, but to get both emeralds it has to stand within the night's first 45 seconds.
+
+**How many your whole team can have:**
+
+| Level | 1–10 | 11–20 | 21–30 | 31–40 | 41–50 |
+|---|---|---|---|---|---|
+| Emerald Farms | 1 | 2 | 3 | 4 | 5 |
+
+**Where it can stand:** **6 to 16 blocks from the crystal**, at most 3 blocks above or below the crystal's level, with **open sky above it** (water over it is fine, so a flood moon doesn't stop it). If the spot is wrong or your team has all its farms, chat says why and you keep the item. Build a roof over a farm later and it stops earning; its label says "Needs open sky".
+
+**Mobs attack it:**
+
+- **About 1 in 5 of the melee goons on foot** (zombies, husks, spiders and the like) goes for a farm instead of the crystal, **at most 3 at each farm**. Green sparks over a mob's head show that it's after one. The rest go for the crystal as before.
+- They hit it once a second, like a wall, and break through walls in their way as usual. When the farm breaks they go on to another farm or to the crystal. One that hasn't managed to hit a farm for 45 seconds gives up and goes for the crystal. If you or a trader come close they turn on you, like any mob.
+- **Every hit on a farm also hurts the crystal, half as much as the same hit on the crystal would.** That is as much HP as the farm itself loses: a farm that mobs hit from full to broken costs the crystal about 150 HP too (less with [Plating](crystal.md#crystal-upgrades)). So a farm is no decoy. The crystal counts as under attack while it happens, so it stops regenerating.
+- Chat warns you when mobs start on a farm, and says on which side of the crystal it is.
+- **Mobs don't go for farms in campaign waves.**
+
+**Its health:** **150 HP**, a little more than a brick block. Three zombies need about 34 seconds. It works like [block health](#block-health): cracks, "Emerald Farm 95/150" above your hotbar when you look at it, whole again 15 seconds after the last hit (sooner with [Quick set](crystal.md#wall-upgrades)), and the [Repair Trowel](#repair-trowel) mends it.
+
+| [Masonry](crystal.md#wall-upgrades) level | None | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|---|
+| Emerald Farm HP | 150 | 162 | 174 | 186 | 198 | 210 |
+
+- **A blast takes a third of its HP** instead of breaking it at once. Pistons can't move it.
+- **If mobs or blasts break it, it's gone:** no item and no emeralds back. Chat says what destroyed it.
+- **To move it, break it by day:** you get the item back. During a Chud Night or a campaign wave you can't take it down.
+- **A new game removes every farm** you've placed.
+
+**Is it worth it?** If you defend it, yes. A team that wins every night and always has all its farms standing earns 11 to 22% more, about 900 Team Emeralds more before wave 10 (five farms cost 40). In our simulations of Chud Nights (not real games), a team that shot the mobs at its farms like any others lost about as much crystal HP as without farms (from 2% less to 5% more), and hardly ever lost a farm. A team that left them alone lost 2% more (1 player) or 13% more (4 players) with no walls, and 1 player behind walls 35% more; from about level 15 it could lose all its farms in a night. For 4 players behind walls, who lose next to nothing without farms, undefended ones cost up to 1.4 times the crystal's HP in a night (level 45), which loses the night; defended ones cost at most a quarter of it. So place farms where you can see and shoot at them, inside your walls but not under a roof.
 
 ## Turret Bench
 
