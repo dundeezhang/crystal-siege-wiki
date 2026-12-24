@@ -2,6 +2,71 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.21.5",
+      "title": "Server build 0.21.5",
+      "date": "2026-12-24",
+      "summary": [
+        "**Live since December 24, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download, no world reset.",
+        "**A server restart no longer costs you half a night or a gate.** After a restart in the middle of a Chud Night the mobs are still there and your earlier kills still count for your bags. A gate that was running goes on where it stopped."
+      ],
+      "sections": [
+        {
+          "title": "Restarts in the middle of a Chud Night",
+          "notes": [
+            "On [Chud Nights](chud-nights.md#other-rules)."
+          ],
+          "items": [
+            "**The night's mobs are still there.** The ones near the crystal used to vanish. Now they stay, Elites included, and dawn clears them as usual.",
+            "**Kills from before the restart count for your bags,** both your own kill points and the team's. They used to be forgotten.",
+            "**So does your time near the crystal,** which you need for your share of the bags (at least half the night)."
+          ]
+        },
+        {
+          "title": "Restarts while a gate is running",
+          "notes": [
+            "On [Gate pearls](loot-bags.md#gate-pearls)."
+          ],
+          "items": [
+            "**The gate goes on where it stopped,** with the same mobs, the waves it had left, at the same tier and on the same block. It used to disappear with its mobs, without a word and without your pearl back.",
+            "**Chat tells you** when the first player is back: \"The gate goes on after the restart. 2 more waves are coming for the crystal.\" The next wave comes 10 seconds later."
+          ]
+        },
+        {
+          "title": "When nobody is online",
+          "items": [
+            "**After a restart, mobs and gates wait for you.** They do nothing until someone is online. Spectators don't count.",
+            "**Time when nobody is online no longer counts against you.** You get bags for being near the crystal for at least half the night. The seconds used to add up even on an empty server, so the whole team could end up below half and get nothing."
+          ]
+        },
+        {
+          "title": "Good to know",
+          "notes": [
+            "On [Known limits](known-limits.md)."
+          ],
+          "items": [
+            "**A campaign wave still doesn't survive a restart.** It becomes the next morning, with nothing paid and nothing lost, as since 0.21.3.",
+            "**If everyone leaves in the middle of a night without a restart,** the mobs near the crystal keep attacking, as before.",
+            "**After a crash everything goes back to the last save:** kills since then don't count, and a gate opened since then is gone but you have your pearl again. If you logged out between that save and the crash, the pearl can be lost.",
+            "**A restart still heals every damaged wall,** and a gold moon's count toward the next Team Emerald still starts again from 0."
+          ]
+        },
+        {
+          "title": "What it means for you",
+          "items": [
+            "**Come back quickly after a restart.** The night goes on as soon as the first player is online, and from then on time away from the crystal counts against you again.",
+            "**You can use a Gate Pearl even if a restart is coming.**"
+          ]
+        },
+        {
+          "title": "Not changed",
+          "items": [
+            "Prices, payouts, and every mob's health, damage and numbers.",
+            "Loot bags, Traders, Emerald Farms, turrets, team upgrades, moons, waves and gear play as in 0.21.4."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.21.4",
       "title": "Server build 0.21.4",
       "date": "2026-12-24",
