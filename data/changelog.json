@@ -2,6 +2,50 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.22.1",
+      "title": "Server build 0.22.1",
+      "date": "2026-12-24",
+      "summary": [
+        "**Live since December 24, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download, no world reset.",
+        "**Fair kill pay for teams of 3.** Three players used to lose half a Team Emerald on most kills. Now they get it, which makes about 15 to 30% more Team Emeralds in all. For every other team size nothing changes."
+      ],
+      "sections": [
+        {
+          "title": "Kill pay for a team of 3",
+          "notes": [
+            "The full table is on [What kills pay](loot-bags.md#what-kills-pay)."
+          ],
+          "items": [
+            "**The weakest mobs pay 1, then 2, then 1, then 2.** With three players a zombie, a skeleton or a spider is worth 1.5 Team Emeralds, and until now that was always rounded down to 1. Now the half is saved for your team's next kill.",
+            "**The toughest mobs pay a bit more too:** a wither skeleton 4 or 5 (was always 4), a Wall Wrecker 7 or 8 (was always 7).",
+            "**On the [gold moon](chud-nights.md#gold-moon) most kills pay more:** a zombie 6 (was 4), a wither skeleton 18 (was 16) and a Wall Wrecker 30 (was 28)."
+          ]
+        },
+        {
+          "title": "What it means for you",
+          "items": [
+            "**A team of 3 can buy more, most of all early:** in our simulations it earns about 30% more before wave 1 and about 15% more before wave 10. In 0.22.0 three players had the least to spend of all team sizes; now they earn 5 to 11% more than a team of four. These are simulations, not real games: tell us how it feels.",
+            "**It goes by the [team size](chud-nights.md#team-size) your game is set to,** not by who is online at the moment."
+          ]
+        },
+        {
+          "title": "Good to know",
+          "items": [
+            "**The whole team shares one saved half,** whoever makes the next kill and whatever mob it is. It's gone when a night or wave begins or ends, or when the server restarts, which costs you half a Team Emerald at most."
+          ]
+        },
+        {
+          "title": "Not changed",
+          "items": [
+            "What kills pay for 1, 2, 4 or more players.",
+            "For a team of 3: creepers and other mobs that pay 3, Elites, bosses, and gates, which always pay as for a team of four.",
+            "Prices, the pay for won nights and waves, and every mob's health, damage and numbers.",
+            "Loot bags, traders, Emerald Farms, turrets, team upgrades, moons and gear play as in 0.22.0."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.22.0",
       "title": "Server build 0.22.0",
       "date": "2026-12-24",

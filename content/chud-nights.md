@@ -298,7 +298,7 @@ In our simulations the thunder moon was within a few points of a normal 20-02 (c
 
 **Level 40, night 2 (40-02).** **Every siege mob that can wear armour comes in a full gold set** (in place of its usual gear), and **every siege mob has +50% health**.
 
-- **Every kill pays 4 times its usual [Team Emeralds](loot-bags.md#what-kills-pay)** (since 0.22.0): 4 to 20 each for a team of four, and 4 times that for an Elite. The line above your hotbar is gold and says "(gold moon)". Before 0.22.0 the gold moon was the only night when kills paid, 1 Team Emerald for every 4th kill.
+- **Every kill pays 4 times its usual [Team Emeralds](loot-bags.md#what-kills-pay)** (since 0.22.0): 4 to 20 each for a team of four, 6 to 30 for a team of three (4 to 28 before 0.22.1), and 4 times that for an Elite. The line above your hotbar is gold and says "(gold moon)". Before 0.22.0 the gold moon was the only night when kills paid, 1 Team Emerald for every 4th kill.
 - **The night's pot is doubled:** twice the Wave Bags and twice the Goon Bags at dawn (and so twice the Turret Parts those bags carry).
 - Plus the usual double Team Emeralds at dawn (672 instead of 336). In our simulations a team of 4 made about **3,400 Team Emeralds** on the gold moon (about 2,700 of them from kills) and 1 player about 4,600, against about 1,200 and 1,600 on a normal 40-02.
 

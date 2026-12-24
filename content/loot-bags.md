@@ -236,7 +236,7 @@ So most of your Rare and better gear comes from Elite and Boss Bags: every won c
 
 Spend them at Traders, Crystal Keepers and the [Turret Bench](defenses.md#turret-bench), and since 0.20.0 on [team upgrades](crystal.md#team-upgrades) in the crystal's menu. No mob takes any away (since 0.20.3, when the Merchants went).
 
-**Since 0.22.0 everything costs 40 times as much**, because every kill pays. In our simulations a team that wins everything can buy about as much as before: 0.8 to 1.2 times as much, depending on the wave and the team size. Your balance was multiplied by 40 once when the update came, so it buys what it did before (chat says so when you log in), and upgrades you had bought stayed. Changelog entries before 0.22.0 give the old prices and pay.
+**Since 0.22.0 everything costs 40 times as much**, because every kill pays. In our simulations a team that wins everything can buy about as much as before or a little more: 1 to 1.2 times as much, depending on the wave and the team size (a team of 3 only since 0.22.1; in 0.22.0 it was as low as 0.8 early on). Your balance was multiplied by 40 once when the update came, so it buys what it did before (chat says so when you log in), and upgrades you had bought stayed. Changelog entries before 0.22.0 give the old prices and pay.
 
 ### What kills pay
 
@@ -244,14 +244,15 @@ Team Emeralds for one kill, by the team size your night or wave was planned for 
 
 | Mob | 1 player | 2 | 3 | 4 or more |
 |---|---|---|---|---|
-| Zombies, husks, skeletons, spiders, cave spiders, koboletons, phantoms, Diggers, Lumberjacks, drowned, lionfish, deeplings | 4 | 2 | 1 | 1 |
+| Zombies, husks, skeletons, spiders, cave spiders, koboletons, phantoms, Diggers, Lumberjacks, drowned, lionfish, deeplings | 4 | 2 | 1 or 2 | 1 |
 | Strays, siamese, creepers, phantom creepers, demomen, ghasts, tunnelers, inquisitors, plunderers, engineers, vindicators, witches, Door Knights, defusers, medics, riggers, ropers, wolves, dread hounds, endermen, alchemists, vexes, snipers, blazes, guardians, deepling anglers | 8 | 4 | 3 | 2 |
-| Wither skeletons, provokers, bulwarks, illusioners, Scarlet Persecutors, railgunners, Jammers, firecallers, shulkers, deepling priests, deepling brutes, deepling warlocks | 12 | 6 | 4 | 3 |
-| Wall Wreckers, elder guardians, coral golems, coralssus | 20 | 10 | 7 | 5 |
+| Wither skeletons, provokers, bulwarks, illusioners, Scarlet Persecutors, railgunners, Jammers, firecallers, shulkers, deepling priests, deepling brutes, deepling warlocks | 12 | 6 | 4 or 5 | 3 |
+| Wall Wreckers, elder guardians, coral golems, coralssus | 20 | 10 | 7 or 8 | 5 |
 
-- **An Elite pays 4 times as much.** In a team of 3 that's 6, 12, 18 or 30, because the rounding comes after.
+- **In a team of 3 the halves add up** (since 0.22.1). A kill is worth one and a half times what it pays a team of 4, so a zombie is worth 1.5. The half is saved for your team's next kill: zombies pay 1, 2, 1, 2 and so on. Before, every kill was rounded down and a zombie always paid 1. The whole team shares one saved half, whatever mob it came from. It's gone when a night or wave begins or ends, or when the server restarts.
+- **An Elite pays 4 times as much.** In a team of 3 that's 6, 12, 18 or 30, with nothing to round.
 - **A boss pays 100 × the wave number,** for every team size.
-- **On the [gold moon](chud-nights.md#gold-moon) every kill pays 4 times as much.**
+- **On the [gold moon](chud-nights.md#gold-moon) every kill pays 4 times as much.** In a team of 3 that's 6, 12, 18 or 30 too (since 0.22.1; before, 4, 12, 16 or 28), and 4 times that for an Elite.
 - **Every death counts,** whether by you, a turret, a trap, lava, a fall or another mob. You keep the pay if you lose the night or wave.
 - **Gates** always pay as for a team of four.
 - **What pays nothing:** mobs that vanish at dawn or when a night or wave ends, a creeper that blew itself up, and [summons](mobs.md#intelligence) (an Elite Goon's copies, maggots, siamese halves). A phantom creeper's two creepers share its pay. On a [blood moon](chud-nights.md#blood-moon) a chud that gets back up pays once, when it dies for good.
