@@ -133,5 +133,5 @@ Every campaign wave has its own boss. [Campaign waves](waves.md) shows each one 
 - **Hurt a boss and it comes for you** for 8 seconds. Then it hits the crystal for 12.
 - **The line above your hotbar** warns you when a boss is after you.
 - **Walls don't hold bosses.** Those that walk break even obsidian.
-- **Arrows and bullets bounce off** the Ender Guardian, the Harbinger and the Ancient Remnant. Use a sword.
+- **Arrows and bullets bounce off** Frostmaw, the Ancient Remnant, the Ender Guardian above half health and the Harbinger below half. Use a sword.
 - **More players, more health:** each extra player adds half.
