@@ -2,6 +2,264 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "next",
+      "title": "Next server build",
+      "date": "2026-12-25",
+      "summary": [
+        "**A big update of nearly every part of the game.** Same client pack (**0.5.0**), nothing to install, no world reset. The server offers a **new resource pack** when you join: say yes to see the new look. Without it everything works the same, with plain items and words.",
+        "**The crystal sells its own max HP** from its menu, a full heal costs far less, and a lost Chud Night no longer costs any max HP.",
+        "**A fairer game from start to end:** nights and campaign waves get harder step by step, something new comes on most levels, and mob counts follow who is online. Every morning **scouts** tell you what is coming.",
+        "**Bosses fight back,** and wave 10 has four acts and a real ending.",
+        "**Some things have left the game:** Crystal Keepers, the gear workshop, Gate Pearls, the Cannon and Firecallers. What you own keeps working, also after `/start game again`; only a new world (`/start game reset`) ends it.",
+        "**Your game goes on.** Level, bags, Team Emeralds, turrets, Blueprints, team upgrades and the crystal's max HP stay as they are."
+      ],
+      "sections": [
+        {
+          "title": "What is gone, and what happens to what you own",
+          "items": [
+            "**Crystal Keepers:** the crystal sells max HP and full heals itself now. Every Keeper you placed becomes a Trader of the same tier, with the same name, bed and place and a full shop; chat tells you when it happens. Keeper Eggs become Trader Eggs of the same tier. All the max HP you bought stays. The Keeper's second offer, Amplify, is gone with it: it gave the same max HP per emerald as Reinforce.",
+            "**The gear workshop:** Salvaging, Reforging and Augmenting Tables, the Enchantment Library, all sigils and rarity materials, and the special enchanting shelves, tomes and the Prismatic Cobweb no longer come from bags, traders or crafting. The ones you have keep working, and a table you pick up can be placed again, inside the red ring as before. The Enchanting Table, the Enchanting Table of the Raven, lapis and bookshelves stay.",
+            "**Gate Pearls:** none from bags, traders or crafting any more. The ones you have work until you use them up.",
+            "**The Cannon:** you can't build, craft or buy one any more. Cannons you have keep working: pick them up, place them, load them. Traders sell cannonballs from Tier 3 to 10; bags don't have them any more.",
+            "**Firecallers:** they did the same job as Blazes, so only the Blazes are left. You met Firecallers on the last levels, from about 37 on, and in wave 10."
+          ]
+        },
+        {
+          "title": "The crystal",
+          "notes": [
+            "On [The Siege Crystal](crystal.md#crystal-health)."
+          ],
+          "items": [
+            "**Buy max HP at the crystal:** open its menu and click the crystal's picture. **Reinforce** costs 1,200 Team Emeralds and gives 8 max HP at bag Tiers 1 and 2, 9 at Tiers 3 to 5, 10 at Tiers 6 to 8 and 11 at Tiers 9 and 10. As often as you like, also during a Chud Night, but not while a campaign wave is starting or running.",
+            "**What that means for you:** if you used one Keeper, you get about as much max HP for your emeralds as before, or a little more. If you went from Keeper to Keeper for the best deal, you get up to about a quarter less.",
+            "**A Full heal costs far less:** 180 Team Emeralds from half health at Tier 1, up to 1,080 at Tier 10, about a third of what a night pays. It used to cost more than 69,000. As before, not during a Chud Night or a campaign wave.",
+            "**A lost Chud Night no longer costs max HP.** Until now it took 20% of it for good.",
+            "**After a lost night or wave the crystal comes back with 50%** of its max HP instead of 30%.",
+            "**Anchored core** (team upgrade) works differently: after any lost fight the crystal comes back with 60%, then 75% of its max HP. The price is the same."
+          ]
+        },
+        {
+          "title": "Your team and the day",
+          "notes": [
+            "On [Team size](chud-nights.md#team-size)."
+          ],
+          "items": [
+            "**The team size follows who is there.** Every dusk and every campaign wave counts the most players online at once in the 5 minutes before it. Mob counts, Team Emeralds per kill and boss health follow that number. If someone joins during a night, the next cycles get bigger; if someone leaves, the night stays as it is. Before, the number was fixed when the game started.",
+            "**The night waits for your friends.** If fewer than half of your regular players are online at dusk, the clock stands still. A regular took part in at least 2 of the last 5 Chud Nights. To play without them, press **Start the night anyway** in the crystal menu or type `/ready`; one press is enough.",
+            "**Days are shorter:** from level 3 on, night comes 5 minutes after dawn instead of 11:45. The crystal regenerates 2.35 times as fast by day to make up for it. Levels 1 and 2 keep the long day.",
+            "**New button: Hold the day.** It stops the clock for up to 15 minutes, for anyone, without a vote. Press it again to let the day go on. The crystal doesn't regenerate meanwhile.",
+            "**Skip day needs everyone to accept** when a campaign wave is due that night, because it starts the wave.",
+            "**Pressing a button whose vote is already open counts as your yes** (or typing `/ready`). It used to say a vote was already running.",
+            "**The game eases off when you keep losing:** after two lost Chud Nights in a row the next ones send 15% fewer mobs, after three or more 30% fewer, until you hold one. A campaign wave you lose two or three times gets smaller the same way; its boss stays the same.",
+            "**Dying in a fight costs 10 seconds** from level 11 on: you watch the nearest teammate, then you're back at the crystal, 10 seconds after your death. If you play alone there is no wait."
+          ]
+        },
+        {
+          "title": "Chud Nights and moons",
+          "notes": [
+            "On [Chud Nights](chud-nights.md#difficulty) and [Moons](chud-nights.md#moons)."
+          ],
+          "items": [
+            "**A fairer climb.** Each night's size follows what a team can handle at that point, rises a little toward each campaign wave and eases off after it. Nights used to swing between a wipe and nothing. The hardest normal night is the last one, 50-03; late levels are far easier than before. A base without walls starts to take damage on levels 3 to 5.",
+            "**Something new comes on most levels from level 3:** Diggers on 3, Lumberjacks on 4, creepers on 5, witches on 6, and so on to Railgunners on 48. Before, the first other mob came on level 13.",
+            "**The 2nd night of a level is a different kind of night in turn:** a goon flood, a rush, a breach, a skirmish, or everything at once.",
+            "**Smaller teams meet fewer mobs:** 26%, 51% and 75% of a four-player night for one, two and three players. It was 40%, 60% and 80%.",
+            "**A moon every 5 levels instead of every 10.** New: a gold moon on 5-02 and 15-02, a swarm moon on 25-02, a thunder moon on 35-02 and a flood moon on 45-02. The old five stay where they were.",
+            "**The moons on levels 20, 30, 40 and 50 send fewer mobs,** because they were far harder than the nights around them. The blood moon is still one of the hardest nights of the game.",
+            "**Morning and nightfall no longer jump:** the sky moves there in a few seconds."
+          ]
+        },
+        {
+          "title": "Scout report",
+          "notes": [
+            "On [Scout report](chud-nights.md#scout-report)."
+          ],
+          "items": [
+            "**Every morning your scouts report:** four mobs that will come more often tonight, a short tip for each, and the side of the base half of them come from. The sidebar shows the side all day, and `/scout` says it again.",
+            "**Half of a Chud Night's mobs come from that side,** the other half from all round. That changes neither how many come nor how strong they are. Campaign waves come from all sides as before.",
+            "**Moons are announced in the morning,** with what they do and how to prepare, not only at dusk.",
+            "**Before a campaign wave** the scouts name the wave, its boss and the boss's health."
+          ]
+        },
+        {
+          "title": "Campaign waves",
+          "notes": [
+            "On [Campaign waves](waves.md)."
+          ],
+          "items": [
+            "**The ten waves now get harder one after the other.** Wave 3 used to be harder than waves 4, 5 and 6, and wave 10 asked for almost twice as much as wave 9.",
+            "**Wave 3** sends its zombies in eight groups of 20 instead of four groups of 80, with 4 Door Knights each instead of 8: 318 enemies for four players, down from 442.",
+            "**Waves 4 to 7 are bigger:** 398, 412, 434 and 588 enemies for four players (they had 323, 364, 277 and 352). The groups that come at fixed times grew too, for example 12 Ropers at the start of wave 6 instead of 8.",
+            "**Wave 9 is a little smaller, wave 10 a lot:** 478 and 781 enemies for four players (514 and 1,201). Waves 1 and 2 keep their numbers, and wave 8 nearly.",
+            "**For one player** the ten waves have 101, 134, 132, 160, 165, 179, 248, 160, 201 and 301 enemies.",
+            "**Wave 10 has four acts:** The Hunt, Burning Sky, The Breach and The Flamebearer. Each has its own mobs and a title, with 15 seconds without new mobs before the next one. Tyros comes 10 seconds into the last act. For four players about 10 Railgunners and 9 Jammers come, down from 24 of each.",
+            "**Starting a wave early pays:** win it and each participant also gets half of the Wave Bags of the nights you skipped. The button tells you how many.",
+            "**You can't start a campaign wave in the middle of a Chud Night any more.** It was a way out of a losing night without a penalty."
+          ]
+        },
+        {
+          "title": "Bosses",
+          "notes": [
+            "On [Bosses](mobs.md#bosses)."
+          ],
+          "items": [
+            "**Bosses fight back.** Hit one from any distance and it comes for whoever hurt it most lately for 8 seconds, then goes back and hits the crystal for 12, whoever is hitting it. The line above your hotbar tells you when it's after you. It turns back about 18 blocks from the crystal, though a leap can carry some bosses further for a moment.",
+            "**Bosses that walk break walls:** every block in their way, four times as hard as other mobs hit walls. Frostmaw used to stand outside a closed wall for the whole wave.",
+            "**A bigger team can beat the bosses of waves 3, 4, 7, 8 and 9 now.** They used to take at most 13 to 15 damage a second from everyone together, so the later ones outlived any crystal. Now a team that hits hard enough needs at least 20 seconds for any of them.",
+            "**Gun Turrets hurt Scylla and the Ender Guardian from any distance.** Their shots used to do nothing from more than 18 blocks away."
+          ]
+        },
+        {
+          "title": "Mobs",
+          "notes": [
+            "On [Mob roster](mobs.md#how-they-fight)."
+          ],
+          "items": [
+            "**Skeletons and strays are no longer harmless behind a closed wall.** One that can't see the crystal shoots the nearest player it can see within 24 blocks. At most one of them shoots at you at a time on levels 1 to 5, two to level 10, three to level 20, four to level 30 and five after that.",
+            "**Blazes, Shulkers and Deepling Warlocks come in** to 24 blocks from the crystal and shoot from there. They used to stay in the red ring, so you had to walk out to finish a wave. Shulkers never hop over or through anything you built.",
+            "**There are fewer of these three** on most nights and in campaign waves 3, 6, 7, 8 and 10. Wave 3's ring has 6 Shulkers instead of 10, wave 6's two rings 6 each instead of 8, and wave 7's two rings 4 Blazes each instead of 8. Wave 8 has about half as many Deepling Warlocks and more Deepling Anglers.",
+            "**Jammers come in too** once no more mobs will spawn. When one stops your turrets, the sidebar says where the nearest is: \"Turrets jammed: Jammer 54m NE\".",
+            "**You hear a Sniper or Railgunner draw** 1 second before it shoots at you, however far away it is, and a red line shows where the shot comes from.",
+            "**An Illusioner can't blind you** if any Illusioner blinded you in the last 10 seconds. Two of them could keep you blind without a break.",
+            "**A Bulwark's flamethrower no longer melts the crystal:** about 2 damage a second instead of 50 to 90. What it does to you and your walls is the same.",
+            "**Siege mobs can't get into boats or minecarts** any more.",
+            "**Mobs stuck in a pit for 60 seconds no longer stop new mobs from coming.** You still have to kill them to end the night or wave.",
+            "**New mobs are introduced in chat in campaign waves too,** at most three lines every 6 seconds."
+          ]
+        },
+        {
+          "title": "Turrets and ammo",
+          "notes": [
+            "On [Turrets](defenses.md#turrets) and [One ammo per turret](defenses.md#one-ammo-per-turret)."
+          ],
+          "items": [
+            "**Fewer Turret Parts:** 2 in a Goon Bag (30% of the time), 4 in a Wave Bag and 6 in an Elite Bag; it was 8, 8 and 12. Boss Bags still give 16.",
+            "**More ammo:** bags and traders have ammo for the Crossbow, Gun and Fire Turret at every tier from the one they open at. Arrows used to stop after Tier 4. From Tier 3 on, stacks of arrows and Casull are two to four times as big and grow with the tier. From Tier 5, Elite Bags roll their ammo 3 times instead of 2 and Boss Bags 5 times instead of 3.",
+            "**Less of what your turrets don't shoot:** about half as many armor-piercing, buckshot, high-explosive and dragon's breath cartridges, and fewer TNT, bombs, biodiesel barrels and netherite rods. From Tier 3 on, 4 to 10% of a bag's ammo rolls give nothing, where the cannonballs were.",
+            "**The Turret Bench tells you what your ammo can do:** \"Your team carries 1,400 Casull cartridges: that feeds 3 of these for a night.\"",
+            "**Look at a turret that doesn't shoot** and the line above your hotbar says why, and what to do about it. A turret that works shows how much ammo and power it has left.",
+            "**Turrets keep their mark when you move them.** Break a Mk II or Mk III turret, or have it knocked loose, and the item says so; place it and it has its mark again.",
+            "**New from level 26 on: a focus for Mk III turrets.** Hold Turret Parts, sneak and right-click the turret, and pick one: **Hunter** (level 26) does 1.5 times the damage to elites and bosses and 0.9 times to the rest, **Sweeper** (level 31) 1.2 times to normal mobs and 0.8 times to elites and bosses, **Saver** (level 36) uses no ammo for 35% of its shots. It costs 6 parts for a Crossbow turret, 8 for a Gun turret and 10 for a Fire Turret, also to change it.",
+            "**Long sight and Long barrels are one upgrade now: Long range,** for all three turrets, 1,600 and 3,200 Team Emeralds. If your team had either, it keeps the range and gets back what it paid beyond the new price."
+          ]
+        },
+        {
+          "title": "Loot bags",
+          "notes": [
+            "On [Loot bags](loot-bags.md#whats-inside)."
+          ],
+          "items": [
+            "**Loot bags stack to 64.** Sneak and right-click with a stack to open all of them at once, with one line that says what you got. Loot you can't carry comes in a **Loot Crate**: place it and open it.",
+            "**A third as many Goon Bags, and each holds about three times as much.** The pot gives one bag for every 39 kill points before wave 1, up to 78 before wave 7, and campaign waves one per 30 instead of 10. Mobs drop one 1 time in 120 kills instead of 1 in 40. If you play alone, you get up to a quarter fewer, in much easier nights.",
+            "**Goon Bags you still have become Small Goon Bags** and hold what they always did.",
+            "**What you were short of a Goon Bag counts in the next pot,** so everyone gets their share over a few nights.",
+            "**Bags hold a little less:** without the things that are gone, up to about a tenth fewer stacks in Goon and Wave Bags, and about 13 to 19% fewer in Elite and Boss Bags from Tier 5. You find as many Trader Eggs as before.",
+            "**Better gear in late bags:** from Tier 4 only 30% of ordinary pieces are Common, from Tier 7 only 10% (it was half). Rare goes from 15% to 23% and then 34%, Epic from 4% to 5% and then 10%. Legendary and Mythic are as rare as before.",
+            "**Soul sand, magma blocks and big dripleaf drop up to Tier 10.** They used to stop after Tier 5 and Tier 3. There is a little less iron, coal, redstone, string, bone, leather and slime for it.",
+            "**The Enchanting Table and the Enchanting Table of the Raven come from bags once each.** Any more of them turn into experience. Lost one? Traders still sell them."
+          ]
+        },
+        {
+          "title": "Blueprints and building",
+          "notes": [
+            "On [Building items](loot-bags.md#building-items) and [Block health](defenses.md#block-health)."
+          ],
+          "items": [
+            "**Trade three Blueprints for one you pick.** Sneak and right-click with a Blueprint, then click a design. It takes three others of the same material or a stronger one. (Sneaking used to build it too: stand up to build.)",
+            "**New Blueprint, only from that trade: the Corner,** two walls that meet, 27 blocks.",
+            "**Bags give about a third as many Blueprints:** a team of four gets about 12 to 16 a night instead of 36 to 48.",
+            "**Your Repair Trowel remembers what mobs broke.** By day, hold it to see the missing blocks and use it to put the nearest 4 back from your pack. Sneak and use it to put back everything you can pay for.",
+            "**Stone bricks are as strong as bricks again** (135 health instead of 45), and polished deepslate and deepslate tiles as strong as deepslate (330 instead of 105). Concrete bricks, clinker bricks, mossy cobblestone, andesite and other blocks you craft from a wall block count as what they're made of too. Walls you already built change with them.",
+            "**New towers rest their platform on stepped brackets.** They're as tall, strong and big as before and use as many blocks.",
+            "**Nothing can bury the crystal any more:** sand, gravel and anvils drop as items around the crystal and in the red ring, and buckets, dispensers and pistons can't put water, lava or blocks there. Anything already around the crystal drops too, so pick it up.",
+            "**Sand and gravel you placed still count as built after they fall,** so mobs can break them. Stone made from lava and water counts as built too.",
+            "**The message in the red ring** says where you can build, and that each campaign wave you win moves the ring out."
+          ]
+        },
+        {
+          "title": "Traders and shops",
+          "notes": [
+            "On [Traders](loot-bags.md#traders)."
+          ],
+          "items": [
+            "**Anything over 2,000 Team Emeralds asks first:** the first click shows \"Click again to pay\", and a second click within 5 seconds buys it. This goes for traders, the crystal's shop, Team upgrades and the Turret Bench.",
+            "**Only purchases of 1,000 Team Emeralds or more are announced to everyone.** Smaller ones show over your own hotbar, and several Reinforces in a row are one line with the sum.",
+            "**Traders can only be hurt by your own hits while you sneak.** A stray swing next to the shop does nothing. Explosions still hurt them.",
+            "**Lapis and bookshelves are cheaper:** half as much at Tier 3 (160 Team Emeralds) and a fifth less at Tier 4. A trader's Enchanting Table costs 840 instead of 800 at Tier 8.",
+            "**Traders have fewer kinds of things to sell,** so one is a little more likely to have what you're looking for.",
+            "**The crystal and what's in your hand:** right-clicking the crystal with a loot bag opens the bag and no longer the crystal menu as well, and a Fill Ball is no longer thrown when you open the menu."
+          ]
+        },
+        {
+          "title": "Starting a game, winning it",
+          "notes": [
+            "On [Quick start](quick-start.md)."
+          ],
+          "items": [
+            "**New games start with a kit:** a stone sword, 8 bread, 16 torches, 8 Turret Parts (one Crossbow turret), a guide book, and 10 Team Emeralds per player.",
+            "**Joining in the middle of a game** also gives you 2 to 5 Wave Bags of the current tier, and the chat tells you where the team stands.",
+            "**New guide book** with a dozen short pages and buttons you can click. `/guide` gives you another copy.",
+            "**New: a short game.** `/start game short` plays 30 of the 50 levels: 90 Chud Nights with all ten campaign waves and all ten moons. Each Chud Night pays 1.67 times the bags and Team Emeralds, so you reach each wave about as strong. `/start game again` and `reset` take `short` or `full` too.",
+            "**Beating wave 10 has a real ending:** half a minute of light, bells and fireworks at the crystal, then a book for every player with the story of your siege: nights won and lost, the hardest night, every boss with its time, kills, turrets, how long the crystal stood, and your own part. If your game began before this update, the book tells you which part it doesn't know."
+          ]
+        },
+        {
+          "title": "The new look, with the server's resource pack",
+          "notes": [
+            "None of it changes how strong, fast or tough anything is. See also [How to tell them apart](mobs.md#how-to-tell-them-apart)."
+          ],
+          "items": [
+            "**The Siege Crystal** is a cut stone in a cradle the crew built, with a sheep in it. The stone and the needle on the gauge show how much HP it has left, and chalk marks count the campaign waves you've won. When it falls it breaks apart, and then it grows back.",
+            "**The spawn ring** is a line of burnt, glowing ground with red flags instead of red dust.",
+            "**Blood, swarm and gold moons** look different in the sky, and every moon has its own colour everywhere. The crystal's own blast is a ring of light over the ground.",
+            "**The siege is one army:** zombies, husks, skeletons, strays, creepers and spiders wear the same red rags, bone paint and sackcloth.",
+            "**You can tell what a special mob does from its outline:** Diggers carry a candle on their head and tunnelers a lantern, Snipers hide under a reed hood, ropers wear a coil of rope and a grapnel, riggers a ladder, brutes a bucket, plunderers and engineers planks and a saw. Jammers hold an aerial, medics a jar on a crook, Wall Wreckers a battering ram on their back, and the Provoker carries the warband's banner.",
+            "**Elites wear a longhorn skull with one broken horn.** Elite goons also carry a bell, elite creepers a powder keg, elite Diggers three candles.",
+            "**Name tags are calmer:** plain for ordinary mobs, gold for elites, red for bosses. Traders wear work clothes with a sign of their trade.",
+            "**Everything you build from a Blueprint looks like a real building,** each material in its own style, and posts and trims run on from one building to the next. Buildings that already stand get it too, if they're whole (Floors don't).",
+            "**A hole in a wall is easy to spot:** the trim there falls off when a block breaks and comes back when you fix it. Cracks are clearer, and crumbs and repair sparks fly where the block is hit.",
+            "**The outline you see before you build** shows the finished building.",
+            "**The things you place have their own look:** the Turret Bench is a gunsmith's bench, the Emerald Farm a planter whose crystals grow until the next payout, Loot Crates show whether something is left inside, and Mk II and Mk III turrets wear a plate with their mark or focus.",
+            "**Every item of the game has its own picture:** four loot bags with their tier painted on, Blueprints that show the design and the material, Turret Parts, Loot Crates, Trader Eggs, Fill Balls and the Siege Crystal. The Repair Trowel, the Turret Bench, the Emerald Farm and the Loot Crate are real models in your hand.",
+            "**All chest menus are drawn,** with bigger buttons that you can click anywhere. You see prices, upgrade levels, your Team Emeralds, the crystal's HP, the next campaign wave and what is locked without pointing at anything.",
+            "**The sidebar is a proper board** with a small picture for each line. The crystal's health bar is a rod of crystal that cracks as the crystal gets weaker, and two red lamps light up while it's being hit. Bosses and moons have bars of their own.",
+            "**Titles and messages:** the big titles have new letters and a drawn emblem, messages from the game start with a small picture, and the guide book and the winner's book have pictures too."
+          ]
+        },
+        {
+          "title": "The look, also without the pack",
+          "items": [
+            "**The sidebar says where you are in one line:** \"Level 23, night 2 of 3\". It used to say \"Difficulty 23-02\". Titles and chat say it the same way. Before a campaign wave that is due it says \"Tonight Campaign Wave 3\" and \"Starts in 4:10\".",
+            "**The moons' titles** are short enough to read at the largest text size.",
+            "**Menu texts and item tooltips have one order:** what it is, what you have, what you get, the price, how to use it or why not. A material's letter tier is always written the same way.",
+            "**The trader's menu has a fourth row** with the Turret Bench, Repair Trowel and Emerald Farm that every trader sells. The Blueprint trade shows the real sheets and how many of the three you have. When Team upgrades are closed during a campaign wave, the whole page shows it.",
+            "**Bags and Blueprints no longer shimmer.** Items you already have change by themselves when you carry them or open the chest they're in, and stack with new ones.",
+            "**Special mobs wear plain items** instead of the drawn ones (a candle, a ladder, a bucket), and the crystal stands in a block of glass on a scaffold."
+          ]
+        },
+        {
+          "title": "For operators",
+          "notes": [
+            "On [Commands](commands.md)."
+          ],
+          "items": [
+            "**`/cs players <n>` pins the team size,** `/cs players auto` lets it follow the team again. `/start game <n>` pins it too. **A number you set before this update is forgotten:** set it once more if you want to keep it.",
+            "**`/cs record`** shows the last nights and waves in numbers. The server keeps one line for each, without player names. **`/cs chronicle`** gives you the winner's book as it would read now.",
+            "**New:** `/cs kit give`, `/cs rebuild` (what the Repair Trowel remembers) and `/cs dress` (the look of Blueprint buildings; `/cs dress off` takes it off, the blocks stay).",
+            "**`/cs egg keeper` is gone;** `/cs egg trader <tier>` stays. `/gate give` and `/gate open` still work.",
+            "**`/campaign start` and `/wave <n>`** still start a wave in the middle of a Chud Night."
+          ]
+        },
+        {
+          "title": "Fixed",
+          "items": [
+            "**If the server restarted while a flood was rising,** some of its water could stay for good.",
+            "**A flood cut short while it was still rising** no longer takes your own water above it."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.22.2",
       "title": "Server build 0.22.2",
       "date": "2026-12-24",
@@ -141,7 +399,7 @@
         {
           "title": "Prices",
           "notes": [
-            "All prices are 40 times what they were. They're on [Traders](loot-bags.md#traders), [Crystal Keeper](crystal.md#crystal-keeper), [Turret Bench](defenses.md#turret-bench) and [Team upgrades](crystal.md#team-upgrades)."
+            "All prices are 40 times what they were. They're on [Traders](loot-bags.md#traders), [Crystal Keeper](crystal.md#crystal-health), [Turret Bench](defenses.md#turret-bench) and [Team upgrades](crystal.md#team-upgrades)."
           ],
           "items": [
             "**Traders:** every trade, also at traders you've already placed. A revolver at Tier 5 is about 4,480 (was 112). The Turret Bench is 400 (was 10) and the Repair Trowel 160 (was 4).",
@@ -281,7 +539,7 @@
         {
           "title": "Traders and Crystal Keepers",
           "notes": [
-            "On [Team Emeralds and Traders](loot-bags.md#team-emeralds-and-traders) and [Crystal Keeper](crystal.md#crystal-keeper)."
+            "On [Team Emeralds and Traders](loot-bags.md#team-emeralds-and-traders) and [Crystal Keeper](crystal.md#crystal-health)."
           ],
           "items": [
             "**They no longer miss a refill when nobody is near.** One that was too far from everyone at dawn, or at the end of a campaign wave, stayed sold out. Now it refills as soon as someone comes back to it.",
@@ -732,7 +990,7 @@
         {
           "title": "Traders and Crystal Keepers",
           "notes": [
-            "On [Team Emeralds and Traders](loot-bags.md#team-emeralds-and-traders) and [Crystal Keeper](crystal.md#crystal-keeper)."
+            "On [Team Emeralds and Traders](loot-bags.md#team-emeralds-and-traders) and [Crystal Keeper](crystal.md#crystal-health)."
           ],
           "items": [
             "**A double-click buys two, not three.**",
@@ -915,7 +1173,7 @@
         {
           "title": "Chud Nights",
           "notes": [
-            "The new mixes are on [Chud Nights](chud-nights.md#table-level-1) and in the [nights sheet](/downloads/crystalsiege-nights-0.17.0.csv)."
+            "The new mixes are on [Chud Nights](chud-nights.md#mob-level-1) and in the [nights sheet](/downloads/crystalsiege-nights-0.17.0.csv)."
           ],
           "items": [
             "**Other mobs take the Merchants' places,** so a night has as many mobs as before. It's most on 16-03 and 17-01, where 1 in 5 of the mobs that aren't goons was a Merchant: now 38% Diggers (was 30%), 25% creepers and 25% Lumberjacks (were 20%) and 12% witches (was 10%).",
@@ -2850,7 +3108,7 @@
         {
           "title": "Level 1 nights",
           "items": [
-            "**Creepers come from 1-03 and Lumberjacks from 1-04 again**, as in the original level 1 table: 1-03 is **70% Digger, 30% creeper**; 1-04 is **30% Digger, 30% creeper, 40% Lumberjack** (0.16.1 had made both nights Diggers only). Their \"New Bomber\" and \"New Builder\" chat lines come on those nights again. 1-01, 1-02 and 1-05 onwards are unchanged. See [Level 1](chud-nights.md#table-level-1).",
+            "**Creepers come from 1-03 and Lumberjacks from 1-04 again**, as in the original level 1 table: 1-03 is **70% Digger, 30% creeper**; 1-04 is **30% Digger, 30% creeper, 40% Lumberjack** (0.16.1 had made both nights Diggers only). Their \"New Bomber\" and \"New Builder\" chat lines come on those nights again. 1-01, 1-02 and 1-05 onwards are unchanged. See [Level 1](chud-nights.md#mob-level-1).",
             "In our simulations (no walls) 1-03 brings about 442 mobs instead of 425 and 1-04 about 463 instead of 426, but the damage to the crystal is about the same: creepers blow up and are gone, so cycles come round faster. Behind walls nothing changed."
           ]
         },
@@ -2868,7 +3126,7 @@
           "items": [
             "**A new offer at the top of every Crystal Keeper's shop:** **Full heal** (a glistering melon) brings the crystal back to its full max HP. It doesn't raise max HP.",
             "**Price:** the missing HP at that keeper's Reinforce rate (its tier and its Reinforce deal), **plus 25%**, rounded up, at least 5 Team Emeralds. No stock limit. The shop shows the price.",
-            "**It's expensive:** from half HP a fair keeper asks about **1,740 at Tier 1** (375 HP missing of 750), about 2,000 at Tier 5 and about 2,460 at Tier 10; from three quarters about 870, 1,000 and 1,230. A generous keeper asks as little as half that, a greedy one up to twice as much. A won Chud Night pays 10 + 4 × level. Reinforce gives the same HP for less and raises max HP too, so a full heal is best for a small top-up. See [Crystal Keeper](crystal.md#crystal-keeper).",
+            "**It's expensive:** from half HP a fair keeper asks about **1,740 at Tier 1** (375 HP missing of 750), about 2,000 at Tier 5 and about 2,460 at Tier 10; from three quarters about 870, 1,000 and 1,230. A generous keeper asks as little as half that, a greedy one up to twice as much. A won Chud Night pays 10 + 4 × level. Reinforce gives the same HP for less and raises max HP too, so a full heal is best for a small top-up. See [Crystal Keeper](crystal.md#crystal-health).",
             "**Not during a Chud Night or a campaign wave:** it's greyed out with the reason in red while the crystal is full, during a Chud Night (\"No full heal during a Chud Night. Come back at dawn.\") and while a campaign wave is starting (vote or countdown) or running. The crystal's own regeneration is unchanged."
           ]
         },
@@ -3031,7 +3289,7 @@
         {
           "title": "Level 1 nights",
           "items": [
-            "**Nights 1-03 and 1-04 now bring only Diggers** besides the goons (1-03 was 70% Digger, 30% creeper; 1-04 30% Digger, 30% creeper, 40% Lumberjack). So **creepers and Lumberjacks first come on 1-05**, and so do their \"New Bomber\" and \"New Builder\" chat lines. 1-01, 1-02 and 1-05 onwards are unchanged. See [Level 1](chud-nights.md#table-level-1).",
+            "**Nights 1-03 and 1-04 now bring only Diggers** besides the goons (1-03 was 70% Digger, 30% creeper; 1-04 30% Digger, 30% creeper, 40% Lumberjack). So **creepers and Lumberjacks first come on 1-05**, and so do their \"New Bomber\" and \"New Builder\" chat lines. 1-01, 1-02 and 1-05 onwards are unchanged. See [Level 1](chud-nights.md#mob-level-1).",
             "In our simulations those two nights bring a few fewer mobs (about 425 instead of 440 on 1-03, 425 instead of 465 on 1-04). Behind walls they are exactly as hard as before."
           ]
         },
@@ -3117,7 +3375,7 @@
       "date": "2026-12-11",
       "summary": [
         "**Live since December 11, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
-        "**A higher-tier Crystal Keeper is a little better again.** Since 0.14.0 a Tier 1 keeper sold the most HP per emerald all game; now each tier up gives a bit more, so a new keeper from a later wave is never a worse buy than your old ones. See [Crystal Keeper](crystal.md#crystal-keeper)."
+        "**A higher-tier Crystal Keeper is a little better again.** Since 0.14.0 a Tier 1 keeper sold the most HP per emerald all game; now each tier up gives a bit more, so a new keeper from a later wave is never a worse buy than your old ones. See [Crystal Keeper](crystal.md#crystal-health)."
       ],
       "sections": [
         {
@@ -3211,7 +3469,7 @@
             "**Some nights turn it round:** both groups at once, or the stronger mobs first (wall breakers open a hole, then the goons pour in).",
             "**Every mob is a fresh random pick** from the night's mix, so a 20% skeleton chance can bring none in one cycle and ten in the next. Mobs come a moment apart, anywhere in the spawn ring.",
             "**Alive cap:** a new cycle only starts while fewer mobs than the level's cap are alive (50 on level 1), and then it comes in full. Jockey riders come on top.",
-            "**Level 1 has its own table**, adding one new mob a night: Diggers on 1-02, creepers 1-03, Lumberjacks 1-04, witches 1-05, Merchants 1-06, **savagers 1-07** (new on level 1) and snipers 1-08. 1-09 is a fast night of small cycles; 1-10 sends 65 mobs a cycle. The full table is on [Chud Nights](chud-nights.md#table-level-1).",
+            "**Level 1 has its own table**, adding one new mob a night: Diggers on 1-02, creepers 1-03, Lumberjacks 1-04, witches 1-05, Merchants 1-06, **savagers 1-07** (new on level 1) and snipers 1-08. 1-09 is a fast night of small cycles; 1-10 sends 65 mobs a cycle. The full table is on [Chud Nights](chud-nights.md#mob-level-1).",
             "**Levels 2 to 10** each have one mix of mobs for all ten nights and a theme (level 8 \"Sky siege\", level 9 \"Iron wall\", level 10 \"Everything at once\"); only the cycles change, with nights of different kinds: standard, together, rush, goon flood, breach, swarm and finale.",
             "**The number of players no longer changes a night.** Before, more players meant more mobs.",
             "**Gone:** the spawn budget, the warm-up on a level's first nights and the old alive cap (30 rising to 80). Elite guarantees stay, but the night no longer forces a miner or bomber to spawn at 6:00 to make sure an Elite one appears: from level 7, the first miner and the first bomber after 5:00 come as Elites if none has come yet."
@@ -3783,7 +4041,7 @@
         {
           "title": "Crystal Keeper",
           "items": [
-            "**Every Crystal Keeper has its own prices.** Each one rolls a Reinforce deal and a separate Amplify deal the first time it's used: from half the usual max HP per emerald to twice it, with most keepers close to the old rate. The shop shows how good each deal is (very greedy to very generous). Keepers you already placed roll theirs the next time you use them. See [Crystal](crystal.md#crystal-keeper)."
+            "**Every Crystal Keeper has its own prices.** Each one rolls a Reinforce deal and a separate Amplify deal the first time it's used: from half the usual max HP per emerald to twice it, with most keepers close to the old rate. The shop shows how good each deal is (very greedy to very generous). Keepers you already placed roll theirs the next time you use them. See [Crystal](crystal.md#crystal-health)."
           ]
         },
         {
@@ -4655,7 +4913,7 @@
                 "**Reinforce:** +45 max HP at Tier 1 (×1.19 per tier, +215 at Tier 10) for 30 Team Emeralds; 3 per restock.",
                 "**Amplify:** +5% of the current max HP, at the same HP-per-emerald rate; 2 per restock.",
                 "Buying max HP heals the crystal by the same amount. Stock refills at dawn and after a campaign wave.",
-                "The target is about **10,000 max HP by campaign wave 10** if the team spends about a third of its emeralds on the crystal (half reaches about 15,000). See [Crystal](crystal.md#crystal-keeper) for the recommended HP per wave."
+                "The target is about **10,000 max HP by campaign wave 10** if the team spends about a third of its emeralds on the crystal (half reaches about 15,000). See [Crystal](crystal.md#crystal-health) for the recommended HP per wave."
               ]
             },
             "**Keeper Eggs:** any egg from a bag is a Keeper Egg 35% of the time (otherwise a Trader Egg), and every campaign-wave win gives one to the player with the most kills."
