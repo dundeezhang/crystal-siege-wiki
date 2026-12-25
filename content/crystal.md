@@ -10,6 +10,8 @@ The crystal is the heart of your base. Siege mobs walk to it and hit it. When it
 - **It heals itself** while nothing hits it, about a quarter of its health over a day.
 - **Trophies:** every campaign wave you win leaves something from its boss next to the crystal, just for show.
 
+![Five trophies on wooden mounts next to the crystal: a scythe, a tusk, an anchor, a robe and a jaw](trophies.webp "One trophy for each campaign wave you win")
+
 ## If it falls
 
 The night or wave ends at once, and it is the next morning. You lose the bags you would have got at the end. The crystal comes back at half health and keeps its max health.
