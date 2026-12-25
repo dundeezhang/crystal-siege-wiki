@@ -33,7 +33,7 @@
             "**One at a time** stays what never stacked: tools, weapons, armor, potions, full buckets and backpacks.",
             "**Turrets** hold as much ammo as before, and bags and Traders give the same amounts.",
             "**With pack 0.6.0** you see short numbers like 1.2k and 1M. Point at the item for the exact number.",
-            "**With pack 0.5.0** chests show 99 of an item at most. The rest is still there.",
+            "**With pack 0.5.0** chests show 64 of an item at most. The rest is still there.",
             "**When the server restarts** or you lose your connection, what you hold with the mouse or left in the crafting grid goes back into your inventory."
           ]
         },
