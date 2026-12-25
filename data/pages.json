@@ -22,19 +22,19 @@
     "slug": "crystal",
     "title": "The Siege Crystal",
     "group": "Playing",
-    "description": "Health, regeneration, the crystal menu, team upgrades and self-defense, the Crystal Keeper, the build zone and what happens when it breaks."
+    "description": "Health, regeneration, the crystal menu, buying max HP and a full heal, team upgrades, self-defense, the build zone and what happens when it breaks."
   },
   {
     "slug": "chud-nights",
     "title": "Chud Nights",
     "group": "Playing",
-    "description": "The nightly hordes: 50 levels of three nights, difficulty, the spawn ring, the pot, Team Emeralds and the five moons."
+    "description": "The nightly hordes: 50 levels of three nights, team size, the morning's scout report, the spawn ring, the pot, Team Emeralds and the ten moons."
   },
   {
     "slug": "waves",
     "title": "Campaign waves",
     "group": "Playing",
-    "description": "Starting a campaign wave, its rewards, and the ten waves with their bosses."
+    "description": "Starting a campaign wave, its rewards, the ten waves with their bosses, and wave 10's four acts."
   },
   {
     "slug": "readiness",
@@ -47,13 +47,13 @@
     "slug": "mobs",
     "title": "Mob roster",
     "group": "Playing",
-    "description": "The nine classes, aggro rules, Elites, and every mob and boss."
+    "description": "The nine classes, how to tell mobs apart, how they fight and break walls, Elites, and every mob and boss."
   },
   {
     "slug": "defenses",
     "title": "Defenses",
     "group": "Building and loot",
-    "description": "Wall health and the Repair Trowel, Emerald Farms, the Turret Bench, turrets, traps, spikes and jammers: how to get and set them up and what to watch for."
+    "description": "Wall health and the Repair Trowel, Emerald Farms, the Turret Bench, the three turrets with their marks and focuses, traps and spikes: how to get and set them up and what to watch for."
   },
   {
     "slug": "weapons",
@@ -65,7 +65,7 @@
     "slug": "loot-bags",
     "title": "Loot bags",
     "group": "Building and loot",
-    "description": "Bag kinds and tiers, what's inside, Turret Parts, Team Emeralds and Traders."
+    "description": "Bag kinds and tiers, what's inside, Turret Parts, Blueprints, Team Emeralds and Traders."
   },
   {
     "slug": "commands",
@@ -77,13 +77,13 @@
     "slug": "planned",
     "title": "Planned, not built yet",
     "group": "Reference",
-    "description": "What's live and what's still a proposal."
+    "description": "Ideas that aren't in the game yet, and the loot sheets behind the bags."
   },
   {
     "slug": "known-limits",
     "title": "Known limits",
     "group": "Reference",
-    "description": "What this build doesn't do yet, and what hasn't been tested."
+    "description": "What the game can't do, what still looks odd, and what no real team has played yet."
   },
   {
     "slug": "design-notes",
