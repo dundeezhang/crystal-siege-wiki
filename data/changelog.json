@@ -21,6 +21,7 @@
             "**The best enchantments** are harder to get. A sword from your table hits 4 to 8% softer.",
             "**Mending** needs very lucky fishing, or a Deepshelf of Arcane Treasures you still have.",
             "**Gate Pearls and Cannons:** no new ones. Only Traders sell cannonballs, from Tier 3.",
+            "**The other Gate Pearls,** which open portals, can't be crafted any more. Yours still work.",
             "**Firecallers:** Blazes do their job.",
             "**Your Traders** swap goods that are gone for others of their tier."
           ]
@@ -33,7 +34,7 @@
             "**Turrets** hold as much ammo as before, and bags and Traders give the same amounts.",
             "**With pack 0.6.0** you see short numbers like 1.2k and 1M. Point at the item for the exact number.",
             "**With pack 0.5.0** chests show 99 of an item at most. The rest is still there.",
-            "**When the server restarts** or you lose your connection, what you hold with the mouse goes back into your inventory."
+            "**When the server restarts** or you lose your connection, what you hold with the mouse or left in the crafting grid goes back into your inventory."
           ]
         },
         {
@@ -42,10 +43,11 @@
             "**Buy max HP** in the crystal menu: 1,200 Team Emeralds for 8 to 11, more at higher bag tiers.",
             "**You can buy it** during a Chud Night, but not during a campaign wave.",
             "**The price** is about that of one Keeper. Going from Keeper to Keeper was cheaper.",
-            "**A full heal** costs 180 to 1,080 Team Emeralds from half health, not over 69,000.",
+            "**A full heal** costs 180 to 1,080 Team Emeralds from half health, not over 69,000. You can't buy it during a night or a wave.",
             "**A lost Chud Night** no longer costs max HP.",
             "**After a lost fight** the crystal comes back with 50% health, not 30%.",
-            "**Anchored core** raises that to 60%, then 75%, for the same price."
+            "**Anchored core** raises that to 60%, then 75%, for the same price.",
+            "**The menu** shows a green emerald when your team can buy something there, and FULL when the crystal needs no heal."
           ]
         },
         {
@@ -69,7 +71,7 @@
             "**Walls** matter from levels 3 to 5 on.",
             "**New mobs** come on most levels from level 3 on, not 13.",
             "**The 2nd night of a level** is a goon flood, a rush, a breach, a skirmish or everything at once.",
-            "**Smaller teams** meet fewer mobs. One player gets a quarter of a four-player night, two get half.",
+            "**Smaller teams** meet fewer mobs. One player gets a quarter of a four-player night, two get half, three get three quarters.",
             "**A moon every 5 levels,** not 10. New: gold on levels 5 and 15, swarm on 25, thunder on 35, flood on 45.",
             "**The moons on levels 20, 30, 40 and 50** send fewer mobs.",
             "**The sky** no longer jumps to morning and night."
@@ -105,14 +107,15 @@
             "**Bosses fight back.** Hurt one and it comes for you for 8 seconds, then hits the crystal for 12.",
             "**The line above your hotbar** says when a boss is after you. It turns back 18 blocks out.",
             "**Bosses that walk** break walls, Frostmaw too.",
-            "**The bosses of waves 3, 4, 7, 8 and 9** fall much faster to a strong team.",
-            "**Gun Turrets** hurt Scylla and the Ender Guardian from any distance."
+            "**The bosses of waves 3, 4, 7, 8 and 9** fall much faster to a strong team, but never in under 20 seconds.",
+            "**Gun turrets** hurt Scylla from any distance, and the Ender Guardian once it's at half health."
           ]
         },
         {
           "title": "Mobs",
           "items": [
             "**Skeletons and strays** shoot at you when a wall hides the crystal.",
+            "**On early levels** only one of them shoots at each player at a time, later up to five.",
             "**Blazes, Shulkers and Deepling Warlocks** come in from the ring, to 24 blocks.",
             "**There are fewer of those three** on most nights and in waves 3, 6, 7, 8 and 10. Wave 8 has more Deepling Anglers.",
             "**Shulkers** never hop over anything you built.",
@@ -133,7 +136,7 @@
             "**Fewer** special cartridges, TNT, bombs, biodiesel barrels and netherite rods. A few ammo rolls give nothing.",
             "**The Turret Bench** says how many turrets your ammo feeds for a night.",
             "**Look at a turret** to see its ammo, its power or why it doesn't shoot.",
-            "**Several Gun turrets** on the same mob all count now. Before, they did about as much as one.",
+            "**Several Gun turrets** on the same mob all count now. Before, they did about as much as one. Of Fire Turrets, one or two in one place are still enough.",
             "**Gun and Fire Turrets** can't aim down, so put them on the ground. The Turret Bench tells you now.",
             "**Water** no longer washes Crossbow turrets away.",
             "**Turrets keep their mark** when you move them.",
@@ -152,17 +155,18 @@
             "**If you were short of a Goon Bag,** that counts in the next pot.",
             "**Bags hold a little less** without the things that are gone.",
             "**Better gear in late bags:** more Rare and Epic pieces from Tier 4 on.",
+            "**Trader Eggs** are as common as before.",
             "**Soul sand, magma blocks and big dripleaf** drop up to Tier 10, with a little less iron, coal, redstone, string, bone, leather and slime.",
-            "**Each Enchanting Table** comes from bags once. More of them turn into experience."
+            "**Each Enchanting Table** comes from bags once. More of them turn into experience. Lost yours? Traders sell them."
           ]
         },
         {
           "title": "Blueprints and building",
           "items": [
-            "**Trade three Blueprints** for one you pick: sneak and right-click. Stand up to build.",
+            "**Trade three Blueprints** for one you pick, of the same material or a stronger one: sneak and right-click. Stand up to build.",
             "**A new Blueprint, the Corner:** two walls that meet. Only that trade gives it.",
             "**Bags** hold a third as many Blueprints.",
-            "**The Repair Trowel** puts back what mobs broke, by day, with your own blocks.",
+            "**The Repair Trowel** puts back what mobs broke, by day, with your own blocks. Hold it to see what's missing.",
             "**Stone bricks** are as strong as bricks, polished deepslate and tiles as strong as deepslate. Old walls too.",
             "**Other crafted blocks,** such as mossy cobblestone, count as what they're made of.",
             "**Nothing can bury the crystal,** no blocks, water or lava. What's there now drops, so pick it up.",
@@ -174,7 +178,7 @@
           "title": "Traders and shops",
           "items": [
             "**Over 2,000 Team Emeralds** you click twice to buy.",
-            "**Chat** announces only purchases of 1,000 or more.",
+            "**Chat** announces only purchases of 1,000 or more, and several Reinforces in a row as one.",
             "**You only hurt Traders** while you sneak. Explosions still do.",
             "**Lapis and bookshelves** are cheaper at Tiers 3 and 4, the Enchanting Table costs 40 more at Tier 8.",
             "**Traders sell fewer kinds of goods,** so you find what you want more often.",
@@ -189,7 +193,7 @@
             "**A new guide book.** `/guide` gives you another.",
             "**A short game:** `/start game short` plays 30 levels with all waves and moons. Nights pay more.",
             "**`/start game again` and `reset`** take `short` or `full` too.",
-            "**A real ending** after wave 10: fireworks, and a book with your siege's story."
+            "**A real ending** after wave 10: fireworks, and a book with your siege's story. In a game from before the update it says which part it doesn't know."
           ]
         },
         {
@@ -209,7 +213,7 @@
             "**The Turret Bench, Emerald Farm and Loot Crates** have their own look. Turrets show their mark or focus.",
             "**Every item** has its own picture or model.",
             "**All menus** are drawn, with bigger buttons and visible prices.",
-            "**The sidebar** has pictures. The crystal's bar cracks and red lamps show hits. Bosses and moons have their own bars.",
+            "**The sidebar** has pictures. The crystal's bar cracks and red lamps show hits. Moons, the Siege Ram, Sir Pumpkinhead and Krampus have their own bars.",
             "**Titles, chat and both books** have new letters and pictures."
           ]
         },
@@ -217,6 +221,7 @@
           "title": "The new look, for everyone",
           "items": [
             "**The sidebar** says \"Level 23, night 2 of 3\", not \"Difficulty 23-02\", and when a campaign wave is due.",
+            "**When you lose a campaign wave,** chat says how many of its mobs you killed.",
             "**Big titles** are short enough to read beside the sidebar.",
             "**Menus and item texts** always use the same order.",
             "**The trader's menu** has a fourth row for the Turret Bench, Repair Trowel and Emerald Farm.",
@@ -233,7 +238,8 @@
             "**`/cs record`** shows the last nights and waves, **`/cs chronicle`** the winner's book so far.",
             "**New:** `/cs kit give`, `/cs rebuild` and `/cs dress`.",
             "**`/cs egg keeper`** is gone. `/cs egg trader <tier>`, `/gate give` and `/gate open` stay.",
-            "**`/campaign start` and `/wave <n>`** still work during a Chud Night."
+            "**`/campaign start` and `/wave <n>`** still work during a Chud Night.",
+            "**Never put an older version of the mod on this world.** It turns every stack above 99 into one item."
           ]
         },
         {
