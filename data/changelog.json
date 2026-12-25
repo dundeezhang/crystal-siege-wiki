@@ -2,6 +2,34 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. Its entry says whether you have to update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.22.4",
+      "title": "Server build 0.22.4",
+      "date": "2026-12-25",
+      "summary": [
+        "**Live since December 25, 2026.** You now respawn beside the Siege Crystal, not inside it.",
+        "**Same client pack (0.5.0):** nothing new to download. No world reset, and it works in the game you're playing now."
+      ],
+      "sections": [
+        {
+          "title": "Respawning",
+          "items": [
+            "**After a death** you stand two blocks north of the crystal and look at it. The same goes for the first time you join.",
+            "**After the 10-second wait** (from level 11) you look at the crystal too. Before, you looked wherever the teammate you watched was looking.",
+            "**With a roof over the crystal** you still land on top of the roof. If the roof has a hole above the new spot, or is made of bottom slabs, you now land beside the crystal.",
+            "**If the roof is open only above the crystal itself,** you still come back inside it. Walk out, nothing blocks you.",
+            "**If the new spot isn't safe,** you also come back inside the crystal, as before. That means lava, magma, a trap, a wall or a drop of more than one block.",
+            "**If you dug out the floor there,** you stand one block lower and have to jump out."
+          ]
+        },
+        {
+          "title": "For operators",
+          "items": [
+            "**A spawn point you set yourself** with `/setworldspawn` stays if it's outside the 5×5 space around the crystal. One inside that space moves to the new spot. A new crystal still takes the spawn point with it."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.22.3",
       "title": "Server build 0.22.3",
       "date": "2026-12-25",
@@ -200,7 +228,7 @@
           "items": [
             "**The Siege Crystal** is a cut stone with a sheep in it. It shows its health and shatters when it falls.",
             "**Chalk marks** on it count the campaign waves you've won.",
-            "**After you respawn** you stand inside the big crystal. Walk out of it. A fix is planned.",
+            "**After you respawn** you stand inside the big crystal. Walk out of it. Fixed in 0.22.4.",
             "**The spawn ring** is burnt ground with red flags.",
             "**Moons** have their own sky and colours. The crystal's blast is a ring of light.",
             "**The ordinary crowd** wears red rags, bone paint and sackcloth.",

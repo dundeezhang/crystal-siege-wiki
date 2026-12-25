@@ -1,6 +1,7 @@
 The crystal is the heart of your base. Siege mobs walk to it and hit it. When its health reaches zero, you lose the fight.
 
-- **Everyone respawns here.** Beds don't change that.
+- **Everyone respawns here,** two blocks north of the crystal and looking at it. Beds don't change that.
+- **With a roof over the crystal** you land on top of the roof. Leave a hole above the spot where you respawn, and you land beside the crystal instead.
 - **Leave room around it.** You can't build in the 5×5 space around the crystal.
 - **You can't hurt it.** Your weapons, turrets and traps do it no damage.
 - **It heals itself** while nothing hits it, about a quarter of its health over a day.

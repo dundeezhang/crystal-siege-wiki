@@ -42,7 +42,7 @@ You only get bags if you were near the crystal for at least half the night.
 
 **You lose** if the crystal breaks. It's morning at once, and the crystal comes back at half health. The night's bags are gone. You keep what your kills paid.
 
-**If you die,** you come back at the crystal. From level 11 on that takes 10 seconds, unless you play alone.
+**If you die,** you come back beside the crystal. From level 11 on that takes 10 seconds, unless you play alone.
 
 **The last 5 mobs** glow green through walls. The sidebar shows where the nearest one is.
 

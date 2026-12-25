@@ -37,7 +37,7 @@ Three nights make a level. After every 5th level comes a [campaign wave](waves.m
 ## Good to know
 
 - Mobs drop no items. Each kill pays Team Emeralds instead.
-- You always respawn at the crystal. Beds don't skip the night.
+- You always respawn beside the crystal. Beds don't skip the night.
 - When you die, your things wait in a grave.
 - An [Emerald Farm](defenses.md#emerald-farm) earns Team Emeralds every night. Buy one from a [Trader](loot-bags.md#traders) early.
 - `/guide` gives you a guide book.

@@ -5,7 +5,7 @@ A few odd spots we know about. If you find something else, tell the server's ope
 - **Everything looks like plain Minecraft?** That's right for now: the resource pack with the new look isn't out yet. Once it is, edit the server in your server list, set its resource packs to Enabled and join again.
 - **Wrong names in the box at the top:** a Fire Turret shows as "Chemthrower Turret" there, an Emerald Farm as "Verdant Froglight". The line above your hotbar is right.
 - **A turret's barrel points elsewhere** when it shoots at a far mob. The shots still hit.
-- **Inside the crystal after a respawn?** Walk out of it, nothing blocks you. You'll notice it more once the new resource pack is out, because the crystal looks bigger with it. A fix is planned.
+- **Inside the crystal after a respawn?** Walk out of it, nothing blocks you. You normally come back two blocks north of it. That fails if there is lava, a trap, a wall or a deep hole on that spot, or if your roof is open only above the crystal itself.
 - **Big stacks look wrong:** a chest shows 64 of an item at most, and long numbers run into the next slot. Nothing is lost.
 - **No red screen edges on the blood moon?** They need Fancy graphics.
 
