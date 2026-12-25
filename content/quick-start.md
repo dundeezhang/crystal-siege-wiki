@@ -33,7 +33,7 @@ Joined in the middle of a game? You get the same kit and a few bags to catch up.
 Each night is a [Chud Night](chud-nights.md). Siege mobs walk from the red ring to the crystal until dawn. Fight them at your walls.
 
 - **Win:** bags and Team Emeralds for everyone, and one night forward.
-- **Lose:** the crystal comes back at half health, and you go one night back.
+- **Lose:** the crystal comes back at half health, and you play the same night again.
 
 Three nights make a level. After every 5th level comes a [campaign wave](waves.md) with a boss.
 

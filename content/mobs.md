@@ -4,7 +4,7 @@ Siege mobs come from the red ring and want to break your crystal. Each kind has 
 
 ## What they do
 
-- **Most go for the crystal.** Hunters go for you and your Traders. Any mob you hit from close by chases you for a while.
+- **Most go for the crystal.** Hunters go for you, most also for your Traders. Any mob you hit from close by chases you for a while.
 - **Walls only buy time.** A crowd breaks cobblestone in about half a minute, and wooden doors at once.
 - **They pick the weakest spot** in a wall, so mend it every day.
 - **They break only what was built,** not natural ground. Only tunnelers dig through that.
@@ -22,7 +22,7 @@ Look at a mob to read its name. The name tells you its job:
 | Builder | Climbs in on stairs, pillars and bridges |
 | Brute | Takes and deals a lot of damage |
 | Support | Helps the mobs around it |
-| Hunter | Goes for you and your Traders |
+| Hunter | Goes for you, most also for your Traders |
 | Lurker | Stays far out and shoots, or stops your turrets |
 
 ## The crowd
@@ -91,7 +91,7 @@ These wear no tool.
 | Ghast | 26 | Blows holes from the air | Shoot it: it's very weak |
 | Scarlet Persecutor | 28 | Hunts you from the air | Keep a bow ready |
 | Inquisitor | 31 | A faster, tougher Digger | Kill it at the wall |
-| Vex | 33 | Flies through walls to kill Traders | Guard your Traders |
+| Vex | 33 | Flies through walls to get you | Hit it when it dives: it's very weak |
 | Blaze | 34 | Shoots fire from the air | Shoot it, or fight under a roof |
 | Illusioner | 47 | Blinds you, makes copies of itself | Kill it on sight |
 

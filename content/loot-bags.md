@@ -64,7 +64,7 @@ Bags sometimes hold a Trader Egg. Right-click the ground with it to place a trad
 - **What none sells:** armor, swords, Turret Parts and bags.
 - **New stock** comes after every Chud Night and campaign wave.
 - **Give it a bed.** The egg comes with one. The trader stays within 4 blocks of it.
-- **Keep it safe.** Mobs, traps and blasts can kill it, and Vexes hunt it through walls.
+- **Keep it safe.** Mobs, traps and blasts can kill it.
 
 ## From an older version
 

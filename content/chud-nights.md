@@ -4,8 +4,7 @@ Every night is a Chud Night: siege mobs come for your crystal. Keep it alive unt
 
 ## Levels
 
-- The game has **50 levels of 3 nights**. Win a night and you go one forward. Lose it and you go one back.
-- You never drop below the first night of your level.
+- The game has **50 levels of 3 nights**. Win a night and you go one forward. Lose it and you play the same night again.
 - The second night has a twist, such as only weak mobs or everything at once.
 - Most levels bring a new kind of [mob](mobs.md).
 - After level 5, 10, 15 and so on a [campaign wave](waves.md) comes the next night.
@@ -30,7 +29,7 @@ Each morning chat names tonight's main mobs and the side half of them come from.
 
 ## How many mobs come
 
-The number follows your team. Alone you meet about a quarter of what four players meet. The game counts who is online at dusk. When a friend joins in the night, the next groups get bigger.
+The number follows your team. Alone you meet about a quarter of what four players meet, and a little less after level 30. The game counts who is online at dusk. When a friend joins in the night, the next groups get bigger.
 
 After two lost nights in a row fewer mobs come, until you win again.
 
@@ -65,6 +64,8 @@ The second night of every 5th level has a moon with its own rules. Every moon pa
 | **Thunder** | 20, 35 | Lightning makes nearby mobs stronger | Stay near the crystal; rain stops Fire Turrets |
 | **Flood** | 30, 45 | The sea covers your base, mobs swim over walls | Fight at the crystal, guardians first |
 | **Blood** | 50 | Many [Elites](mobs.md#elites), hits heal mobs, some rise again | Kill them before they reach the crystal |
+
+**Lose a moon** and it comes again the next night. Gold and swarm moons pay extra for kills only the first time.
 
 On a flood moon you can breathe under water, and your blocks stay.
 

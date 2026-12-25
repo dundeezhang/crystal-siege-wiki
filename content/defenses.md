@@ -38,23 +38,24 @@ Everyone starts with one. Traders sell more for 160 Team Emeralds.
 
 Turrets shoot siege mobs on their own. Everyone starts with a Turret Bench and the parts for one Crossbow turret. Place the bench, right-click it and click a turret.
 
-![The Turret Bench page with its three turrets and their prices](menu-bench.webp "One stand for each turret")
+![The Turret Bench page with its turrets and their prices](menu-bench.webp "One stand for each turret")
 
 | Turret | From | Turret Parts + Team Emeralds | Range |
 |---|---|---|---|
 | **Crossbow turret** | level 1 | 8 + 10 | 15 blocks |
 | **Gun turret** | level 11 | 11 + 40 | 16 blocks |
+| **Slowing turret** | level 16 | 12 + 60 | 15 blocks |
 | **Fire Turret** | level 21 | 13 + 80 | 8 blocks |
 
-Turret Parts come from [bags](loot-bags.md). A Gun turret does about 4 times the damage of a Crossbow turret. A Fire Turret does even more and hits everything in front of it.
+Turret Parts come from [bags](loot-bags.md). A Gun turret does about 4 times the damage of a Crossbow turret. A Fire Turret does even more and hits everything in front of it. A Slowing turret does no damage. It slows mobs, so the others hit them for longer.
 
 ![The Crossbow turret, the Gun turret and the Fire Turret side by side](turrets.webp "Crossbow turret, Gun turret, Fire Turret")
 
 ### Set one up
 
-1. Place the turret. A Crossbow turret goes on top of its base.
+1. Place the turret. Crossbow and Slowing turrets go on top of their own base.
 2. Put its generator right next to it. Fill the generator with coal or other furnace fuel.
-3. Load its ammo: arrows into the Crossbow turret's base, Casull cartridges into the Gun turret.
+3. Load its ammo: arrows into the Crossbow turret's base, Casull cartridges into the Gun turret. A Slowing turret needs none.
 4. Connect a Fire Turret to its barrel of ethanol with the fluid pipe.
 5. Give Gun and Fire Turrets a redstone signal, for example a lever next to them.
 
@@ -65,7 +66,7 @@ Turret Parts come from [bags](loot-bags.md). A Gun turret does about 4 times the
 - **Inside the red ring** that the mobs come from. Turrets don't work further out.
 - **Crossbow turrets on a wall,** 11 or 12 blocks from the crystal. Closer in, blasts break most of them.
 - **Gun and Fire Turrets on the ground,** in the open. They only aim from their own height to 3 blocks up, and even a low wall hides the mobs behind it.
-- **One or two Fire Turrets** in one place are enough. Gun turrets all add up.
+- **Gun and Fire Turrets add up.** Two on the same mob do twice the damage. Two Slowing turrets don't slow it more, but they reach more mobs.
 - **Not behind your team.** Turrets can't hurt you, but you stop their shots.
 - **Pick up** a turret that a blast knocked loose. It keeps its mark.
 
@@ -79,23 +80,24 @@ For one night a turret needs about 140 arrows, 470 cartridges or 3 barrels of et
 
 ### Make them stronger
 
-Hold Turret Parts and sneak + right-click a turret. Each step, Mk II and then Mk III, adds 35% damage.
+Hold Turret Parts and sneak + right-click a turret. Each step, Mk II and then Mk III, adds 35% damage. A Slowing turret slows more mobs instead: about 7 by 40%, at Mk II 14 by 45%, at Mk III 21 by 50%. Elites slow down half as much, bosses a third.
 
 | Turret | Parts for Mk II | Parts for Mk III |
 |---|---|---|
 | Crossbow turret | 3 | 4 |
 | Gun turret | 4 | 6 |
+| Slowing turret | 4 | 6 |
 | Fire Turret | 5 | 7 |
 
 A turret keeps its mark when you move it with a pickaxe.
 
-From level 26 a Mk III turret can also take one focus, for a few more parts:
+From level 26 a Mk III turret can also take one focus (not the Slowing turret), for a few more parts:
 
 - **Hunter** (level 26) does 50% more damage to Elites and bosses, but a little less to the rest.
 - **Sweeper** (level 31) does more damage to normal mobs, but less to Elites and bosses.
 - **Saver** (level 36) uses no ammo for about a third of its shots.
 
-[Team upgrades](crystal.md#team-upgrades) give all turrets more damage, more range and free shots.
+[Team upgrades](crystal.md#team-upgrades) give all turrets more damage, more range and free shots. The Slowing turret only gets the range.
 
 ## Emerald Farm
 

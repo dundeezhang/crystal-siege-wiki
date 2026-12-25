@@ -66,14 +66,17 @@
         {
           "title": "Chud Nights and moons",
           "items": [
+            "**Lose a Chud Night** and you play the same night again, its moon too. Before, you went one night back.",
             "**Nights get harder step by step** and ease off after each campaign wave. The very last night is the hardest.",
             "**Late levels** are far easier than before.",
             "**Walls** matter from levels 3 to 5 on.",
             "**New mobs** come on most levels from level 3 on, not 13.",
             "**The 2nd night of a level** is a goon flood, a rush, a breach, a skirmish or everything at once.",
             "**Smaller teams** meet fewer mobs. One player gets a quarter of a four-player night, two get half, three get three quarters.",
+            "**Alone,** nights after level 30 shrink a little more, down to 23% of a four-player night. Each kill is worth up to 10% more.",
             "**A moon every 5 levels,** not 10. New: gold on levels 5 and 15, swarm on 25, thunder on 35, flood on 45.",
             "**The moons on levels 20, 30, 40 and 50** send fewer mobs.",
+            "**Gold and swarm moons** pay extra for kills only on your first try.",
             "**The sky** no longer jumps to morning and night."
           ]
         },
@@ -114,6 +117,7 @@
         {
           "title": "Mobs",
           "items": [
+            "**Vexes** hunt you now, not your Traders, and can't hurt a Trader.",
             "**Skeletons and strays** shoot at you when a wall hides the crystal.",
             "**On early levels** only one of them shoots at each player at a time, later up to five.",
             "**Blazes, Shulkers and Deepling Warlocks** come in from the ring, to 24 blocks.",
@@ -131,18 +135,24 @@
         {
           "title": "Turrets and ammo",
           "items": [
+            "**New: the Slowing turret,** from level 16, for 12 Turret Parts and 60 Team Emeralds. It does no damage and needs no ammo.",
+            "**It slows** about 7 mobs by 40%, at Mk III about 21 by 50%. Elites are slowed half as much, bosses a third.",
             "**Fewer Turret Parts:** 2 in some Goon Bags, 4 in Wave Bags, 6 in Elite Bags. Boss Bags keep 16.",
-            "**More ammo** for all three turrets, in bags and at Traders, most of all in late Elite and Boss Bags.",
+            "**More ammo** for the Crossbow, Gun and Fire Turrets, in bags and at Traders, most of all in late Elite and Boss Bags.",
             "**Fewer** special cartridges, TNT, bombs, biodiesel barrels and netherite rods. A few ammo rolls give nothing.",
-            "**The Turret Bench** says how many turrets your ammo feeds for a night.",
-            "**Look at a turret** to see its ammo, its power or why it doesn't shoot.",
-            "**Several Gun turrets** on the same mob all count now. Before, they did about as much as one. Of Fire Turrets, one or two in one place are still enough.",
+            "**The Turret Bench** has a stand for each of the four turrets, and says how many your ammo feeds for a night.",
+            "**Look at a turret** to see its ammo, its power or why it doesn't shoot. Turrets on top of each other each show their own.",
+            "**Several Gun turrets** on the same mob all count now. Before, they did about as much as one.",
+            "**Fire Turrets** add up too: two do twice the damage of one. Before, the second did nothing.",
+            "**Gun turrets, swords and bows** hurt mobs in the flames. Before, most of those hits didn't count.",
+            "**Each Fire Turret** hits with its own mark. Before, a Mk III made the Mk I next to it just as strong.",
+            "**Lava and your Chemical Thrower** no longer get a Fire Turret's extra damage on a mob it sprays.",
             "**Gun and Fire Turrets** can't aim down, so put them on the ground. The Turret Bench tells you now.",
             "**Water** no longer washes Crossbow turrets away.",
             "**Turrets keep their mark** when you move them.",
             "**A focus for Mk III turrets:** Hunter (level 26) against bosses and Elites, Sweeper (31) against crowds, Saver (36) saves ammo.",
             "**A focus costs** 6 to 10 Turret Parts. Sneak and right-click the turret with them.",
-            "**Long range** replaces Long sight and Long barrels. You get back what you overpaid."
+            "**Long range** replaces Long sight and Long barrels, **Quick repairs** Quick set and Steady hands (7,200 Team Emeralds, not 10,800). You get back what you overpaid."
           ]
         },
         {
@@ -201,6 +211,7 @@
           "items": [
             "**The Siege Crystal** is a cut stone with a sheep in it. It shows its health and shatters when it falls.",
             "**Chalk marks** on it count the campaign waves you've won.",
+            "**Trophies:** every campaign wave you win leaves something from its boss next to the crystal, such as Umvuthi's sun mask. A running game gets the ones it already won.",
             "**The spawn ring** is burnt ground with red flags.",
             "**Moons** have their own sky and colours. The crystal's blast is a ring of light.",
             "**The ordinary crowd** wears red rags, bone paint and sackcloth.",
@@ -211,6 +222,7 @@
             "**Holes and cracks** in walls are easier to see.",
             "**The outline** before you build shows the finished building.",
             "**The Turret Bench, Emerald Farm and Loot Crates** have their own look. Turrets show their mark or focus.",
+            "**The Slowing turret** is a pot of hot tar. Mobs it has slowed leave dark spots behind them.",
             "**Every item** has its own picture or model.",
             "**All menus** are drawn, with bigger buttons and visible prices.",
             "**The sidebar** has pictures. The crystal's bar cracks and red lamps show hits. Moons, the Siege Ram, Sir Pumpkinhead and Krampus have their own bars.",
@@ -236,7 +248,7 @@
           "items": [
             "**`/cs players <n>`** or `/start game <n>` pins the team size, `/cs players auto` frees it. Set old numbers again.",
             "**`/cs record`** shows the last nights and waves, **`/cs chronicle`** the winner's book so far.",
-            "**New:** `/cs kit give`, `/cs rebuild` and `/cs dress`.",
+            "**New:** `/cs kit give`, `/cs rebuild`, `/cs dress` and `/cs trophies`.",
             "**`/cs egg keeper`** is gone. `/cs egg trader <tier>`, `/gate give` and `/gate open` stay.",
             "**`/campaign start` and `/wave <n>`** still work during a Chud Night.",
             "**Never put an older version of the mod on this world.** It turns every stack above 99 into one item."
@@ -246,7 +258,9 @@
           "title": "Fixed",
           "items": [
             "**A restart during a rising flood** no longer leaves water behind.",
-            "**A flood cut short** no longer takes your own water with it."
+            "**A flood cut short** no longer takes your own water with it.",
+            "**A server crash** right after a lost night no longer starts that night again.",
+            "**Several Fire Turrets at once** slow the server down much less."
           ]
         }
       ]

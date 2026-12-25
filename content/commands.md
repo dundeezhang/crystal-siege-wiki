@@ -35,6 +35,7 @@ A vote runs for 30 seconds. Skipping the day needs half of you, a campaign wave 
 | `/cs level 12` | Goes to level 12 |
 | `/cs players 3` | Fixes the team size; `auto` follows who is online |
 | `/cs swarmmoon` | Next night is that moon; also gold, thunder, flood, blood |
+| `/cs trophies` | Shows the boss trophies; with 0 to 10, sets them |
 | `/cs status` | Shows level, team size and what's next |
 | `/cs record` | Shows the last nights and waves in numbers |
 | `/emeralds set 1000` | Sets the Team Emeralds |

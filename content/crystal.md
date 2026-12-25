@@ -7,12 +7,13 @@ The crystal is the heart of your base. Siege mobs walk to it and hit it. When it
 - **Leave room around it.** You can't build in the 5×5 space around the crystal.
 - **You can't hurt it.** Your weapons, turrets and traps do it no damage.
 - **It heals itself** while nothing hits it, about a quarter of its health over a day.
+- **Trophies:** every campaign wave you win leaves something from its boss next to the crystal, just for show.
 
 ## If it falls
 
 The night or wave ends at once, and it is the next morning. You lose the bags you would have got at the end. The crystal comes back at half health and keeps its max health.
 
-After a lost campaign wave you play the level's Chud Nights again. Then the wave comes back.
+Then you play the same night again. After a lost campaign wave you play the level's Chud Nights again, then the wave.
 
 ## The crystal menu
 
@@ -59,8 +60,7 @@ Everyone gets an upgrade as soon as one player buys it. Upgrades last the whole 
 | **Second wind** | You heal slowly once nothing hurts you | 14,400 |
 | **Fleet** | You move 10% faster | 6,000 |
 | **Masonry** | Walls have 40% more health | 20,000 |
-| **Quick set** | Damaged walls heal after 10 seconds, not 15 | 6,000 |
-| **Steady hands** | The Repair Trowel mends 40% more | 4,800 |
+| **Quick repairs** | Walls heal after 10 seconds, the trowel mends 40% more | 7,200 |
 | **Rebar** | Walls take 20% longer to dig through | 7,200 |
 
 **What first?** Buy Sharpened early, while you do most of the damage yourself. Buy Calibration once turrets do. Masonry pays off late, when big crowds reach your walls.
