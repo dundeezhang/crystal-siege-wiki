@@ -76,6 +76,26 @@
       ]
     },
     {
+      "id": "0.22.7",
+      "title": "Server build 0.22.7",
+      "date": "2026-12-25",
+      "summary": [
+        "**Live since December 25, 2026.** Nothing changes for you: this build only repairs one of our own automatic tests.",
+        "**Same client pack (0.5.0):** nothing new to download. No world reset, and it works in the game you're playing now."
+      ],
+      "sections": [
+        {
+          "title": "Behind the scenes",
+          "items": [
+            "**The test** hits campaign bosses and checks that they lose health. It sometimes failed on the bosses of waves 7 and 9, the Harbinger and the Ancient Remnant.",
+            "**The fault was in the test,** not in the game. It runs the game much faster than normal, and the land around the boss didn't load in time.",
+            "**At normal speed** both bosses took damage and died every time we tried. That was without real players.",
+            "**All bosses** keep their health, damage and moves."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.22.6",
       "title": "Server build 0.22.6",
       "date": "2026-12-25",

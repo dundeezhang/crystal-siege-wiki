@@ -14,7 +14,7 @@ Every night is a Chud Night: siege mobs come for your crystal. Keep it alive unt
 - A night lasts about 8 minutes. No new mobs come in the last 30 seconds.
 - A day lasts almost 12 minutes on levels 1 and 2, then 5 minutes.
 - **Need more time?** Press **Hold the day** in the [crystal menu](crystal.md). It stops the clock for up to 15 minutes.
-- **Ready early?** Press **Skip day**. At least half of you must agree, and at least two. Alone, your own vote is enough.
+- **Ready early?** Press **Skip day**. At least half of you must agree, and at least two. Alone, your own vote is enough. If a campaign wave comes that night, everyone must agree.
 - **Friends missing?** The night waits if most of your regular players are offline. Press **Start the night anyway** to play without them.
 
 ## The red ring

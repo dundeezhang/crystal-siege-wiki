@@ -17,7 +17,7 @@ Type a command in chat. Press Tab to see what fits.
 | `/tiers` | Shows how strong each wall block is |
 | `/wave list` | Lists the ten campaign waves |
 
-A vote runs for 30 seconds. Skipping the day needs half of you, a campaign wave needs everyone.
+A vote runs for 30 seconds. Skipping the day needs half of you. A campaign wave needs everyone, and so does skipping the day right before one.
 
 ## For operators
 
