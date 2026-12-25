@@ -2,6 +2,28 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. Its entry says whether you have to update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.22.6",
+      "title": "Server build 0.22.6",
+      "date": "2026-12-25",
+      "summary": [
+        "**Live since December 25, 2026.** Wave 3's boss, the Ender Guardian, no longer teleports far outside the ring.",
+        "**Same client pack (0.5.0):** nothing new to download. No world reset, and it works in the game you're playing now."
+      ],
+      "sections": [
+        {
+          "title": "The Ender Guardian",
+          "items": [
+            "**Its teleport strike** can't take it further from the crystal than it may follow you, about 18 blocks.",
+            "**Before,** the strike could land it about 80 blocks out, on the far side of the crystal. It always walked back, but that could take 20 seconds or more.",
+            "**When a strike would end too far out,** the boss stays where it is and finishes the attack. You can hurt it all the while.",
+            "**Its punch** can still carry it past that distance for a moment. Then it turns back.",
+            "**Luring it away** helps a little less: it's gone for less time, so it hits the crystal a bit more.",
+            "**Its health and damage** are the same."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.22.5",
       "title": "Server build 0.22.5",
       "date": "2026-12-25",
