@@ -1,12 +1,13 @@
 {
-  "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. When it changes, you must update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
+  "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. Its entry says whether you have to update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
       "id": "next",
       "title": "Next server build",
       "date": "2026-12-25",
       "summary": [
-        "**A big update of nearly every part of the game.** Same client pack (**0.5.0**), nothing to install, no world reset.",
+        "**A big update of nearly every part of the game.** No world reset.",
+        "**New client pack 0.6.0.** It makes big stacks look right. You can stay on 0.5.0 and still join.",
         "**Say yes to the new resource pack** when you join. Without it the game plays the same, with plain items.",
         "**You keep what you own,** and it keeps working, also the things that left the game. Only a new world (`/start game reset`) ends that."
       ],
@@ -22,6 +23,17 @@
             "**Gate Pearls and Cannons:** no new ones. Only Traders sell cannonballs, from Tier 3.",
             "**Firecallers:** Blazes do their job.",
             "**Your Traders** swap goods that are gone for others of their tier."
+          ]
+        },
+        {
+          "title": "Big stacks",
+          "items": [
+            "**Everything that stacks** now stacks to 1,000,000: in your inventory, chests, backpacks and on the ground.",
+            "**One at a time** stays what never stacked: tools, weapons, armor, potions, full buckets and backpacks.",
+            "**Turrets** hold as much ammo as before, and bags and Traders give the same amounts.",
+            "**With pack 0.6.0** you see short numbers like 1.2k and 1M. Point at the item for the exact number.",
+            "**With pack 0.5.0** chests show 99 of an item at most. The rest is still there.",
+            "**When the server restarts** or you lose your connection, what you hold with the mouse goes back into your inventory."
           ]
         },
         {
@@ -133,7 +145,7 @@
         {
           "title": "Loot bags",
           "items": [
-            "**Bags stack to 64.** Sneak and right-click to open the whole stack.",
+            "**Bags stack** like everything else. Sneak and right-click to open up to 64 at once.",
             "**Loot Crates** hold the loot you can't carry. Place one and open it.",
             "**Goon Bags:** a third as many, each three times as full. Playing alone gives a few less.",
             "**Old Goon Bags** become Small Goon Bags with their old contents.",

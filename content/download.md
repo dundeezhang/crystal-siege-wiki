@@ -26,6 +26,8 @@ This app can't open the file above. Ask the server admin for the **CurseForge ZI
 
 ## Update your pack
 
+**On 0.5.0?** You can still join. Update to see big stacks right: without 0.6.0 a chest shows 99 of an item at most, though the rest is there.
+
 Import the new file as a **new instance**. Copy `options.txt` from the old one to keep your settings and keys.
 
 **The server refuses you?** Your pack is old, or old mods are left in it. The message then says *"This channel is missing on the server side"* or names missing registry entries. Import the newest pack as a new instance and start that one.

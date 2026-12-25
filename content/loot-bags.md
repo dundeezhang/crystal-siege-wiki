@@ -1,4 +1,4 @@
-Nearly everything you need comes from loot bags: blocks, food, ammo, gear and Turret Parts. Right-click a bag to open it. Sneak + right-click opens the whole stack.
+Nearly everything you need comes from loot bags: blocks, food, ammo, gear and Turret Parts. Right-click a bag to open it. Sneak + right-click opens up to 64 at once.
 
 ![The four kinds of bags in a row](bags.webp "Goon Bag, Wave Bag, Elite Bag, Boss Bag")
 
