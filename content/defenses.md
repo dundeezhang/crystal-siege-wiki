@@ -80,7 +80,7 @@ For one night a Crossbow turret needs about 140 arrows and a Gun turret 470 cart
 
 ### Make them stronger
 
-Hold Turret Parts and sneak + right-click a turret. Each step, Mk II and then Mk III, adds 35% damage. A Slowing turret slows more mobs instead: about 7 by 40%, at Mk II 14 by 45%, at Mk III 21 by 50%. Elites slow down half as much, bosses a third.
+Hold Turret Parts and sneak + right-click a turret. Each step, Mk II and then Mk III, adds 35% damage. A Slowing turret slows more mobs instead: about 14 by 40%, at Mk II 21 by 45%, at Mk III 28 by 50%. Elites slow down half as much, bosses a third.
 
 | Turret | Parts for Mk II | Parts for Mk III |
 |---|---|---|
