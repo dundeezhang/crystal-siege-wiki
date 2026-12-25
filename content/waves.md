@@ -44,7 +44,7 @@ Chat names the side it comes from 5 seconds before. Left alone, most bosses brea
 ![Frostmaw, a huge white ape](boss-02.webp "Frostmaw")
 
 - **Comes:** skeletons, rings of snipers, and packs of wolves that hunt you.
-- **Have:** 800 max HP, iron armour, 9 Crossbow turrets at [Mk II](defenses.md#turret-bench).
+- **Have:** 800 max HP, iron armor, 9 Crossbow turrets at [Mk II](defenses.md#turret-bench).
 - **Tip:** Stay together against the wolves. Take the snipers out a few at a time.
 
 ### Wave 3: Iron Wall
@@ -52,7 +52,7 @@ Chat names the side it comes from 5 seconds before. Left alone, most bosses brea
 ![The Ender Guardian, a purple golem](boss-03.webp "Ender Guardian")
 
 - **Comes:** zombies with Door Knights, who halve the damage to mobs near them.
-- **Have:** 860 max HP, iron armour, your first 5 Gun turrets.
+- **Have:** 860 max HP, iron armor, your first 5 Gun turrets.
 - **Tip:** Kill the Door Knights first. Arrows and bullets don't hurt the boss until it's at half health, so use swords.
 
 ### Wave 4: Eye of the Storm
