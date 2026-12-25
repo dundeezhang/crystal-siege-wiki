@@ -17,6 +17,9 @@
       "permanent": true
     },
     { "source": "/index.html", "destination": "/", "permanent": true },
+    { "source": "/readiness", "destination": "/waves", "permanent": true },
+    { "source": "/planned", "destination": "/", "permanent": true },
+    { "source": "/design-notes", "destination": "/", "permanent": true },
     { "source": "/:page((?!404)[a-z0-9-]+).html", "destination": "/:page", "permanent": true }
   ]
 }
