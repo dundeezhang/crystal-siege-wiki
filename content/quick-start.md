@@ -1,34 +1,43 @@
-- **Join** `{{server}}` (no port needed; the old address `mc.dhz.app:28173` still works) with **client pack {{clientPack}}** (required; older packs can't join). It's survival on **Normal** difficulty (since 0.16.11; it was Hard): no structures, no natural hostile mobs (only Chud Nights and campaign waves spawn them), and you drop your items on death (they wait in a grave). When you take them back, accessories you were wearing (rings, gloves, necklaces, your worn backpack…) go straight back into their slot, even if your inventory is full. If that slot is already taken, the accessory goes to your inventory instead, or stays in your grave if your inventory is full. Items you were only carrying are never equipped, and Curse of Binding items are never equipped automatically.
-- **Before the start** everyone is in **adventure mode** and the clock is frozen at morning.
-- **Start:** a server operator runs `/start game`. The Siege Crystal appears at **0, 0** on a bedrock pyramid, trees and plants around it are cleared, it becomes **everyone's spawn point** (beds can't change it, and they don't skip the night), everyone switches to survival, and **Level 1** begins. **The first Chud Night comes 5 minutes later.** Since 0.16.8 the number of players online at that moment sets how many mobs Chud Nights send (fewer for a smaller team; see [Team size](chud-nights.md#team-size)), so start when everyone who's playing is on.
-- **The loop:**
-  1. **Day:** build your base and open loot bags. When you're ready, right-click the crystal and press **Skip day** to start a vote (at least half the players and at least 2 accepts; alone, your vote is enough): chuds arrive 5 seconds later.
-  2. **Night:** a **Chud Night**. Mobs come from the red spawn ring at the crystal in cycles until dawn: goons first, then the stronger mobs. Survive it for the pot (2, 4 or 5 Wave Bags each for a level's 1st, 2nd or 3rd night, plus Goon Bags by kills) and Team Emeralds; every mob you kill pays Team Emeralds too, even if you lose (since 0.22.0). Difficulty rises one step (it reads level-night, e.g. 23-02: **50 levels of 3 nights**, L-01 to L-03, since 0.18.0). Win a level's 3rd night and the next level starts. Fail and it's morning at once, the crystal loses 20% of its max HP (less with the team upgrade Anchored core; not on a [moon](chud-nights.md#moons)) and comes back at 30%, and difficulty drops a step. The first levels are very easy and each level is a bigger step up than the one before (see [Levels](chud-nights.md#levels-and-the-night-tables)). The 2nd night of levels 10, 20, 30, 40 and 50 is a **moon** (swarm, thunder, flood, gold, blood) that changes the rules for one night (see [Moons](chud-nights.md#moons)).
-  3. **Campaign wave:** start it from the crystal menu whenever the crystal isn't under attack and it isn't a moon night (everyone must vote yes), or it's forced on the night after you win L-03 of every 5th level (wave 1 after level 5 … wave 10 after level 50; losing that night doesn't force it). Ten handcrafted waves, each with a boss. Winning one moves you to the level after it (also if you started it early: Wave 1 won at level 3 takes you to level 6), with better bags and a wider spawn ring. Beating wave 10 wins the game.
-- **Loot bags are the only viable source of materials after the start:** blocks, metals, food, ammo, traps, **Turret Parts**, a few weapons, vanilla gear with Apotheosis rarities, workstations (from Tier 2) and sigils (from Tier 5; no Apotheosis gems since 0.19.7), experience (from Tier 1), enchanting (from Tier 3), Blueprints, plus Fill Balls (Wave and Boss Bags) and Gate Pearls from Tier 2 (see [Loot bags](loot-bags.md)). Mobs drop nothing, but every kill pays Team Emeralds.
-- **Turrets come from your Turret Bench** (since 0.19.0): everyone gets one at the start (a fletching table; any fletching table works, and traders sell another for 400 Team Emeralds). Place it and right-click it to build turrets from **Turret Parts** (from bags) and a few Team Emeralds: the Crossbow turret from level 1 (8 parts; it shoots plain arrows, the same ones as your bow), the Cannon and Gun turret from level 11, the Fire Turret from level 21. Sneak + right-click a placed turret with parts in hand to upgrade it to Mk II and Mk III (+35% damage each; breaking it loses the upgrade). See [Turret Bench](defenses.md#turret-bench).
-- **Grow the crystal:** a **Crystal Keeper** (from a Keeper Egg) sells max HP for Team Emeralds. A higher-tier keeper gives a little more HP per emerald (since 0.15.2), but its deal matters more. It also sells a **full heal** (since 0.16.4; expensive, and not during a Chud Night or campaign wave). Mobs hit the crystal exactly as hard as they hit you, at every level; aim for about 1,400 max HP by wave 10.
-- **Buy team upgrades** (since 0.20.0): right-click the crystal and open **Team upgrades**. For Team Emeralds the crystal takes less damage, regenerates faster, loses less max HP on a failed night or blasts mobs near it, (since 0.20.2) your turrets hit harder and shoot further and (since 0.21.2) use less ammo, (since 0.20.4) every player hits harder, has more hearts, heals between fights and moves faster, and (since 0.20.5) your walls take more hits, heal sooner and are quicker to repair, and (since 0.21.4) take longer to dig through. Each is bought once for everyone and lasts the whole game, but you can't buy while a campaign wave is starting or running (see [Team upgrades](crystal.md#team-upgrades)).
-- **Place an Emerald Farm** (since 0.21.0): any trader sells one for 320 Team Emeralds. Put it 6 to 16 blocks from the crystal under open sky and it earns your team 80 Team Emeralds every Chud Night. Your team can have 1 at first and one more at levels 11, 21, 31 and 41. **Defend it:** some mobs go for it, every hit on it hurts the crystal too, and if they break it, it's gone (see [Emerald Farm](defenses.md#emerald-farm)).
-- **Team Emeralds** are one shared balance for the whole team, earned by killing siege mobs (since 0.22.0 every kill pays, turret and trap kills too), surviving Chud Nights, winning campaign waves and Emerald Farms (see [Team Emeralds](loot-bags.md#team-emeralds-and-traders)), and spent at Traders, Crystal Keepers and the Turret Bench, and on team upgrades.
-- **Sidebar**, top to bottom:
-  - **Level N**.
-  - One timer line: **Next night** with the time to dusk by day, **Chud Night** with the time to dawn at night; once the wave's level's L-03 is won, **Next night: Campaign Wave N (forced)** and **Starts in** a countdown; during a wave, **Campaign N** with what's left.
-  - **Last 3: 29m SE** at the end of a night or wave (since 0.19.2): once nothing more is coming and 5 or fewer mobs are left, how many, and how far and which way the nearest one is from you. They also glow green through walls (see [The last mobs](chud-nights.md#the-last-mobs)).
-  - **Wins to campaign** 3, 2, 1 when the forced wave is close.
-  - **Difficulty**, e.g. **23-02** (level 23, its 2nd night), the moon when there is one (**SWARM MOON**, **THUNDER MOON**, **FLOOD MOON**, **GOLD MOON** or **BLOOD MOON**), **Crystal** HP (green, yellow under attack, red under attack below 30%), **Team Emeralds** (green), and **PAUSED** while an operator has paused the game.
-  - Bags are always your level's tier: the campaign wave you're heading for (Tier 1 on levels 1–5, Tier 2 on 6–10, …).
-- **Tab list:** everyone's deaths.
+Keep the crystal alive. By day you build and open loot bags. At night monsters come for it: the siege mobs.
 
-**Tips:**
+## Join and start
 
-- The 5×5×3 space around the crystal must stay empty; the level just below it (where the 3×3 bedrock pad is) is free, so you can floor the area.
-- Don't build in the **red ring**: mobs spawn there and nobody can place or break blocks inside it (a refused block stays in your hand; Blueprints skip it and Fill Balls never fill it). Build inside it (your base) or beyond it. The ring moves **4 blocks out** each time you win a campaign wave (28–36 blocks from the crystal on levels 1–5, 64–72 on levels 46–50), so leave room: blocks the ring moves onto can't be placed or broken any more.
-- **Workstations from bags** (Enchanting Table, Salvaging Table, Reforging Table and the other Apotheosis tables) can only be placed **inside the red ring**, at any height: keep them safe near the crystal.
-- Mobs head for the crystal but turn on you if you hit them close up or walk right next to them (see [Mobs](mobs.md)).
-- **Moons come on a schedule** (since 0.19.1): the 2nd night of levels 10, 20, 30, 40 and (since 0.19.3) 50 is a swarm, thunder, flood, gold and blood moon. Each changes the rules for one night and pays double Team Emeralds; see [Moons](chud-nights.md#moons).
-- Kill **Jammers** fast: they make your turrets cut out, and hide in the ring behind other lurkers.
-- Keep **Traders and Keepers** away from the walls, your traps and your explosives (they can be killed by players, traps and blasts too), and kill **Vexes** first: they fly through walls to reach them. Their eggs come with a bed: place it where you want them, since a trader stays within 4 blocks of its bed and sleeps through Chud Nights and campaign waves.
-- Patch holes during the day with **Fill Balls**, and use **Blueprints** for instant walls, floors, pillboxes and towers.
-- **Crowds hit walls down** (since 0.17.7): a zombie needs about a minute for one cobblestone block, four of them about 30 seconds for a hole. Better materials hold longer, a block heals 15 seconds after the last hit (sooner with a team upgrade), and cracks show where a crowd is working (see [Block health](defenses.md#block-health)).
-- **Mend cracked blocks with your Repair Trowel** (since 0.19.4; everyone gets one at the start, traders sell another for 160 Team Emeralds): hold right-click on a damaged block you built for +2.5% of its health a use (up to 3.5% with the team upgrade Steady hands). Without [wall upgrades](crystal.md#wall-upgrades) one repairer slows a crowd down but doesn't hold a cobblestone wall alone, so leave it to a player who isn't needed for shooting (see [Repair Trowel](defenses.md#repair-trowel)).
+1. Install [client pack {{clientPack}}](download.md) and join **{{server}}**.
+2. Say **yes** to the server's resource pack. The one with the game's new look isn't out yet, so items and menus are plain for now.
+3. An operator types `/start game`. The first night comes 5 minutes later.
+
+Short on time? `/start game short` has 90 nights instead of 150, and all ten boss waves.
+
+## Your first day
+
+1. **Place your Turret Bench** near the crystal and right-click it.
+2. **Build a Crossbow turret.** Your starting kit pays for it. [Set it up](defenses.md#turret-bench) with fuel and arrows.
+3. **Put walls around the crystal.** Cobblestone is a good start.
+4. **Keep free:** the 5×5 blocks around the crystal, and the red ring.
+
+Joined in the middle of a game? You get the same kit and a few bags to catch up.
+
+## Every day
+
+- **Open your [loot bags](loot-bags.md).** They give blocks, food, ammo, gear and Turret Parts.
+- **Read the [scout report](chud-nights.md#scout-report).** It names tonight's mobs and their side.
+- **Mend your walls** with the [Repair Trowel](defenses.md#repair-trowel).
+- **Spend [Team Emeralds](loot-bags.md#team-emeralds),** your shared money, at Traders, the bench and the crystal.
+- **Right-click the crystal** for its menu: more health, team upgrades, a longer or shorter day.
+
+## Every night
+
+Each night is a [Chud Night](chud-nights.md). Siege mobs walk from the red ring to the crystal until dawn. Fight them at your walls.
+
+- **Win:** bags and Team Emeralds for everyone, and one night forward.
+- **Lose:** the crystal comes back at half health, and you go one night back.
+
+Three nights make a level. After every 5th level comes a [campaign wave](waves.md) with a boss.
+
+## Good to know
+
+- Mobs drop no items. Each kill pays Team Emeralds instead.
+- You always respawn at the crystal. Beds don't skip the night.
+- When you die, your things wait in a grave.
+- An [Emerald Farm](defenses.md#emerald-farm) earns Team Emeralds every night. Buy one from a [Trader](loot-bags.md#traders) early.
+- `/guide` gives you a guide book.

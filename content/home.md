@@ -1,5 +1,5 @@
-## About this wiki
+Your team guards one crystal. Build walls and turrets by day and hold off the mobs at night. Beat ten boss waves to win.
 
-Minecraft 1.21.1 NeoForge · server **{{server}}** · survival with real-game rules · updated 2026-12-24 for server build **{{serverBuild}}** with **client pack {{clientPack}}** (required). The crystal, Chud Nights, waves, mobs, bags, traders and commands are described from the playtest mod's source and were exercised on a test server, and partly in real games on the live server; the parts that need a real client are listed under Known limits. "(unverified)" marks guesses.
+New here? [Download the modpack](download.md), join **{{server}}** and read the [Quick start](quick-start.md).
 
-Search any mob, item, command or rule with **⌘K** (Ctrl K) or the search box.
+Looking for one thing? Press **⌘K** (Ctrl K) and type a mob, item or command.
