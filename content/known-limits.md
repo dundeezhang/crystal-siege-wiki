@@ -4,11 +4,13 @@ A few odd spots we know about. If you find something else, tell the server's ope
 
 - **Everything looks like plain Minecraft?** Edit the server in your server list, set its resource packs to Enabled and join again.
 - **Wrong names in the box at the top:** a Fire Turret shows as "Chemthrower Turret" there, an Emerald Farm as "Verdant Froglight". The line above your hotbar is right.
+- **Big stacks look wrong?** Without client pack 0.6.0 a chest shows 64 of an item at most, and long numbers run into the next slot. Nothing is lost.
 - **A turret's barrel points elsewhere** when it shoots at a far mob. The shots still hit.
 - **No red screen edges on the blood moon?** They need Fancy graphics.
 
 ## How it plays
 
+- **Inside the crystal after a respawn?** Walk out of it, nothing blocks you. It happens if there is lava, a trap, a wall or a deep hole two blocks north of it, or if your roof is open only above the crystal itself.
 - **Click once per purchase.** Fast clicks can buy more than you wanted.
 - **Old walls of dirt or stone** may count as natural ground. Mobs can't break those.
 - **Wall Wreckers can get stuck** on the bedrock steps under the crystal. Go and kill them there.

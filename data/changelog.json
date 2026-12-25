@@ -6,9 +6,107 @@
       "title": "Next server build",
       "date": "2026-12-25",
       "summary": [
-        "**A big update of nearly every part of the game.** No world reset.",
+        "**The new look is here.** Say yes to the new resource pack when you join. Without it the game plays the same, with plain items.",
         "**New client pack 0.6.0.** It makes big stacks look right. You can stay on 0.5.0 and still join.",
-        "**Say yes to the new resource pack** when you join. Without it the game plays the same, with plain items.",
+        "**Also new:** a fourth turret, trophies from bosses, and you play a lost night again. No world reset."
+      ],
+      "sections": [
+        {
+          "title": "The new look, with the resource pack",
+          "items": [
+            "**Everything** the entry for 0.22.3 lists under the new look is there now: the crystal, the mobs, buildings, items, menus and the sidebar.",
+            "**Trophies:** every campaign wave you win leaves something from its boss next to the crystal, such as Umvuthi's sun mask. A running game gets the ones it already won."
+          ]
+        },
+        {
+          "title": "Chud Nights and moons",
+          "items": [
+            "**Lose a Chud Night** and you play the same night again, its moon too. Before, you went one night back.",
+            "**Alone,** nights after level 30 shrink a little more, down to 23% of a four-player night. Each kill is worth up to 10% more.",
+            "**Gold and swarm moons** pay extra for kills only on your first try."
+          ]
+        },
+        {
+          "title": "Turrets",
+          "items": [
+            "**New: the Slowing turret,** from level 16, for 12 Turret Parts and 60 Team Emeralds. It does no damage and needs no ammo.",
+            "**It slows** about 7 mobs by 40%, at Mk III about 21 by 50%. Elites are slowed half as much, bosses a third.",
+            "**It is** a pot of hot tar. Mobs it has slowed leave dark spots behind them.",
+            "**The Turret Bench** has a stand for each of the four turrets.",
+            "**Fire Turrets** add up: two do twice the damage of one. Before, the second did nothing.",
+            "**Gun turrets, swords and bows** hurt mobs in the flames. Before, most of those hits didn't count.",
+            "**Each Fire Turret** hits with its own mark. Before, a Mk III made the Mk I next to it just as strong.",
+            "**Lava and your Chemical Thrower** no longer get a Fire Turret's extra damage on a mob it sprays.",
+            "**Turrets on top of each other** each show their own ammo and power."
+          ]
+        },
+        {
+          "title": "Mobs and team upgrades",
+          "items": [
+            "**Vexes** hunt you now, not your Traders, and can't hurt a Trader.",
+            "**Quick repairs** replaces Quick set and Steady hands, for 7,200 Team Emeralds, not 10,800. You get back what you overpaid."
+          ]
+        },
+        {
+          "title": "Big stacks, with client pack 0.6.0",
+          "items": [
+            "**Short numbers** like 1.2k and 1M. Point at the item for the exact number.",
+            "**Chests** show the whole stack, not 64 at most."
+          ]
+        },
+        {
+          "title": "For operators",
+          "items": [
+            "**New:** `/cs trophies`.",
+            "**A moon you call** comes once. If you lose that night, it comes again without that moon."
+          ]
+        },
+        {
+          "title": "Fixed",
+          "items": [
+            "**A server crash** right after a lost night no longer lets that night go on and be lost twice.",
+            "**Several Fire Turrets at once** slow the server down much less, and so do big fights with a lot of experience on the ground.",
+            "**Long lines above your hotbar** are shorter, so a small window no longer cuts them off."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0.22.4",
+      "title": "Server build 0.22.4",
+      "date": "2026-12-25",
+      "summary": [
+        "**Live since December 25, 2026.** You now respawn beside the Siege Crystal, not inside it.",
+        "**Same client pack (0.5.0):** nothing new to download. No world reset, and it works in the game you're playing now."
+      ],
+      "sections": [
+        {
+          "title": "Respawning",
+          "items": [
+            "**After a death** you stand two blocks north of the crystal and look at it. The same goes for the first time you join.",
+            "**After the 10-second wait** (from level 11) you look at the crystal too. Before, you looked wherever the teammate you watched was looking.",
+            "**With a roof over the crystal** you still land on top of the roof. If the roof has a hole above the new spot, or is made of bottom slabs, you now land beside the crystal.",
+            "**If the roof is open only above the crystal itself,** you still come back inside it. Walk out, nothing blocks you.",
+            "**If the new spot isn't safe,** you also come back inside the crystal, as before. That means lava, magma, a trap, a wall or a drop of more than one block.",
+            "**If you dug out the floor there,** you stand one block lower and have to jump out."
+          ]
+        },
+        {
+          "title": "For operators",
+          "items": [
+            "**A spawn point you set yourself** with `/setworldspawn` stays if it's outside the 5×5 space around the crystal. One inside that space moves to the new spot. A new crystal still takes the spawn point with it."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0.22.3",
+      "title": "Server build 0.22.3",
+      "date": "2026-12-25",
+      "summary": [
+        "**Live since December 25, 2026.** A big update of nearly every part of the game. No world reset.",
+        "**Same client pack (0.5.0):** nothing new to download.",
+        "**The new look comes a little later,** with a new resource pack. Until then you see plain items and menus, and the game plays the same.",
         "**You keep what you own,** and it keeps working, also the things that left the game. Only a new world (`/start game reset`) ends that."
       ],
       "sections": [
@@ -32,8 +130,8 @@
             "**Everything that stacks** now stacks to 1,000,000: in your inventory, chests, backpacks and on the ground.",
             "**One at a time** stays what never stacked: tools, weapons, armor, potions, full buckets and backpacks.",
             "**Turrets** hold as much ammo as before, and bags and Traders give the same amounts.",
-            "**With pack 0.6.0** you see short numbers like 1.2k and 1M. Point at the item for the exact number.",
-            "**With pack 0.5.0** chests show 64 of an item at most. The rest is still there.",
+            "**In chests** you see 64 of an item at most. The rest is still there.",
+            "**Long numbers** run into the next slot. That only looks wrong.",
             "**When the server restarts** or you lose your connection, what you hold with the mouse or left in the crafting grid goes back into your inventory."
           ]
         },
@@ -46,8 +144,7 @@
             "**A full heal** costs 180 to 1,080 Team Emeralds from half health, not over 69,000. You can't buy it during a night or a wave.",
             "**A lost Chud Night** no longer costs max HP.",
             "**After a lost fight** the crystal comes back with 50% health, not 30%.",
-            "**Anchored core** raises that to 60%, then 75%, for the same price.",
-            "**The menu** shows a green emerald when your team can buy something there, and FULL when the crystal needs no heal."
+            "**Anchored core** raises that to 60%, then 75%, for the same price."
           ]
         },
         {
@@ -66,17 +163,14 @@
         {
           "title": "Chud Nights and moons",
           "items": [
-            "**Lose a Chud Night** and you play the same night again, its moon too. Before, you went one night back.",
             "**Nights get harder step by step** and ease off after each campaign wave. The very last night is the hardest.",
             "**Late levels** are far easier than before.",
             "**Walls** matter from levels 3 to 5 on.",
             "**New mobs** come on most levels from level 3 on, not 13.",
             "**The 2nd night of a level** is a goon flood, a rush, a breach, a skirmish or everything at once.",
             "**Smaller teams** meet fewer mobs. One player gets a quarter of a four-player night, two get half, three get three quarters.",
-            "**Alone,** nights after level 30 shrink a little more, down to 23% of a four-player night. Each kill is worth up to 10% more.",
             "**A moon every 5 levels,** not 10. New: gold on levels 5 and 15, swarm on 25, thunder on 35, flood on 45.",
             "**The moons on levels 20, 30, 40 and 50** send fewer mobs.",
-            "**Gold and swarm moons** pay extra for kills only on your first try.",
             "**The sky** no longer jumps to morning and night."
           ]
         },
@@ -117,14 +211,13 @@
         {
           "title": "Mobs",
           "items": [
-            "**Vexes** hunt you now, not your Traders, and can't hurt a Trader.",
             "**Skeletons and strays** shoot at you when a wall hides the crystal.",
             "**On early levels** only one of them shoots at each player at a time, later up to five.",
             "**Blazes, Shulkers and Deepling Warlocks** come in from the ring, to 24 blocks.",
             "**There are fewer of those three** on most nights and in waves 3, 6, 7, 8 and 10. Wave 8 has more Deepling Anglers.",
             "**Shulkers** never hop over anything you built.",
             "**Jammers** come in at the end, and the sidebar shows the nearest.",
-            "**Snipers and Railgunners:** you hear the draw 1 second before the shot.",
+            "**Snipers and Railgunners:** you hear the draw 1 second before the shot, and a red line shows where it comes from.",
             "**Illusioners** can blind you once every 10 seconds at most.",
             "**Bulwarks** no longer melt the crystal with their flamethrower.",
             "**Boats and minecarts** don't carry siege mobs.",
@@ -135,24 +228,18 @@
         {
           "title": "Turrets and ammo",
           "items": [
-            "**New: the Slowing turret,** from level 16, for 12 Turret Parts and 60 Team Emeralds. It does no damage and needs no ammo.",
-            "**It slows** about 7 mobs by 40%, at Mk III about 21 by 50%. Elites are slowed half as much, bosses a third.",
             "**Fewer Turret Parts:** 2 in some Goon Bags, 4 in Wave Bags, 6 in Elite Bags. Boss Bags keep 16.",
-            "**More ammo** for the Crossbow, Gun and Fire Turrets, in bags and at Traders, most of all in late Elite and Boss Bags.",
+            "**More ammo** for all three turrets, in bags and at Traders, most of all in late Elite and Boss Bags.",
             "**Fewer** special cartridges, TNT, bombs, biodiesel barrels and netherite rods. A few ammo rolls give nothing.",
-            "**The Turret Bench** has a stand for each of the four turrets, and says how many your ammo feeds for a night.",
-            "**Look at a turret** to see its ammo, its power or why it doesn't shoot. Turrets on top of each other each show their own.",
-            "**Several Gun turrets** on the same mob all count now. Before, they did about as much as one.",
-            "**Fire Turrets** add up too: two do twice the damage of one. Before, the second did nothing.",
-            "**Gun turrets, swords and bows** hurt mobs in the flames. Before, most of those hits didn't count.",
-            "**Each Fire Turret** hits with its own mark. Before, a Mk III made the Mk I next to it just as strong.",
-            "**Lava and your Chemical Thrower** no longer get a Fire Turret's extra damage on a mob it sprays.",
+            "**The Turret Bench** says how many turrets your ammo feeds for a night.",
+            "**Look at a turret** to see its ammo, its power or why it doesn't shoot.",
+            "**Several Gun turrets** on the same mob all count now. Before, they did about as much as one. Of Fire Turrets, one or two in one place are still enough.",
             "**Gun and Fire Turrets** can't aim down, so put them on the ground. The Turret Bench tells you now.",
             "**Water** no longer washes Crossbow turrets away.",
             "**Turrets keep their mark** when you move them.",
             "**A focus for Mk III turrets:** Hunter (level 26) against bosses and Elites, Sweeper (31) against crowds, Saver (36) saves ammo.",
             "**A focus costs** 6 to 10 Turret Parts. Sneak and right-click the turret with them.",
-            "**Long range** replaces Long sight and Long barrels, **Quick repairs** Quick set and Steady hands (7,200 Team Emeralds, not 10,800). You get back what you overpaid."
+            "**Long range** replaces Long sight and Long barrels. You get back what you overpaid."
           ]
         },
         {
@@ -207,11 +294,11 @@
           ]
         },
         {
-          "title": "The new look, with the resource pack",
+          "title": "The new look, once the new resource pack is online",
           "items": [
             "**The Siege Crystal** is a cut stone with a sheep in it. It shows its health and shatters when it falls.",
             "**Chalk marks** on it count the campaign waves you've won.",
-            "**Trophies:** every campaign wave you win leaves something from its boss next to the crystal, such as Umvuthi's sun mask. A running game gets the ones it already won.",
+            "**After you respawn** you stand inside the big crystal. Walk out of it. Fixed in 0.22.4.",
             "**The spawn ring** is burnt ground with red flags.",
             "**Moons** have their own sky and colours. The crystal's blast is a ring of light.",
             "**The ordinary crowd** wears red rags, bone paint and sackcloth.",
@@ -222,8 +309,8 @@
             "**Holes and cracks** in walls are easier to see.",
             "**The outline** before you build shows the finished building.",
             "**The Turret Bench, Emerald Farm and Loot Crates** have their own look. Turrets show their mark or focus.",
-            "**The Slowing turret** is a pot of hot tar. Mobs it has slowed leave dark spots behind them.",
             "**Every item** has its own picture or model.",
+            "**The crystal menu** shows a green emerald when your team can buy something there, and FULL when the crystal needs no heal.",
             "**All menus** are drawn, with bigger buttons and visible prices.",
             "**The sidebar** has pictures. The crystal's bar cracks and red lamps show hits. Moons, the Siege Ram, Sir Pumpkinhead and Krampus have their own bars.",
             "**Titles, chat and both books** have new letters and pictures."
@@ -235,6 +322,7 @@
             "**The sidebar** says \"Level 23, night 2 of 3\", not \"Difficulty 23-02\", and when a campaign wave is due.",
             "**When you lose a campaign wave,** chat says how many of its mobs you killed.",
             "**Big titles** are short enough to read beside the sidebar.",
+            "**The sidebar** stays readable by day.",
             "**Menus and item texts** always use the same order.",
             "**The trader's menu** has a fourth row for the Turret Bench, Repair Trowel and Emerald Farm.",
             "**The Blueprint trade** shows how many of the three you have.",
@@ -248,7 +336,7 @@
           "items": [
             "**`/cs players <n>`** or `/start game <n>` pins the team size, `/cs players auto` frees it. Set old numbers again.",
             "**`/cs record`** shows the last nights and waves, **`/cs chronicle`** the winner's book so far.",
-            "**New:** `/cs kit give`, `/cs rebuild`, `/cs dress` and `/cs trophies`.",
+            "**New:** `/cs kit give`, `/cs rebuild` and `/cs dress`.",
             "**`/cs egg keeper`** is gone. `/cs egg trader <tier>`, `/gate give` and `/gate open` stay.",
             "**`/campaign start` and `/wave <n>`** still work during a Chud Night.",
             "**Never put an older version of the mod on this world.** It turns every stack above 99 into one item."
@@ -258,9 +346,7 @@
           "title": "Fixed",
           "items": [
             "**A restart during a rising flood** no longer leaves water behind.",
-            "**A flood cut short** no longer takes your own water with it.",
-            "**A server crash** right after a lost night no longer starts that night again.",
-            "**Several Fire Turrets at once** slow the server down much less."
+            "**A flood cut short** no longer takes your own water with it."
           ]
         }
       ]

@@ -26,7 +26,7 @@ This app can't open the file above. Ask the server admin for the **CurseForge ZI
 
 ## Update your pack
 
-**On 0.5.0?** You can still join. Update to see big stacks right: without 0.6.0 a chest shows 64 of an item at most, though the rest is there.
+The current pack is **{{clientPack}}**. The [changelog](changelog.md) says when there is a new one. With 0.5.0 you can still join, but [big stacks look wrong](known-limits.md#how-it-looks).
 
 Import the new file as a **new instance**. Copy `options.txt` from the old one to keep your settings and keys.
 

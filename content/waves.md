@@ -53,7 +53,7 @@ Chat names the side it comes from 5 seconds before. Left alone, most bosses brea
 
 - **Comes:** zombies with Door Knights, who halve the damage to mobs near them.
 - **Have:** 860 max HP, iron armor, your first Gun turrets.
-- **Tip:** Kill the Door Knights first. Arrows and bullets don't hurt the boss until it's at half health, so use swords.
+- **Tip:** Kill the Door Knights first. Arrows and bullets don't hurt the Ender Guardian until it's at half health, so use swords.
 
 ### Wave 4: Eye of the Storm
 
@@ -68,7 +68,7 @@ Chat names the side it comes from 5 seconds before. Left alone, most bosses brea
 ![The Dead King, a crowned skeleton](boss-05.webp "The Dead King")
 
 - **Comes:** the undead, plunderers that build stairs over walls, and a Wall Wrecker from each side.
-- **Have:** 1,000 max HP, diamond gear, your first Fire Turret. In our tests four players won with 8 Crossbow and 16 Gun turrets at Mk II.
+- **Have:** 1,000 max HP, diamond gear, your first Fire Turret. In our tests four players won with 8 Crossbow and 16 Gun turrets at Mk II. Bring about 2,000 Casull cartridges for that many.
 - **Tip:** The Dead King starts to fly later in the fight. Keep a bow ready.
 
 ### Wave 6: Raider's Revenge
@@ -83,7 +83,7 @@ Chat names the side it comes from 5 seconds before. Left alone, most bosses brea
 
 ![The Harbinger, a flying war machine](boss-07.webp "The Harbinger")
 
-- **Comes:** ghasts, phantoms and vexes from the air, and five Jammers.
+- **Comes:** ghasts, phantoms and vexes from the air, and Jammers that stop your turrets.
 - **Have:** 1,150 max HP, netherite gear, Gun turrets at Mk III, a roof.
 - **Tip:** Walls don't stop flying mobs, so bring bows. Below half health only close hits hurt the Harbinger.
 
@@ -92,16 +92,16 @@ Chat names the side it comes from 5 seconds before. Left alone, most bosses brea
 ![The Leviathan, a giant sea serpent](boss-08.webp "The Leviathan")
 
 - **Comes:** the sea. It floods your base, and every mob swims over your walls.
-- **Have:** 1,230 max HP, netherite gear, Gun turrets at Mk III.
-- **Tip:** Keep hitting the Leviathan, it does most of the damage to the crystal. You can breathe under water. Your arrows don't fly far there, but Crossbow turrets still reach it.
+- **Have:** 1,230 max HP, netherite gear, Crossbow turrets at Mk III. Gun turrets do little under water.
+- **Tip:** Keep hitting the Leviathan, it does most of the damage to the crystal. You can breathe under water, but your arrows don't fly far there.
 
 ### Wave 9: Immovable Wall
 
 ![The Ancient Remnant, a giant desert skeleton](boss-09.webp "The Ancient Remnant")
 
-- **Comes:** about 120 [Elites](mobs.md#elites).
+- **Comes:** many [Elites](mobs.md#elites), about 120 for four players.
 - **Have:** 1,320 max HP, netherite gear, many Gun turrets at Mk III.
-- **Tip:** Kill the [medics and provokers](mobs.md) first, they help the others. Arrows and bullets hardly hurt the boss, so use swords.
+- **Tip:** Kill the [medics and provokers](mobs.md) first, they help the others. Arrows and bullets hardly hurt the Ancient Remnant, so use swords.
 
 ### Wave 10: Hell's Echo
 
