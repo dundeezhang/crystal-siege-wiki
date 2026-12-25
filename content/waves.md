@@ -57,7 +57,7 @@ Chat names the side it comes from 5 seconds before. Left alone, most bosses brea
 
 ### Wave 4: Eye of the Storm
 
-![Scylla, a sea witch with a spear](boss-04.webp "Scylla")
+![Scylla, a sea witch in blue and gold armor](boss-04.webp "Scylla")
 
 - **Comes:** fast koboletons, riggers that put ladders on your walls, and tunnelers from below.
 - **Have:** 930 max HP, diamond gear, Gun turrets at Mk II.
@@ -105,12 +105,12 @@ Chat names the side it comes from 5 seconds before. Left alone, most bosses brea
 
 ### Wave 10: Hell's Echo
 
-![Tyros, a burning knight with a scythe](boss-10.webp "Echo of Tyros")
+![Tyros, a hooded knight with a scythe](boss-10.webp "Echo of Tyros")
 
 - **Comes:** every late mob, in four parts with a short break between them. Tyros comes in the last part.
 - **Have:** 1,410 max HP, netherite gear, many Gun turrets at Mk III, a few Fire Turrets.
 - **Tip:** Mend walls and refill turrets in the breaks. Kill the knights Tyros calls and hit Tyros from behind. Below half health it takes much less damage.
 
-![The crystal shining after wave 10](ending.webp "You won. Keep playing as long as you like.")
+![Fireworks and a beam of light over the crystal](ending.webp "You won. Keep playing as long as you like.")
 
 All numbers: every group of every wave as a [CSV](/downloads/crystalsiege-waves-0.17.0.csv).

@@ -1,6 +1,6 @@
 Siege mobs come from the red ring and want to break your crystal. Each kind has one job, and what it wears or carries tells you which.
 
-![Zombies, skeletons, creepers and spiders in red rags, standing in a row](mobs-goons.webp "The ordinary crowd wears red rags and bone paint")
+![A zombie, skeleton, creeper, spider and husk in red rags, standing in a row](mobs-goons.webp "The ordinary crowd wears red rags and bone paint")
 
 ## What they do
 

@@ -54,9 +54,9 @@ You only get bags if you were near the crystal for at least half the night.
 
 The second night of every 5th level has a moon with its own rules. Every moon pays double Team Emeralds at dawn.
 
-![A green moon over the base](moon-swarm.webp "Swarm moon")
-![A golden moon over the base](moon-gold.webp "Gold moon")
-![A red moon over the base](moon-blood.webp "Blood moon")
+![A green moon over the crystal](moon-swarm.webp "Swarm moon")
+![A golden moon over the crystal](moon-gold.webp "Gold moon")
+![A red moon over the crystal](moon-blood.webp "Blood moon")
 
 | Moon | Levels | What changes | What to do |
 |---|---|---|---|
