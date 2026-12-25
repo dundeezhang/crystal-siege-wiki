@@ -3,7 +3,6 @@ A few odd spots we know about. If you find something else, tell the server's ope
 ## How it looks
 
 - **Everything looks like plain Minecraft?** Edit the server in your server list, set its resource packs to Enabled and join again.
-- **A bit of trim hangs in the air,** or a turret lost its plate. It's only the picture, and it comes right after a while.
 - **Wrong names in the box at the top:** a Fire Turret shows as "Chemthrower Turret" there, an Emerald Farm as "Verdant Froglight". The line above your hotbar is right.
 - **A turret's barrel points elsewhere** when it shoots at a far mob. The shots still hit.
 - **No red screen edges on the blood moon?** They need Fancy graphics.
