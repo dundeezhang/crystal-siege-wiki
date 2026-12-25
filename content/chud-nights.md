@@ -69,4 +69,4 @@ The second night of every 5th level has a moon with its own rules. Every moon pa
 
 On a flood moon you can breathe under water, and your blocks stay.
 
-All numbers: mobs and gear for every night as a [spreadsheet](/downloads/crystalsiege-nights-0.17.0.xlsx) or [CSV](/downloads/crystalsiege-nights-0.17.0.csv).
+All numbers: about how many mobs come each night, for 1 to 4 players, as a [CSV](/downloads/crystalsiege-night-mobs.csv).
