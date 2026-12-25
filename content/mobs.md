@@ -67,7 +67,7 @@ Ladders, ropes and stairs stay until you break them, and every mob uses them.
 | Provoker, 39 | Banner | Makes mobs near it stronger | Kill it before the crowd |
 | Vindicator, 17 | Bucket on its head | Hits very hard | Fight it together |
 
-From level 48 the **railgunner** wears the sniper's hood. One shot kills a player without armour. A red line shows where either shot comes from.
+From level 48 the **railgunner** wears the sniper's hood. One shot kills a player without armor. A red line shows where either shot comes from.
 
 The **engineer** (level 32) carries planks and a saw too. It shoots from behind sand walls: break the sand. The **wither skeleton** (level 43) also wears a bucket and is even tougher than the vindicator.
 

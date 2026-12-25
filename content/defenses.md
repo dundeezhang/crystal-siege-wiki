@@ -21,7 +21,7 @@ Siege mobs hit, dig and blow up what you build. Walls hold them back while turre
 - **Damaged blocks heal** 15 seconds after the last hit.
 - **The ground is safe.** Mobs only break what players built, except for Tunnelers, which dig under your walls.
 - **Miners and Wall Wreckers** get through faster than a crowd. Shoot [them](mobs.md) first.
-- **Only Elites** break obsidian.
+- **Only Elites and bosses** break obsidian.
 - **Stone and stone bricks** are as strong as bricks, so smelt spare cobblestone.
 
 ## Repair Trowel
