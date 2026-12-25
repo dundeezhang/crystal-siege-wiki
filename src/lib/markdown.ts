@@ -201,7 +201,9 @@ class Parser {
     const wh = this.size(name)
     const dims = wh ? ` width="${wh[0]}" height="${wh[1]}"` : ''
     const img = `<img src="/shots/${name}" alt="${escapeHtml(alt)}"${dims} loading="lazy" decoding="async">`
-    return `<figure class="shot"><a href="/shots/${name}">${img}</a>${caption ? `<figcaption>${inline(caption)}</figcaption>` : ''}</figure>`
+    // a menu or a tooltip: small on its own, not blown up to the page's width
+    const small = wh && Number(wh[0]) < 1000 ? ' small' : ''
+    return `<figure class="shot${small}"><a href="/shots/${name}">${img}</a>${caption ? `<figcaption>${inline(caption)}</figcaption>` : ''}</figure>`
   }
 
   private table(head: string, sep: string, rows: string[]): string {

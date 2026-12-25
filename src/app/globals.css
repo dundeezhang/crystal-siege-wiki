@@ -229,7 +229,8 @@ button { font: inherit; color: inherit; }
 .shot img { display: block; width: 100%; height: auto; border-radius: var(--r); box-shadow: var(--edge), var(--shadow-xs); }
 .shot figcaption { margin-top: .5rem; font-size: .8125rem; line-height: 1.5; color: var(--muted); }
 .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1rem; margin: 0 0 1.5rem; align-items: start; }
-.shots .shot { margin: 0; }
+.shot.small { max-width: 26rem; }
+.shots .shot { margin: 0; max-width: none; }
 
 .table-wrap { margin: 0 0 1.5rem; overflow-x: auto; background: var(--raised); border-radius: var(--r); box-shadow: var(--edge), var(--shadow-xs); }
 .prose table { width: 100%; border-collapse: separate; border-spacing: 0; font-size: .875rem; line-height: 1.55; }

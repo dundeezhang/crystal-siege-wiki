@@ -46,7 +46,8 @@ test('code blocks and callouts', () => {
 })
 
 test('pictures: one alone, several side by side', () => {
-  const one = render('Text.\n\n![A wall](wall.webp "A **wall**")', () => [800, 450]).html
-  assert.ok(one.includes('<figure class="shot"><a href="/shots/wall.webp"><img src="/shots/wall.webp" alt="A wall" width="800" height="450" loading="lazy" decoding="async"></a><figcaption>A <strong>wall</strong></figcaption></figure>'))
+  const one = render('Text.\n\n![A wall](wall.webp "A **wall**")', () => [1280, 720]).html
+  assert.ok(one.includes('<figure class="shot"><a href="/shots/wall.webp"><img src="/shots/wall.webp" alt="A wall" width="1280" height="720" loading="lazy" decoding="async"></a><figcaption>A <strong>wall</strong></figcaption></figure>'))
+  assert.ok(render('![A menu](menu.webp)', () => [714, 732]).html.includes('<figure class="shot small">'))
   assert.match(render('![A](a.webp)\n![B](b.webp)').html, /^<div class="shots"><figure.*<figure.*<\/div>$/)
 })
