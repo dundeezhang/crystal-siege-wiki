@@ -4,15 +4,13 @@ Siege mobs come from the red ring and want to break your crystal. Each kind has 
 
 ## What they do
 
-- **Most go for the crystal.** Hunters go for you and your Traders.
-- **Hit one from close by** and it chases you for about 5 seconds.
+- **Most go for the crystal.** Hunters go for you and your Traders. Any mob you hit from close by chases you for a while.
 - **Walls only buy time.** A crowd breaks cobblestone in about half a minute, and wooden doors at once.
-- **They break only what was built,** not natural ground. Tunnelers are the exception.
+- **They pick the weakest spot** in a wall, so mend it every day.
+- **They break only what was built,** not natural ground. Only tunnelers dig through that.
 - **Archers shoot at you** when a wall hides the crystal.
-- **Daylight doesn't hurt them.** They leave at dawn, when the night ends.
+- **Daylight doesn't burn them,** but they leave at dawn.
 - **Every kill pays** [Team Emeralds](loot-bags.md#team-emeralds). They drop no gear.
-
-Mobs look for the weakest spot in your wall, so don't leave one.
 
 Look at a mob to read its name. The name tells you its job:
 
@@ -126,7 +124,7 @@ They come on the two flood [moons](chud-nights.md#moons) and in campaign wave 8.
 | Deepling angler | Hunts you | Stay with your team |
 | Deepling warlock | Casts spells from far out | Swim out to it |
 
-Drowned, lionfish and deeplings are the crowd. Coral golems and deepling brutes are the heavy hitters.
+The rest are fighters. Coral golems and deepling brutes hit the hardest.
 
 ## Bosses
 
