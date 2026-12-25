@@ -6,258 +6,227 @@
       "title": "Next server build",
       "date": "2026-12-25",
       "summary": [
-        "**A big update of nearly every part of the game.** Same client pack (**0.5.0**), nothing to install, no world reset. The server offers a **new resource pack** when you join: say yes to see the new look. Without it everything works the same, with plain items and words.",
-        "**The crystal sells its own max HP** from its menu, a full heal costs far less, and a lost Chud Night no longer costs any max HP.",
-        "**A fairer game from start to end:** nights and campaign waves get harder step by step, something new comes on most levels, and mob counts follow who is online. Every morning **scouts** tell you what is coming.",
-        "**Bosses fight back,** and wave 10 has four acts and a real ending.",
-        "**Some things have left the game:** Crystal Keepers, the gear workshop, Gate Pearls, the Cannon and Firecallers. What you own keeps working, also after `/start game again`; only a new world (`/start game reset`) ends it.",
-        "**Your game goes on.** Level, bags, Team Emeralds, turrets, Blueprints, team upgrades and the crystal's max HP stay as they are."
+        "**A big update of nearly every part of the game.** Same client pack (**0.5.0**), nothing to install, no world reset.",
+        "**Say yes to the new resource pack** when you join. Without it the game plays the same, with plain items.",
+        "**You keep what you own,** and it keeps working, also the things that left the game. Only a new world (`/start game reset`) ends that."
       ],
       "sections": [
         {
-          "title": "What is gone, and what happens to what you own",
+          "title": "What is gone",
           "items": [
-            "**Crystal Keepers:** the crystal sells max HP and full heals itself now. Every Keeper you placed becomes a Trader of the same tier, with the same name, bed and place and a full shop; chat tells you when it happens. Keeper Eggs become Trader Eggs of the same tier. All the max HP you bought stays. The Keeper's second offer, Amplify, is gone with it: it gave the same max HP per emerald as Reinforce.",
-            "**The gear workshop:** Salvaging, Reforging and Augmenting Tables, the Enchantment Library, all sigils and rarity materials, and the special enchanting shelves, tomes and the Prismatic Cobweb no longer come from bags, traders or crafting. The ones you have keep working, and a table you pick up can be placed again, inside the red ring as before. The Enchanting Table, the Enchanting Table of the Raven, lapis and bookshelves stay, and 15 bookshelves still give level 30 enchantments.",
-            "**The very best enchantments are harder to get** without the special shelves: a sword from a table with ordinary bookshelves hits about 4% softer than one from the best shelves, or 8% if you pick the best of several.",
-            "**Mending** no longer comes from bags, traders or a table with ordinary bookshelves. Gear that has it keeps it, and a Deepshelf of Arcane Treasures you still have can still give it. Otherwise only a very lucky fishing catch does.",
-            "**Traders you already have** that sold workshop items or Gate Pearls sell something else of their tier instead.",
-            "**Gate Pearls:** none from bags, traders or crafting any more. The ones you have work until you use them up.",
-            "**The Cannon:** you can't build, craft or buy one any more. Cannons you have keep working: pick them up, place them, load them. Traders sell cannonballs from Tier 3 to 10; bags don't have them any more.",
-            "**Firecallers:** they did the same job as Blazes, so only the Blazes are left. You met Firecallers on the last levels, from about 37 on, and in wave 10."
+            "**Crystal Keepers** become Traders, and Keeper Eggs Trader Eggs. Amplify is gone.",
+            "**The gear workshop:** its three tables, Enchantment Library, sigils, rarity materials, special shelves, tomes and Prismatic Cobweb.",
+            "**Enchanting stays:** both Enchanting Tables, lapis and bookshelves, up to level 30.",
+            "**The best enchantments** are harder to get. A sword from your table hits 4 to 8% softer.",
+            "**Mending** needs very lucky fishing, or a Deepshelf of Arcane Treasures you still have.",
+            "**Gate Pearls and Cannons:** no new ones. Only Traders sell cannonballs, from Tier 3.",
+            "**Firecallers:** Blazes do their job.",
+            "**Your Traders** swap goods that are gone for others of their tier."
           ]
         },
         {
           "title": "The crystal",
-          "notes": [
-            "On [The Siege Crystal](crystal.md#crystal-health)."
-          ],
           "items": [
-            "**Buy max HP at the crystal:** open its menu and click the crystal's picture. **Reinforce** costs 1,200 Team Emeralds and gives 8 max HP at bag Tiers 1 and 2, 9 at Tiers 3 to 5, 10 at Tiers 6 to 8 and 11 at Tiers 9 and 10. As often as you like, also during a Chud Night, but not while a campaign wave is starting or running.",
-            "**What that means for you:** if you used one Keeper, you get about as much max HP for your emeralds as before, or a little more. If you went from Keeper to Keeper for the best deal, you get up to about a quarter less.",
-            "**A Full heal costs far less:** 180 Team Emeralds from half health at Tier 1, up to 1,080 at Tier 10, about a third of what a night pays. It used to cost more than 69,000. As before, not during a Chud Night or a campaign wave.",
-            "**A lost Chud Night no longer costs max HP.** Until now it took 20% of it for good.",
-            "**After a lost night or wave the crystal comes back with 50%** of its max HP instead of 30%.",
-            "**Anchored core** (team upgrade) works differently: after any lost fight the crystal comes back with 60%, then 75% of its max HP. The price is the same."
+            "**Buy max HP** in the crystal menu: 1,200 Team Emeralds for 8 to 11, more at higher bag tiers.",
+            "**You can buy it** during a Chud Night, but not during a campaign wave.",
+            "**The price** is about that of one Keeper. Going from Keeper to Keeper was cheaper.",
+            "**A full heal** costs 180 to 1,080 Team Emeralds from half health, not over 69,000.",
+            "**A lost Chud Night** no longer costs max HP.",
+            "**After a lost fight** the crystal comes back with 50% health, not 30%.",
+            "**Anchored core** raises that to 60%, then 75%, for the same price."
           ]
         },
         {
           "title": "Your team and the day",
-          "notes": [
-            "On [Team size](chud-nights.md#team-size)."
-          ],
           "items": [
-            "**The team size follows who is there.** Every dusk and every campaign wave counts the most players online at once in the 5 minutes before it. Mob counts, Team Emeralds per kill and boss health follow that number. If someone joins during a night, the next cycles get bigger; if someone leaves, the night stays as it is. Before, the number was fixed when the game started.",
-            "**The night waits for your friends.** If fewer than half of your regular players are online at dusk, the clock stands still. A regular took part in at least 2 of the last 5 Chud Nights. To play without them, press **Start the night anyway** in the crystal menu or type `/ready`; one press is enough.",
-            "**Days are shorter:** from level 3 on, night comes 5 minutes after dawn instead of 11:45. The crystal regenerates 2.35 times as fast by day to make up for it. Levels 1 and 2 keep the long day.",
-            "**New button: Hold the day.** It stops the clock for up to 15 minutes, for anyone, without a vote. Press it again to let the day go on. The crystal doesn't regenerate meanwhile.",
-            "**Skip day needs everyone to accept** when a campaign wave is due that night, because it starts the wave.",
-            "**Pressing a button whose vote is already open counts as your yes** (or typing `/ready`). It used to say a vote was already running.",
-            "**The game eases off when you keep losing:** after two lost Chud Nights in a row the next ones send 15% fewer mobs, after three or more 30% fewer, until you hold one. A campaign wave you lose two or three times gets smaller the same way; its boss stays the same.",
-            "**Dying in a fight costs 10 seconds** from level 11 on: you watch the nearest teammate, then you're back at the crystal, 10 seconds after your death. If you play alone there is no wait."
+            "**Team size** follows who is online at dusk and before a wave.",
+            "**The night waits** for your regular players if fewer than half are online. **Start the night anyway** skips that.",
+            "**Days are shorter:** 5 minutes from level 3 on. The crystal heals faster by day.",
+            "**Hold the day,** a new button, stops the clock for up to 15 minutes. The crystal doesn't heal then.",
+            "**Skip day** needs everyone's yes when a campaign wave is due.",
+            "**Votes:** pressing the button of an open vote counts as your yes.",
+            "**Losing twice in a row** makes the next nights or waves smaller.",
+            "**Dying in a fight** costs 10 seconds from level 11 on, unless you play alone."
           ]
         },
         {
           "title": "Chud Nights and moons",
-          "notes": [
-            "On [Chud Nights](chud-nights.md#difficulty) and [Moons](chud-nights.md#moons)."
-          ],
           "items": [
-            "**A fairer climb.** Each night's size follows what a team can handle at that point, rises a little toward each campaign wave and eases off after it. Nights used to swing between a wipe and nothing. The hardest normal night is the last one, 50-03; late levels are far easier than before. A base without walls starts to take damage on levels 3 to 5.",
-            "**Something new comes on most levels from level 3:** Diggers on 3, Lumberjacks on 4, creepers on 5, witches on 6, and so on to Railgunners on 48. Before, the first other mob came on level 13.",
-            "**The 2nd night of a level is a different kind of night in turn:** a goon flood, a rush, a breach, a skirmish, or everything at once.",
-            "**Smaller teams meet fewer mobs:** 26%, 51% and 75% of a four-player night for one, two and three players. It was 40%, 60% and 80%.",
-            "**A moon every 5 levels instead of every 10.** New: a gold moon on 5-02 and 15-02, a swarm moon on 25-02, a thunder moon on 35-02 and a flood moon on 45-02. The old five stay where they were.",
-            "**The moons on levels 20, 30, 40 and 50 send fewer mobs,** because they were far harder than the nights around them. The blood moon is still one of the hardest nights of the game.",
-            "**Morning and nightfall no longer jump:** the sky moves there in a few seconds."
+            "**Nights get harder step by step** and ease off after each campaign wave. The very last night is the hardest.",
+            "**Late levels** are far easier than before.",
+            "**Walls** matter from levels 3 to 5 on.",
+            "**New mobs** come on most levels from level 3 on, not 13.",
+            "**The 2nd night of a level** is a goon flood, a rush, a breach, a skirmish or everything at once.",
+            "**Smaller teams** meet fewer mobs. One player gets a quarter of a four-player night, two get half.",
+            "**A moon every 5 levels,** not 10. New: gold on levels 5 and 15, swarm on 25, thunder on 35, flood on 45.",
+            "**The moons on levels 20, 30, 40 and 50** send fewer mobs.",
+            "**The sky** no longer jumps to morning and night."
           ]
         },
         {
           "title": "Scout report",
-          "notes": [
-            "On [Scout report](chud-nights.md#scout-report)."
-          ],
           "items": [
-            "**Every morning your scouts report:** four mobs that will come more often tonight, a short tip for each, and the side of the base half of them come from. The sidebar shows the side all day, and `/scout` says it again.",
-            "**Half of a Chud Night's mobs come from that side,** the other half from all round. That changes neither how many come nor how strong they are. Campaign waves come from all sides as before.",
-            "**Moons are announced in the morning,** with what they do and how to prepare, not only at dusk.",
-            "**Before a campaign wave** the scouts name the wave, its boss and the boss's health."
+            "**Every morning** scouts name four mobs that come more often tonight, with a tip for each.",
+            "**They also name a side:** half of the mobs come from there. The sidebar and `/scout` show it.",
+            "**Moons** are announced in the morning.",
+            "**Before a campaign wave** they name its boss and the boss's health."
           ]
         },
         {
           "title": "Campaign waves",
-          "notes": [
-            "On [Campaign waves](waves.md)."
-          ],
           "items": [
-            "**The ten waves now get harder one after the other.** Wave 3 used to be harder than waves 4, 5 and 6, and wave 10 asked for almost twice as much as wave 9.",
-            "**Wave 3** sends its zombies in eight groups of 20 instead of four groups of 80, with 4 Door Knights each instead of 8: 318 enemies for four players, down from 442.",
-            "**Waves 4 to 7 are bigger:** 398, 412, 434 and 588 enemies for four players (they had 323, 364, 277 and 352). The groups that come at fixed times grew too, for example 12 Ropers at the start of wave 6 instead of 8.",
-            "**Wave 9 is a little smaller, wave 10 a lot:** 478 and 781 enemies for four players (514 and 1,201). Waves 1 and 2 keep their numbers, and wave 8 nearly.",
-            "**For one player** the ten waves have 101, 134, 132, 160, 165, 179, 248, 160, 201 and 301 enemies.",
-            "**Wave 10 has four acts:** The Hunt, Burning Sky, The Breach and The Flamebearer. Each has its own mobs and a title, with 15 seconds without new mobs before the next one. Tyros comes 10 seconds into the last act. For four players about 10 Railgunners and 9 Jammers come, down from 24 of each.",
-            "**Starting a wave early pays:** win it and each participant also gets half of the Wave Bags of the nights you skipped. The button tells you how many.",
-            "**You can't start a campaign wave in the middle of a Chud Night any more.** It was a way out of a losing night without a penalty."
+            "**The ten waves** get harder one after the other.",
+            "**Wave 3** is smaller: 318 enemies for four players, with fewer Door Knights.",
+            "**Waves 4 to 7** are bigger: 398, 412, 434 and 588 enemies for four. Their timed groups grew too.",
+            "**Wave 9** is a little smaller (478), **wave 10** a lot (781).",
+            "**Waves 1, 2 and 8** stay about the same.",
+            "**One player** meets 101 to 301 enemies a wave.",
+            "**Wave 10 has four acts** with short breaks. Tyros comes in the last one.",
+            "**Wave 10** has about 10 Railgunners and 9 Jammers, not 24 each.",
+            "**Win a wave you started early** for half the Wave Bags of the skipped nights.",
+            "**During a Chud Night** you can't start a wave any more."
           ]
         },
         {
           "title": "Bosses",
-          "notes": [
-            "On [Bosses](mobs.md#bosses)."
-          ],
           "items": [
-            "**Bosses fight back.** Hit one from any distance and it comes for whoever hurt it most lately for 8 seconds, then goes back and hits the crystal for 12, whoever is hitting it. The line above your hotbar tells you when it's after you. It turns back about 18 blocks from the crystal, though a leap can carry some bosses further for a moment.",
-            "**Bosses that walk break walls:** every block in their way, four times as hard as other mobs hit walls. Frostmaw used to stand outside a closed wall for the whole wave.",
-            "**A bigger team can beat the bosses of waves 3, 4, 7, 8 and 9 now.** They used to take at most 13 to 15 damage a second from everyone together, so the later ones outlived any crystal. Now a team that hits hard enough needs at least 20 seconds for any of them.",
-            "**Gun Turrets hurt Scylla and the Ender Guardian from any distance.** Their shots used to do nothing from more than 18 blocks away."
+            "**Bosses fight back.** Hurt one and it comes for you for 8 seconds, then hits the crystal for 12.",
+            "**The line above your hotbar** says when a boss is after you. It turns back 18 blocks out.",
+            "**Bosses that walk** break walls, Frostmaw too.",
+            "**The bosses of waves 3, 4, 7, 8 and 9** fall much faster to a strong team.",
+            "**Gun Turrets** hurt Scylla and the Ender Guardian from any distance."
           ]
         },
         {
           "title": "Mobs",
-          "notes": [
-            "On [Mob roster](mobs.md#how-they-fight)."
-          ],
           "items": [
-            "**Skeletons and strays are no longer harmless behind a closed wall.** One that can't see the crystal shoots the nearest player it can see within 24 blocks. At most one of them shoots at you at a time on levels 1 to 5, two to level 10, three to level 20, four to level 30 and five after that.",
-            "**Blazes, Shulkers and Deepling Warlocks come in** to 24 blocks from the crystal and shoot from there. They used to stay in the red ring, so you had to walk out to finish a wave. Shulkers never hop over or through anything you built.",
-            "**There are fewer of these three** on most nights and in campaign waves 3, 6, 7, 8 and 10. Wave 3's ring has 6 Shulkers instead of 10, wave 6's two rings 6 each instead of 8, and wave 7's two rings 4 Blazes each instead of 8. Wave 8 has about half as many Deepling Warlocks and more Deepling Anglers.",
-            "**Jammers come in too** once no more mobs will spawn. When one stops your turrets, the sidebar says where the nearest is: \"Turrets jammed: Jammer 54m NE\".",
-            "**You hear a Sniper or Railgunner draw** 1 second before it shoots at you, however far away it is, and a red line shows where the shot comes from.",
-            "**An Illusioner can't blind you** if any Illusioner blinded you in the last 10 seconds. Two of them could keep you blind without a break.",
-            "**A Bulwark's flamethrower no longer melts the crystal:** about 2 damage a second instead of 50 to 90. What it does to you and your walls is the same.",
-            "**Siege mobs can't get into boats or minecarts** any more.",
-            "**Mobs stuck in a pit for 60 seconds no longer stop new mobs from coming.** You still have to kill them to end the night or wave.",
-            "**New mobs are introduced in chat in campaign waves too,** at most three lines every 6 seconds."
+            "**Skeletons and strays** shoot at you when a wall hides the crystal.",
+            "**Blazes, Shulkers and Deepling Warlocks** come in from the ring, to 24 blocks.",
+            "**There are fewer of those three** on most nights and in waves 3, 6, 7, 8 and 10. Wave 8 has more Deepling Anglers.",
+            "**Shulkers** never hop over anything you built.",
+            "**Jammers** come in at the end, and the sidebar shows the nearest.",
+            "**Snipers and Railgunners:** you hear the draw 1 second before the shot.",
+            "**Illusioners** can blind you once every 10 seconds at most.",
+            "**Bulwarks** no longer melt the crystal with their flamethrower.",
+            "**Boats and minecarts** don't carry siege mobs.",
+            "**Mobs stuck in a pit** no longer hold up new ones.",
+            "**Chat** introduces new mobs in campaign waves too."
           ]
         },
         {
           "title": "Turrets and ammo",
-          "notes": [
-            "On [Turrets](defenses.md#turrets) and [One ammo per turret](defenses.md#one-ammo-per-turret)."
-          ],
           "items": [
-            "**Fewer Turret Parts:** 2 in a Goon Bag (30% of the time), 4 in a Wave Bag and 6 in an Elite Bag; it was 8, 8 and 12. Boss Bags still give 16.",
-            "**More ammo:** bags and traders have ammo for the Crossbow, Gun and Fire Turret at every tier from the one they open at. Arrows used to stop after Tier 4. From Tier 3 on, stacks of arrows and Casull are two to four times as big and grow with the tier. From Tier 5, Elite Bags roll their ammo 3 times instead of 2 and Boss Bags 5 times instead of 3.",
-            "**Less of what your turrets don't shoot:** about half as many armor-piercing, buckshot, high-explosive and dragon's breath cartridges, and fewer TNT, bombs, biodiesel barrels and netherite rods. From Tier 3 on, 4 to 10% of a bag's ammo rolls give nothing, where the cannonballs were.",
-            "**The Turret Bench tells you what your ammo can do:** \"Your team carries 1,400 Casull cartridges: that feeds 3 of these for a night.\"",
-            "**Look at a turret that doesn't shoot** and the line above your hotbar says why, and what to do about it. A turret that works shows how much ammo and power it has left.",
-            "**Turrets keep their mark when you move them.** Break a Mk II or Mk III turret, or have it knocked loose, and the item says so; place it and it has its mark again.",
-            "**New from level 26 on: a focus for Mk III turrets.** Hold Turret Parts, sneak and right-click the turret, and pick one: **Hunter** (level 26) does 1.5 times the damage to elites and bosses and 0.9 times to the rest, **Sweeper** (level 31) 1.2 times to normal mobs and 0.8 times to elites and bosses, **Saver** (level 36) uses no ammo for 35% of its shots. It costs 6 parts for a Crossbow turret, 8 for a Gun turret and 10 for a Fire Turret, also to change it.",
-            "**Long sight and Long barrels are one upgrade now: Long range,** for all three turrets, 1,600 and 3,200 Team Emeralds. If your team had either, it keeps the range and gets back what it paid beyond the new price."
+            "**Fewer Turret Parts:** 2 in some Goon Bags, 4 in Wave Bags, 6 in Elite Bags. Boss Bags keep 16.",
+            "**More ammo** for all three turrets, in bags and at Traders, most of all in late Elite and Boss Bags.",
+            "**Fewer** special cartridges, TNT, bombs, biodiesel barrels and netherite rods. A few ammo rolls give nothing.",
+            "**The Turret Bench** says how many turrets your ammo feeds for a night.",
+            "**Look at a turret** to see its ammo, its power or why it doesn't shoot.",
+            "**Turrets keep their mark** when you move them.",
+            "**A focus for Mk III turrets:** Hunter (level 26) against bosses and Elites, Sweeper (31) against crowds, Saver (36) saves ammo.",
+            "**A focus costs** 6 to 10 Turret Parts. Sneak and right-click the turret with them.",
+            "**Long range** replaces Long sight and Long barrels. You get back what you overpaid."
           ]
         },
         {
           "title": "Loot bags",
-          "notes": [
-            "On [Loot bags](loot-bags.md#whats-inside)."
-          ],
           "items": [
-            "**Loot bags stack to 64.** Sneak and right-click with a stack to open all of them at once, with one line that says what you got. Loot you can't carry comes in a **Loot Crate**: place it and open it.",
-            "**A third as many Goon Bags, and each holds about three times as much.** The pot gives one bag for every 39 kill points before wave 1, up to 78 before wave 7, and campaign waves one per 30 instead of 10. Mobs drop one 1 time in 120 kills instead of 1 in 40. If you play alone, you get up to a quarter fewer, in much easier nights.",
-            "**Goon Bags you still have become Small Goon Bags** and hold what they always did.",
-            "**What you were short of a Goon Bag counts in the next pot,** so everyone gets their share over a few nights.",
-            "**Bags hold a little less:** without the things that are gone, up to about a tenth fewer stacks in Goon and Wave Bags, and about 13 to 19% fewer in Elite and Boss Bags from Tier 5. You find as many Trader Eggs as before.",
-            "**Better gear in late bags:** from Tier 4 only 30% of ordinary pieces are Common, from Tier 7 only 10% (it was half). Rare goes from 15% to 23% and then 34%, Epic from 4% to 5% and then 10%. Legendary and Mythic are as rare as before.",
-            "**Soul sand, magma blocks and big dripleaf drop up to Tier 10.** They used to stop after Tier 5 and Tier 3. There is a little less iron, coal, redstone, string, bone, leather and slime for it.",
-            "**The Enchanting Table and the Enchanting Table of the Raven come from bags once each.** Any more of them turn into experience. Lost one? Traders still sell them."
+            "**Bags stack to 64.** Sneak and right-click to open the whole stack.",
+            "**Loot Crates** hold the loot you can't carry. Place one and open it.",
+            "**Goon Bags:** a third as many, each three times as full. Playing alone gives a few less.",
+            "**Old Goon Bags** become Small Goon Bags with their old contents.",
+            "**If you were short of a Goon Bag,** that counts in the next pot.",
+            "**Bags hold a little less** without the things that are gone.",
+            "**Better gear in late bags:** more Rare and Epic pieces from Tier 4 on.",
+            "**Soul sand, magma blocks and big dripleaf** drop up to Tier 10, with a little less iron, coal, redstone, string, bone, leather and slime.",
+            "**Each Enchanting Table** comes from bags once. More of them turn into experience."
           ]
         },
         {
           "title": "Blueprints and building",
-          "notes": [
-            "On [Building items](loot-bags.md#building-items) and [Block health](defenses.md#block-health)."
-          ],
           "items": [
-            "**Trade three Blueprints for one you pick.** Sneak and right-click with a Blueprint, then click a design. It takes three others of the same material or a stronger one. (Sneaking used to build it too: stand up to build.)",
-            "**New Blueprint, only from that trade: the Corner,** two walls that meet, 27 blocks.",
-            "**Bags give about a third as many Blueprints:** a team of four gets about 12 to 16 a night instead of 36 to 48.",
-            "**Your Repair Trowel remembers what mobs broke.** By day, hold it to see the missing blocks and use it to put the nearest 4 back from your pack. Sneak and use it to put back everything you can pay for.",
-            "**Stone bricks are as strong as bricks again** (135 health instead of 45), and polished deepslate and deepslate tiles as strong as deepslate (330 instead of 105). Concrete bricks, clinker bricks, mossy cobblestone, andesite and other blocks you craft from a wall block count as what they're made of too. Walls you already built change with them.",
-            "**New towers rest their platform on stepped brackets.** They're as tall, strong and big as before and use as many blocks.",
-            "**Nothing can bury the crystal any more:** sand, gravel and anvils drop as items around the crystal and in the red ring, and buckets, dispensers and pistons can't put water, lava or blocks there. Anything already around the crystal drops too, so pick it up.",
-            "**Sand and gravel you placed still count as built after they fall,** so mobs can break them. Stone made from lava and water counts as built too.",
-            "**The message in the red ring** says where you can build, and that each campaign wave you win moves the ring out."
+            "**Trade three Blueprints** for one you pick: sneak and right-click. Stand up to build.",
+            "**A new Blueprint, the Corner:** two walls that meet. Only that trade gives it.",
+            "**Bags** hold a third as many Blueprints.",
+            "**The Repair Trowel** puts back what mobs broke, by day, with your own blocks.",
+            "**Stone bricks** are as strong as bricks, polished deepslate and tiles as strong as deepslate. Old walls too.",
+            "**Other crafted blocks,** such as mossy cobblestone, count as what they're made of.",
+            "**New towers** rest on stepped brackets, just as strong.",
+            "**Nothing can bury the crystal,** no blocks, water or lava. What's there now drops, so pick it up.",
+            "**Mobs can break** sand and gravel you placed after it falls, and stone from lava and water.",
+            "**The message in the red ring** says where you can build and how the ring moves out."
           ]
         },
         {
           "title": "Traders and shops",
-          "notes": [
-            "On [Traders](loot-bags.md#traders)."
-          ],
           "items": [
-            "**Anything over 2,000 Team Emeralds asks first:** the first click shows \"Click again to pay\", and a second click within 5 seconds buys it. This goes for traders, the crystal's shop, Team upgrades and the Turret Bench.",
-            "**Only purchases of 1,000 Team Emeralds or more are announced to everyone.** Smaller ones show over your own hotbar, and several Reinforces in a row are one line with the sum.",
-            "**Traders can only be hurt by your own hits while you sneak.** A stray swing next to the shop does nothing. Explosions still hurt them.",
-            "**Lapis and bookshelves are cheaper:** half as much at Tier 3 (160 Team Emeralds) and a fifth less at Tier 4. A trader's Enchanting Table costs 840 instead of 800 at Tier 8.",
-            "**Traders have fewer kinds of things to sell,** so one is a little more likely to have what you're looking for.",
-            "**The crystal and what's in your hand:** right-clicking the crystal with a loot bag opens the bag and no longer the crystal menu as well, and a Fill Ball is no longer thrown when you open the menu."
+            "**Over 2,000 Team Emeralds** you click twice to buy.",
+            "**Chat** announces only purchases of 1,000 or more.",
+            "**You only hurt Traders** while you sneak. Explosions still do.",
+            "**Lapis and bookshelves** are cheaper at Tiers 3 and 4, the Enchanting Table costs 40 more at Tier 8.",
+            "**Traders sell fewer kinds of goods,** so you find what you want more often.",
+            "**Right-clicking the crystal** with a bag opens only the bag. A Fill Ball stays in your hand."
           ]
         },
         {
-          "title": "Starting a game, winning it",
-          "notes": [
-            "On [Quick start](quick-start.md)."
-          ],
+          "title": "Starting and winning",
           "items": [
-            "**New games start with a kit:** a stone sword, 8 bread, 16 torches, 8 Turret Parts (one Crossbow turret), a guide book, and 10 Team Emeralds per player.",
-            "**Joining in the middle of a game** also gives you 2 to 5 Wave Bags of the current tier, and the chat tells you where the team stands.",
-            "**New guide book** with a dozen short pages and buttons you can click. `/guide` gives you another copy.",
-            "**New: a short game.** `/start game short` plays 30 of the 50 levels: 90 Chud Nights with all ten campaign waves and all ten moons. Each Chud Night pays 1.67 times the bags and Team Emeralds, so you reach each wave about as strong. `/start game again` and `reset` take `short` or `full` too.",
-            "**Beating wave 10 has a real ending:** half a minute of light, bells and fireworks at the crystal, then a book for every player with the story of your siege: nights won and lost, the hardest night, every boss with its time, kills, turrets, how long the crystal stood, and your own part. If your game began before this update, the book tells you which part it doesn't know."
+            "**A starting kit:** sword, bread, torches, parts for a turret, a guide book and 10 Team Emeralds each.",
+            "**Joining late** gives you 2 to 5 Wave Bags, and chat says where the team stands.",
+            "**A new guide book.** `/guide` gives you another.",
+            "**A short game:** `/start game short` plays 30 levels with all waves and moons. Nights pay more.",
+            "**`/start game again` and `reset`** take `short` or `full` too.",
+            "**A real ending** after wave 10: fireworks, and a book with your siege's story."
           ]
         },
         {
-          "title": "The new look, with the server's resource pack",
-          "notes": [
-            "None of it changes how strong, fast or tough anything is. See also [How to tell them apart](mobs.md#how-to-tell-them-apart)."
-          ],
+          "title": "The new look, with the resource pack",
           "items": [
-            "**The Siege Crystal** is a cut stone in a cradle the crew built, with a sheep in it. The stone and the needle on the gauge show how much HP it has left, and chalk marks count the campaign waves you've won. When it falls it breaks apart, and then it grows back.",
-            "**The spawn ring** is a line of burnt, glowing ground with red flags instead of red dust.",
-            "**Blood, swarm and gold moons** look different in the sky, and every moon has its own colour everywhere. The crystal's own blast is a ring of light over the ground.",
-            "**The siege is one army:** zombies, husks, skeletons, strays, creepers and spiders wear the same red rags, bone paint and sackcloth.",
-            "**You can tell what a special mob does from its outline:** Diggers carry a candle on their head and tunnelers a lantern, Snipers hide under a reed hood, ropers wear a coil of rope and a grapnel, riggers a ladder, brutes a bucket, plunderers and engineers planks and a saw. Jammers hold an aerial, medics a jar on a crook, Wall Wreckers a battering ram on their back, and the Provoker carries the warband's banner.",
-            "**Elites wear a longhorn skull with one broken horn.** Elite goons also carry a bell, elite creepers a powder keg, elite Diggers three candles.",
-            "**Name tags are calmer:** plain for ordinary mobs, gold for elites, red for bosses. Traders wear work clothes with a sign of their trade.",
-            "**Everything you build from a Blueprint looks like a real building,** each material in its own style, and posts and trims run on from one building to the next. Buildings that already stand get it too, if they're whole (Floors don't).",
-            "**A hole in a wall is easy to spot:** the trim there falls off when a block breaks and comes back when you fix it. Cracks are clearer, and crumbs and repair sparks fly where the block is hit.",
-            "**The outline you see before you build** shows the finished building.",
-            "**The things you place have their own look:** the Turret Bench is a gunsmith's bench, the Emerald Farm a planter whose crystals grow until the next payout, Loot Crates show whether something is left inside, and Mk II and Mk III turrets wear a plate with their mark or focus.",
-            "**Every item of the game has its own picture:** four loot bags with their tier painted on, Blueprints that show the design and the material, Turret Parts, Loot Crates, Trader Eggs, Fill Balls and the Siege Crystal. The Repair Trowel, the Turret Bench, the Emerald Farm and the Loot Crate are real models in your hand.",
-            "**All chest menus are drawn,** with bigger buttons that you can click anywhere. You see prices, upgrade levels, your Team Emeralds, the crystal's HP, the next campaign wave and what is locked without pointing at anything.",
-            "**The sidebar is a proper board** with a small picture for each line. The crystal's health bar is a rod of crystal that cracks as the crystal gets weaker, and two red lamps light up while it's being hit. Bosses and moons have bars of their own.",
-            "**Titles and messages:** the big titles have new letters and a drawn emblem, messages from the game start with a small picture, and the guide book and the winner's book have pictures too."
+            "**The Siege Crystal** is a cut stone with a sheep in it. It shows its health and shatters when it falls.",
+            "**Chalk marks** on it count the campaign waves you've won.",
+            "**The spawn ring** is burnt ground with red flags.",
+            "**Moons** have their own sky and colours. The crystal's blast is a ring of light.",
+            "**The ordinary crowd** wears red rags, bone paint and sackcloth.",
+            "**Special mobs** carry their tool, such as a candle or a battering ram. See [Mobs](mobs.md).",
+            "**Elites** wear a longhorn skull with one broken horn.",
+            "**Name tags** are plain, gold for Elites, red for bosses. Traders wear work clothes.",
+            "**Blueprint buildings** look like real buildings. Whole old ones change too, except Floors.",
+            "**Holes and cracks** in walls are easier to see.",
+            "**The outline** before you build shows the finished building.",
+            "**The Turret Bench, Emerald Farm and Loot Crates** have their own look. Turrets show their mark or focus.",
+            "**Every item** has its own picture or model.",
+            "**All menus** are drawn, with bigger buttons and visible prices.",
+            "**The sidebar** has pictures. The crystal's bar cracks and red lamps show hits. Bosses and moons have their own bars.",
+            "**Titles, chat and both books** have new letters and pictures."
           ]
         },
         {
-          "title": "The look, also without the pack",
+          "title": "The new look, for everyone",
           "items": [
-            "**The sidebar says where you are in one line:** \"Level 23, night 2 of 3\". It used to say \"Difficulty 23-02\". Titles and chat say it the same way. Before a campaign wave that is due it says \"Tonight Campaign Wave 3\" and \"Starts in 4:10\".",
-            "**The moons' titles** are short enough to read at the largest text size.",
-            "**Menu texts and item tooltips have one order:** what it is, what you have, what you get, the price, how to use it or why not. A material's letter tier is always written the same way.",
-            "**The trader's menu has a fourth row** with the Turret Bench, Repair Trowel and Emerald Farm that every trader sells. The Blueprint trade shows the real sheets and how many of the three you have. When Team upgrades are closed during a campaign wave, the whole page shows it.",
-            "**Bags and Blueprints no longer shimmer.** Items you already have change by themselves when you carry them or open the chest they're in, and stack with new ones.",
-            "**Special mobs wear plain items** instead of the drawn ones (a candle, a ladder, a bucket), and the crystal stands in a block of glass on a scaffold."
+            "**The sidebar** says \"Level 23, night 2 of 3\", not \"Difficulty 23-02\", and when a campaign wave is due.",
+            "**Big titles** are short enough to read beside the sidebar.",
+            "**Menus and item texts** always use the same order.",
+            "**The trader's menu** has a fourth row for the Turret Bench, Repair Trowel and Emerald Farm.",
+            "**The Blueprint trade** shows how many of the three you have.",
+            "**Team upgrades** shows clearly when it's closed.",
+            "**Bags and Blueprints** no longer shimmer. Old ones change and stack with new ones.",
+            "**Without the pack,** special mobs wear plain items and the crystal stands in glass."
           ]
         },
         {
           "title": "For operators",
-          "notes": [
-            "On [Commands](commands.md)."
-          ],
           "items": [
-            "**`/cs players <n>` pins the team size,** `/cs players auto` lets it follow the team again. `/start game <n>` pins it too. **A number you set before this update is forgotten:** set it once more if you want to keep it.",
-            "**`/cs record`** shows the last nights and waves in numbers. The server keeps one line for each, without player names. **`/cs chronicle`** gives you the winner's book as it would read now.",
-            "**New:** `/cs kit give`, `/cs rebuild` (what the Repair Trowel remembers) and `/cs dress` (the look of Blueprint buildings; `/cs dress off` takes it off, the blocks stay).",
-            "**`/cs egg keeper` is gone;** `/cs egg trader <tier>` stays. `/gate give` and `/gate open` still work.",
-            "**`/campaign start` and `/wave <n>`** still start a wave in the middle of a Chud Night."
+            "**`/cs players <n>`** or `/start game <n>` pins the team size, `/cs players auto` frees it. Set old numbers again.",
+            "**`/cs record`** shows the last nights and waves, **`/cs chronicle`** the winner's book so far.",
+            "**New:** `/cs kit give`, `/cs rebuild` and `/cs dress`.",
+            "**`/cs egg keeper`** is gone. `/cs egg trader <tier>`, `/gate give` and `/gate open` stay.",
+            "**`/campaign start` and `/wave <n>`** still work during a Chud Night."
           ]
         },
         {
           "title": "Fixed",
           "items": [
-            "**If the server restarted while a flood was rising,** some of its water could stay for good.",
-            "**A flood cut short while it was still rising** no longer takes your own water above it."
+            "**A restart during a rising flood** no longer leaves water behind.",
+            "**A flood cut short** no longer takes your own water with it."
           ]
         }
       ]
@@ -274,7 +243,7 @@
         {
           "title": "Siamese skeletons",
           "notes": [
-            "On [Splitting mobs](mobs.md#splitting-mobs) and [What kills pay](loot-bags.md#what-kills-pay)."
+            "On [Splitting mobs](mobs.md) and [What kills pay](loot-bags.md#team-emeralds)."
           ],
           "items": [
             "**You get the Team Emeralds as soon as it splits,** and you see them above your hotbar. For a team of four that's 2, or 8 for an Elite or on the gold moon; if you play alone it's 8, or 32 for an Elite. Until now the line stayed empty, and the pay came only if you killed the two halves as well.",
@@ -288,7 +257,7 @@
         {
           "title": "Gate Pearls",
           "notes": [
-            "On [Gate pearls](loot-bags.md#gate-pearls)."
+            "On [Gate pearls](loot-bags.md)."
           ],
           "items": [
             "**The pearl's text is right again:** it says \"Only the kills pay Team Emeralds.\" It used to say \"No reward\", which was wrong since 0.22.0. What gates pay hasn't changed.",
@@ -307,7 +276,7 @@
           "title": "Good to know",
           "items": [
             "**A siamese that vanishes pays nothing,** like any mob: at dawn, when a night or wave ends, or when a gate closes.",
-            "**On the [blood moon](chud-nights.md#blood-moon) a siamese never gets back up.** It splits where it fell, and counts then.",
+            "**On the [blood moon](chud-nights.md#moons) a siamese never gets back up.** It splits where it fell, and counts then.",
             "**It gives no experience when it splits,** as before. Only one killed in one big hit does."
           ]
         },
@@ -332,19 +301,19 @@
         {
           "title": "Kill pay for a team of 3",
           "notes": [
-            "The full table is on [What kills pay](loot-bags.md#what-kills-pay)."
+            "The full table is on [What kills pay](loot-bags.md#team-emeralds)."
           ],
           "items": [
             "**The weakest mobs pay 1, then 2, then 1, then 2.** With three players a zombie, a skeleton or a spider is worth 1.5 Team Emeralds, and until now that was always rounded down to 1. Now the half is saved for your team's next kill.",
             "**The toughest mobs pay a bit more too:** a wither skeleton 4 or 5 (was always 4), a Wall Wrecker 7 or 8 (was always 7).",
-            "**On the [gold moon](chud-nights.md#gold-moon) most kills pay more:** a zombie 6 (was 4), a wither skeleton 18 (was 16) and a Wall Wrecker 30 (was 28)."
+            "**On the [gold moon](chud-nights.md#moons) most kills pay more:** a zombie 6 (was 4), a wither skeleton 18 (was 16) and a Wall Wrecker 30 (was 28)."
           ]
         },
         {
           "title": "What it means for you",
           "items": [
             "**A team of 3 can buy more, most of all early:** in our simulations it earns about 30% more before wave 1 and about 15% more before wave 10. In 0.22.0 three players had the least to spend of all team sizes; now they earn 5 to 11% more than a team of four. These are simulations, not real games: tell us how it feels.",
-            "**It goes by the [team size](chud-nights.md#team-size) your game is set to,** not by who is online at the moment."
+            "**It goes by the [team size](chud-nights.md) your game is set to,** not by who is online at the moment."
           ]
         },
         {
@@ -376,7 +345,7 @@
         {
           "title": "Every kill pays",
           "notes": [
-            "The full table is on [What kills pay](loot-bags.md#what-kills-pay)."
+            "The full table is on [What kills pay](loot-bags.md#team-emeralds)."
           ],
           "items": [
             "**Every siege mob you kill pays your team,** in Chud Nights, campaign waves and gates. For a team of four that's 1 for a zombie, a skeleton or a spider, 2 or 3 for tougher mobs and 5 for the biggest, like a Wall Wrecker. Before, only gold moon kills paid.",
@@ -391,7 +360,7 @@
         {
           "title": "Nights, waves and emerald items",
           "notes": [
-            "On [Dawn](chud-nights.md#dawn) and [Campaign waves](waves.md#how-a-wave-works)."
+            "On [Dawn](chud-nights.md) and [Campaign waves](waves.md)."
           ],
           "items": [
             "**A won Chud Night pays 12 times as much:** 108 Team Emeralds at Tier 1 up to 396 at Tier 10 (was 9 to 33), still doubled on a moon.",
@@ -423,7 +392,7 @@
         {
           "title": "Fixed",
           "notes": [
-            "On [Splitting mobs](mobs.md#splitting-mobs)."
+            "On [Splitting mobs](mobs.md)."
           ],
           "items": [
             "**A phantom creeper always splits when you hit it.** One hit right next to where another one's copy had just died could vanish without leaving its two creepers. The two creepers share its pay."
@@ -476,7 +445,7 @@
         {
           "title": "Mobs from far off",
           "notes": [
-            "On [Campaign waves](waves.md#how-a-wave-works) and [The last mobs](chud-nights.md#the-last-mobs)."
+            "On [Campaign waves](waves.md) and [The last mobs](chud-nights.md)."
           ],
           "items": [
             "**A wave waits for mobs that are still on their way.** A mob sent to a part of the spawn ring that no player was near was taken for dead at once, although it could still walk in later. So a wave could be won too early. Now it counts from the moment it's sent. Chud Nights had the same bug, and it's fixed there too.",
@@ -488,7 +457,7 @@
         {
           "title": "Floods",
           "notes": [
-            "For the [flood moon](chud-nights.md#flood-moon) and campaign wave 8."
+            "For the [flood moon](chud-nights.md#moons) and campaign wave 8."
           ],
           "items": [
             "**Torches, redstone dust and flowers stay for the whole flood.** They were fine when the sea rose, but the grass beside them turns to dirt under water, usually within a minute or so, and that made the water wash them away. Placing or breaking a block next to one did the same."
@@ -542,7 +511,7 @@
         {
           "title": "Traders and Crystal Keepers",
           "notes": [
-            "On [Team Emeralds and Traders](loot-bags.md#team-emeralds-and-traders) and [Crystal Keeper](crystal.md#crystal-health)."
+            "On [Team Emeralds and Traders](loot-bags.md#team-emeralds) and [Crystal Keeper](crystal.md#crystal-health)."
           ],
           "items": [
             "**They no longer miss a refill when nobody is near.** One that was too far from everyone at dawn, or at the end of a campaign wave, stayed sold out. Now it refills as soon as someone comes back to it.",
@@ -553,7 +522,7 @@
         {
           "title": "Votes and new games",
           "notes": [
-            "On [Votes](waves.md#votes)."
+            "On [Votes](waves.md)."
           ],
           "items": [
             "**A new game closes a vote that's still open.** Before, a vote from the old game could still pass and skip the new game's first day or start its campaign wave.",
@@ -606,7 +575,7 @@
         {
           "title": "Restarts in the middle of a Chud Night",
           "notes": [
-            "On [Chud Nights](chud-nights.md#other-rules)."
+            "On [Chud Nights](chud-nights.md)."
           ],
           "items": [
             "**The night's mobs are still there.** The ones near the crystal used to vanish. Now they stay, Elites included, and dawn clears them as usual.",
@@ -617,7 +586,7 @@
         {
           "title": "Restarts while a gate is running",
           "notes": [
-            "On [Gate pearls](loot-bags.md#gate-pearls)."
+            "On [Gate pearls](loot-bags.md)."
           ],
           "items": [
             "**The gate goes on where it stopped,** with the same mobs, the waves it had left, at the same tier and on the same block. It used to disappear with its mobs, without a word and without your pearl back.",
@@ -671,10 +640,10 @@
         {
           "title": "New wall upgrade: Rebar",
           "notes": [
-            "On [Wall upgrades](crystal.md#wall-upgrades). It's the last one in the Walls row of the Team upgrades page and works like the others: bought once for the whole team, kept all game, gone with a new game, and not for sale while a campaign wave is starting or running."
+            "On [Wall upgrades](crystal.md#team-upgrades). It's the last one in the Walls row of the Team upgrades page and works like the others: bought once for the whole team, kept all game, gone with a new game, and not for sale while a campaign wave is starting or running."
           ],
           "items": [
-            "**Rebar** (4 levels: 25, 35, 50, 70 Team Emeralds): each level makes Diggers, inquisitors and tunnelers take 5% longer to dig through a block players built, up to **20% longer**. A Digger needs 5.4 seconds for cobblestone instead of 4.5, and 19.8 for deepslate instead of 16.5. Every material is on [Siege hardness](defenses.md#siege-hardness).",
+            "**Rebar** (4 levels: 25, 35, 50, 70 Team Emeralds): each level makes Diggers, inquisitors and tunnelers take 5% longer to dig through a block players built, up to **20% longer**. A Digger needs 5.4 seconds for cobblestone instead of 4.5, and 19.8 for deepslate instead of 16.5. Every material is on [Siege hardness](defenses.md).",
             "**It counts for everything your team builds,** walls that are already standing, Blueprints, Fill Balls and [Emerald Farms](defenses.md#emerald-farm) included.",
             "**It doesn't help against explosions or Wall Wreckers.** Natural ground and blocks that mobs placed dig as fast as before.",
             "**Masonry is still the one for mobs that hit your walls.** Both tooltips now say which upgrade is for what.",
@@ -733,7 +702,7 @@
         {
           "title": "Server restarts",
           "notes": [
-            "On [Campaign waves](waves.md#how-a-wave-works) and [Chud Nights](chud-nights.md#other-rules)."
+            "On [Campaign waves](waves.md) and [Chud Nights](chud-nights.md)."
           ],
           "items": [
             "**A restart during a campaign wave no longer turns it into a Chud Night.** Now it becomes the next morning, with nothing paid and nothing lost, and Traders and Crystal Keepers refill. If the wave was forced, it comes again at nightfall; if you started it early, you can start it again.",
@@ -749,7 +718,7 @@
         {
           "title": "Mobs",
           "notes": [
-            "On [Mobs hitting walls](mobs.md#mobs-hitting-walls)."
+            "On [Mobs hitting walls](mobs.md)."
           ],
           "items": [
             "**A single mob at your wall no longer stands there doing nothing.** It could stop just short of the wall and wait 5 to 15 seconds at a time while the wall healed. Now it keeps hitting.",
@@ -794,7 +763,7 @@
         {
           "title": "New turret upgrades",
           "notes": [
-            "On [Turret upgrades](crystal.md#turret-upgrades). They're in the Turrets row of the Team upgrades page and work like the others: bought once for the whole team, kept all game, gone with a new game, and not for sale while a campaign wave is starting or running."
+            "On [Turret upgrades](crystal.md#team-upgrades). They're in the Turrets row of the Team upgrades page and work like the others: bought once for the whole team, kept all game, gone with a new game, and not for sale while a campaign wave is starting or running."
           ],
           "items": [
             "**Efficient loaders** (5 levels: 35, 50, 70, 100, 140 Team Emeralds): each level lets 6% of the shots of your Crossbow, Gun and Fire Turrets use no ammo, up to **30%**.",
@@ -870,7 +839,7 @@
         {
           "title": "Mobs at your walls",
           "notes": [
-            "On [Mobs](mobs.md#every-mob)."
+            "On [Mobs](mobs.md)."
           ],
           "items": [
             "**Riggers climb down inside your walls and attack.** On walls of 4 blocks or more they used to stay on top for good.",
@@ -934,7 +903,7 @@
         {
           "title": "Mobs go for your farms",
           "notes": [
-            "On [Mobs going for Emerald Farms](mobs.md#mobs-going-for-emerald-farms)."
+            "On [Mobs going for Emerald Farms](mobs.md)."
           ],
           "items": [
             "**About 1 in 5 zombies, spiders and other melee goons on foot** goes for a farm instead of the crystal, at most 3 at each farm. Green sparks over their heads show which ones. They don't do it in campaign waves.",
@@ -993,7 +962,7 @@
         {
           "title": "Traders and Crystal Keepers",
           "notes": [
-            "On [Team Emeralds and Traders](loot-bags.md#team-emeralds-and-traders) and [Crystal Keeper](crystal.md#crystal-health)."
+            "On [Team Emeralds and Traders](loot-bags.md#team-emeralds) and [Crystal Keeper](crystal.md#crystal-health)."
           ],
           "items": [
             "**A double-click buys two, not three.**",
@@ -1005,7 +974,7 @@
         {
           "title": "Blueprints",
           "notes": [
-            "On [Building items](loot-bags.md#building-items)."
+            "On [Building items](loot-bags.md)."
           ],
           "items": [
             "**Builds stand on the ground.** A Blueprint used on short grass or a snow layer built one block up in the air. Now it takes the plant's or snow's place, and the outline shows the same spot.",
@@ -1051,7 +1020,7 @@
         {
           "title": "Wall upgrades you can buy now",
           "notes": [
-            "On [Wall upgrades](crystal.md#wall-upgrades). They work like the other rows: bought once for the whole team, kept all game, gone with a new game, and not for sale while a campaign wave is starting or running."
+            "On [Wall upgrades](crystal.md#team-upgrades). They work like the other rows: bought once for the whole team, kept all game, gone with a new game, and not for sale while a campaign wave is starting or running."
           ],
           "items": [
             "**Masonry** (5 levels: 30, 55, 90, 135, 190 Team Emeralds): every built block has 8% more health per level, up to **40% more**. Cobblestone goes from 90 to 126, almost as strong as bricks without it.",
@@ -1063,7 +1032,7 @@
           "title": "Good to know",
           "items": [
             "**Masonry only helps against mobs that hit your walls.** Miners, tunnelers, bombers and Wall Wreckers get through as fast as before.",
-            "**It counts for walls you've already built,** and for turrets and machines you placed. The health of every material at every level is on [Block health](defenses.md#block-health).",
+            "**It counts for walls you've already built,** and for turrets and machines you placed. The health of every material at every level is on [Block health](defenses.md).",
             "**Damaged blocks get the extra health right away:** cobblestone at 30/90 becomes 37/97. Buying never breaks a block, and neither does losing the upgrade in a new game.",
             "**Quick set** works at once on blocks that are already damaged, and counts from the last mob hit.",
             "**Trowels you already have get Steady hands too.** The percentage in the tooltip changes within a second; on a trowel in a chest it changes when you open it. The trader's offer shows your team's percentage as well.",
@@ -1102,7 +1071,7 @@
         {
           "title": "Player upgrades you can buy now",
           "notes": [
-            "On [Player upgrades](crystal.md#player-upgrades). They work like the crystal's and the turrets': bought once for the whole team, kept all game, gone with a new game, and not for sale while a campaign wave is starting or running."
+            "On [Player upgrades](crystal.md#team-upgrades). They work like the crystal's and the turrets': bought once for the whole team, kept all game, gone with a new game, and not for sale while a campaign wave is starting or running."
           ],
           "items": [
             "**Sharpened** (5 levels: 30, 55, 90, 135, 190 Team Emeralds): you do 4% more damage to siege mobs per level, up to **20% more**.",
@@ -1135,7 +1104,7 @@
           "items": [
             "Without the upgrades you have the same damage, health, healing and speed as before.",
             "The Crystal and Turrets rows: same upgrades, same prices.",
-            "**Walls is still locked** (\"Coming soon\"); it opened in 0.20.5 (see [Wall upgrades](crystal.md#wall-upgrades)).",
+            "**Walls is still locked** (\"Coming soon\"); it opened in 0.20.5 (see [Wall upgrades](crystal.md#team-upgrades)).",
             "Loot bags, traders, turrets, mobs, nights, moons, waves and gear play as in 0.20.3."
           ]
         }
@@ -1164,7 +1133,7 @@
         {
           "title": "What it means for your Team Emeralds",
           "notes": [
-            "On [Team Emeralds and Traders](loot-bags.md#team-emeralds-and-traders)."
+            "On [Team Emeralds and Traders](loot-bags.md#team-emeralds)."
           ],
           "items": [
             "**They now come only from** nights you survive (double on a moon), campaign waves you win and kills on the gold moon. What those pay hasn't changed, and nothing else was raised to make up for the bounties.",
@@ -1176,7 +1145,7 @@
         {
           "title": "Chud Nights",
           "notes": [
-            "The new mixes are on [Chud Nights](chud-nights.md#mob-level-1) and in the [nights sheet](/downloads/crystalsiege-nights-0.17.0.csv)."
+            "The new mixes are on [Chud Nights](chud-nights.md) and in the [nights sheet](/downloads/crystalsiege-nights-0.17.0.csv)."
           ],
           "items": [
             "**Other mobs take the Merchants' places,** so a night has as many mobs as before. It's most on 16-03 and 17-01, where 1 in 5 of the mobs that aren't goons was a Merchant: now 38% Diggers (was 30%), 25% creepers and 25% Lumberjacks (were 20%) and 12% witches (was 10%).",
@@ -1188,7 +1157,7 @@
         {
           "title": "Campaign waves",
           "notes": [
-            "On [Campaign waves](waves.md#the-ten-waves) and in the [nights and waves spreadsheet](/downloads/crystalsiege-nights-0.17.0.xlsx)."
+            "On [Campaign waves](waves.md) and in the [nights and waves spreadsheet](/downloads/crystalsiege-nights-0.17.0.xlsx)."
           ],
           "items": [
             "**Waves 1 to 7 and 9 have one to three fewer enemies,** and nothing takes the Merchants' place: one fewer in waves 1, 2 and 3, two in waves 4, 5 and 6, and three in waves 7 and 9 (wave 9's were Elites). \"Enemies left\" starts that much lower.",
@@ -1223,13 +1192,13 @@
         {
           "title": "Turret upgrades you can buy now",
           "notes": [
-            "On [Turret upgrades](crystal.md#turret-upgrades). They work like the crystal's: bought once for the whole team, kept all game, gone with a new game, and not for sale while a campaign wave is starting or running."
+            "On [Turret upgrades](crystal.md#team-upgrades). They work like the crystal's: bought once for the whole team, kept all game, gone with a new game, and not for sale while a campaign wave is starting or running."
           ],
           "items": [
             "**Calibration** (5 levels: 40, 70, 110, 160, 220 Team Emeralds): Crossbow, Gun and Fire Turrets do 3% more damage to siege mobs per level, up to **15% more**. It comes on top of a turret's mark, so a Mk III turret goes from ×1.82 to ×2.10.",
             "**Long sight** (2 levels: 60, 120): the Crossbow turret's range goes from 15 blocks to **17, then 19**.",
             "**Turrets you've already placed get both**, within a second. You don't have to place them again.",
-            "**Not included:** the Cannon (you aim it by hand) and your own weapons get no Calibration, and Gun and Fire Turrets keep their range (16 and 8 blocks; since 0.21.2 they have their own upgrade, [Long barrels](crystal.md#turret-upgrades)). An old Potato cannon that's still standing does get Calibration.",
+            "**Not included:** the Cannon (you aim it by hand) and your own weapons get no Calibration, and Gun and Fire Turrets keep their range (16 and 8 blocks; since 0.21.2 they have their own upgrade, [Long barrels](crystal.md#team-upgrades)). An old Potato cannon that's still standing does get Calibration.",
             "**Set a Crossbow turret to a shorter range yourself?** It keeps your setting; only the furthest you can set goes up."
           ]
         },
@@ -1274,7 +1243,7 @@
         {
           "title": "Crossbow turrets take arrows",
           "notes": [
-            "On [One ammo per turret](defenses.md#one-ammo-per-turret)."
+            "On [One ammo per turret](defenses.md)."
           ],
           "items": [
             "**Put plain arrows in the turret's base**, by hand, hopper or pipe. They're its only ammo: tipped and spectral arrows don't go in, because their effect would be lost.",
@@ -1293,7 +1262,7 @@
         {
           "title": "Loot bags",
           "notes": [
-            "On [Loot bags](loot-bags.md#whats-inside); the [loot sheet](/downloads/crystalsiege-loot-0.14.0.csv) is updated."
+            "On [Loot bags](loot-bags.md); the [loot sheet](/downloads/crystalsiege-loot-0.14.0.csv) is updated."
           ],
           "items": [
             "**No more crossbow bolts.** They only dropped at Tiers 1–2, and arrows take their place there.",
@@ -1307,7 +1276,7 @@
         {
           "title": "Traders",
           "notes": [
-            "Traders placed from now on. Prices are in Team Emeralds, before a trader's ±20%. On [Team Emeralds and Traders](loot-bags.md#team-emeralds-and-traders)."
+            "Traders placed from now on. Prices are in Team Emeralds, before a trader's ±20%. On [Team Emeralds and Traders](loot-bags.md#team-emeralds)."
           ],
           "items": [
             "**Tier 1 traders always sell arrows as their ammo trade:** 7 for 4 (was 6 for 3, or 9 bolts for 5).",
@@ -1378,7 +1347,7 @@
         {
           "title": "The self-defense blast: moved and cheaper",
           "notes": [
-            "On [Crystal self-defense](crystal.md#crystal-self-defense)."
+            "On [Crystal self-defense](crystal.md)."
           ],
           "items": [
             "**You buy it on the Team upgrades page now**, not from a Crystal Keeper. What it does hasn't changed.",
@@ -1464,7 +1433,7 @@
         {
           "title": "One ammo per turret",
           "notes": [
-            "On [One ammo per turret](defenses.md#one-ammo-per-turret)."
+            "On [One ammo per turret](defenses.md)."
           ],
           "items": [
             "**Crossbow turret: bolts only.** Its base now refuses potatoes and other Open Modular Turrets ammo (it never fired them anyway). A base under an old Potato cannon still takes potatoes.",
@@ -1513,7 +1482,7 @@
         {
           "title": "Loot bags",
           "notes": [
-            "On [Loot bags](loot-bags.md#whats-inside); the [loot sheet](/downloads/crystalsiege-loot-0.14.0.csv) is updated."
+            "On [Loot bags](loot-bags.md); the [loot sheet](/downloads/crystalsiege-loot-0.14.0.csv) is updated."
           ],
           "items": [
             "**No gems in any bag:** the guaranteed gems (1 in a Goon Bag, 2 Wave, 3 Elite, 4 Boss, from Tier 2) and the bonus gems are both gone.",
@@ -1526,7 +1495,7 @@
         {
           "title": "Gear",
           "notes": [
-            "On [Gems and sockets](weapons.md#gems-and-sockets)."
+            "On [Gems and sockets](weapons.md)."
           ],
           "items": [
             "**New gear has no sockets at any rarity.** Before: Uncommon 1, Rare 1–2, Epic 1–3, Legendary 2–4, Mythic 3–4. Stats, effects, abilities and durability roll exactly as before; the sockets aren't swapped for other affixes. That covers bag gear and reforging.",
@@ -1591,7 +1560,7 @@
               "ordered": true,
               "items": [
                 "a blood moon chud that stood back up: **bright red**;",
-                "the last 1 to 5 mobs of a night or wave: **lime green** (see [The last mobs](chud-nights.md#the-last-mobs));",
+                "the last 1 to 5 mobs of a night or wave: **lime green** (see [The last mobs](chud-nights.md));",
                 "moon chuds: **dark red** (blood), **dark green** (swarm), **gold** (gold); a charged thunder chud: **light purple**;",
                 "the crystal's sheep and a campaign wave's leftovers after 2 minutes: **white**; machines cut out by a Jammer: **light blue**; turrets knocked out by a phantom creeper: **orange**."
               ]
@@ -1628,7 +1597,7 @@
         {
           "title": "Combat Roll's dash (R)",
           "notes": [
-            "On [Weapons](weapons.md#everything-else) and [Known limits](known-limits.md)."
+            "On [Weapons](weapons.md) and [Known limits](known-limits.md)."
           ],
           "items": [
             "**Pressing R does nothing now.** Before, it dashed you about 3 blocks (more with Longfooted), with one roll that came back after 4 seconds (up to 3 more with Multi-Roll on a helmet). It never made you invulnerable, so what you lose is the dash itself.",
@@ -1659,7 +1628,7 @@
         {
           "title": "The Repair Trowel",
           "notes": [
-            "On [Repair Trowel](defenses.md#repair-trowel) and [Block health](defenses.md#block-health)."
+            "On [Repair Trowel](defenses.md#repair-trowel) and [Block health](defenses.md)."
           ],
           "items": [
             "**What it is:** an iron shovel with a gold **Repair Trowel** name and three lines of help in its tooltip. It has **250 uses**. A plain iron shovel doesn't repair anything.",
@@ -1682,7 +1651,7 @@
           "items": [
             "**At the start:** everyone gets one at `/start game`, and anyone joining a started game for the first time, next to their Turret Bench. **In the game already running on the server, every player gets one at their next login.**",
             "**From traders:** every trader sells one for **4 Team Emeralds**, in the slot before the Turret Bench, never sold out. Crystal Keepers don't sell it.",
-            "**From bags:** **3% of Wave Bags** and **6% of Elite Bags**, at every tier, at most one a bag. Goon and Boss Bags don't give it. With 11 Wave Bags a level, you'll find one about every 3 levels. The [loot sheet](loot-bags.md#whats-inside) has the new rows."
+            "**From bags:** **3% of Wave Bags** and **6% of Elite Bags**, at every tier, at most one a bag. Goon and Boss Bags don't give it. With 11 Wave Bags a level, you'll find one about every 3 levels. The [loot sheet](loot-bags.md) has the new rows."
           ]
         },
         {
@@ -1720,7 +1689,7 @@
         {
           "title": "The level 50 blood moon",
           "notes": [
-            "On [Blood moon](chud-nights.md#blood-moon) and [Moons](chud-nights.md#moons)."
+            "On [Blood moon](chud-nights.md#moons) and [Moons](chud-nights.md#moons)."
           ],
           "items": [
             "**50-02 is a blood moon.** 50-01 and 50-03 stay normal nights. Like every moon, losing it drops you to 50-01 and winning 50-01 brings it back.",
@@ -1781,7 +1750,7 @@
         {
           "title": "The last mobs",
           "notes": [
-            "On [The last mobs](chud-nights.md#the-last-mobs) and [Campaign waves](waves.md)."
+            "On [The last mobs](chud-nights.md) and [Campaign waves](waves.md)."
           ],
           "items": [
             "**When they show:** once the night or wave has nothing more to send and **5 or fewer** of its mobs are alive. On a **Chud Night** that's after spawning stops, in the **last 30 seconds before dawn**. On a **campaign wave** it's as soon as every group and cycle has been sent, with no waiting.",
@@ -1924,12 +1893,12 @@
         {
           "title": "Turret Parts in bags",
           "notes": [
-            "On [Loot bags](loot-bags.md#turret-parts)."
+            "On [Loot bags](loot-bags.md)."
           ],
           "items": [
             "**No bag gives a turret kit any more**, of any kind or tier: no Crossbow turret, Cannon, Gun turret or Chemical turret.",
             "**Instead, the bag's defense kit part gives one stack of Turret Parts**, with the same chance as before: **8 parts** in 10% of Goon Bags and 25% of Wave Bags, **12** in 50% of Elite Bags and **16** in 90% of Boss Bags, at every tier.",
-            "The [loot sheet](loot-bags.md#whats-inside) is updated: the turret kit rows are replaced by Turret Parts rows. Nothing else in the bags changed."
+            "The [loot sheet](loot-bags.md) is updated: the turret kit rows are replaced by Turret Parts rows. Nothing else in the bags changed."
           ]
         },
         {
@@ -1956,7 +1925,7 @@
         {
           "title": "Upgrading placed turrets",
           "notes": [
-            "On [Upgrades](defenses.md#upgrading-turrets)."
+            "On [Upgrades](defenses.md#turret-bench)."
           ],
           "items": [
             "**Hold Turret Parts and sneak + right-click a placed turret** to upgrade it: **Mk I → Mk II → Mk III**, each step **+35% damage** on siege mobs (Mk III does about 1.82 times Mk I).",
@@ -1969,7 +1938,7 @@
         {
           "title": "Traders",
           "notes": [
-            "On [Team Emeralds and Traders](loot-bags.md#team-emeralds-and-traders)."
+            "On [Team Emeralds and Traders](loot-bags.md#team-emeralds)."
           ],
           "items": [
             "**Traders no longer sell turret kits**, and they don't sell Turret Parts. A turret kit offer an existing trader had is gone from its shop (nobody is charged for it).",
@@ -2012,7 +1981,7 @@
         {
           "title": "50 levels of three nights",
           "notes": [
-            "On [Chud Nights](chud-nights.md#difficulty)."
+            "On [Chud Nights](chud-nights.md)."
           ],
           "items": [
             "**Difficulty reads level-night, from 1-01 to 50-03:** every level has three Chud Nights, L-01, L-02 and L-03. The sidebar shows, for example, **Level 23** and **Difficulty 23-02**.",
@@ -2026,7 +1995,7 @@
         {
           "title": "How hard each level is",
           "notes": [
-            "On [Levels and the night tables](chud-nights.md#levels-and-the-night-tables)."
+            "On [Levels and the night tables](chud-nights.md)."
           ],
           "items": [
             "**Each level is a bigger step up than the one before.** Every new night is placed on the old ten levels' nights: level 1 is about half the old 1-01, the old 1-01 comes back at level 12, level 20 plays like the old 2-01 to 2-02, level 30 like 4-01 to 4-03, level 40 like 6-10 to 7-02 and level 50 like 10-07 to 10-10.",
@@ -2040,7 +2009,7 @@
         {
           "title": "Rewards per wave stay the same",
           "notes": [
-            "On [Dawn](chud-nights.md#dawn) and [Loot bags](loot-bags.md#tiers)."
+            "On [Dawn](chud-nights.md) and [Loot bags](loot-bags.md)."
           ],
           "items": [
             "**Bag tier is the campaign wave you're heading for:** Tier 1 on levels 1–5, Tier 2 on 6–10 … Tier 10 on 46–50. Trader and Keeper Eggs too. So you meet every wave with the same tier of bags as before.",
@@ -2053,7 +2022,7 @@
         {
           "title": "Flood moons and the spawn ring",
           "notes": [
-            "On [Flood moon](chud-nights.md#flood-moon) and [Other rules](chud-nights.md#other-rules)."
+            "On [Flood moon](chud-nights.md#moons) and [Other rules](chud-nights.md)."
           ],
           "items": [
             "**The guaranteed flood moon comes once per campaign wave in the late game:** on levels **38, 43 and 48**, night 2 or 3 (it was one on every level from 6 to 10, on night 2 to 8). Any night from level 20 (mob level 2) has the usual 5% chance to be one. Blood moons are still 5% a night.",
@@ -2097,7 +2066,7 @@
         {
           "title": "Blueprints instead of loose blocks",
           "notes": [
-            "On [Loot bags](loot-bags.md#building-items) and [Readiness](readiness.md)."
+            "On [Loot bags](loot-bags.md) and [Readiness](waves.md)."
           ],
           "items": [
             "**Goon Bag:** a Blueprint 40% of the time (was 5%).",
@@ -2113,7 +2082,7 @@
         {
           "title": "Supplies",
           "notes": [
-            "On [Loot bags](loot-bags.md#whats-inside)."
+            "On [Loot bags](loot-bags.md)."
           ],
           "items": [
             "**Fewer supply rolls:** Wave Bag 2 (was 3), Elite Bag 3 (was 6), Boss Bag 5 (was 12). Goon Bags unchanged (1).",
@@ -2125,7 +2094,7 @@
         {
           "title": "Ammo",
           "notes": [
-            "On [Loot bags](loot-bags.md#whats-inside)."
+            "On [Loot bags](loot-bags.md)."
           ],
           "items": [
             "**Fewer ammo rolls:** Wave Bag 2 (was 3), Elite Bag 2 (was 4), Boss Bag 3 (was 5). Goon Bags unchanged (2).",
@@ -2167,7 +2136,7 @@
         {
           "title": "Who hits walls",
           "notes": [
-            "On [Mobs hitting walls](mobs.md#mobs-hitting-walls)."
+            "On [Mobs hitting walls](mobs.md)."
           ],
           "items": [
             "**Melee siege mobs on foot**, Elites too: zombies, husks, spiders, cave spiders, maggots, koboletons, siamese, vindicators, wither skeletons, Door Knights, bulwarks, defusers, riggers, wolves, dread hounds, endermen, alchemists, and on a flood moon the drowned, lionfish, deeplings, anglers, deepling brutes and coral golems.",
@@ -2181,10 +2150,10 @@
         {
           "title": "Block health",
           "notes": [
-            "On [Block health](defenses.md#block-health)."
+            "On [Block health](defenses.md)."
           ],
           "items": [
-            "Every built block has **30 health per point of [siege hardness](defenses.md#siege-hardness)**, so the tiers keep their order: dirt 15, oak 60, cobblestone 90, bricks 135, white concrete 210, deepslate 330, obsidian 1,500 (Elites only).",
+            "Every built block has **30 health per point of [siege hardness](defenses.md)**, so the tiers keep their order: dirt 15, oak 60, cobblestone 90, bricks 135, white concrete 210, deepslate 330, obsidian 1,500 (Elites only).",
             "**Weak blocks have 15**, whatever they're made of: glass and panes, fences and fence gates, wooden doors and trapdoors, wool, carpets, leaves, ladders and scaffolding. **Iron doors, iron trapdoors and iron bars have 90**, like cobblestone. Other blocks (machines, turrets, mod blocks) have 30 per point of their normal hardness, at most 1,500.",
             "**A hit does half the mob's attack damage**, once a second. Elites hit twice as hard, and a mob's weapon and Strength count. Difficulty doesn't change it. A plain zombie (3 damage) takes 1.5 a hit: **60 hits, a minute, for one cobblestone block**.",
             {
@@ -2214,7 +2183,7 @@
         {
           "title": "Defenses a crowd breaks",
           "notes": [
-            "On [Explosions and defenses](defenses.md#explosions-and-defenses)."
+            "On [Explosions and defenses](defenses.md)."
           ],
           "items": [
             "**Turrets, cannons, spikes, dispensers, cactus, big dripleaf and other defense blocks drop when mobs hit them to pieces**, with whatever was inside: the turret's ammo, the dispenser's arrows. That's the same as when a blast wrecks them. Plain wall blocks still break without dropping.",
@@ -2254,7 +2223,7 @@
         {
           "title": "Crossbow turret",
           "notes": [
-            "On [Turrets](defenses.md#turrets)."
+            "On [Turrets](defenses.md)."
           ],
           "items": [
             "**10 damage a bolt** (was 5): a zombie dies in two bolts.",
@@ -2267,7 +2236,7 @@
         {
           "title": "Chemical turret",
           "notes": [
-            "On [Immersive Engineering](defenses.md#immersive-engineering)."
+            "On [Immersive Engineering](defenses.md)."
           ],
           "items": [
             "**Its fire does 4.5 times the damage to siege mobs it sprays.** All its damage is fire (the spray's flame, then burning), and a mob it has sprayed takes ×4.5 fire damage for the next 10 seconds.",
@@ -2309,7 +2278,7 @@
         {
           "title": "What mobs can break",
           "notes": [
-            "On [Mobs](mobs.md#what-mobs-can-break) and [Siege hardness](defenses.md#siege-hardness)."
+            "On [Mobs](mobs.md) and [Siege hardness](defenses.md)."
           ],
           "items": [
             "**The world's own blocks are off limits to siege mobs**, like bedrock: natural stone, deepslate, dirt and grass, sand, gravel, clay, ores, logs and leaves, flowers and plants, snow and ice, terracotta, sandstone, the nether's ground and the like, where the world put them.",
@@ -2350,7 +2319,7 @@
         {
           "title": "Walls from before the update",
           "notes": [
-            "On [Siege hardness](defenses.md#natural-and-built-blocks)."
+            "On [Siege hardness](defenses.md)."
           ],
           "items": [
             "The game can only tell placed blocks from natural ones from this update on. For blocks already standing, it goes by what the block is, and for some by where it stands:",
@@ -2408,7 +2377,7 @@
         {
           "title": "Defense kits",
           "notes": [
-            "On [Loot bags](loot-bags.md#whats-inside) and [Turrets](defenses.md#turrets)."
+            "On [Loot bags](loot-bags.md) and [Turrets](defenses.md)."
           ],
           "items": [
             "**Crossbow turret from Tier 1** (was Tier 3): it takes the Potato cannon's place as the Tier 1–2 kit, with 64 bolts and a generator. A bag's chance of holding a defense kit is unchanged (Goon 10%, Wave 25%, Elite 50%, Boss 90%).",
@@ -2440,7 +2409,7 @@
         {
           "title": "Ammo",
           "notes": [
-            "On [Loot bags](loot-bags.md#whats-inside)."
+            "On [Loot bags](loot-bags.md)."
           ],
           "items": [
             "Each turret's ammo now drops from its new first tier, in every bag kind:",
@@ -2485,7 +2454,7 @@
         {
           "title": "Flood moon and wave 8",
           "notes": [
-            "On [Flood moon](chud-nights.md#flood-moon) and [Waves](waves.md)."
+            "On [Flood moon](chud-nights.md#moons) and [Waves](waves.md)."
           ],
           "items": [
             "**Night Vision under the flood:** while the flood's water is up (a flood moon, or campaign wave 8), everyone in the arena gets Night Vision next to Water Breathing. Under water you now see the sea floor and the mobs instead of dark blue murk (in our test, blocks 40 away were clear), and above the water the night sea is lit up instead of black.",
@@ -2498,7 +2467,7 @@
         {
           "title": "Mobs",
           "notes": [
-            "On [Mobs](mobs.md#intelligence) and [Mob gear](chud-nights.md#mob-gear)."
+            "On [Mobs](mobs.md) and [Mob gear](chud-nights.md)."
           ],
           "items": [
             "**Skeletons always have a bow again.** Bows with Apotheosis affixes (or from another mod) are taken off siege mobs, and when that was a skeleton's bow it was left holding nothing and never shot. In tests that was 20 to 40% of skeletons. Now an archer whose weapon is taken gets a plain vanilla one back: skeletons and strays a bow, crossbow mobs a crossbow.",
@@ -2525,7 +2494,7 @@
         {
           "title": "Mobs",
           "notes": [
-            "On [Mobs](mobs.md#intelligence)."
+            "On [Mobs](mobs.md)."
           ],
           "items": [
             "**Miners climb the bedrock pyramid:** the crystal sits on a pyramid of bedrock whose sides are 1-high steps. A Digger or inquisitor that reached a step with a block over it (dirt left on the steps, a roof or a tunnel over the pyramid) couldn't dig the bedrock and never looked higher, so it stood there for the rest of the night. Now it mines the block over its own head and the block over the step, climbs up, and carries on to the crystal. Elites and dumb Diggers do it too. **Covering the pyramid's steps no longer keeps miners off the crystal.**",
@@ -2594,13 +2563,13 @@
         {
           "title": "How a wave works now",
           "notes": [
-            "Everything here is on [Campaign waves](waves.md#how-a-wave-works)."
+            "Everything here is on [Campaign waves](waves.md)."
           ],
           "items": [
-            "**Cycles:** each wave has its own goon mix, other-mob mix and cycle (a/b/c/d/e, as on [Chud Nights](chud-nights.md#cycles)), repeated a fixed number of times (4 to 10 on most waves, 60 small ones on wave 10). Then no more cycles come.",
+            "**Cycles:** each wave has its own goon mix, other-mob mix and cycle (a/b/c/d/e, as on [Chud Nights](chud-nights.md)), repeated a fixed number of times (4 to 10 on most waves, 60 small ones on wave 10). Then no more cycles come.",
             "**Scheduled groups:** a handcrafted list of groups that's the same every time you play the wave. Each group comes together from one random compass direction, unless it's a ring around the spawn ring, one per direction, or a set that never shares a direction; escorts spawn behind the boss, a few blocks further out. Some come with every cycle (wave 3's Door Knights and witches, wave 9's Elite escorts).",
             "**Alive cap:** twice the level's Chud Night cap (100 for 4 players on wave 1, 160 on waves 9 and 10; it was 100 on every wave). A new cycle only starts below it, but **scheduled groups come on time however many are alive**.",
-            "**Team size:** the waves follow the same [team size](chud-nights.md#team-size) as Chud Nights. Every group and cycle is smaller for 1 to 3 players (about 40%, 60% and 80%) and bigger for 5 or more; the number of groups stays the same. Before, every team got the same wave.",
+            "**Team size:** the waves follow the same [team size](chud-nights.md) as Chud Nights. Every group and cycle is smaller for 1 to 3 players (about 40%, 60% and 80%) and bigger for 5 or more; the number of groups stays the same. Before, every team got the same wave.",
             "**Elites and jockeys** can come on any spawn, scheduled ones too: 1% each per tier, **20% on wave 10**. A jockey's rider is any kind of mob already seen in this wave, each at the same chance. Wave 8 has no jockeys.",
             "**Gear:** wave mobs now wear the same gear as that level's Chud Night mobs (before, the old campaign gear, enchanted more often at higher levels).",
             "**The Commander says one thing:** \"[Commander] *Boss* comes from the *DIRECTION* in 5 seconds!\", with a raid horn and a portal cloud where it will appear. Its old callouts of other groups are gone.",
@@ -2610,7 +2579,7 @@
         {
           "title": "The ten waves",
           "notes": [
-            "Every mob, group and number for each wave is on [Campaign waves](waves.md#the-ten-waves) and in the new [nights and waves spreadsheet](/downloads/crystalsiege-nights-0.17.0.xlsx) (one tab per wave; also as [CSV](/downloads/crystalsiege-waves-0.17.0.csv)); what to bring is on [Ready for wave N?](readiness.md)."
+            "Every mob, group and number for each wave is on [Campaign waves](waves.md) and in the new [nights and waves spreadsheet](/downloads/crystalsiege-nights-0.17.0.xlsx) (one tab per wave; also as [CSV](/downloads/crystalsiege-waves-0.17.0.csv)); what to bring is on [Ready for wave N?](waves.md)."
           ],
           "items": [
             "**1 New Dawn** (beginners): spiders, zombies, skeletons, Diggers, creepers, Lumberjacks, witches, snipers, wolves. Boss: **Umvuthi, the Sunbird**.",
@@ -2650,7 +2619,7 @@
         {
           "title": "Downloads",
           "items": [
-            "**New spreadsheet:** the nights sheet now has the campaign waves too, an overview tab and one tab per wave, and it's up to date again: the [spreadsheet](/downloads/crystalsiege-nights-0.17.0.xlsx) and [CSV](/downloads/crystalsiege-nights-0.17.0.csv) on [Chud Nights](chud-nights.md#cycles) now have 0.16.13's level mixes and the wolf."
+            "**New spreadsheet:** the nights sheet now has the campaign waves too, an overview tab and one tab per wave, and it's up to date again: the [spreadsheet](/downloads/crystalsiege-nights-0.17.0.xlsx) and [CSV](/downloads/crystalsiege-nights-0.17.0.csv) on [Chud Nights](chud-nights.md) now have 0.16.13's level mixes and the wolf."
           ]
         },
         {
@@ -2684,7 +2653,7 @@
         {
           "title": "When mobs first come",
           "notes": [
-            "In Chud Nights, gates and jockeys. Every level's mix is on [Chud Nights](chud-nights.md#mob-levels-2-to-10)."
+            "In Chud Nights, gates and jockeys. Every level's mix is on [Chud Nights](chud-nights.md)."
           ],
           "items": [
             "**Level 3:** endermen (from level 2 before) and shulkers (from level 5 before) arrive. Koboletons and alchemists no longer come on level 3. New theme: \"Teleporters and shells: endermen, shulkers and phantoms; defusers take your traps apart\".",
@@ -2693,13 +2662,13 @@
             "**Level 6:** engineers, illusioners, Jammers and vexes arrive, and **inquisitors, bulwarks and railgunners replace Diggers, Door Knights and snipers** (a level earlier than before; Diggers and snipers now stop at level 5, Door Knights come on levels 3 to 5). New theme: \"The late roster arrives: inquisitors, bulwarks, railgunners, engineers and jammers\".",
             "**Level 2** has no endermen any more: more tunnelers and wolves instead. Levels 7 to 10 only lost the archivist.",
             "Campaign waves keep their own mobs, so some still bring a mob before the level it now first comes on in Chud Nights.",
-            "**The nights sheet hasn't been updated yet:** its cycles, alive caps and gear still hold, but use [the mixes on Chud Nights](chud-nights.md#mob-levels-2-to-10) for levels 2 to 10."
+            "**The nights sheet hasn't been updated yet:** its cycles, alive caps and gear still hold, but use [the mixes on Chud Nights](chud-nights.md) for levels 2 to 10."
           ]
         },
         {
           "title": "Mobs",
           "items": [
-            "**The savager is now a wolf:** Minecraft's own wild wolf, always angry (red eyes) and impossible to tame (a bone does nothing), with **15 health** (20 before) and the same 5 damage, on levels 2 to 5 and from 1-07. Its new-mob line in chat calls it the **wolf**. It hunts players, Traders and Crystal Keepers within 32 blocks like every hunter, then goes for the crystal; it ignores sheep and rabbits, and siege skeletons no longer run away from it. See [Mobs](mobs.md#every-mob).",
+            "**The savager is now a wolf:** Minecraft's own wild wolf, always angry (red eyes) and impossible to tame (a bone does nothing), with **15 health** (20 before) and the same 5 damage, on levels 2 to 5 and from 1-07. Its new-mob line in chat calls it the **wolf**. It hunts players, Traders and Crystal Keepers within 32 blocks like every hunter, then goes for the crystal; it ignores sheep and rabbits, and siege skeletons no longer run away from it. See [Mobs](mobs.md).",
             "**Dread hounds have 30 health** (40 before). Damage is still 7.",
             "**The archivist is gone** from Chud Nights, gates and campaign wave 6. Any left in a world from before vanish when their area loads.",
             {
@@ -2710,7 +2679,7 @@
                 "**Kill the guardian first:** it has 30 health and no longer fights back (its spikes still hurt when you hit it). Elder guardians are unchanged: they still attack and give Mining Fatigue."
               ]
             },
-            "**A phantom creeper that blows up knocks out every turret for 10 seconds:** IE gun and chemical turrets and Open Modular Turrets, anywhere on the map. Those turrets glow orange, and everyone reads \"A phantom creeper's blast knocked out every turret for 10 s!\". Another blast starts the 10 seconds again. The two creepers a hit phantom creeper splits into don't do it, and neither does one that's killed or split before it goes off, so hit phantom creepers early. Tesla coils, pistons, dispensers and droppers keep working. See [Splitting mobs](mobs.md#splitting-mobs)."
+            "**A phantom creeper that blows up knocks out every turret for 10 seconds:** IE gun and chemical turrets and Open Modular Turrets, anywhere on the map. Those turrets glow orange, and everyone reads \"A phantom creeper's blast knocked out every turret for 10 s!\". Another blast starts the 10 seconds again. The two creepers a hit phantom creeper splits into don't do it, and neither does one that's killed or split before it goes off, so hit phantom creepers early. Tesla coils, pistons, dispensers and droppers keep working. See [Splitting mobs](mobs.md)."
           ]
         },
         {
@@ -2727,7 +2696,7 @@
             "From our simulations, not real games."
           ],
           "items": [
-            "**Levels 3 and 4 are easier, level 5 a little harder, level 6 harder.** Most level-3 and level-4 nights did about 5–20% less damage to the crystal, and 4-01 and a walled 4-05 far less, since the Wall Wrecker, demomen, Jammers, vexes and illusioners left; 3-01 did a little more for 2 to 4 players, with endermen and shulkers in. Level 5 did about 2–5% more and level 6 about 5–15% more (the inquisitor has 2.5 times the Digger's health, the bulwark 1.5 times the Door Knight's). Levels 7 to 10 moved by less than 4%. See [How hard](chud-nights.md#how-hard).",
+            "**Levels 3 and 4 are easier, level 5 a little harder, level 6 harder.** Most level-3 and level-4 nights did about 5–20% less damage to the crystal, and 4-01 and a walled 4-05 far less, since the Wall Wrecker, demomen, Jammers, vexes and illusioners left; 3-01 did a little more for 2 to 4 players, with endermen and shulkers in. Level 5 did about 2–5% more and level 6 about 5–15% more (the inquisitor has 2.5 times the Digger's health, the bulwark 1.5 times the Door Knight's). Levels 7 to 10 moved by less than 4%. See [How hard](chud-nights.md).",
             "**Flood moons depend on the guardians.** Left alive, a guardian made flood moons 1.5 to 4 times as damaging to the crystal in our simulations. A team that killed each guardian first took only 0–15% more than in 0.16.12."
           ]
         },
@@ -2772,7 +2741,7 @@
             "From our simulations, not real games."
           ],
           "items": [
-            "**About 1% easier:** with 1 to 4 players, open and walled bases, levels 1 to 10 and nights N-01, N-05 and N-10, about 1% fewer mobs spawned and the crystal lost about 1% less. No night went from lost to held or the other way. See [How hard](chud-nights.md#how-hard)."
+            "**About 1% easier:** with 1 to 4 players, open and walled bases, levels 1 to 10 and nights N-01, N-05 and N-10, about 1% fewer mobs spawned and the crystal lost about 1% less. No night went from lost to held or the other way. See [How hard](chud-nights.md)."
           ]
         },
         {
@@ -2796,7 +2765,7 @@
           "title": "Normal difficulty",
           "items": [
             "**Mobs hit the crystal ×1 instead of ×1.5:** a zombie's hit is 3 (was 4.5) and its critical hit 4.5 (was 6.75); a large ghast fireball that hits the crystal does 6 (was 9). See [Crystal](crystal.md).",
-            "**Mobs hit you for two thirds of what they did** (×1 instead of ×1.5 of their damage on [Mobs](mobs.md#every-mob)).",
+            "**Mobs hit you for two thirds of what they did** (×1 instead of ×1.5 of their damage on [Mobs](mobs.md)).",
             "**Skeletons and strays shoot their bows every 2 seconds instead of every second,** and their arrows spread more, so more of them miss.",
             "**Spiders no longer spawn with potion effects** (on Hard some came with Speed, Strength, Regeneration or Invisibility), and a cave spider's poison lasts 7 seconds instead of 15.",
             "**Starving stops at half a heart:** an empty hunger bar no longer kills you.",
@@ -2810,7 +2779,7 @@
             "Nothing was retuned for Normal: these numbers are from our simulations, not real games."
           ],
           "items": [
-            "**Chud Nights:** every crystal hit in the night simulation is two thirds of what it was. Counting the nights where the crystal lost less than its recommended max HP (levels 1 to 10, nights N-01, N-05 and N-10, 30 in all), open bases went from 4 to 8 for 1 player and gained one for 2 to 4 players; walled bases held as many as before, and one more for 4 players. See [How hard](chud-nights.md#how-hard).",
+            "**Chud Nights:** every crystal hit in the night simulation is two thirds of what it was. Counting the nights where the crystal lost less than its recommended max HP (levels 1 to 10, nights N-01, N-05 and N-10, 30 in all), open bases went from 4 to 8 for 1 player and gained one for 2 to 4 players; walled bases held as many as before, and one more for 4 players. See [How hard](chud-nights.md).",
             "**Campaign waves:** in simulations of waves 3 and 6, the crystal lost about half as much at wave 3 and 40% less at wave 6. Mobs landed about 17% fewer hits on it, mostly from the slower skeletons, and each hit is smaller."
           ]
         },
@@ -2837,7 +2806,7 @@
       "date": "2026-12-13",
       "summary": [
         "**Live since December 13, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
-        "**Only the operators' boss test command changed.** Bosses spawned with `/cs boss` now fight with their own mod's health and damage and hit the crystal exactly as they would hit a player without armour, and **the Dead King and Tyros** can be spawned with it. Campaign waves, Chud Nights, `/cs spawn` and the debug book play exactly as in 0.16.9. See [Testing bosses](commands.md#testing-bosses)."
+        "**Only the operators' boss test command changed.** Bosses spawned with `/cs boss` now fight with their own mod's health and damage and hit the crystal exactly as they would hit a player without armour, and **the Dead King and Tyros** can be spawned with it. Campaign waves, Chud Nights, `/cs spawn` and the debug book play exactly as in 0.16.9. See [Testing bosses](commands.md)."
       ],
       "sections": [
         {
@@ -2914,7 +2883,7 @@
       "date": "2026-12-12",
       "summary": [
         "**Live since December 12, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
-        "**Chud Nights now send fewer mobs to a smaller team.** The team size is set when the game starts, from the players online then: 1 player gets **40%** of the goons, other mobs and alive cap, 2 players **60%**, 3 players **80%** and 4 players the same numbers as before. **The game already running on the server stays at the 4-player numbers** until an operator changes it. See [Team size](chud-nights.md#team-size)."
+        "**Chud Nights now send fewer mobs to a smaller team.** The team size is set when the game starts, from the players online then: 1 player gets **40%** of the goons, other mobs and alive cap, 2 players **60%**, 3 players **80%** and 4 players the same numbers as before. **The game already running on the server stays at the 4-player numbers** until an operator changes it. See [Team size](chud-nights.md)."
       ],
       "sections": [
         {
@@ -2923,7 +2892,7 @@
             "**Set once, when the game starts.** `/start game` and `/start game again` count the players online at that moment; `/start game reset` counts them when the reset is confirmed and keeps the number for the fresh world. Players joining or leaving later don't change it, so start the game when everyone who's playing is on.",
             "**The start message has a second line** saying which team size was set, for example \"Mob counts set for 3 players (x2): the players online at the start.\" (\"chosen by an operator\" when an operator picked it).",
             "**Fewer mobs for a smaller team.** Each night's goons (a), other mobs (b) and the level's alive cap become 40% for 1 player, 60% for 2, 80% for 3 and the full table for 4, rounded to the nearest whole mob and never below 1 (a group of 0 stays 0). Teams of 5 or more get more than before: 120% for 5 up to 180% for 8. The \"x\" in chat is the same rule: x1 for 1 player up to x2.5 for 4.",
-            "**Examples for 1 player:** 1-01 is 4 goons a cycle instead of 10 with an alive cap of 20 instead of 50; 1-10 is 20 goons and 6 others instead of 50 and 15; 5-05 is 14 and 4 instead of 34 and 9, cap 28 instead of 70; 10-10 is 32 and 9 instead of 81 and 23, cap 32 instead of 80. Every level's numbers for 1 to 4 players are on [Chud Nights](chud-nights.md#team-size).",
+            "**Examples for 1 player:** 1-01 is 4 goons a cycle instead of 10 with an alive cap of 20 instead of 50; 1-10 is 20 goons and 6 others instead of 50 and 15; 5-05 is 14 and 4 instead of 34 and 9, cap 28 instead of 70; 10-10 is 32 and 9 instead of 81 and 23, cap 32 instead of 80. Every level's numbers for 1 to 4 players are on [Chud Nights](chud-nights.md).",
             "**Every Chud Night** uses it: normal nights, blood moons and flood moons."
           ]
         },
@@ -2955,7 +2924,7 @@
       "date": "2026-12-12",
       "summary": [
         "**Live since December 12, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
-        "**The red spawn ring moves out only 4 blocks per level** instead of 8 (**64–72 blocks** from the crystal at level 10 instead of 100–108), so mobs reach your base sooner and **nights are harder from level 2 on**. The flood moon's sea reaches the ring's outer edge again, and its mobs come up from the sea floor in the ring. **Check your builds** near the old ring: they may be in the red ring now. See [Other rules](chud-nights.md#other-rules)."
+        "**The red spawn ring moves out only 4 blocks per level** instead of 8 (**64–72 blocks** from the crystal at level 10 instead of 100–108), so mobs reach your base sooner and **nights are harder from level 2 on**. The flood moon's sea reaches the ring's outer edge again, and its mobs come up from the sea floor in the ring. **Check your builds** near the old ring: they may be in the red ring now. See [Other rules](chud-nights.md)."
       ],
       "sections": [
         {
@@ -2979,7 +2948,7 @@
           "title": "Harder nights",
           "items": [
             "Mobs walk a shorter way at every level from 2: 4 blocks less on level 2, 36 less on level 10 (about 66 blocks instead of 102). They reach your walls and the crystal sooner, so normal Chud Nights and campaign waves are harder.",
-            "In our simulations, N-01 nights stay harmless and level 1 is unchanged. From level 2 the rest got harder, most on levels 4 to 8 and on late nights: open nights N-05 to N-10 did about 1.3 to 2 times the damage to the crystal, and on levels 8 and 9 a walled N-10 went from holding to falling. The cycles and alive caps are the same, but since the next cycle comes as you kill, faster fights bring more mobs in a night. These are simulations, not real games. See [How hard](chud-nights.md#how-hard)."
+            "In our simulations, N-01 nights stay harmless and level 1 is unchanged. From level 2 the rest got harder, most on levels 4 to 8 and on late nights: open nights N-05 to N-10 did about 1.3 to 2 times the damage to the crystal, and on levels 8 and 9 a walled N-10 went from holding to falling. The cycles and alive caps are the same, but since the next cycle comes as you kill, faster fights bring more mobs in a night. These are simulations, not real games. See [How hard](chud-nights.md)."
           ]
         },
         {
@@ -3063,7 +3032,7 @@
             "**Slower:** speed **0.25** (a skeleton's), was 0.35, the fastest shooter in the roster. It walks in until it has a **clear shot within 12 blocks**, then stops there.",
             "**Firing rhythm:** **bursts of 4 shots** 1–2 s apart, then a 9–13 s pause (before: 6–9 s of strafing, then a burst). Against a player it's fighting: bursts of 2, then 3–5 s back in hiding. Its ammunition is unchanged (mostly Casull, sometimes dragon's breath or a firework round).",
             "**No more stepping aside after every hit on a mob:** it holds fire while another siege mob is in its line of fire, and only after 3 s of that steps 2 blocks aside (before: it walked 4 blocks aside each time it hit a mob). Skeletons and other shooters still step aside as before.",
-            "**Moats:** an engineer that can already shoot the crystal from outside a moat stands there and shoots instead of crossing. It still bridges moats and pits when your walls block its shot. See [Defenses](defenses.md#siege-hardness)."
+            "**Moats:** an engineer that can already shoot the crystal from outside a moat stands there and shoots instead of crossing. It still bridges moats and pits when your walls block its shot. See [Defenses](defenses.md)."
           ]
         },
         {
@@ -3074,7 +3043,7 @@
             "**Close fights:** against a player it's fighting (one who came close or hurt it) it keeps cover between you, **steps out, fires 2 shots and ducks back**. It never runs at you or leaves its cover. With no sand left it stands and shoots.",
             "**Forts:** with a clear shot at the crystal and no player watching, it builds **10 sand**, 2 high, on its left, right, back and back corners, **open toward the crystal**, and shoots from inside as long as the shot stays clear.",
             "**Sand limit:** **24 sand per engineer (36 Elite)** for cover and forts together. Never in the crystal's no-block zone, in water or lava. Explosions and pickaxes break the sand as usual: in tests one TNT-strength blast at a fort broke all 10. Its pillars and bridges are still cobblestone, 32 blocks (64 Elite).",
-            "See [Engineers](mobs.md#engineers)."
+            "See [Engineers](mobs.md)."
           ]
         },
         {
@@ -3111,7 +3080,7 @@
         {
           "title": "Level 1 nights",
           "items": [
-            "**Creepers come from 1-03 and Lumberjacks from 1-04 again**, as in the original level 1 table: 1-03 is **70% Digger, 30% creeper**; 1-04 is **30% Digger, 30% creeper, 40% Lumberjack** (0.16.1 had made both nights Diggers only). Their \"New Bomber\" and \"New Builder\" chat lines come on those nights again. 1-01, 1-02 and 1-05 onwards are unchanged. See [Level 1](chud-nights.md#mob-level-1).",
+            "**Creepers come from 1-03 and Lumberjacks from 1-04 again**, as in the original level 1 table: 1-03 is **70% Digger, 30% creeper**; 1-04 is **30% Digger, 30% creeper, 40% Lumberjack** (0.16.1 had made both nights Diggers only). Their \"New Bomber\" and \"New Builder\" chat lines come on those nights again. 1-01, 1-02 and 1-05 onwards are unchanged. See [Level 1](chud-nights.md).",
             "In our simulations (no walls) 1-03 brings about 442 mobs instead of 425 and 1-04 about 463 instead of 426, but the damage to the crystal is about the same: creepers blow up and are gone, so cycles come round faster. Behind walls nothing changed."
           ]
         },
@@ -3121,7 +3090,7 @@
             "**Why creepers and Lumberjacks showed up on 1-02:** they were **riders**. A jockey's rider used to be picked from everything the level had unlocked, so on level 1 any mount could carry a creeper or a Lumberjack, even on 1-01 and 1-02.",
             "**In Chud Nights the rider now comes from tonight's mix:** half the time from tonight's goons, half the time from tonight's other mobs, each by tonight's percentages. On a night with only goons (1-01) it's a goon on a goon; on 1-02 riders are goons or Diggers. Mobs that can't ride (flyers, lurkers, tunnelers) are skipped and the rest of their mix takes their share.",
             "**How often a mob comes as a jockey didn't change** (1% per tier, ×4 on a blood moon), and the mount is tonight's mob as before. A rider is an extra mob on top of the cycle; in our simulations that's about 4–5 riders on a level 1 night (14–18 on a blood moon).",
-            "**Campaign waves and gates are unchanged:** their riders still come from anything the level has unlocked. Flood moons still have no jockeys. See [Jockeys](mobs.md#intelligence)."
+            "**Campaign waves and gates are unchanged:** their riders still come from anything the level has unlocked. Flood moons still have no jockeys. See [Jockeys](mobs.md)."
           ]
         },
         {
@@ -3144,7 +3113,7 @@
         {
           "title": "Mobs",
           "items": [
-            "**The aquifer is gone** from the game: it's no longer in campaign waves 2, 5 and 7 (the last place it came), `/cs mobs`, `/cs spawn` or the debug book. Wave 2 has 135 enemies instead of 138, wave 5 203 instead of 209 and wave 7 125 instead of 130. See [Inactive mobs](mobs.md#inactive-mobs).",
+            "**The aquifer is gone** from the game: it's no longer in campaign waves 2, 5 and 7 (the last place it came), `/cs mobs`, `/cs spawn` or the debug book. Wave 2 has 135 enemies instead of 138, wave 5 203 instead of 209 and wave 7 125 instead of 130. See [Inactive mobs](mobs.md).",
             "**Baby zombies are rarer:** 5% of zombies instead of 15%.",
             "The **\"New Bomber: Creeper, …\"** chat lines for a new kind of mob are no longer bold; the colours stay."
           ]
@@ -3152,7 +3121,7 @@
         {
           "title": "Loot",
           "items": [
-            "**Half as many oak logs:** every oak log roll in Goon, Wave and Boss Bags gives half as many (Tier 1 **8–16**, was 16–32; Tier 9 12–24, was 24–47). How often you get them is unchanged. **A trader's oak log trade gives half as many too.** See [Loot bags](loot-bags.md#whats-inside)."
+            "**Half as many oak logs:** every oak log roll in Goon, Wave and Boss Bags gives half as many (Tier 1 **8–16**, was 16–32; Tier 9 12–24, was 24–47). How often you get them is unchanged. **A trader's oak log trade gives half as many too.** See [Loot bags](loot-bags.md)."
           ]
         },
         {
@@ -3175,7 +3144,7 @@
         {
           "title": "Riggers",
           "items": [
-            "**Smart and elite riggers pick a wall that works** before they hang a ladder: the ladder has to reach the top of the wall with room to stand up there, with no overhang or lip above it, and they must be able to walk to it. They look within 6 blocks, then 12, and walk there. So **an overhang no longer stops them**: they find a stretch of wall without one. Every elite is smart, and some normal riggers roll smart too (see [Intelligence](mobs.md#intelligence)).",
+            "**Smart and elite riggers pick a wall that works** before they hang a ladder: the ladder has to reach the top of the wall with room to stand up there, with no overhang or lip above it, and they must be able to walk to it. They look within 6 blocks, then 12, and walk there. So **an overhang no longer stops them**: they find a stretch of wall without one. Every elite is smart, and some normal riggers roll smart too (see [Intelligence](mobs.md)).",
             "**Normal riggers** still hang a ladder where they stand, but now give up on one that isn't working: after **3 seconds without getting higher** (1 second if it was blocked from the start), or 20 seconds on one ladder. Then they step off and look for a better wall the way a smart rigger does. A rigger tries **at most 4 ladders** and still keeps up to 2 that work; if it finds no wall it can climb, it stops building and fights.",
             "**Climbing really climbs:** a rigger on its ladder goes straight up without wandering off it or turning to hit things, and gets onto the wall top at the end instead of sliding back down. It takes no fall damage stepping over. Elite riggers used to stall a little way up every ladder; that's fixed too. A player within reach still makes it drop off and fight, as before."
           ]
@@ -3211,7 +3180,7 @@
       "date": "2026-12-11",
       "summary": [
         "**Live since December 11, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
-        "**Flood moon tuning:** the sea is smaller and rises more slowly, so it lags much less, but its mobs now come up just inside the water's edge, closer to the crystal, so **flood moons are harder**. Lionfish no longer tag along with deepling anglers on a lead. See [Flood moon](chud-nights.md#flood-moon)."
+        "**Flood moon tuning:** the sea is smaller and rises more slowly, so it lags much less, but its mobs now come up just inside the water's edge, closer to the crystal, so **flood moons are harder**. Lionfish no longer tag along with deepling anglers on a lead. See [Flood moon](chud-nights.md#moons)."
       ],
       "sections": [
         {
@@ -3277,14 +3246,14 @@
         {
           "title": "Turrets",
           "items": [
-            "**Open Modular Turret kit bases (Potato cannon, Crossbow turret) now start without power.** Before, a new kit base came charged for about a night. Put the kit's **generator** next to the base and give it fuel first: on 8 coal it fills a base in about 10 seconds. A kit base is still set up for you (always on, shoots mobs only). See [Defenses](defenses.md#turrets)."
+            "**Open Modular Turret kit bases (Potato cannon, Crossbow turret) now start without power.** Before, a new kit base came charged for about a night. Put the kit's **generator** next to the base and give it fuel first: on 8 coal it fills a base in about 10 seconds. A kit base is still set up for you (always on, shoots mobs only). See [Defenses](defenses.md)."
           ]
         },
         {
           "title": "Mobs",
           "items": [
             "**No more phantoms with maggots riding them** on early nights. They came from another mod's flying mobs, which siege mobs no longer get; a mob already riding one is taken off it.",
-            "**Mob gear never goes past what the level's Chud Nights hand out**, on any siege mob or anything it leaves behind (maggots and other summons), in Chud Nights, campaign waves and gates. **Armour:** leather on levels 1–2, chainmail or gold 3–4, iron 5–6, diamond 7–8, netherite 9–10. **Swords, axes and tools:** wood, stone or gold on levels 1–3, iron 4–6, diamond 7–8, netherite 9–10. So **no iron before level 3 and no diamond before level 6**. Bows, crossbows and tridents aren't limited; Diggers and other miners keep their pickaxes (iron, diamond on elites) and riggers their golden swords. Bosses are unchanged. See [Mob gear](chud-nights.md#mob-gear).",
+            "**Mob gear never goes past what the level's Chud Nights hand out**, on any siege mob or anything it leaves behind (maggots and other summons), in Chud Nights, campaign waves and gates. **Armour:** leather on levels 1–2, chainmail or gold 3–4, iron 5–6, diamond 7–8, netherite 9–10. **Swords, axes and tools:** wood, stone or gold on levels 1–3, iron 4–6, diamond 7–8, netherite 9–10. So **no iron before level 3 and no diamond before level 6**. Bows, crossbows and tridents aren't limited; Diggers and other miners keep their pickaxes (iron, diamond on elites) and riggers their golden swords. Bosses are unchanged. See [Mob gear](chud-nights.md).",
             "**No modded or affixed gear on mobs:** armour from other mods and gear with Apotheosis affixes are taken off every siege mob and summon. Mobs from other mods still hold their own weapons (the engineer its revolver and shield).",
             "How often mobs get gear and how good it is on each level didn't change."
           ]
@@ -3292,7 +3261,7 @@
         {
           "title": "Level 1 nights",
           "items": [
-            "**Nights 1-03 and 1-04 now bring only Diggers** besides the goons (1-03 was 70% Digger, 30% creeper; 1-04 30% Digger, 30% creeper, 40% Lumberjack). So **creepers and Lumberjacks first come on 1-05**, and so do their \"New Bomber\" and \"New Builder\" chat lines. 1-01, 1-02 and 1-05 onwards are unchanged. See [Level 1](chud-nights.md#mob-level-1).",
+            "**Nights 1-03 and 1-04 now bring only Diggers** besides the goons (1-03 was 70% Digger, 30% creeper; 1-04 30% Digger, 30% creeper, 40% Lumberjack). So **creepers and Lumberjacks first come on 1-05**, and so do their \"New Bomber\" and \"New Builder\" chat lines. 1-01, 1-02 and 1-05 onwards are unchanged. See [Level 1](chud-nights.md).",
             "In our simulations those two nights bring a few fewer mobs (about 425 instead of 440 on 1-03, 425 instead of 465 on 1-04). Behind walls they are exactly as hard as before."
           ]
         },
@@ -3310,7 +3279,7 @@
       "date": "2026-12-11",
       "summary": [
         "**Live since December 11, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
-        "**Flood moons.** From level 2 some Chud Nights are flood moons: the sea rises over your base, you breathe under water all night, and only water mobs come, swimming straight over your walls. Shots fly short, explosions break nothing and fire goes out. Win one for double Team Emeralds and double experience; lose one and the crystal keeps its max HP. See [Flood moon](chud-nights.md#flood-moon)."
+        "**Flood moons.** From level 2 some Chud Nights are flood moons: the sea rises over your base, you breathe under water all night, and only water mobs come, swimming straight over your walls. Shots fly short, explosions break nothing and fire goes out. Win one for double Team Emeralds and double experience; lose one and the crystal keeps its max HP. See [Flood moon](chud-nights.md#moons)."
       ],
       "sections": [
         {
@@ -3336,8 +3305,8 @@
         {
           "title": "The mobs",
           "items": [
-            "**Only water mobs come, and they swim**, so walls and moats don't stop them. No builders and no jockeys. Each night keeps its usual cycle, alive cap and mob gear; only which mobs come changes. The mix for each level is on [Chud Nights](chud-nights.md#flood-moon).",
-            "**Eleven new mobs** (see [Flood moon mobs](mobs.md#flood-moon-mobs)): **drowned** (some with tridents), **lionfish**, **deeplings**, **deepling anglers** that go for players, **deepling brutes**, **deepling priests** that heal other mobs, **deepling warlocks** that cast from the ring, **coral golems** from level 7 and the huge **coralssus** from level 9.",
+            "**Only water mobs come, and they swim**, so walls and moats don't stop them. No builders and no jockeys. Each night keeps its usual cycle, alive cap and mob gear; only which mobs come changes. The mix for each level is on [Chud Nights](chud-nights.md#moons).",
+            "**Eleven new mobs** (see [Flood moon mobs](mobs.md)): **drowned** (some with tridents), **lionfish**, **deeplings**, **deepling anglers** that go for players, **deepling brutes**, **deepling priests** that heal other mobs, **deepling warlocks** that cast from the ring, **coral golems** from level 7 and the huge **coralssus** from level 9.",
             "**Guardians** tether to the nearest other mob within 12 blocks and give it Strength II, Resistance I and Speed I while both live (a glowing line shows the link). **Elder guardians** (from level 6, rare) give everyone within 50 blocks Mining Fatigue III until the last one dies. Guardians, elder guardians and priests swim in to about 12 blocks from the crystal before they shoot.",
             "Each new mob gets a chat line the first time it comes, like other new mobs."
           ]
@@ -3349,7 +3318,7 @@
             "**Turrets still fire**, but their shorter shots mean much less reach.",
             "**Explosions break no blocks** under water, yours and the bombers' alike, though they still hurt.",
             "**Fire goes out:** burning mobs are put out at once, and you can't light fire in water. No lava traps either.",
-            "**Spikes and cactus work as usual.** Dropped pointed dripstone does nothing. Full numbers on [Defenses](defenses.md#under-water-flood-moons)."
+            "**Spikes and cactus work as usual.** Dropped pointed dripstone does nothing. Full numbers on [Defenses](defenses.md)."
           ]
         },
         {
@@ -3406,13 +3375,13 @@
           "title": "Experience from Tier 1",
           "items": [
             "**Every bag gives experience when you open it from Tier 1** (it started at Tier 3). Tier 1: Goon 24, Wave 60, Elite 120, Boss 240 points; Tier 2: 27, 68, 135, 270. Tier 3 and up are unchanged (30, 75, 150, 300 at Tier 3).",
-            "By our estimate, bags alone take each player to about **level 30 by the end of level 2**, so the first Enchanting Table (from Tier 3 bags) can do a level 30 enchant straight away, and to about level 40 by the end of level 3 if you spend nothing. Kills add more. See [Loot bags](loot-bags.md#whats-inside)."
+            "By our estimate, bags alone take each player to about **level 30 by the end of level 2**, so the first Enchanting Table (from Tier 3 bags) can do a level 30 enchant straight away, and to about level 40 by the end of level 3 if you spend nothing. Kills add more. See [Loot bags](loot-bags.md)."
           ]
         },
         {
           "title": "Letter tiers for wall materials",
           "items": [
-            "**Wall materials now have letter tiers:** dirt **F**, oak **E**, cobblestone **D**, bricks **C**, white concrete **B**, deepslate **A**, obsidian **S**. Bag tiers keep their numbers. The strength of each is unchanged; see [Siege hardness](defenses.md#siege-hardness).",
+            "**Wall materials now have letter tiers:** dirt **F**, oak **E**, cobblestone **D**, bricks **C**, white concrete **B**, deepslate **A**, obsidian **S**. Bag tiers keep their numbers. The strength of each is unchanged; see [Siege hardness](defenses.md).",
             "Blueprint and Fill Ball tooltips show the letter (\"Obsidian: S-tier material, stronger than deepslate\"), and so does the message when a Blueprint builds (\"Built: Obsidian (S-tier) Wall …\"). Item names and plain blocks are unchanged.",
             "**The first time you get bricks or better** (the block, a shape of it, a Blueprint or a Fill Ball, from anywhere), chat tells you how strong it is, for example \"Obsidian: S-tier material, stronger than deepslate, strongest of all.\" Once per player and material, and it's remembered across restarts and new games. If you already held bricks or better before this update, you get those lines once.",
             "**New command `/tiers`** (everyone) lists the letters, F Dirt up to S Obsidian."
@@ -3435,14 +3404,14 @@
         {
           "title": "Gear and salvage",
           "items": [
-            "**Tridents in bag gear from Tier 5.** From Tier 5 every gear piece, in every bag kind and at any rarity, has a 1 in 10 chance to be a trident (the other nine kinds of piece go from 1 in 9 to 1 in 10 each). The chance of gear and its rarity odds are unchanged. See [Gear in bags](loot-bags.md#gear-in-bags).",
-            "**Salvaging Legendary gear also gives 1–2 godforged pearls**, on top of its 1–4 echo shards. Mythic salvage is unchanged (1–4 godforged pearls). See [Weapons](weapons.md#apotheosis-main-late-game-power)."
+            "**Tridents in bag gear from Tier 5.** From Tier 5 every gear piece, in every bag kind and at any rarity, has a 1 in 10 chance to be a trident (the other nine kinds of piece go from 1 in 9 to 1 in 10 each). The chance of gear and its rarity odds are unchanged. See [Gear in bags](loot-bags.md).",
+            "**Salvaging Legendary gear also gives 1–2 godforged pearls**, on top of its 1–4 echo shards. Mythic salvage is unchanged (1–4 godforged pearls). See [Weapons](weapons.md)."
           ]
         },
         {
           "title": "On the wiki",
           "items": [
-            "**The [loot sheet](loot-bags.md#whats-inside) is updated** (0.14.0 CSV): experience at Tiers 1–2, tridents from Tier 5, and the letter tiers in block, Blueprint and Fill Ball names. Every other chance and count is as in the 0.13.1 plan, which stays up for comparison."
+            "**The [loot sheet](loot-bags.md) is updated** (0.14.0 CSV): experience at Tiers 1–2, tridents from Tier 5, and the letter tiers in block, Blueprint and Fill Ball names. Every other chance and count is as in the 0.13.1 plan, which stays up for comparison."
           ]
         }
       ]
@@ -3472,7 +3441,7 @@
             "**Some nights turn it round:** both groups at once, or the stronger mobs first (wall breakers open a hole, then the goons pour in).",
             "**Every mob is a fresh random pick** from the night's mix, so a 20% skeleton chance can bring none in one cycle and ten in the next. Mobs come a moment apart, anywhere in the spawn ring.",
             "**Alive cap:** a new cycle only starts while fewer mobs than the level's cap are alive (50 on level 1), and then it comes in full. Jockey riders come on top.",
-            "**Level 1 has its own table**, adding one new mob a night: Diggers on 1-02, creepers 1-03, Lumberjacks 1-04, witches 1-05, Merchants 1-06, **savagers 1-07** (new on level 1) and snipers 1-08. 1-09 is a fast night of small cycles; 1-10 sends 65 mobs a cycle. The full table is on [Chud Nights](chud-nights.md#mob-level-1).",
+            "**Level 1 has its own table**, adding one new mob a night: Diggers on 1-02, creepers 1-03, Lumberjacks 1-04, witches 1-05, Merchants 1-06, **savagers 1-07** (new on level 1) and snipers 1-08. 1-09 is a fast night of small cycles; 1-10 sends 65 mobs a cycle. The full table is on [Chud Nights](chud-nights.md).",
             "**Levels 2 to 10** each have one mix of mobs for all ten nights and a theme (level 8 \"Sky siege\", level 9 \"Iron wall\", level 10 \"Everything at once\"); only the cycles change, with nights of different kinds: standard, together, rush, goon flood, breach, swarm and finale.",
             "**The number of players no longer changes a night.** Before, more players meant more mobs.",
             "**Gone:** the spawn budget, the warm-up on a level's first nights and the old alive cap (30 rising to 80). Elite guarantees stay, but the night no longer forces a miner or bomber to spawn at 6:00 to make sure an Elite one appears: from level 7, the first miner and the first bomber after 5:00 come as Elites if none has come yet."
@@ -3488,7 +3457,7 @@
         {
           "title": "Mob gear",
           "items": [
-            "**In Chud Nights, mobs wear vanilla gear only**, rolled by the level: a chance of 10% on level 1, then 15, 20, 25, 30, 35, 40, 45, 50 and 60% on level 10, and a quality from 1 to 10 that picks the material (leather up to netherite armour, a stone up to netherite sword or axe) and how likely it's enchanted. Miners keep their pickaxes and riggers their swords. See [Mob gear](chud-nights.md#mob-gear).",
+            "**In Chud Nights, mobs wear vanilla gear only**, rolled by the level: a chance of 10% on level 1, then 15, 20, 25, 30, 35, 40, 45, 50 and 60% on level 10, and a quality from 1 to 10 that picks the material (leather up to netherite armour, a stone up to netherite sword or axe) and how likely it's enchanted. Miners keep their pickaxes and riggers their swords. See [Mob gear](chud-nights.md).",
             "Armour and weapons from other mods are taken off every siege mob, in waves and gates too. Campaign waves and gates otherwise keep their old gear."
           ]
         },
@@ -3529,7 +3498,7 @@
           "items": [
             "**A hit on the crystal is now exactly the same mob's hit on a player with no armour**: its own damage with Minecraft's difficulty scaling (×1.5 on the server's Hard: a zombie's 3 is 4.5), and nothing else. The same at every level, bosses included. Before, hits grew ×1.3 per level after the first (×10.6 at level 10) and bosses hit 5× harder on top. So a level-1 hit is half again as big as before, a level-10 hit about 7× smaller, and a boss's hit at level 10 about 35× smaller.",
             "**The crystal starts at 750 max HP** (was 500). A failed Chud Night still costs 20% of max HP, but never below **150** (was 100).",
-            "**Recommended max HP** before each campaign wave is now 750, 805, 864, 927, 994, 1,067, 1,145, 1,228, 1,318 and **1,414** for wave 10 (was 500 up to 10,000). Each wave costs about the same share of it as before. The sidebar and [Readiness](readiness.md) show the new numbers.",
+            "**Recommended max HP** before each campaign wave is now 750, 805, 864, 927, 994, 1,067, 1,145, 1,228, 1,318 and **1,414** for wave 10 (was 500 up to 10,000). Each wave costs about the same share of it as before. The sidebar and [Readiness](waves.md) show the new numbers.",
             "**Your crystal is converted once**, the first time this build starts, so it takes as many hits as before: HP and max HP × 1.5 ÷ 1.3 for each level after the first. On level 1 that's ×1.5 (a 400 max becomes 600); on level 8 a 5,000 max would become 1,195.",
             "**Balance:** in simulated waves with an undefended crystal, waves 2, 6 and 10 did a little less damage, as a share of the recommended HP, than before; most of it is bosses losing their 5×. Other waves, Chud Nights and real defended games weren't measured."
           ]
@@ -3545,7 +3514,7 @@
         {
           "title": "Gate Pearls",
           "items": [
-            "**Gate Pearls work during Chud Nights and campaign waves.** Still one gate at a time. A gate's mobs aren't the night's or the wave's: dawn and a won wave leave them fighting, and a gate still running keeps running. They're cleared only when every mob is, when the crystal breaks (a failed night or wave); then the gate's waves that haven't come out yet never do. See [Gate pearls](loot-bags.md#gate-pearls)."
+            "**Gate Pearls work during Chud Nights and campaign waves.** Still one gate at a time. A gate's mobs aren't the night's or the wave's: dawn and a won wave leave them fighting, and a gate still running keeps running. They're cleared only when every mob is, when the crystal breaks (a failed night or wave); then the gate's waves that haven't come out yet never do. See [Gate pearls](loot-bags.md)."
           ]
         },
         {
@@ -3577,7 +3546,7 @@
         {
           "title": "On the wiki",
           "items": [
-            "**Real speeds for every mob** whose mod sets its own speed: the [Mobs](mobs.md#every-mob) table's Speed column now has a number where it said \"model\" (koboleton 0.4, merchant 0.7, Lumberjack 0.2…; a zombie is 0.23). They were read from live mobs on this build."
+            "**Real speeds for every mob** whose mod sets its own speed: the [Mobs](mobs.md) table's Speed column now has a number where it said \"model\" (koboleton 0.4, merchant 0.7, Lumberjack 0.2…; a zombie is 0.23). They were read from live mobs on this build."
           ]
         },
         {
@@ -3600,7 +3569,7 @@
         {
           "title": "For operators",
           "items": [
-            "**`/cs boss`** lists the bosses you can test, and **`/cs boss <name> [wave [distance]]`** spawns one on the spawn ring on your side of the crystal (or `distance` blocks out, 8 to 128). It's an ordinary siege boss: it goes for the crystal, drops no loot, and `/cs clear` removes it. `wave` (1 to 10) picks which wave's boss health and damage it gets. There are eleven: the four Cataclysm wave bosses (Netherite Monstrosity, Ignis, the Harbinger and Maledictus, as in their waves) and seven that are in **no** wave, for testing only: Umvuthi, Tongbi, Frostmaw, the Ancient Remnant, Scylla, the Ender Guardian and the Leviathan. `/cs mobs` and the debug book list those seven as \"wave 0\". See [Commands](commands.md#testing-bosses).",
+            "**`/cs boss`** lists the bosses you can test, and **`/cs boss <name> [wave [distance]]`** spawns one on the spawn ring on your side of the crystal (or `distance` blocks out, 8 to 128). It's an ordinary siege boss: it goes for the crystal, drops no loot, and `/cs clear` removes it. `wave` (1 to 10) picks which wave's boss health and damage it gets. There are eleven: the four Cataclysm wave bosses (Netherite Monstrosity, Ignis, the Harbinger and Maledictus, as in their waves) and seven that are in **no** wave, for testing only: Umvuthi, Tongbi, Frostmaw, the Ancient Remnant, Scylla, the Ender Guardian and the Leviathan. `/cs mobs` and the debug book list those seven as \"wave 0\". See [Commands](commands.md).",
             "**`/cs flood <depth> [radius]`** fills the arena around the crystal with water up to `depth` blocks above the crystal's floor, for the Leviathan, which can't be hurt out of water (`/cs boss leviathan` is refused on dry land). It says what it will do and floods straight away, with no confirm step (`confirm` at the end is still accepted). **`/cs unflood`** drains it again, also half-way through a flood, and `/cs flood` on its own shows the status. Refused during a Chud Night, a campaign wave or a gate, during an area reset, while a flood or unflood runs and while the arena is flooded. `/cs areareset` is refused while a flood or unflood runs."
           ]
         }
@@ -3661,7 +3630,7 @@
       "date": "2026-12-11",
       "summary": [
         "**Live since December 11, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
-        "**Explosions, Blueprints and a few operator commands.** Blasts now drop only some of the blocks they break, like vanilla, Blueprints build over weaker wall blocks so you can upgrade a wall in place, and their preview shows those blocks in orange. Loot bags, mobs and waves are unchanged. See [Defenses](defenses.md#siege-hardness) and [Loot bags](loot-bags.md#building-items)."
+        "**Explosions, Blueprints and a few operator commands.** Blasts now drop only some of the blocks they break, like vanilla, Blueprints build over weaker wall blocks so you can upgrade a wall in place, and their preview shows those blocks in orange. Loot bags, mobs and waves are unchanged. See [Defenses](defenses.md) and [Loot bags](loot-bags.md)."
       ],
       "sections": [
         {
@@ -3678,7 +3647,7 @@
             "**A Blueprint now builds over weaker wall blocks in its way.** A concrete Wall goes straight over dirt, oak, cobblestone or bricks, for example. The old blocks **vanish** (they don't drop). Stairs, slabs, walls, doors and ladders count as their material.",
             "**Still in the way:** blocks of the same or a stronger material, natural stone, other solid blocks (grass blocks too), chests, turrets, bedrock and the crystal zone. Blocks in the red spawn ring are still skipped.",
             "**The preview shows replaced blocks in orange**, next to white (placed) and red (blocked). Marks on a solid block now sit on the side facing you instead of inside the block, so they're easier to see. After a build, the action bar says how many weaker blocks were replaced.",
-            "Replaced blocks count toward the \"at least half must fit\" rule. See [Loot bags](loot-bags.md#building-items)."
+            "Replaced blocks count toward the \"at least half must fit\" rule. See [Loot bags](loot-bags.md)."
           ]
         },
         {
@@ -3695,13 +3664,13 @@
       "date": "2026-12-10",
       "summary": [
         "**Live since December 10, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
-        "**The Apotheosis update.** Loot bags are rebuilt from the published loot plan: **gems are back**, along with sigils, rarity materials, Apotheosis's workstations (salvaging, gem cutting, reforging and more) and new enchanting shelves, and blocks get their own part of the bag. Gear rolls fewer stat bonuses and more sockets, effects and abilities, every piece ignores part of its durability damage, and bags and siege mobs give much more experience. See [Loot bags](loot-bags.md#whats-inside) and [Weapons](weapons.md#apotheosis-main-late-game-power)."
+        "**The Apotheosis update.** Loot bags are rebuilt from the published loot plan: **gems are back**, along with sigils, rarity materials, Apotheosis's workstations (salvaging, gem cutting, reforging and more) and new enchanting shelves, and blocks get their own part of the bag. Gear rolls fewer stat bonuses and more sockets, effects and abilities, every piece ignores part of its durability damage, and bags and siege mobs give much more experience. See [Loot bags](loot-bags.md) and [Weapons](weapons.md)."
       ],
       "sections": [
         {
           "title": "How bags roll",
           "items": [
-            "**Every bag gives exactly what the loot plan lists:** every bag kind, every tier, every item, amount and chance. The plan is the new [loot sheet](loot-bags.md#whats-inside) (it's named \"0.13.1 plan\"; its numbers are the game's).",
+            "**Every bag gives exactly what the loot plan lists:** every bag kind, every tier, every item, amount and chance. The plan is the new [loot sheet](loot-bags.md) (it's named \"0.13.1 plan\"; its numbers are the game's).",
             "**The same amount per roll in every bag kind.** A bigger bag rolls more often instead of giving bigger stacks: a Boss Bag's food is 3 rolls of the same size as a Goon Bag's one (Tier 1: 6–10 bread a roll; a Boss Bag gave one stack of 18–30 before).",
             "**A part of a bag with a chance under 100% and several rolls now checks its chance on each roll.** For example, a Wave Bag's bonus gems (10%, 2 rolls) give no bonus gem in 81% of bags, one in 18% and two in 1%. The chances per bag on the loot sheet already work this way.",
             {
@@ -3757,7 +3726,7 @@
                 "Before, an Elite Bag gave 1 piece (5% Mythic, 50% Legendary, else up to Epic) and 30% a 2nd; a Boss Bag 1 Legendary, 20% a Mythic and 1 piece up to Epic."
               ]
             },
-            "**New affix counts per rarity: fewer stat bonuses, more sockets, effects and abilities.** On average a Common piece has 1 affix or socket in all, Uncommon 2.75, Rare 5.05, Epic 6.50, Legendary 8.05 and Mythic 10.50. The full table is on [Weapons](weapons.md#apotheosis-main-late-game-power). **Reforging on the Reforging Table follows the same table.**",
+            "**New affix counts per rarity: fewer stat bonuses, more sockets, effects and abilities.** On average a Common piece has 1 affix or socket in all, Uncommon 2.75, Rare 5.05, Epic 6.50, Legendary 8.05 and Mythic 10.50. The full table is on [Weapons](weapons.md). **Reforging on the Reforging Table follows the same table.**",
             "**Rare gear can now get abilities** (50% of Rare pieces). Every ability that used to start at Epic has a Rare version with the lower half of Epic's numbers: executing 10–15% at Rare (Epic 10–20%), thunderstruck 3–4 damage (Epic 3–6), spectral shot 20–35% (Epic 20–50%). Retreating, magical, surefooted and unhurried now start at Rare. Supermassive and steadfast stay Mythic only.",
             "**An item can't hold the same affix twice**, and each kind of item has only so many of each kind, so a piece sometimes gets fewer than the table: a shield or bow can't reach 4 stat affixes, and armour has few abilities.",
             "**Every bag piece ignores some durability damage:** the tooltip says \"This item ignores X% of durability damage.\" Common 5–10%, Uncommon 10–15%, Rare 10–25%, Epic 25–55%, Legendary 35–65%, Mythic 45–75%. **1% of Mythic pieces are Unbreakable instead.** Before, only Rare and up had it."
@@ -3791,7 +3760,7 @@
         {
           "title": "For operators",
           "items": [
-            "**New: `/cs testbase`** lists five test bases (`walls-low`, `walls-high`, `traps`, `moats`, `floors`), each with a different obstacle on every side, to see how mobs handle each one. `/cs testbase <name>` says what it would place, and `/cs testbase <name> confirm` places it around the crystal. Every block in them is one a loot bag can give. `/cs areareset confirm` puts the ground back. See [Commands](commands.md#test-bases).",
+            "**New: `/cs testbase`** lists five test bases (`walls-low`, `walls-high`, `traps`, `moats`, `floors`), each with a different obstacle on every side, to see how mobs handle each one. `/cs testbase <name>` says what it would place, and `/cs testbase <name> confirm` places it around the crystal. Every block in them is one a loot bag can give. `/cs areareset confirm` puts the ground back. See [Commands](commands.md).",
             "**`/kit gear <rarity> loose`** gives the nine pieces straight into your inventory instead of in a shulker box."
           ]
         }
@@ -3803,7 +3772,7 @@
       "date": "2026-12-10",
       "summary": [
         "**Live since December 10, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
-        "**Deepslate blueprints and a batch of smaller changes.** Deepslate takes over from deepslate bricks, just as strong, and walls you already built keep their strength. Cactus only drops at low tiers, Wall Wreckers walk slower, a lost blood moon no longer costs crystal max HP, fuel barrels come full and the chemical thrower comes lit. See [Defenses](defenses.md#siege-hardness) and [Loot bags](loot-bags.md#whats-inside)."
+        "**Deepslate blueprints and a batch of smaller changes.** Deepslate takes over from deepslate bricks, just as strong, and walls you already built keep their strength. Cactus only drops at low tiers, Wall Wreckers walk slower, a lost blood moon no longer costs crystal max HP, fuel barrels come full and the chemical thrower comes lit. See [Defenses](defenses.md) and [Loot bags](loot-bags.md)."
       ],
       "sections": [
         {
@@ -3824,7 +3793,7 @@
             "**Cactus (with its sand) only drops at Tiers 1 and 2** (it was every tier).",
             "**Barrels of ethanol and biodiesel from bags are always full: 12,000 mB** (they were 2,000 to 6,000). That's three times the fuel on average. The tooltip says \"(full)\".",
             "**The chemical thrower comes lit:** its pilot flame is already on, so there's no need to crouch right-click it first. It still comes empty, with its full barrel of ethanol to fill it from. A trader's chemical thrower comes lit too.",
-            "The [loot sheet](loot-bags.md#whats-inside) for 0.12.2 is still the latest; the loot bags page lists what's changed since."
+            "The [loot sheet](loot-bags.md) for 0.12.2 is still the latest; the loot bags page lists what's changed since."
           ]
         },
         {
@@ -3861,7 +3830,7 @@
       "date": "2026-12-10",
       "summary": [
         "**Live since December 10, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
-        "**Traders, keepers and a crystal that fights back.** Trader and Keeper Eggs now have a tier, traders sell 4 to 8 goods from their own tier, keepers sell crystal HP at their own tier, and a keeper can sell the crystal a **self-defense blast**. Traders and keepers can now be hurt by you, your traps and explosions. Melee mobs smash wooden doors, Wall Wreckers take longer on hard walls, builders build with planks, and there are some mob fixes. See [Crystal](crystal.md#crystal-self-defense) and [Traders](loot-bags.md#team-emeralds-and-traders)."
+        "**Traders, keepers and a crystal that fights back.** Trader and Keeper Eggs now have a tier, traders sell 4 to 8 goods from their own tier, keepers sell crystal HP at their own tier, and a keeper can sell the crystal a **self-defense blast**. Traders and keepers can now be hurt by you, your traps and explosions. Melee mobs smash wooden doors, Wall Wreckers take longer on hard walls, builders build with planks, and there are some mob fixes. See [Crystal](crystal.md) and [Traders](loot-bags.md#team-emeralds)."
       ],
       "sections": [
         {
@@ -3892,7 +3861,7 @@
             "**New: buy the crystal a self-defense blast from any Crystal Keeper**, once for the whole team, for **60 Team Emeralds**. While the crystal is under attack it lets off a blast every 20 seconds that deals 4 damage to hostile mobs within 1 block of it. It never hurts players, traders, keepers, pets or tamed animals, and breaks no blocks.",
             "**Three upgrades** at the keeper: **Damage** (+4 a level, up to 36), **Radius and knockback** (+1 block and more knockback a level, up to 6 blocks) and **Rate** (a blast every 20 s, down to every 5 s). Everything maxed costs 2,050 Team Emeralds in all. The keeper menu and the crystal menu show the levels and the next step.",
             "**What it does:** it's a last line against mobs already at the crystal, not a replacement for your defense. In a test with six mobs walking at an undefended crystal for 40 s, the just-bought blast killed none of them, a mid build (620 emeralds in all) killed all six, and a maxed one killed all six in 14 s. Armour and Blast Protection reduce it.",
-            "**A new game resets it.** See [Crystal](crystal.md#crystal-self-defense) for every price."
+            "**A new game resets it.** See [Crystal](crystal.md) for every price."
           ]
         },
         {
@@ -3942,7 +3911,7 @@
       "date": "2026-12-09",
       "summary": [
         "**Live since December 9, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
-        "**Mob bug fixes and a balance patch.** Splitting mobs (phantom creepers and siamese) now send their pieces at the crystal, wall breakers and diggers get through walls the way they should, and a few mobs get stronger. The [Mobs](mobs.md#every-mob) page now lists every mob with its full stats, and mobs no longer in the game under [Inactive mobs](mobs.md#inactive-mobs)."
+        "**Mob bug fixes and a balance patch.** Splitting mobs (phantom creepers and siamese) now send their pieces at the crystal, wall breakers and diggers get through walls the way they should, and a few mobs get stronger. The [Mobs](mobs.md) page now lists every mob with its full stats, and mobs no longer in the game under [Inactive mobs](mobs.md)."
       ],
       "sections": [
         {
@@ -3973,8 +3942,8 @@
         {
           "title": "Wiki",
           "items": [
-            "**The [Mobs](mobs.md#every-mob) page lists every mob with its full stats** (health, damage, armour, speed, cost, weight, levels and campaign waves), and the mobs no longer in the game under [Inactive mobs](mobs.md#inactive-mobs). Boss health is the fixed number you fight.",
-            "**[Waves](waves.md) and [Readiness](readiness.md)** list each wave's current mobs (they still named mobs removed in 0.12.0)."
+            "**The [Mobs](mobs.md) page lists every mob with its full stats** (health, damage, armour, speed, cost, weight, levels and campaign waves), and the mobs no longer in the game under [Inactive mobs](mobs.md). Boss health is the fixed number you fight.",
+            "**[Waves](waves.md) and [Readiness](waves.md)** list each wave's current mobs (they still named mobs removed in 0.12.0)."
           ]
         }
       ]
@@ -3985,13 +3954,13 @@
       "date": "2026-12-08",
       "summary": [
         "**Live since December 8, 2026.** Server-only update: same client pack (**0.5.0**), nothing new to download.",
-        "**Loot bag update, part 2.** Ammo and enchanting get their own parts of every bag, defense kits follow a fixed table per tier (the gun turret now starts at Tier 5), bottles o' enchanting become experience, red bricks replace stone bricks, every Crystal Keeper has its own prices, and Gate Pearls open where you click. The [loot sheet](loot-bags.md#whats-inside) is updated for 0.12.2."
+        "**Loot bag update, part 2.** Ammo and enchanting get their own parts of every bag, defense kits follow a fixed table per tier (the gun turret now starts at Tier 5), bottles o' enchanting become experience, red bricks replace stone bricks, every Crystal Keeper has its own prices, and Gate Pearls open where you click. The [loot sheet](loot-bags.md) is updated for 0.12.2."
       ],
       "sections": [
         {
           "title": "Ammo",
           "items": [
-            "**Ammo has its own part in every loot bag:** 2 rolls in a Goon Bag, 3 in a Wave Bag, 4 in an Elite Bag, 5 in a Boss Bag. Each roll is one stack, picked by the tier (see [Loot bags](loot-bags.md#whats-inside) for the odds).",
+            "**Ammo has its own part in every loot bag:** 2 rolls in a Goon Bag, 3 in a Wave Bag, 4 in an Elite Bag, 5 in a Boss Bag. Each roll is one stack, picked by the tier (see [Loot bags](loot-bags.md) for the odds).",
             "**What drops follows the tier:** arrows (Tiers 1–4), potatoes (1–2), crossbow bolts (3–4), TNT (2–6), gunpowder and cannonballs (3–6), bombs and blue bombs (4–7), IE cartridges from Tier 5 (Casull and armor-piercing from 5, buckshot from 6, high-explosive from 7, dragon's breath from 9), barrels of ethanol (from 7) and biodiesel (from 8) holding 2,000–6,000 mB, and netherite rods for the railgun (9–10).",
             "**Graphite electrodes are gone:** netherite rods are the railgun ammo now. Arrows stop at Tier 4, TNT, gunpowder and cannonballs at Tier 6, bombs at Tier 7."
           ]
@@ -4067,7 +4036,7 @@
         {
           "title": "Loot sheet",
           "items": [
-            "**The [loot sheet](loot-bags.md#whats-inside) is updated for 0.12.2** as a CSV. The 0.11.0 sheets stay up for comparison; they were right from 0.11.0 to 0.12.1."
+            "**The [loot sheet](loot-bags.md) is updated for 0.12.2** as a CSV. The 0.11.0 sheets stay up for comparison; they were right from 0.11.0 to 0.12.1."
           ]
         }
       ]
@@ -4133,7 +4102,7 @@
         {
           "title": "Loot bags",
           "items": [
-            "**The loot sheet is up to date.** The [spreadsheet and CSV](loot-bags.md#whats-inside) now show every drop as it is today: bag loot hasn't changed since 0.11.0, so the 0.11.0 sheet is current. It replaces the old 0.10.0 sheet, which didn't have the 0.11.0 bag changes."
+            "**The loot sheet is up to date.** The [spreadsheet and CSV](loot-bags.md) now show every drop as it is today: bag loot hasn't changed since 0.11.0, so the 0.11.0 sheet is current. It replaces the old 0.10.0 sheet, which didn't have the 0.11.0 bag changes."
           ]
         }
       ]
@@ -4199,13 +4168,13 @@
             "Rigger → **roper** from level 6.",
             "Dread hound → **savager** from level 6.",
             "Sniper → **railgunner** from level 7.",
-            "**Every mob has a level range** now: the level it joins and the level it leaves (see [Mobs](mobs.md#every-mob))."
+            "**Every mob has a level range** now: the level it joins and the level it leaves (see [Mobs](mobs.md))."
           ]
         },
         {
           "title": "Elites and mob changes",
           "items": [
-            "**Elites get only their class's elite trait** (see [Mobs](mobs.md#classes)).",
+            "**Elites get only their class's elite trait** (see [Mobs](mobs.md)).",
             "**Elite Goons** summon on a new timing, and the copies they summon have plain gear.",
             "**Elite Brutes break doors, gates and anything weaker than stone bricks** in their path.",
             "**Defusers reworked:** a defuser walks to the nearest trap or input device within 8 blocks and takes one apart every second while it's right next to it.",
@@ -4265,7 +4234,7 @@
                 "Fireworks, fire charges and spectral arrows are out."
               ]
             },
-            "The loot sheet on [Loot bags](loot-bags.md#whats-inside) is still the 0.10.0 sheet, so it doesn't show these changes yet."
+            "The loot sheet on [Loot bags](loot-bags.md) is still the 0.10.0 sheet, so it doesn't show these changes yet."
           ]
         },
         {
@@ -5030,7 +4999,7 @@
       "title": "Server build 0.4.0 + client pack 0.3.0",
       "date": "2026-12-04",
       "summary": [
-        "**You must update to client pack 0.3.0.** The 0.2.0 pack can't join any more. If you update an existing instance, delete the leftover mods listed on the [Download](download.md#updating) page. When you join, accept the server resource pack: it only adds the name of the Legendary rarity."
+        "**You must update to client pack 0.3.0.** The 0.2.0 pack can't join any more. If you update an existing instance, delete the leftover mods listed on the [Download](download.md) page. When you join, accept the server resource pack: it only adds the name of the Legendary rarity."
       ],
       "sections": [
         {
