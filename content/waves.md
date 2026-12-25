@@ -26,7 +26,7 @@ These waves are new, so take our advice as a first guess.
 Chat names the side it comes from 5 seconds before. Left alone, most bosses break the crystal in under two minutes.
 
 - **Hit it** and it comes for you for a few seconds. Take turns, so it stays off the crystal.
-- **Fire Turrets** only hurt the bosses of waves 1, 2 and 5.
+- **Fire Turrets** only hurt the bosses of waves 1, 2 and 5. Together they can't burn one down in less than 20 seconds.
 - Most bosses on foot break walls.
 
 ## The ten waves
