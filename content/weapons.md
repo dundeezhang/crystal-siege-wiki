@@ -24,7 +24,7 @@ Six rarities. **Legendary** sits between Epic and Mythic: its affix values are h
 
 **No gear workshop:** what a piece rolls is what it is. There is no way to get a Salvaging, Reforging or Augmenting Table, an Enchantment Library, sigils, rarity materials or the special enchanting shelves. [What you still have from before keeps working](loot-bags.md#whats-inside).
 
-**Enchanting** is how you make a good piece better. Your team's first Enchanting Table comes from bags or a trader from Tier 3 (the Enchanting Table of the Raven at Tiers 9 and 10), and so do lapis and bookshelves. Enchanting at level 30 costs 3 levels. Bags give experience when you open them, and siege mobs drop three times their normal experience (bosses five times). By our estimate bags alone take each player to about experience level 30 by the time wave 2 is won, so your first Enchanting Table can do a level 30 enchant straight away, and to about level 40 by the time wave 3 is won if you spend nothing.
+**Enchanting** is how you make a good piece better. Your team's first Enchanting Table comes from bags or a trader from Tier 3 (the Enchanting Table of the Raven at Tiers 9 and 10), and so do lapis and bookshelves. 15 bookshelves around the table give level 30, the highest there is; that costs 3 levels. Mending can't come from a table with ordinary bookshelves. Bags give experience when you open them, and siege mobs drop three times their normal experience (bosses five times). By our estimate bags alone take each player to about experience level 30 by the time wave 2 is won, so your first Enchanting Table can do a level 30 enchant straight away, and to about level 40 by the time wave 3 is won if you spend nothing.
 
 ### Gems and sockets
 
