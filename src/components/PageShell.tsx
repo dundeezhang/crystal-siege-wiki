@@ -40,7 +40,8 @@ export default function PageShell({ doc, children }: { doc: Doc; children?: Reac
             <main className="article" id="content">
               <header className="article-header">
                 <h1>{doc.title}</h1>
-                {doc.description && <p className="lede">{doc.description}</p>}
+                {/* A page that opens with its own first sentence needs no second one above it. */}
+                {doc.description && !doc.html.startsWith('<p>') && <p className="lede">{doc.description}</p>}
               </header>
               <MobileToc headings={doc.headings} />
               {doc.lead && <div dangerouslySetInnerHTML={{ __html: doc.lead }} />}
