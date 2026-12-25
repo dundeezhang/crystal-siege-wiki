@@ -4,7 +4,7 @@
 
 The `.mrpack` is a 1.4 MB Modrinth modpack file. Your launcher downloads 47 of the 48 client mods from Modrinth and checks every file's hash, so you always get exactly the versions the server runs. Open Modular Turrets isn't on Modrinth, so it's included in the file itself.
 
-**When you join, accept the server resource pack.** It only adds the name of the new Legendary gear rarity.
+**When you join, accept the server resource pack.** It holds the game's look: the crystal, menus, items, mobs and buildings. Without it everything works, with plain items and words.
 
 ## Prism Launcher (recommended)
 
