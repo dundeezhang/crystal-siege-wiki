@@ -2,7 +2,7 @@
 
 **Gear follows the bag's tier** (see [Loot bags](loot-bags.md#tiers)). The base material comes from the tier: chainmail armor with a stone sword or iron axe at Tier 1 (Common: leather and stone), iron at Tiers 2–3, diamond at 4–6, netherite at 7–10. Common gear is one material step lower and Mythic gear one step higher. The affix rolls scale with the tier too, so a Tier 1 Mythic is excellent early and outclassed by the late campaign, while a Tier 9 Mythic still holds up in wave 10. Bows can roll at any tier; crossbows and shields at any tier except as Tier 1 Common gear. **Tridents** roll from Tier 5: one gear piece in ten, at any rarity.
 
-Gear drops as **affix items** with a rarity, rolling random stats, effects and abilities. Loot bags and [traders](loot-bags.md#team-emeralds-and-traders) are the only sources: siege mobs drop nothing. **It is vanilla weapons and armour only.**
+Gear drops as **affix items** with a rarity, rolling random stats, effects and abilities. [Loot bags](loot-bags.md#gear-in-bags) are the only source: siege mobs drop nothing and traders don't sell it. **It is vanilla weapons and armour only.**
 
 Six rarities. **Legendary** sits between Epic and Mythic: its affix values are halfway between theirs. Legendary and Mythic pulls are announced to the whole server.
 

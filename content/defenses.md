@@ -125,7 +125,7 @@ A wall lasts longer by the same share: at Masonry 5 a 1×2 cobblestone hole take
 Mobs break your walls at night. By day, **hold your Repair Trowel** and the missing blocks show as small glowing blocks (the nearest 64 within 24 blocks): **green** if you carry the block, **red** if you don't.
 
 - **Right-click** puts the nearest 4 back (within 12 blocks) for one use of the trowel. **Sneak + right-click** puts back everything you can pay for, wherever it is, for one use per 4 blocks.
-- Every block comes out of your inventory, turned the way it stood. Turrets and dispensers drop when mobs break them, so pick them up first.
+- Every block comes out of your inventory, turned the way it stood. A turret or dispenser that a blast or a crowd broke lies there as an item, so pick it up first.
 - It doesn't work during a Chud Night or a campaign wave, and never in the red ring or around the crystal.
 - The game remembers up to 4,096 blocks for 3 nights. A spot is forgotten once a block stands there. Emerald Farms and blocks that burned aren't remembered.
 
@@ -286,7 +286,7 @@ An old **Potato cannon** or Cannon you still have keeps working; the Potato cann
 - **Getting them:** the Gun turret and the Fire Turret come from the [Turret Bench](#turret-bench), from levels 11 and 21.
 - **Power:** place the kit's **generator** next to the turret and give it furnace fuel.
 - **Redstone:** they fire **only while they get a redstone signal**, and their kits have **no lever**: put a lever (cobblestone + stick), a redstone torch or a block of redstone next to the turret. Keep redstone dust away from the mobs' path: Defusers break dust they walk over.
-- **Height:** they only aim at mobs from their own floor to 3 blocks up, so put them on the ground the mobs walk on, not on top of a tower.
+- **Height:** they only aim at mobs from their own floor to 3 blocks up, so put them on the ground the mobs walk on: one on top of a wall never sees the mobs at its foot.
 - **Safe from IE blasts:** your high-explosive revolver shots never destroy an IE turret. Siege mobs' blasts still do.
 - **Damage (measured on one target):** the Gun turret does about **17 a second** (about 8.5 a cartridge). The Fire Turret does about **21 a second**: a siege mob it sprays takes **4.5 times the fire damage** for the next 10 seconds, and its spray hits every mob in its cone. A barrel of ethanol (about 86 seconds of spray) does about 1,800 damage to one mob. Your own Chemical Thrower isn't boosted, and its fire gets nothing from [Sharpened](crystal.md#player-upgrades) either. The team upgrade [Calibration](crystal.md#turret-upgrades) adds up to 15%: about 19 a second for the Gun turret and 24 for the Fire Turret, both measured at level 5.
 - **Range:** 16 blocks for the Gun turret and 8 for the Fire Turret. The team upgrade [Long range](crystal.md#turret-upgrades) makes that 18, then 20, and 9, then 10, for turrets you've already placed too. The real reach can be up to a block more or less, depending on the side of the turret the mob is on. The Gun turret hits about as hard at 20 blocks as up close; the Fire Turret does about two thirds of its damage at 10. **Past 16 and 8 blocks the barrel may not turn towards the mob on your screen, but the shots still hit.**
