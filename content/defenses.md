@@ -63,9 +63,11 @@ Turret Parts come from [bags](loot-bags.md). A Gun turret does about 4 times the
 ### Where to put them
 
 - **Inside the red ring** that the mobs come from. Turrets don't work further out.
-- **Gun and Fire Turrets on the ground.** They only aim from their own height to 3 blocks up. On top of a wall they miss everything below.
+- **Crossbow turrets on a wall,** 11 or 12 blocks from the crystal. Closer in, blasts break most of them.
+- **Gun and Fire Turrets on the ground,** in the open. They only aim from their own height to 3 blocks up, and even a low wall hides the mobs behind it.
+- **One or two Fire Turrets** in one place are enough. Gun turrets all add up.
 - **Not behind your team.** Turrets can't hurt you, but you stop their shots.
-- **Away from the front wall.** A blast next to a turret knocks it loose. Pick it up quickly.
+- **Pick up** a turret that a blast knocked loose. It keeps its mark.
 
 Jammers make turrets cut out, so kill them first. Rain nearly puts out Fire Turrets, so don't count on them on a [thunder moon](chud-nights.md#moons).
 
