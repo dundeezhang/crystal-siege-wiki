@@ -76,7 +76,7 @@ Jammers make turrets cut out, so kill them first. Rain nearly puts out Fire Turr
 
 Bags give arrows from Tier 1, Casull cartridges from Tier 3 and ethanol from Tier 5. Traders sell them too.
 
-For one night a turret needs about 140 arrows, 470 cartridges or 3 barrels of ethanol. The bench shows how many turrets your team's ammo can feed. Check that before you build another one.
+For one night a Crossbow turret needs about 140 arrows and a Gun turret 470 cartridges. One barrel of ethanol is 60 seconds of spray. The bench shows how far your team's ammo goes. Check that before you build another one.
 
 ### Make them stronger
 
