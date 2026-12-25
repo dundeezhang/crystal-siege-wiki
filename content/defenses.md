@@ -67,6 +67,7 @@ Turret Parts come from [bags](loot-bags.md). A Gun turret does about 4 times the
 - **Crossbow turrets on a wall,** 11 or 12 blocks from the crystal. Closer in, blasts break most of them.
 - **Gun and Fire Turrets on the ground,** in the open. They only aim from their own height to 3 blocks up, and even a low wall hides the mobs behind it.
 - **Gun and Fire Turrets add up.** Two on the same mob do twice the damage. Two Slowing turrets don't slow it more, but they reach more mobs.
+- **Slowing turrets next to Fire Turrets,** or when you are short of cartridges. If you have the ammo, one more Gun turret helps more.
 - **Not behind your team.** Turrets can't hurt you, but you stop their shots.
 - **Pick up** a turret that a blast knocked loose. It keeps its mark.
 
