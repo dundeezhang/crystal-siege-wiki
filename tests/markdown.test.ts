@@ -44,3 +44,9 @@ test('code blocks and callouts', () => {
   assert.ok(html.includes('data-copy-code'))
   assert.ok(html.includes('class="callout callout-tip"'))
 })
+
+test('pictures: one alone, several side by side', () => {
+  const one = render('Text.\n\n![A wall](wall.webp "A **wall**")', () => [800, 450]).html
+  assert.ok(one.includes('<figure class="shot"><a href="/shots/wall.webp"><img src="/shots/wall.webp" alt="A wall" width="800" height="450" loading="lazy" decoding="async"></a><figcaption>A <strong>wall</strong></figcaption></figure>'))
+  assert.match(render('![A](a.webp)\n![B](b.webp)').html, /^<div class="shots"><figure.*<figure.*<\/div>$/)
+})

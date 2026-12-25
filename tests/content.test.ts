@@ -103,3 +103,17 @@ test('CSS never lets text inside table cells break between any two letters', () 
     }
   }
 })
+
+test('every picture a page uses exists, small enough and with its size known', () => {
+  const dir = 'public/shots'
+  const files = fs.existsSync(dir) ? fs.readdirSync(dir) : []
+  const used = new Set<string>()
+  for (const d of [getHome(), ...getDocs()]) {
+    for (const [, name, rest] of d.html.matchAll(/<img src="\/shots\/([^"]+)"([^>]*)>/g)) {
+      used.add(name)
+      assert.ok(files.includes(name), `${d.slug}: missing ${dir}/${name}`)
+      assert.match(rest, / width="\d+" height="\d+"/, `${d.slug}: no size for ${name}`)
+      assert.ok(fs.statSync(`${dir}/${name}`).size <= 250_000, `${name} is over 250 KB`)
+    }
+  }
+})

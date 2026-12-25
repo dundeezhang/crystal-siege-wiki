@@ -223,6 +223,14 @@ button { font: inherit; color: inherit; }
 .copy-button { position: absolute !important; top: .5rem; right: .5rem; opacity: 0; transition: opacity .15s var(--ease); }
 .prose pre:hover .copy-button, .copy-button:focus-visible { opacity: 1; }
 /* tables, the facts list and callouts are cards: raised surface, soft ring, tiny shadow */
+/* Screenshots: Minecraft's pixels stay sharp, a click opens the full size. */
+.shot { margin: 0 0 1.5rem; }
+.shot a { display: block; }
+.shot img { display: block; width: 100%; height: auto; border-radius: var(--r); box-shadow: var(--edge), var(--shadow-xs); }
+.shot figcaption { margin-top: .5rem; font-size: .8125rem; line-height: 1.5; color: var(--muted); }
+.shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1rem; margin: 0 0 1.5rem; align-items: start; }
+.shots .shot { margin: 0; }
+
 .table-wrap { margin: 0 0 1.5rem; overflow-x: auto; background: var(--raised); border-radius: var(--r); box-shadow: var(--edge), var(--shadow-xs); }
 .prose table { width: 100%; border-collapse: separate; border-spacing: 0; font-size: .875rem; line-height: 1.55; }
 .prose th { text-align: left; font-weight: 500; color: var(--muted); }

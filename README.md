@@ -11,6 +11,7 @@ Everything you'd want to change is plain text:
 | File | What it holds |
 |---|---|
 | `content/<page>.md` | Page text in Markdown. `## Heading` / `### Heading` build the "On this page" list. |
+| `public/shots/*.webp` | Screenshots (up to 250 KB). `![What it shows](name.webp "Caption")` alone on a line; two or three lines in a row stand side by side. |
 | `content/home.md` | The "About this wiki" text on the home page. |
 | `data/pages.json` | The sidebar: page order, titles, groups and one-line descriptions. A new page = a new entry + a `content/<slug>.md` file. |
 | `data/site.json` | Server address, Minecraft/pack/build versions, links. Use them anywhere as `{{clientPack}}`, `{{server}}`, `{{mrpack}}`, … |

@@ -4,6 +4,7 @@
  *   data/pages.json      sidebar pages in order: slug, title, group, description (optional navLabel)
  *   data/changelog.json  changelog entries, newest first
  *   content/<slug>.md    page bodies (Markdown, parsed by ./markdown.ts)
+ *   public/shots/*.webp  screenshots, used as ![alt](name.webp "Caption")
  */
 import fs from 'node:fs'
 import path from 'node:path'
@@ -69,6 +70,21 @@ export interface Doc {
   lead?: string // HTML placed before the body (e.g. the changelog pager)
   rail?: { title: string; links: { href: string; label: string; current: boolean }[] }
   searchable: boolean
+}
+
+/** Width and height from a WebP file's header (public/shots). */
+export function shotSize(name: string): [number, number] | undefined {
+  const file = path.join(ROOT, 'public', 'shots', name)
+  if (!fs.existsSync(file)) return undefined
+  const b = fs.readFileSync(file)
+  const kind = b.toString('latin1', 12, 16)
+  if (kind === 'VP8 ') return [b.readUInt16LE(26) & 0x3fff, b.readUInt16LE(28) & 0x3fff]
+  if (kind === 'VP8L') {
+    const bits = b.readUInt32LE(21)
+    return [(bits & 0x3fff) + 1, ((bits >> 14) & 0x3fff) + 1]
+  }
+  if (kind === 'VP8X') return [b.readUIntLE(24, 3) + 1, b.readUIntLE(27, 3) + 1]
+  return undefined
 }
 
 let siteCache: Site | null = null
@@ -199,7 +215,7 @@ export function getDocs(): Doc[] {
       docs.push(...cl.map((c) => changelogDoc(c, cl)))
       continue
     }
-    const { html, headings } = render(fill(read('content', `${p.slug}.md`)))
+    const { html, headings } = render(fill(read('content', `${p.slug}.md`)), shotSize)
     docs.push({
       slug: p.slug, title: p.title, label: p.navLabel ?? p.title, group: p.group, description: p.description,
       navSlug: p.slug, html, headings, searchable: true,
@@ -214,7 +230,7 @@ export function getDoc(slug: string): Doc | undefined {
 
 export function getHome(): Doc {
   const site = getSite()
-  const { html, headings } = render(fill(read('content', 'home.md')))
+  const { html, headings } = render(fill(read('content', 'home.md')), shotSize)
   return {
     slug: '', title: site.home.title, label: 'Home', group: 'Get started', description: fill(site.home.description),
     navSlug: '', html, headings, searchable: true,

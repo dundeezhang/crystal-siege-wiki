@@ -4,7 +4,8 @@
  * Blocks: ATX headings (kramdown-style ids, so old #anchors keep working), paragraphs, nested bullet/ordered
  * lists, GFM tables (pipes inside `code` don't split cells; tables with 4+ columns get class "wide"), fenced
  * code (with a copy button), blockquotes (`> **Note:**` / Tip / Warning / Info become callouts), horizontal
- * rules and raw HTML blocks (a line starting with `<`).
+ * rules, raw HTML blocks (a line starting with `<`) and pictures: `![alt](name.webp "Caption")` alone on a line shows
+ * `public/shots/name.webp`; two or three such lines in a row stand side by side.
  * Inline: `code`, **bold**, *italic*, [links](target) and bare http(s) URLs. `page.md` links become `/page`.
  * `[label](url){button primary}` renders a button; a paragraph of only buttons becomes a button row.
  * Text is HTML-escaped. Kramdown attribute lines (`{: ...}`) are ignored.
@@ -23,6 +24,7 @@ export interface Rendered {
 
 const LIST_RE = /^( *)([-*+]|\d+[.)])\s+(.*)$/
 const HEADING_RE = /^(#{1,6})\s+(.*?)\s*#*\s*$/
+const SHOT_RE = /^!\[([^\]]+)\]\(([\w-]+\.webp)(?: "([^"]*)")?\)$/
 const TABLE_SEP_RE = /^\s*\|?\s*:?-{2,}:?\s*(\|\s*:?-{2,}:?\s*)*\|?\s*$/
 const CALLOUTS: Record<string, string> = { note: 'Note', tip: 'Tip', warning: 'Warning', info: 'Info' }
 const ENTITIES: Record<string, string> = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }
@@ -34,6 +36,9 @@ export function escapeHtml(s: string, quote = true): string {
 export function stripTags(s: string): string {
   return s.replace(/<[^>]+>/g, '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&amp;/g, '&')
 }
+
+/** Width and height of a picture in public/shots, so the page doesn't jump while it loads. */
+export type ShotSize = (name: string) => [number, number] | undefined
 
 /** Heading id: lowercase words joined by hyphens (kramdown-style). */
 export function slugify(text: string): string {
@@ -104,7 +109,12 @@ export function splitCells(row: string): string[] {
 
 class Parser {
   headings: Heading[] = []
+  private size: ShotSize
   private ids = new Map<string, number>()
+
+  constructor(size: ShotSize) {
+    this.size = size
+  }
 
   private id(text: string): string {
     const base = slugify(inline(text))
@@ -116,7 +126,7 @@ class Parser {
   private startsBlock(lines: string[], i: number): boolean {
     const line = lines[i]
     const s = line.trim()
-    return HEADING_RE.test(s) || s.startsWith('```') || s.startsWith('>') || LIST_RE.test(line) ||
+    return HEADING_RE.test(s) || SHOT_RE.test(s) || s.startsWith('```') || s.startsWith('>') || LIST_RE.test(line) ||
       (s.startsWith('<') && /^<[A-Za-z/!]/.test(s)) ||
       (s.startsWith('|') && i + 1 < lines.length && TABLE_SEP_RE.test(lines[i + 1])) ||
       /^(-{3,}|\*{3,})$/.test(s)
@@ -146,6 +156,12 @@ class Parser {
         if (level === 2 || level === 3) this.headings.push({ level, id: hid, text: stripTags(content) })
         out.push(`<h${level} id="${hid}"><a class="anchor" href="#${hid}" aria-hidden="true" tabindex="-1">#</a>${content}</h${level}>`)
         i++
+      } else if (SHOT_RE.test(s)) {
+        let j = i
+        while (j < lines.length && SHOT_RE.test(lines[j].trim())) j++
+        const shots = lines.slice(i, j).map((l) => this.shot(l.trim()))
+        out.push(shots.length > 1 ? `<div class="shots">${shots.join('')}</div>` : shots[0])
+        i = j
       } else if (s.startsWith('<') && /^<[A-Za-z/!]/.test(s)) {
         let j = i
         while (j < lines.length && lines[j].trim()) j++
@@ -178,6 +194,14 @@ class Parser {
       }
     }
     return out.join('\n')
+  }
+
+  private shot(line: string): string {
+    const [, alt, name, caption] = SHOT_RE.exec(line)!
+    const wh = this.size(name)
+    const dims = wh ? ` width="${wh[0]}" height="${wh[1]}"` : ''
+    const img = `<img src="/shots/${name}" alt="${escapeHtml(alt)}"${dims} loading="lazy" decoding="async">`
+    return `<figure class="shot"><a href="/shots/${name}">${img}</a>${caption ? `<figcaption>${inline(caption)}</figcaption>` : ''}</figure>`
   }
 
   private table(head: string, sep: string, rows: string[]): string {
@@ -255,8 +279,8 @@ class Parser {
 }
 
 /** Parse Markdown into HTML plus the h2/h3 headings (for "On this page"). */
-export function render(markdown: string): Rendered {
-  const p = new Parser()
+export function render(markdown: string, size: ShotSize = () => undefined): Rendered {
+  const p = new Parser(size)
   const html = p.blocks(markdown.replace(/\r\n/g, '\n').replace(/\t/g, '    ').split('\n'))
   return { html, headings: p.headings }
 }
