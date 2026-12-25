@@ -5,7 +5,7 @@ Siege mobs come from the red ring and want to break your crystal. Each kind has 
 - **Most go for the crystal.** Hunters go for you and your Traders. Any mob you hit from close by chases you for a while.
 - **Walls only buy time.** A crowd breaks cobblestone in about half a minute, and wooden doors at once.
 - **They pick the weakest spot** in a wall, so mend it every day.
-- **They break only what was built,** not natural ground. Only tunnelers dig through that.
+- **They break only what was built,** not natural ground. Only tunnelers dig through that, and wave 7's boss can leave craters.
 - **Archers shoot at you** when a wall hides the crystal.
 - **Daylight doesn't burn them,** but they leave at dawn.
 - **Every kill pays** [Team Emeralds](loot-bags.md#team-emeralds). They drop no gear.

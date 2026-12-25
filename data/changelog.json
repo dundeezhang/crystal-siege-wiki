@@ -2,6 +2,32 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. Its entry says whether you have to update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
+      "id": "0.22.5",
+      "title": "Server build 0.22.5",
+      "date": "2026-12-25",
+      "summary": [
+        "**Live since December 25, 2026.** Wave 8's boss, the Leviathan, can now be hurt wherever it stands.",
+        "**Same client pack (0.5.0):** nothing new to download. No world reset, and it works in the game you're playing now."
+      ],
+      "sections": [
+        {
+          "title": "The Leviathan",
+          "items": [
+            "**Your hits now count on low ground too.** Ground well below the crystal stays dry under the flood, and the Leviathan can walk there.",
+            "**Before, nothing hurt it while its eyes were out of the water.** On ground 4 or more blocks below the crystal it could shrug off every hit for a while, in our tests for up to almost 3 minutes.",
+            "**If the ground around your crystal is level,** you will hardly notice a change.",
+            "**Its health and damage** are the same, and so is the flood."
+          ]
+        },
+        {
+          "title": "For operators",
+          "items": [
+            "**`/wave boss 8`** follows the new rule too. A Leviathan from `/cs boss leviathan` still takes damage only in water."
+          ]
+        }
+      ]
+    },
+    {
       "id": "0.22.4",
       "title": "Server build 0.22.4",
       "date": "2026-12-25",

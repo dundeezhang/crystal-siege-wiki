@@ -85,7 +85,7 @@ Chat names the side it comes from 5 seconds before. Left alone, most bosses brea
 - **Boss:** The Leviathan, a giant sea serpent.
 - **Comes:** the sea. It floods your base, and every mob swims over your walls.
 - **Have:** 1,230 max HP, netherite gear, Gun turrets at Mk III.
-- **Tip:** Keep hitting the Leviathan, it does most of the damage to the crystal. You can breathe under water. Your arrows don't fly far there, but Crossbow turrets still reach it.
+- **Tip:** Keep hitting the Leviathan, in the water or on dry ground. It does most of the damage to the crystal. You can breathe under water. Your arrows don't fly far there, but Crossbow turrets still reach it.
 
 ### Wave 9: Immovable Wall
 
