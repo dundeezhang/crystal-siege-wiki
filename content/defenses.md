@@ -38,7 +38,7 @@ Everyone starts with one. Traders sell more for 160 Team Emeralds.
 
 Turrets shoot siege mobs on their own. Everyone starts with a Turret Bench and the parts for one Crossbow turret. Place the bench, right-click it and click a turret.
 
-![The Turret Bench page with its turrets and their prices](menu-bench.webp "One stand for each turret")
+![The Turret Bench page with its four turrets and their prices](menu-bench.webp "One stand for each turret")
 
 | Turret | From | Turret Parts + Team Emeralds | Range |
 |---|---|---|---|
@@ -49,7 +49,7 @@ Turrets shoot siege mobs on their own. Everyone starts with a Turret Bench and t
 
 Turret Parts come from [bags](loot-bags.md). A Gun turret does about 4 times the damage of a Crossbow turret. A Fire Turret does even more and hits everything in front of it. A Slowing turret does no damage. It slows mobs, so the others hit them for longer.
 
-![The Crossbow turret, the Gun turret and the Fire Turret side by side](turrets.webp "Crossbow turret, Gun turret, Fire Turret")
+![The Crossbow turret, the Gun turret, the Slowing turret and the Fire Turret side by side](turrets.webp "Crossbow turret, Gun turret, Slowing turret, Fire Turret")
 
 ### Set one up
 

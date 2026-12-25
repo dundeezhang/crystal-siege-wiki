@@ -31,20 +31,22 @@
           "items": [
             "**New: the Slowing turret,** from level 16, for 12 Turret Parts and 60 Team Emeralds. It does no damage and needs no ammo.",
             "**It slows** about 7 mobs by 40%, at Mk III about 21 by 50%. Elites are slowed half as much, bosses a third.",
+            "**Upgrade it** with 4, then 6 Turret Parts. It takes no focus. It reaches 15 blocks, with Long range up to 19.",
             "**It is** a pot of hot tar. Mobs it has slowed leave dark spots behind them.",
             "**The Turret Bench** has a stand for each of the four turrets.",
             "**Fire Turrets** add up: two do twice the damage of one. Before, the second did nothing.",
             "**Gun turrets, swords and bows** hurt mobs in the flames. Before, most of those hits didn't count.",
             "**Each Fire Turret** hits with its own mark. Before, a Mk III made the Mk I next to it just as strong.",
             "**Lava and your Chemical Thrower** no longer get a Fire Turret's extra damage on a mob it sprays.",
-            "**Turrets on top of each other** each show their own ammo and power."
+            "**Turrets on top of each other** each show their own name, mark, ammo and price."
           ]
         },
         {
-          "title": "Mobs and team upgrades",
+          "title": "Mobs, team upgrades and the guide book",
           "items": [
             "**Vexes** hunt you now, not your Traders, and can't hurt a Trader.",
-            "**Quick repairs** replaces Quick set and Steady hands, for 7,200 Team Emeralds, not 10,800. You get back what you overpaid."
+            "**Quick repairs** replaces Quick set and Steady hands and does what both did, for 7,200 Team Emeralds, not 10,800. You keep the higher level and get back what you overpaid.",
+            "**The guide book** has the new rules. Type `/guide` to update yours."
           ]
         },
         {
@@ -64,7 +66,8 @@
         {
           "title": "Fixed",
           "items": [
-            "**A server crash** right after a lost night no longer lets that night go on and be lost twice.",
+            "**A server crash** right after a Chud Night or campaign wave no longer lets it go on after the restart. It isn't lost, won or paid twice.",
+            "**A world from before 0.22.3** with old Blueprint walls could crash the server in its first second. That can't happen any more.",
             "**Several Fire Turrets at once** slow the server down much less, and so do big fights with a lot of experience on the ground.",
             "**Long lines above your hotbar** are shorter, so a small window no longer cuts them off."
           ]
