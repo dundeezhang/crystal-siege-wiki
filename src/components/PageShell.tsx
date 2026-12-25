@@ -45,8 +45,8 @@ export default function PageShell({ doc, children }: { doc: Doc; children?: Reac
               </header>
               <MobileToc headings={doc.headings} />
               {doc.lead && <div dangerouslySetInnerHTML={{ __html: doc.lead }} />}
-              {children}
               <div className="prose" dangerouslySetInnerHTML={{ __html: doc.html }} />
+              {children}
               <footer className="site-footer">{site.footer}</footer>
             </main>
             <Rail headings={doc.headings} extra={doc.rail} />
