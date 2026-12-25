@@ -13,6 +13,8 @@ A few odd spots we know about. If you find something else, tell the server's ope
 - **Inside the crystal after a respawn?** Walk out of it, nothing blocks you. It happens if there is lava, a trap, a wall or a deep hole two blocks north of it, or if your roof is open only above the crystal itself.
 - **Click once per purchase.** Fast clicks can buy more than you wanted.
 - **Old walls of dirt or stone** may count as natural ground. Mobs can't break those.
+- **Wave 7's boss can dig craters** into the ground, in our tests 1 to 3 blocks deep. It isn't supposed to. Fill them by day.
+- **No water in wave 8?** A test flood from `/cs flood` was still in the world. Operators: run `/cs unflood` before the wave.
 - **Wall Wreckers can get stuck** on the bedrock steps under the crystal. Go and kill them there.
 - **If everyone leaves during a night,** the clock stops, but the mobs near the crystal keep hitting it.
 - **After a server crash** you're back at the last save. Kills since then don't count for bags.

@@ -93,7 +93,7 @@ Chat names the side it comes from 5 seconds before. Left alone, most bosses brea
 
 - **Comes:** the sea. It floods your base, and every mob swims over your walls.
 - **Have:** 1,230 max HP, netherite gear, Crossbow turrets at Mk III. Gun turrets do little under water.
-- **Tip:** Keep hitting the Leviathan, it does most of the damage to the crystal. You can breathe under water, but your arrows don't fly far there.
+- **Tip:** Keep hitting the Leviathan, in the water or on dry ground. It does most of the damage to the crystal. You can breathe under water, but your arrows don't fly far there.
 
 ### Wave 9: Immovable Wall
 
