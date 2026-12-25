@@ -37,17 +37,10 @@
     "description": "Starting a campaign wave, its rewards, the ten waves with their bosses, and wave 10's four acts."
   },
   {
-    "slug": "readiness",
-    "title": "Ready for wave N?",
-    "navLabel": "Wave readiness",
-    "group": "Playing",
-    "description": "What a team should have before each campaign wave: crystal HP, gear, turrets, walls and a plan."
-  },
-  {
     "slug": "mobs",
-    "title": "Mob roster",
+    "title": "Mobs",
     "group": "Playing",
-    "description": "The nine classes, how to tell mobs apart, how they fight and break walls, Elites, and every mob and boss."
+    "description": "What each mob does, how to spot it and what to do about it."
   },
   {
     "slug": "defenses",
@@ -74,21 +67,9 @@
     "description": "Player and operator commands, the debug book, spawning test mobs and test bases."
   },
   {
-    "slug": "planned",
-    "title": "Planned, not built yet",
-    "group": "Reference",
-    "description": "Ideas that aren't in the game yet, and the loot sheets behind the bags."
-  },
-  {
     "slug": "known-limits",
     "title": "Known limits",
     "group": "Reference",
-    "description": "What the game can't do, what still looks odd, and what no real team has played yet."
-  },
-  {
-    "slug": "design-notes",
-    "title": "Design notes",
-    "group": "Reference",
-    "description": "How these mechanics compare with similar games."
+    "description": "Odd spots we know about, and what to do about them."
   }
 ]
