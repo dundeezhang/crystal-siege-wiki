@@ -7,6 +7,7 @@ wave,row,time,mob,count,where,elite,team_1_player,team_2_players,team_3_players,
 1,special,,,,,,,,,,elite and jockey chance 1%
 1,boss_hp,,umvuthi,1,,,220,330,440,550,Umvuthi the Sunbird
 1,boss_damage,,umvuthi,,,,,,,,"x0.50 its own damage to players, x5.00 to the crystal (every team size)"
+1,boss_crystal_dps,,umvuthi,,,,,,,,"measured alone at the crystal: 0.42 dps at x1, 2.10 at x5.00 + 1.35 from its summons; alone it takes the crystal (750 HP) in 217 s; first hit 2.4 s after it spawns"
 1,boss_music,,umvuthi,,,,,,,,"mowziesmobs:music.umvuthi_theme (83.8 s, looped)"
 1,spawn,0:15,creeper,3,one random direction,,1,2,2,3,
 1,spawn,0:30,miner,2,one random direction,,1,1,2,2,
@@ -22,7 +23,7 @@ wave,row,time,mob,count,where,elite,team_1_player,team_2_players,team_3_players,
 1,spawn,2:30,creeper,3,one random direction,,1,2,2,3,
 1,spawn,2:40,sniper,2,"random direction, not shared with the other 'snipers' groups",,1,1,2,2,
 1,totals,,,,,,101,149,200,248,enemies: guaranteed + cycles (riders and summons not counted)
-1,note,,,,,,,,,,As designed. Umvuthi stands still 24 blocks out (inside its beam's reach) and beams the crystal every 11.5 s.
+1,note,,,,,,,,,,danishi's list as given. Umvuthi stands still 24 blocks out (inside its beam's reach) and beams the crystal every 11.5 s.
 2,wave,,,,,,,,,,Piercing Cold: Ranged and player-killing firepower
 2,goons,,,,,,,,,,"20% zombie, 20% spider, 60% skeleton"
 2,others,,,,,,,,,,"20% digger, 15% tunneler, 20% creeper, 15% lumberjack, 10% rigger, 20% wolf"
@@ -31,6 +32,7 @@ wave,row,time,mob,count,where,elite,team_1_player,team_2_players,team_3_players,
 2,special,,,,,,,,,,elite and jockey chance 2%
 2,boss_hp,,frostmaw,1,,,360,540,720,900,Frostmaw
 2,boss_damage,,frostmaw,,,,,,,,"x0.60 its own damage to players, x1.20 to the crystal (every team size)"
+2,boss_crystal_dps,,frostmaw,,,,,,,,"measured alone at the crystal: 6.86 dps at x1, 8.23 at x1.20; alone it takes the crystal (805 HP) in 98 s; first hit 18.4 s after it spawns"
 2,boss_music,,frostmaw,,,,,,,,"mowziesmobs:music.frostmaw_theme (110.0 s, looped)"
 2,spawn,0:00,rigger,4,spread over all four directions,,2,2,3,4,
 2,spawn,0:05,builder,4,spread over all four directions,,2,2,3,4,
@@ -56,25 +58,34 @@ wave,row,time,mob,count,where,elite,team_1_player,team_2_players,team_3_players,
 2,spawn,2:30,savager,8,one random direction,,3,5,6,8,
 2,spawn,2:45,savager,8,one random direction,,3,5,6,8,
 2,totals,,,,,,134,192,252,324,enemies: guaranteed + cycles (riders and summons not counted)
-2,note,,,,,,,,,,"As designed; ten wolf packs every 15-20 s, the two sniper rings at 0:20 and 2:00."
+2,note,,,,,,,,,,"danishi's list as given; ten wolf packs every 15-20 s, the two sniper rings at 0:20 and 2:00."
 3,wave,,,,,,,,,,Iron Wall: High HP
 3,goons,,,,,,,,,,100% zombie
 3,others,,,,,,,,,,"30% door knight, 30% creeper, 20% witch, 10% defuser, 10% enderman"
-3,cycle,,,,,,32/2,48/4,64/5,80/6,"80/6/2/50/60 (a/b/c/d/e, 4 players), 4 cycles"
+3,cycle,,,,,,8/2,12/4,16/5,20/6,"20/6/2/40/50 (a/b/c/d/e, 4 players), 8 cycles"
 3,alive_cap,,,,,,48,72,96,120,twice the level's Chud Night cap
 3,special,,,,,,,,,,elite and jockey chance 3%
 3,boss_hp,,ender_guardian,1,,,490,740,980,1230,Ender Guardian
 3,boss_damage,,ender_guardian,,,,,,,,"x0.65 its own damage to players, x1.20 to the crystal (every team size)"
+3,boss_crystal_dps,,ender_guardian,,,,,,,,"measured alone at the crystal: 7.24 dps at x1, 8.69 at x1.20; alone it takes the crystal (864 HP) in 99 s; first hit 10.5 s after it spawns"
 3,boss_music,,ender_guardian,,,,,,,,"cataclysm:enderguardian_music_1 (108.0 s, looped)"
-3,spawn,0:00,shulker,10,equally spaced around the ring,,4,6,8,10,
-3,spawn,cycle 1 other-mob phase,door_knight,8,spread over all four directions,,3,5,6,8,
-3,spawn,cycle 2 other-mob phase,door_knight,8,spread over all four directions,,3,5,6,8,
-3,spawn,cycle 3 other-mob phase,door_knight,8,spread over all four directions,,3,5,6,8,
-3,spawn,cycle 4 other-mob phase,door_knight,8,spread over all four directions,,3,5,6,8,
+3,spawn,0:00,shulker,6,equally spaced around the ring,,2,4,5,6,
+3,spawn,cycle 1 other-mob phase,door_knight,4,spread over all four directions,,2,2,3,4,
+3,spawn,cycle 2 other-mob phase,door_knight,4,spread over all four directions,,2,2,3,4,
+3,spawn,cycle 3 other-mob phase,door_knight,4,spread over all four directions,,2,2,3,4,
+3,spawn,cycle 4 other-mob phase,door_knight,4,spread over all four directions,,2,2,3,4,
+3,spawn,cycle 5 other-mob phase,door_knight,4,spread over all four directions,,2,2,3,4,
+3,spawn,cycle 6 other-mob phase,door_knight,4,spread over all four directions,,2,2,3,4,
+3,spawn,cycle 7 other-mob phase,door_knight,4,spread over all four directions,,2,2,3,4,
+3,spawn,cycle 8 other-mob phase,door_knight,4,spread over all four directions,,2,2,3,4,
 3,spawn,cycle 1 other-mob phase,witch,4,spread over all four directions,,2,2,3,4,
 3,spawn,cycle 2 other-mob phase,witch,4,spread over all four directions,,2,2,3,4,
 3,spawn,cycle 3 other-mob phase,witch,4,spread over all four directions,,2,2,3,4,
 3,spawn,cycle 4 other-mob phase,witch,4,spread over all four directions,,2,2,3,4,
+3,spawn,cycle 5 other-mob phase,witch,4,spread over all four directions,,2,2,3,4,
+3,spawn,cycle 6 other-mob phase,witch,4,spread over all four directions,,2,2,3,4,
+3,spawn,cycle 7 other-mob phase,witch,4,spread over all four directions,,2,2,3,4,
+3,spawn,cycle 8 other-mob phase,witch,4,spread over all four directions,,2,2,3,4,
 3,spawn,0:20,defuser,4,spread over all four directions,,2,2,3,4,
 3,spawn,0:35,creeper,4,one random direction,,2,2,3,4,
 3,spawn,0:50,miner,3,one random direction,,1,2,2,3,
@@ -85,16 +96,17 @@ wave,row,time,mob,count,where,elite,team_1_player,team_2_players,team_3_players,
 3,spawn,2:15,creeper,4,one random direction,,2,2,3,4,
 3,spawn,2:30,defuser,4,spread over all four directions,,2,2,3,4,
 3,spawn,2:45,miner,3,one random direction,,1,2,2,3,
-3,totals,,,,,,178,265,350,442,enemies: guaranteed + cycles (riders and summons not counted)
-3,note,,,,,,,,,,"As designed: the shulker ring at the start, a door knight and witch escort with every cycle's other-mob phase."
+3,totals,,,,,,132,187,251,318,enemies: guaranteed + cycles (riders and summons not counted)
+3,note,,,,,,,,,,"danishi's list as given: the shulker ring at the start, a door knight and witch escort with every cycle's other-mob phase."
 4,wave,,,,,,,,,,Eye of the Storm: Fast mobs
 4,goons,,,,,,,,,,"50% koboleton, 20% zombie, 10% skeleton, 10% spider, 10% phantom"
 4,others,,,,,,,,,,"10% digger, 15% rigger, 10% vindicator, 10% creeper, 15% tunneler, 10% witch, 10% enderman, 10% lumberjack, 10% alchemist"
-4,cycle,,,,,,16/4,24/6,32/8,40/10,"40/10/7/30/80 (a/b/c/d/e, 4 players), 5 cycles"
+4,cycle,,,,,,21/5,31/8,42/10,52/13,"52/13/7/30/80 (a/b/c/d/e, 4 players), 5 cycles"
 4,alive_cap,,,,,,52,78,104,130,twice the level's Chud Night cap
 4,special,,,,,,,,,,elite and jockey chance 4%
 4,boss_hp,,scylla,1,,,750,1130,1500,1880,Scylla
 4,boss_damage,,scylla,,,,,,,,"x0.70 its own damage to players, x1.60 to the crystal (every team size)"
+4,boss_crystal_dps,,scylla,,,,,,,,"measured alone at the crystal: 5.83 dps at x1, 9.33 at x1.60; alone it takes the crystal (927 HP) in 99 s; first hit 8.0 s after it spawns"
 4,boss_music,,scylla,,,,,,,,"cataclysm:scylla_music (219.2 s, looped)"
 4,spawn,0:10,rigger,5,one random direction,,2,3,4,5,
 4,spawn,0:20,tunneler,5,one random direction,,2,3,4,5,
@@ -112,138 +124,142 @@ wave,row,time,mob,count,where,elite,team_1_player,team_2_players,team_3_players,
 4,spawn,2:05,vindicator,1,one random direction,elite,1,1,1,1,
 4,spawn,2:15,miner,3,one random direction,,1,2,2,3,
 4,spawn,2:30,tunneler,5,one random direction,,2,3,4,5,
-4,totals,,,,,,130,195,258,323,enemies: guaranteed + cycles (riders and summons not counted)
-4,note,,,,,,,,,,As designed.
+4,totals,,,,,,160,240,318,398,enemies: guaranteed + cycles (riders and summons not counted)
+4,note,,,,,,,,,,danishi's list as given.
 5,wave,,,,,,,,,,The Apocalypse: Undead
 5,goons,,,,,,,,,,"30% zombie, 30% skeleton, 20% siamese, 10% koboleton, 10% phantom"
 5,others,,,,,,,,,,"10% digger, 10% tunneler, 10% wall wrecker, 10% demoman, 10% plunderer, 10% ghast, 10% witch, 10% door knight, 10% persecutor, 10% medic"
-5,cycle,,,,,,24/6,36/9,48/12,60/15,"60/15/10/60/70 (a/b/c/d/e, 4 players), 4 cycles"
+5,cycle,,,,,,16/6,24/9,32/12,40/15,"40/15/10/50/70 (a/b/c/d/e, 4 players), 6 cycles"
 5,alive_cap,,,,,,56,84,112,140,twice the level's Chud Night cap
 5,special,,,,,,,,,,elite and jockey chance 5%
 5,boss_hp,,dead_king,1,,,960,1440,1920,2400,The Dead King
 5,boss_damage,,dead_king,,,,,,,,"x0.80 its own damage to players, x0.65 to the crystal (every team size)"
+5,boss_crystal_dps,,dead_king,,,,,,,,"measured alone at the crystal: 14.37 dps at x1, 9.34 at x0.65 + 0.43 from its summons; alone it takes the crystal (994 HP) in 102 s; first hit 19.6 s after it spawns"
 5,boss_music,,dead_king,,,,,,,,its own mod plays it
-5,spawn,0:00,plunderer,8,spread over all four directions,,3,5,6,8,
-5,spawn,0:15,persecutor,4,one random direction,,2,2,3,4,
-5,spawn,0:30,tunneler,2,one random direction,,1,1,2,2,
+5,spawn,0:00,plunderer,10,spread over all four directions,,4,6,8,10,
+5,spawn,0:15,persecutor,6,one random direction,,2,4,5,6,
+5,spawn,0:30,tunneler,3,one random direction,,1,2,2,3,
 5,spawn,0:40,demoman,2,one random direction,,1,1,2,2,
 5,spawn,0:55,wall_wrecker,4,spread over all four directions,,2,2,3,4,
-5,spawn,1:05,persecutor,4,one random direction,,2,2,3,4,
-5,spawn,1:25,tunneler,2,one random direction,,1,1,2,2,
+5,spawn,1:05,persecutor,6,one random direction,,2,4,5,6,
+5,spawn,1:25,tunneler,3,one random direction,,1,2,2,3,
 5,spawn,1:35,demoman,2,one random direction,,1,1,2,2,
-5,spawn,1:50,persecutor,4,one random direction,,2,2,3,4,
+5,spawn,1:50,persecutor,6,one random direction,,2,4,5,6,
 5,spawn,2:05,demoman,1,one random direction,elite,1,1,1,1,
 5,spawn,2:30,BOSS dead_king,1,one random direction,,1,1,1,1,
-5,spawn,2:30,siamese,20,behind the boss,,8,12,16,20,
+5,spawn,2:30,siamese,25,behind the boss,,10,15,20,25,
 5,spawn,2:30,witch,2,behind the siamese group,,1,1,2,2,
-5,spawn,2:50,persecutor,4,one random direction,,2,2,3,4,
-5,spawn,3:05,tunneler,2,one random direction,,1,1,2,2,
+5,spawn,2:50,persecutor,6,one random direction,,2,4,5,6,
+5,spawn,3:05,tunneler,3,one random direction,,1,2,2,3,
 5,spawn,3:20,demoman,2,one random direction,,1,1,2,2,
-5,totals,,,,,,150,216,293,364,enemies: guaranteed + cycles (riders and summons not counted)
-5,note,,,,,,,,,,As designed.
+5,totals,,,,,,165,249,331,412,enemies: guaranteed + cycles (riders and summons not counted)
+5,note,,,,,,,,,,danishi's list as given.
 6,wave,,,,,,,,,,Raider's Revenge: Illagers
 6,goons,,,,,,,,,,"34% cave spider, 22% koboleton, 22% skeleton, 22% siamese"
 6,others,,,,,,,,,,"10% vindicator, 5% illusioner, 5% vex, 10% plunderer, 5% engineer, 5% alchemist, 5% jammer, 10% wall wrecker, 10% demoman, 5% railgunner, 10% inquisitor, 10% provoker, 10% roper"
-6,cycle,,,,,,4/10,6/15,8/20,10/25,"10/25/-5/50/80 (a/b/c/d/e, 4 players), 6 cycles"
+6,cycle,,,,,,7/16,11/24,14/32,18/40,"18/40/-5/50/80 (a/b/c/d/e, 4 players), 6 cycles"
 6,alive_cap,,,,,,56,84,112,140,twice the level's Chud Night cap
 6,special,,,,,,,,,,elite and jockey chance 6%
 6,boss_hp,,invoker,1,,,1210,1820,2420,3030,The Invoker
 6,boss_damage,,invoker,,,,,,,,"x0.85 its own damage to players, x1.50 to the crystal (every team size)"
+6,boss_crystal_dps,,invoker,,,,,,,,"measured alone at the crystal: 1.42 dps at x1, 2.13 at x1.50 + 7.25 from its summons; alone it takes the crystal (1067 HP) in 114 s; first hit 15.1 s after it spawns"
 6,boss_music,,invoker,,,,,,,,none (its mod has no boss music)
-6,spawn,0:00,roper,8,equally spaced around the ring,,3,5,6,8,
-6,spawn,0:05,plunderer,4,spread over all four directions,,2,2,3,4,
-6,spawn,0:20,vex,3,one random direction,,1,2,2,3,
-6,spawn,0:30,shulker,8,equally spaced around the ring,,3,5,6,8,
-6,spawn,0:40,demoman,2,one random direction,,1,1,2,2,
+6,spawn,0:00,roper,12,equally spaced around the ring,,5,7,10,12,
+6,spawn,0:05,plunderer,8,spread over all four directions,,3,5,6,8,
+6,spawn,0:20,vex,5,one random direction,,2,3,4,5,
+6,spawn,0:30,shulker,6,equally spaced around the ring,,2,4,5,6,
+6,spawn,0:40,demoman,3,one random direction,,1,2,2,3,
 6,spawn,0:50,illusioner,1,one random direction,,1,1,1,1,
 6,spawn,0:50,jammer,1,one random direction,,1,1,1,1,
 6,spawn,1:00,wall_wrecker,1,one random direction,,1,1,1,1,
-6,spawn,1:10,vex,3,one random direction,,1,2,2,3,
+6,spawn,1:10,vex,5,one random direction,,2,3,4,5,
 6,spawn,1:20,railgunner,1,one random direction,,1,1,1,1,
-6,spawn,1:20,demoman,2,one random direction,,1,1,2,2,
+6,spawn,1:20,demoman,3,one random direction,,1,2,2,3,
 6,spawn,1:30,jammer,1,one random direction,,1,1,1,1,
 6,spawn,1:40,wall_wrecker,1,one random direction,,1,1,1,1,
 6,spawn,1:40,illusioner,1,one random direction,elite,1,1,1,1,
 6,spawn,1:55,illusioner,1,one random direction,,1,1,1,1,
 6,spawn,2:10,wall_wrecker,1,one random direction,elite,1,1,1,1,
-6,spawn,2:20,vex,3,one random direction,,1,2,2,3,
+6,spawn,2:20,vex,5,one random direction,,2,3,4,5,
 6,spawn,2:50,BOSS invoker,1,one random direction,,1,1,1,1,
-6,spawn,2:50,vindicator,10,behind the boss,,4,6,8,10,
+6,spawn,2:50,vindicator,16,behind the boss,,6,10,13,16,
 6,spawn,2:50,provoker,1,behind the vindicator group,,1,1,1,1,
-6,spawn,3:05,shulker,8,equally spaced around the ring,,3,5,6,8,
-6,spawn,3:15,demoman,2,one random direction,,1,1,2,2,
+6,spawn,3:05,shulker,6,equally spaced around the ring,,2,4,5,6,
+6,spawn,3:15,demoman,3,one random direction,,1,2,2,3,
 6,spawn,3:25,jammer,1,one random direction,,1,1,1,1,
 6,spawn,3:25,railgunner,1,one random direction,,1,1,1,1,
 6,spawn,3:40,wall_wrecker,1,one random direction,,1,1,1,1,
-6,totals,,,,,,119,172,223,277,enemies: guaranteed + cycles (riders and summons not counted)
+6,totals,,,,,,179,269,347,434,enemies: guaranteed + cycles (riders and summons not counted)
 6,note,,,,,,,,,,The goon mix as given added up to 90% (30/20/20/20); normalised to 34/22/22/22 (the same 3:2:2:2).
 7,wave,,,,,,,,,,Steel Rain: Flying
 7,goons,,,,,,,,,,"70% phantom, 10% husk, 10% stray, 10% cave spider"
-7,others,,,,,,,,,,"10% phantom creeper, 10% jammer, 30% ghast, 10% wither skeleton, 10% blaze, 10% persecutor, 10% vex, 5% engineer, 5% dread hound"
-7,cycle,,,,,,8/8,12/12,16/16,20/20,"20/20/1/40/70 (a/b/c/d/e, 4 players), 6 cycles"
+7,others,,,,,,,,,,"10% phantom creeper, 10% jammer, 30% ghast, 10% wither skeleton, 5% blaze, 10% persecutor, 15% vex, 5% engineer, 5% dread hound"
+7,cycle,,,,,,14/13,21/19,28/26,35/32,"35/32/1/40/70 (a/b/c/d/e, 4 players), 6 cycles"
 7,alive_cap,,,,,,60,90,120,150,twice the level's Chud Night cap
 7,special,,,,,,,,,,elite and jockey chance 7%
 7,boss_hp,,harbinger,1,,,1700,2550,3400,4250,The Harbinger
 7,boss_damage,,harbinger,,,,,,,,"x0.90 its own damage to players, x1.70 to the crystal (every team size)"
+7,boss_crystal_dps,,harbinger,,,,,,,,"measured alone at the crystal: 6.30 dps at x1, 10.71 at x1.70; alone it takes the crystal (1145 HP) in 107 s; first hit 3.6 s after it spawns"
 7,boss_music,,harbinger,,,,,,,,"cataclysm:harbinger_music (207.0 s, looped)"
-7,spawn,0:05,vex,3,one random direction,,1,2,2,3,
+7,spawn,0:05,vex,10,one random direction,,4,6,8,10,
 7,spawn,0:10,ghast,4,spread over all four directions,,2,2,3,4,
-7,spawn,0:20,persecutor,3,one random direction,,1,2,2,3,
-7,spawn,0:25,dread_hound,5,one random direction,,2,3,4,5,
-7,spawn,0:30,blaze,8,equally spaced around the ring,,3,5,6,8,
+7,spawn,0:20,persecutor,10,one random direction,,4,6,8,10,
+7,spawn,0:25,dread_hound,10,one random direction,,4,6,8,10,
+7,spawn,0:30,blaze,4,equally spaced around the ring,,2,2,3,4,
 7,spawn,0:35,jammer,1,one random direction,,1,1,1,1,
-7,spawn,0:40,vex,3,one random direction,,1,2,2,3,
+7,spawn,0:40,vex,10,one random direction,,4,6,8,10,
 7,spawn,0:45,ghast,4,spread over all four directions,,2,2,3,4,
-7,spawn,0:50,persecutor,3,one random direction,,1,2,2,3,
+7,spawn,0:50,persecutor,10,one random direction,,4,6,8,10,
 7,spawn,0:55,engineer,4,one random direction,,2,2,3,4,
 7,spawn,1:00,phantom_creeper,1,one random direction,elite,1,1,1,1,
 7,spawn,1:00,jammer,1,one random direction,,1,1,1,1,
-7,spawn,1:10,vex,3,one random direction,,1,2,2,3,
+7,spawn,1:10,vex,10,one random direction,,4,6,8,10,
 7,spawn,1:10,ghast,2,one random direction,elite,1,1,2,2,
 7,spawn,1:15,ghast,4,spread over all four directions,,2,2,3,4,
 7,spawn,1:20,ghast,2,one random direction,elite,1,1,2,2,
 7,spawn,1:30,phantom_creeper,1,one random direction,elite,1,1,1,1,
-7,spawn,1:30,persecutor,3,one random direction,,1,2,2,3,
+7,spawn,1:30,persecutor,10,one random direction,,4,6,8,10,
 7,spawn,1:35,jammer,1,one random direction,,1,1,1,1,
-7,spawn,1:35,dread_hound,5,one random direction,,2,3,4,5,
+7,spawn,1:35,dread_hound,10,one random direction,,4,6,8,10,
 7,spawn,1:45,wither_skeleton,1,one random direction,elite,1,1,1,1,
 7,spawn,1:45,ghast,2,one random direction,elite,1,1,2,2,
 7,spawn,2:10,BOSS harbinger,1,one random direction,,1,1,1,1,
-7,spawn,2:10,ghast,10,behind the boss,,4,6,8,10,
-7,spawn,2:20,vex,3,one random direction,,1,2,2,3,
+7,spawn,2:10,ghast,12,behind the boss,,5,7,10,12,
+7,spawn,2:20,vex,10,one random direction,,4,6,8,10,
 7,spawn,2:20,ghast,4,spread over all four directions,,2,2,3,4,
 7,spawn,2:30,phantom_creeper,1,one random direction,elite,1,1,1,1,
 7,spawn,2:30,ghast,2,one random direction,elite,1,1,2,2,
-7,spawn,2:40,persecutor,3,one random direction,,1,2,2,3,
+7,spawn,2:40,persecutor,10,one random direction,,4,6,8,10,
 7,spawn,2:40,jammer,1,one random direction,,1,1,1,1,
-7,spawn,2:50,blaze,8,equally spaced around the ring,,3,5,6,8,
+7,spawn,2:50,blaze,4,equally spaced around the ring,,2,2,3,4,
 7,spawn,2:55,phantom_creeper,1,one random direction,elite,1,1,1,1,
-7,spawn,2:55,vex,3,one random direction,,1,2,2,3,
+7,spawn,2:55,vex,10,one random direction,,4,6,8,10,
 7,spawn,3:05,ghast,4,spread over all four directions,,2,2,3,4,
 7,spawn,3:05,ghast,2,one random direction,elite,1,1,2,2,
-7,spawn,3:05,persecutor,3,one random direction,,1,2,2,3,
+7,spawn,3:05,persecutor,10,one random direction,,4,6,8,10,
 7,spawn,3:05,jammer,1,one random direction,,1,1,1,1,
 7,spawn,3:05,phantom_creeper,1,one random direction,elite,1,1,1,1,
-7,totals,,,,,,149,215,280,352,enemies: guaranteed + cycles (riders and summons not counted)
-7,note,,,,,,,,,,As designed; the ten elite ghasts come in five pairs.
+7,totals,,,,,,248,352,476,588,enemies: guaranteed + cycles (riders and summons not counted)
+7,note,,,,,,,,,,danishi's list as given; the ten elite ghasts come in five pairs.
 8,wave,,,,,,,,,,Deep Cut: Flood mobs
 8,goons,,,,,,,,,,"40% drowned, 20% lionfish, 40% deepling"
-8,others,,,,,,,,,,"22% guardian, 16% deepling angler, 22% deepling brute, 12% deepling priest, 12% deepling warlock, 12% coral golem, 4% elder guardian"
+8,others,,,,,,,,,,"22% guardian, 22% deepling angler, 22% deepling brute, 12% deepling priest, 6% deepling warlock, 12% coral golem, 4% elder guardian"
 8,cycle,,,,,,18/8,27/12,36/16,45/20,"45/20/5/60/70 (a/b/c/d/e, 4 players), 5 cycles"
 8,alive_cap,,,,,,60,90,120,150,twice the level's Chud Night cap
 8,special,,,,,,,,,,elite and jockey chance 8%
 8,boss_hp,,leviathan,1,,,2070,3110,4140,5180,The Leviathan
 8,boss_damage,,leviathan,,,,,,,,"x0.95 its own damage to players, x1.60 to the crystal (every team size)"
+8,boss_crystal_dps,,leviathan,,,,,,,,"measured alone at the crystal: 7.00 dps at x1, 11.20 at x1.60; alone it takes the crystal (1228 HP) in 110 s; first hit 13.3 s after it spawns"
 8,boss_music,,leviathan,,,,,,,,"cataclysm:leviathan_music (291.2 s, looped)"
 8,flood,,,,,,,,,,the flood moon's water rises at the start (first spawns 30 s later) and drains when the wave ends
 8,spawn,0:00,guardian,8,equally spaced around the ring,,3,5,6,8,
 8,spawn,0:15,deepling_angler,4,spread over all four directions,,2,2,3,4,
-8,spawn,0:30,deepling_warlock,3,one random direction,,1,2,2,3,
+8,spawn,0:30,deepling_warlock,2,one random direction,,1,1,2,2,
 8,spawn,0:45,coral_golem,4,spread over all four directions,,2,2,3,4,
 8,spawn,1:00,deepling_brute,5,one random direction,,2,3,4,5,
 8,spawn,1:15,elder_guardian,1,one random direction,elite,1,1,1,1,
 8,spawn,1:30,deepling_angler,4,spread over all four directions,,2,2,3,4,
-8,spawn,1:50,deepling_warlock,3,one random direction,,1,2,2,3,
+8,spawn,1:50,deepling_warlock,2,one random direction,,1,1,2,2,
 8,spawn,2:10,BOSS leviathan,1,one random direction,,1,1,1,1,
 8,spawn,2:10,deepling_brute,12,behind the boss,,5,7,10,12,
 8,spawn,2:10,deepling_priest,2,behind the deepling brute group,,1,1,2,2,
@@ -253,16 +269,17 @@ wave,row,time,mob,count,where,elite,team_1_player,team_2_players,team_3_players,
 8,spawn,3:00,guardian,8,equally spaced around the ring,,3,5,6,8,
 8,spawn,3:20,coralssus,1,one random direction,elite,1,1,1,1,
 8,spawn,3:35,elder_guardian,1,one random direction,elite,1,1,1,1,
-8,totals,,,,,,160,234,310,388,enemies: guaranteed + cycles (riders and summons not counted)
-8,note,,,,,,,,,,"The team's own design for a wave between waves 7 and 9: the flood moon's water rises at the start (about 30 s, nothing spawns meanwhile) and drains when the wave ends; level 8's flood moon mixes; no jockeys (land mobs)."
+8,totals,,,,,,160,232,310,386,enemies: guaranteed + cycles (riders and summons not counted)
+8,note,,,,,,,,,,"goon2's design (danishi: 'come up with this one yourself, between waves 7 and 9'): the flood moon's water rises at the start (about 30 s, nothing spawns meanwhile) and drains when the wave ends; level 8's flood moon mixes; no jockeys (land mobs)."
 9,wave,,,,,,,,,,Immovable Wall: Higher HP
 9,goons,,,,,,,,,,"50% husk, 10% stray, 10% cave spider, 20% koboleton, 10% siamese"
 9,others,,,,,,,,,,"30% bulwark, 20% provoker, 10% phantom creeper, 10% wall wrecker, 5% wither skeleton, 10% inquisitor, 5% dread hound, 10% plunderer"
-9,cycle,,,,,,40/8,60/12,80/16,100/20,"100/20/5/100/70 (a/b/c/d/e, 4 players), 3 cycles"
+9,cycle,,,,,,36/7,54/11,72/14,90/18,"90/18/5/100/70 (a/b/c/d/e, 4 players), 3 cycles"
 9,alive_cap,,,,,,64,96,128,160,twice the level's Chud Night cap
 9,special,,,,,,,,,,elite and jockey chance 9%
 9,boss_hp,,ancient_remnant,1,,,2500,3750,5000,6250,Ancient Remnant
 9,boss_damage,,ancient_remnant,,,,,,,,"x1.00 its own damage to players, x1.40 to the crystal (every team size)"
+9,boss_crystal_dps,,ancient_remnant,,,,,,,,"measured alone at the crystal: 9.22 dps at x1, 12.91 at x1.40; alone it takes the crystal (1318 HP) in 102 s; first hit 19.0 s after it spawns"
 9,boss_music,,ancient_remnant,,,,,,,,"cataclysm:remnant_music (212.3 s, looped)"
 9,spawn,cycle 1 goon phase,provoker,4,spread over all four directions,elite,2,2,3,4,
 9,spawn,cycle 2 goon phase,provoker,4,spread over all four directions,elite,2,2,3,4,
@@ -303,17 +320,22 @@ wave,row,time,mob,count,where,elite,team_1_player,team_2_players,team_3_players,
 9,spawn,3:30,plunderer,8,spread over all four directions,,3,5,6,8,
 9,spawn,3:40,wither_skeleton,2,one random direction,,1,1,2,2,
 9,spawn,3:40,wither_skeleton,1,one random direction,elite,1,1,1,1,
-9,totals,,,,,,216,304,414,514,enemies: guaranteed + cycles (riders and summons not counted)
-9,note,,,,,,,,,,"As designed; the ten elite phantom creepers come in five pairs; the 30 koboletons with the boss take their own direction, the 4 provokers stand behind them."
+9,totals,,,,,,201,283,384,478,enemies: guaranteed + cycles (riders and summons not counted)
+9,note,,,,,,,,,,"danishi's list as given; the ten elite phantom creepers come in five pairs; the 30 koboletons with the boss take their own direction, the 4 provokers stand behind them."
 10,wave,,,,,,,,,,Hell's Echo: Strongest mobs
-10,goons,,,,,,,,,,"equal chance (6 kinds, 16.7% each): husk, stray, cave spider, koboleton, siamese, phantom"
-10,others,,,,,,,,,,"4% inquisitor, 4% tunneler, 4% wall wrecker, 4% phantom creeper, 4% demoman, 4% ghast, 4% plunderer, 4% engineer, 4% wither skeleton, 4% provoker, 4% bulwark, 4% defuser, 4% medic, 4% roper, 4% dread hound, 4% enderman, 4% alchemist, 4% illusioner, 4% vex, 4% persecutor, 4% railgunner, 4% blaze, 4% jammer, 4% firecaller, 4% shulker"
-10,cycle,,,,,,4/4,6/6,8/8,10/10,"10/10/0/2/20 (a/b/c/d/e, 4 players), 60 cycles"
+10,goons,,,,,,,,,,"over all acts: 17.8% cave spider, 20.3% stray, 9.0% koboleton, 19.0% phantom, 16.5% siamese, 17.5% husk"
+10,others,,,,,,,,,,"over all acts: 7.0% dread hound, 5.0% enderman, 5.0% alchemist, 3.5% illusioner, 6.5% vex, 7.0% ghast, 7.0% persecutor, 2.8% railgunner, 2.5% jammer, 5.5% phantom creeper, 4.0% blaze, 2.0% shulker, 3.5% tunneler, 4.8% wall wrecker, 3.5% demoman, 3.0% plunderer, 3.0% roper, 3.0% defuser, 3.0% engineer, 4.0% wither skeleton, 4.0% inquisitor, 3.5% bulwark, 3.5% provoker, 3.5% medic"
+10,cycle,,,,,,3/2,4/4,6/5,7/6,"7/6/0/2/20 (a/b/c/d/e, 4 players), 60 cycles"
 10,alive_cap,,,,,,64,96,128,160,twice the level's Chud Night cap
 10,special,,,,,,,,,,elite and jockey chance 20%
 10,boss_hp,,tyros,1,,,2970,4460,5940,7430,"Echo of Tyros, First Flamebearer"
 10,boss_damage,,tyros,,,,,,,,"x1.00 its own damage to players, x0.70 to the crystal (every team size)"
+10,boss_crystal_dps,,tyros,,,,,,,,"measured alone at the crystal: 10.45 dps at x1, 7.31 at x0.70 + 6.63 from its summons; alone it takes the crystal (1414 HP) in 101 s; first hit 21.9 s after it spawns"
 10,boss_music,,tyros,,,,,,,,its own mod plays it
-10,spawn,1:00,BOSS tyros,1,one random direction,,1,1,1,1,
-10,totals,,,,,,481,721,961,1201,enemies: guaranteed + cycles (riders and summons not counted)
-10,note,,,,,,,,,,"Every mob but the early-game ones at an equal chance, elite and jockey chance 20%. Tyros comes at 1:00 with its own spawn animation."
+10,act,act 1,,,,,,,,,"The Hunt: 15 cycles; goons 55% cave spider, 25% stray, 20% koboleton; others 20% dread hound, 20% enderman, 20% alchemist, 14% illusioner, 26% vex"
+10,act,act 2,,,,,,,,,"Burning Sky: 15 cycles; goons 60% phantom, 40% stray; others 23% ghast, 20% persecutor, 11% railgunner, 10% jammer, 12% phantom creeper, 16% blaze, 8% shulker"
+10,act,act 3,,,,,,,,,"The Breach: 15 cycles; goons 50% siamese, 50% husk; others 14% tunneler, 14% wall wrecker, 14% demoman, 12% plunderer, 12% roper, 12% defuser, 12% engineer, 10% phantom creeper"
+10,act,act 4,,,,,,,,,"The Flamebearer: 15 cycles; goons 20% husk, 16% stray, 16% cave spider, 16% koboleton, 16% siamese, 16% phantom; others 16% wither skeleton, 16% inquisitor, 14% bulwark, 14% provoker, 14% medic, 8% dread hound, 8% persecutor, 5% wall wrecker, 5% ghast"
+10,spawn,act 4 + 10 s,BOSS tyros,1,one random direction,,1,1,1,1,
+10,totals,,,,,,301,481,661,781,enemies: guaranteed + cycles (riders and summons not counted)
+10,note,,,,,,,,,,"danishi: every mob but the early-game ones, elite and jockey chance 20%; in four acts of 15 cycles with a 15 s breather between. Tyros comes 10 s into act 4 with its own spawn animation."

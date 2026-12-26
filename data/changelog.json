@@ -2,8 +2,8 @@
   "intro": "Every change to the playtest, newest first. There are two version numbers:\n\n- **Client pack**: the modpack you install. Its entry says whether you have to update before you can join.\n- **Server build**: the server-side Crystal Siege mod that runs the game. Changes to it apply to everyone automatically, with nothing to download.\n\nPack downloads are on the [releases page](https://github.com/dundeezhang/crystal-siege-wiki/releases). See [Download](download.md) for how to update.",
   "entries": [
     {
-      "id": "next",
-      "title": "Next server build",
+      "id": "0.23.0",
+      "title": "Server build 0.23.0",
       "date": "2026-12-25",
       "summary": [
         "**The new look is here.** Say yes to the new resource pack when you join. Without it the game plays the same, with plain items.",
